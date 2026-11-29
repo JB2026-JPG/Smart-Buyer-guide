@@ -1,89 +1,903 @@
-/* REAL COST CALCULATOR */
 
-.calculator-section{
-background:#111827;
-color:#fff;
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="impact-site-verification" content="c0d4d580-7393-4d95-a492-6165f90bd3e3">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>SaaSRealCost | Compare SaaS Pricing and True Software Costs</title>
+<meta name="description" content="Compare live SaaS pricing and the true cost of software. Research CRM pricing, web hosting renewal costs, email marketing prices and hidden subscription fees before you commit.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://saasrealcost.com/">
+
+<meta property="og:title" content="SaaSRealCost | Compare the Real Cost Before You Commit">
+<meta property="og:description" content="Compare live SaaS pricing, long-term software costs, renewal prices and hidden fees before choosing a provider.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://saasrealcost.com/">
+
+<style>
+:root{
+  --blue:#2864d7;
+  --blue-dark:#1d4fae;
+  --navy:#172033;
+  --text:#263247;
+  --muted:#667085;
+  --green:#198754;
+  --green-dark:#146c43;
+  --bg:#f7f9fc;
+  --white:#fff;
+  --border:#e2e7ef;
+  --soft-blue:#eef4ff;
+  --soft-green:#eef9f3;
+  --shadow:0 8px 28px rgba(23,32,51,.07);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{
+  margin:0;
+  font-family:Inter,Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:var(--bg);
+  line-height:1.65;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit}
+.container{width:min(1120px,92%);margin:auto}
+
+/* HEADER AND EXPANDABLE MENU */
+header{
+  background:#fff;
+  border-bottom:1px solid var(--border);
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+.nav{
+  min-height:70px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.logo{
+  font-size:1.25rem;
+  font-weight:800;
+  color:var(--navy);
+  letter-spacing:-.4px;
+}
+.logo span{color:var(--blue)}
+.menu-button{
+  border:0;
+  border-radius:9px;
+  padding:11px 17px;
+  color:#fff;
+  background:var(--navy);
+  font-weight:800;
+  cursor:pointer;
+}
+.menu-button:hover,.menu-button:focus-visible{
+  background:var(--blue);
+}
+.menu-button:focus-visible,
+a:focus-visible{
+  outline:3px solid #8bb2ff;
+  outline-offset:3px;
+}
+.menu-panel{
+  display:none;
+  background:#fff;
+  border-top:1px solid var(--border);
+  box-shadow:var(--shadow);
+  padding:25px 0 30px;
+}
+.menu-panel.open{display:block}
+.menu-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:24px 30px;
+}
+.menu-group h3{
+  color:var(--navy);
+  font-size:.8rem;
+  margin:0 0 9px;
+  text-transform:uppercase;
+  letter-spacing:.6px;
+}
+.menu-group a{
+  display:block;
+  color:#42516a;
+  font-size:.88rem;
+  padding:4px 0;
+}
+.menu-group a:hover{color:var(--blue)}
+
+/* LIVE PRICING */
+.live-pricing-top{
+  background:#fff;
+  padding:30px 0 34px;
+  border-bottom:1px solid var(--border);
+}
+.live-heading{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:20px;
+  margin-bottom:16px;
+}
+.live-heading h1{
+  color:var(--navy);
+  font-size:1.65rem;
+  margin:0 0 5px;
+  letter-spacing:-.5px;
+  line-height:1.3;
+}
+.live-heading p{
+  color:var(--muted);
+  margin:0;
+  font-size:.92rem;
+}
+.live-status{
+  flex:0 0 auto;
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  background:var(--soft-green);
+  color:var(--green-dark);
+  padding:7px 11px;
+  border-radius:20px;
+  font-size:.78rem;
+  font-weight:800;
+}
+.live-status-dot{
+  width:8px;
+  height:8px;
+  background:var(--green);
+  border-radius:50%;
+}
+.live-frame-wrap{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.live-frame{
+  display:block;
+  width:100%;
+  height:850px;
+  border:0;
+  background:#fff;
+}
+.live-fallback{
+  padding:13px 17px;
+  border-top:1px solid var(--border);
+  font-size:.86rem;
+  color:var(--muted);
+}
+.live-fallback a{font-weight:800}
+
+/* INTRODUCTION */
+.hero{
+  background:linear-gradient(180deg,#fff 0%,#f8faff 100%);
+  padding:65px 0 55px;
+  border-bottom:1px solid var(--border);
+}
+.hero-inner{
+  max-width:850px;
+  margin:auto;
+  text-align:center;
+}
+.eyebrow{
+  display:inline-block;
+  margin-bottom:14px;
+  padding:6px 11px;
+  border-radius:999px;
+  background:var(--soft-blue);
+  color:var(--blue-dark);
+  font-size:.78rem;
+  font-weight:800;
+  letter-spacing:.5px;
+  text-transform:uppercase;
+}
+.hero h2{
+  margin:0 0 18px;
+  color:var(--navy);
+  font-size:clamp(2rem,4.5vw,3.35rem);
+  line-height:1.12;
+  letter-spacing:-1.3px;
+}
+.hero p{
+  max-width:760px;
+  margin:0 auto 18px;
+  color:#526078;
+  font-size:1.08rem;
+}
+.hero-buttons{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:25px;
+}
+.btn{
+  display:inline-block;
+  padding:12px 19px;
+  border-radius:9px;
+  font-weight:800;
+  font-size:.94rem;
+}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{
+  background:var(--blue-dark);
+  color:#fff;
+  text-decoration:none;
+}
+.btn-secondary{
+  background:#fff;
+  color:var(--navy);
+  border:1px solid var(--border);
+}
+.btn-secondary:hover{
+  border-color:#b8c3d4;
+  text-decoration:none;
 }
 
-.calculator-box{
-display:grid;
-grid-template-columns:1fr 1.15fr;
-gap:40px;
-align-items:start;
+/* HOW IT WORKS */
+.how-section{
+  padding:55px 0;
+  background:#fff;
+}
+.section-head{
+  max-width:760px;
+  margin:0 auto 28px;
+  text-align:center;
+}
+.section-head h2{
+  margin:0 0 10px;
+  color:var(--navy);
+  font-size:1.9rem;
+  letter-spacing:-.6px;
+}
+.section-head p{
+  margin:0;
+  color:var(--muted);
+}
+.steps{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+.step{
+  padding:23px;
+  background:var(--bg);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+}
+.step-number{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  background:var(--soft-blue);
+  color:var(--blue-dark);
+  font-weight:900;
+  margin-bottom:12px;
+}
+.step h3{
+  margin:0 0 8px;
+  color:var(--navy);
+  font-size:1.05rem;
+}
+.step p{
+  margin:0;
+  color:var(--muted);
+  font-size:.9rem;
 }
 
-.calculator-section .eyebrow{color:#93c5fd;}
-.calculator-section h2{color:#fff;}
-.calculator-section .section-head p{color:#cbd5e1;}
-
-.calculator{
-background:#fff;
-color:var(--text);
-border-radius:18px;
-padding:26px;
+/* PERSONAL LINK TRACKER */
+.tracker-section{
+  padding:60px 0;
+  background:var(--bg);
+}
+.tracker-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+}
+.tracker-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  padding:23px;
+  box-shadow:0 4px 16px rgba(23,32,51,.035);
+}
+.tracker-card h3{
+  margin:0 0 7px;
+  color:var(--navy);
+  font-size:1.08rem;
+}
+.tracker-card p{
+  margin:0 0 14px;
+  color:var(--muted);
+  font-size:.9rem;
+}
+.tracker-card .provider-link{
+  display:inline-block;
+  font-weight:800;
+}
+.tracker-card .research-link{
+  display:block;
+  margin-top:9px;
+  font-size:.85rem;
+  font-weight:700;
+}
+.tracker-note{
+  margin-top:20px;
+  color:var(--muted);
+  font-size:.8rem;
+  text-align:center;
 }
 
-.calculator-grid{
-display:grid;
-grid-template-columns:1fr 1fr;
-gap:15px;
+/* SEO CONTENT */
+.seo-section{
+  padding:55px 0;
+  background:#fff;
+}
+.seo-content{
+  max-width:850px;
+  margin:auto;
+}
+.seo-content h2{
+  color:var(--navy);
+  font-size:1.7rem;
+  margin:0 0 15px;
+}
+.seo-content h3{
+  color:var(--navy);
+  font-size:1.12rem;
+  margin:24px 0 7px;
+}
+.seo-content p{
+  color:#526078;
+  margin:0 0 13px;
+  font-size:.94rem;
+}
+.seo-content a{font-weight:700}
+
+/* DISCLOSURE AND FOOTER */
+.disclosure{
+  padding:25px 0;
+  border-top:1px solid var(--border);
+  background:#fff;
+}
+.disclosure p{
+  margin:0;
+  color:var(--muted);
+  font-size:.82rem;
+}
+.disclosure strong{color:var(--text)}
+footer{
+  background:var(--navy);
+  color:#cbd3df;
+  padding:35px 0;
+}
+.footer-grid{
+  display:flex;
+  justify-content:space-between;
+  gap:30px;
+  flex-wrap:wrap;
+}
+footer .logo{color:#fff}
+footer .logo span{color:#77a4ff}
+footer p{
+  margin:8px 0 0;
+  font-size:.83rem;
+  color:#aeb8c8;
+}
+.footer-links{
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+  align-items:center;
+}
+.footer-links a{
+  color:#dce4f0;
+  font-size:.84rem;
 }
 
-.form-group{margin-bottom:5px;}
-
-.form-group label{
-display:block;
-font-size:13px;
-font-weight:800;
-margin-bottom:6px;
+/* RESPONSIVE */
+@media(max-width:950px){
+  .menu-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-
-.form-group input{
-width:100%;
-padding:12px;
-border:1px solid var(--line);
-border-radius:9px;
-font-size:15px;
+@media(max-width:700px){
+  .nav{min-height:64px}
+  .live-heading{
+    align-items:flex-start;
+    flex-direction:column;
+  }
+  .live-frame{height:1050px}
+  .steps,.tracker-grid{grid-template-columns:1fr}
+  .menu-grid{
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+  }
+  .hero{padding:48px 0}
+  .hero h2{font-size:2.2rem}
+  .hero p{font-size:1rem}
+  .section-head h2{font-size:1.65rem}
 }
-
-.calc-result{
-background:#eff6ff;
-border-radius:12px;
-padding:20px;
-margin-top:20px;
+@media(max-width:420px){
+  .menu-grid{grid-template-columns:1fr}
+  .live-heading h1{font-size:1.4rem}
 }
+</style>
+</head>
 
-.calc-result span{
-display:block;
-font-size:13px;
-color:#475467;
-}
+<body>
 
-.calc-result strong{
-display:block;
-font-size:29px;
-color:var(--accent);
-margin:3px 0 12px;
-}
+<header>
+  <div class="container nav">
+    <a class="logo" href="/">SaaS<span>Real</span>Cost</a>
 
-.calc-secondary{
-border-top:1px solid #dbeafe;
-padding-top:12px;
-margin-top:10px;
-}
+    <button class="menu-button"
+      id="menuButton"
+      type="button"
+      aria-expanded="false"
+      aria-controls="mainMenu">
+      ☰ Menu
+    </button>
+  </div>
 
-.calc-secondary strong{
-font-size:21px;
-margin:3px 0;
-}
+  <nav class="menu-panel" id="mainMenu" aria-label="Main navigation">
+    <div class="container menu-grid">
 
-.calc-note{
-font-size:12px;
-color:var(--muted);
-margin-top:12px;
-line-height:1.6;
-}
+      <div class="menu-group">
+        <h3>Real Cost Scores</h3>
+        <a href="/real-cost-scores.html">All Real Cost Scores</a>
+        <a href="/real-cost-methodology-v2">Scoring Methodology</a>
+        <a href="/pricing-change-log">Pricing Change Log</a>
+        <a href="/crm-real-cost-scenarios">CRM Cost Scenarios</a>
+      </div>
 
-@media(max-width:600px){
-.calculator-grid{grid-template-columns:1fr;}
-}
+      <div class="menu-group">
+        <h3>Comparisons & Categories</h3>
+        <a href="/guide-crm.html">CRM Software</a>
+        <a href="/guide-hosting.html">Web Hosting</a>
+        <a href="/guide-email-marketing.html">Email Marketing</a>
+        <a href="/guide-business-software.html">Business Software</a>
+      </div>
+
+      <div class="menu-group">
+        <h3>Buyer Guides</h3>
+        <a href="/saas-buying-commitment-checklist">SaaS Buying Checklist</a>
+        <a href="/guide-hosting-small-business.html">Hosting for Small Business</a>
+        <a href="/guide-hosting-beginners.html">Hosting for Beginners</a>
+        <a href="/guide-hosting-cheap.html">Cheap Web Hosting</a>
+        <a href="/web-hosting-costs-explained">Hosting Costs Explained</a>
+      </div>
+
+      <div class="menu-group">
+        <h3>Provider Research</h3>
+        <a href="/pipedrive-real-cost.html">Pipedrive Real Cost</a>
+        <a href="/zoho-crm-real-cost.html">Zoho CRM Real Cost</a>
+        <a href="/freshsales-real-cost.html">Freshsales Real Cost</a>
+        <a href="/monday-crm-real-cost.html">monday CRM Real Cost</a>
+        <a href="/hubspot-real-cost.html">HubSpot Real Cost</a>
+        <a href="/bluehost-real-cost.html">Bluehost Real Cost</a>
+        <a href="/kit-real-cost.html">Kit Real Cost</a>
+      </div>
+
+      <div class="menu-group">
+        <h3>Cancellation & Renewal</h3>
+        <a href="/hubspot-cancellation-hidden-fees">HubSpot Cancellation</a>
+        <a href="/pipedrive-cancellation-hidden-fees">Pipedrive Cancellation</a>
+        <a href="/zoho-crm-cancellation-hidden-fees">Zoho Cancellation</a>
+        <a href="/freshsales-cancellation-hidden-fees">Freshsales Cancellation</a>
+        <a href="/monday-cancellation-hidden-fees">monday CRM Cancellation</a>
+        <a href="/bluehost-renewal-hidden-fees">Bluehost Renewal Costs</a>
+        <a href="/kit-cancellation-hidden-fees">Kit Cancellation</a>
+      </div>
+
+      <div class="menu-group">
+        <h3>Tools & Calculators</h3>
+        <a href="/real-cost-report">Live Pricing Reporter</a>
+        <a href="/crm-cost-calculator1">CRM Cost Calculator</a>
+      </div>
+
+      <div class="menu-group">
+        <h3>Latest Insights</h3>
+        <a href="/kit-craft-commerce-2026.html">Kit Craft + Commerce 2026</a>
+        <a href="/kit-real-cost.html">Kit Real Cost Research</a>
+      </div>
+
+      <div class="menu-group">
+        <h3>About & Information</h3>
+        <a href="/about.html">About SaaSRealCost</a>
+        <a href="/real-cost-methodology-v2">How We Research</a>
+        <a href="/subscribe.html">Subscribe</a>
+      </div>
+
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<!-- LIVE PRICING: ALWAYS AT THE TOP -->
+<section class="live-pricing-top" id="live-pricing">
+  <div class="container">
+
+    <div class="live-heading">
+      <div>
+        <span class="eyebrow">Live Pricing Reporter</span>
+        <h1>Current SaaS Pricing & Long-Term Cost Comparison</h1>
+        <p>
+          Explore available provider pricing and estimated 1-, 3- and 5-year costs.
+          Pricing information is continuously reviewed.
+        </p>
+      </div>
+
+      <span class="live-status">
+        <span class="live-status-dot"></span>
+        Pricing service connected
+      </span>
+    </div>
+
+    <div class="live-frame-wrap">
+      <iframe
+        class="live-frame"
+        src="/real-cost-report"
+        title="SaaSRealCost live pricing and long-term cost comparison"
+        loading="eager"
+        referrerpolicy="strict-origin-when-cross-origin">
+      </iframe>
+
+      <div class="live-fallback">
+        If the pricing table does not load inside this window,
+        <a href="/real-cost-report" target="_blank" rel="noopener">
+          open the complete Live Pricing Reporter here →
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- HOMEPAGE INTRODUCTION -->
+<section class="hero">
+  <div class="container hero-inner">
+    <span class="eyebrow">Independent SaaS Cost Research</span>
+
+    <h2>Compare the Real Cost Before You Commit</h2>
+
+    <p>
+      The advertised price is not always the full price. SaaSRealCost helps
+      businesses understand what software really costs by looking beyond
+      starting prices to renewal rates, extra features, growing teams,
+      subscription conditions and long-term expenses.
+    </p>
+
+    <p>
+      Use our live pricing information, provider research and practical
+      comparisons to make a more informed software buying decision.
+    </p>
+
+    <div class="hero-buttons">
+      <a class="btn btn-primary" href="/real-cost-scores.html">
+        Explore Real Cost Scores
+      </a>
+      <a class="btn btn-secondary" href="/real-cost-methodology-v2">
+        How Our Research Works
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- HOW THE WEBSITE WORKS -->
+<section class="how-section">
+  <div class="container">
+
+    <div class="section-head">
+      <h2>How SaaSRealCost Works</h2>
+      <p>
+        Find pricing information, understand the real costs and compare
+        providers before choosing a subscription.
+      </p>
+    </div>
+
+    <div class="steps">
+
+      <article class="step">
+        <span class="step-number">1</span>
+        <h3>Explore Live Pricing</h3>
+        <p>
+          Start with the pricing information at the top of this page.
+          Where sufficient pricing evidence is available, the reporter
+          presents provider prices and estimated longer-term costs.
+        </p>
+      </article>
+
+      <article class="step">
+        <span class="step-number">2</span>
+        <h3>Compare the Real Costs</h3>
+        <p>
+          Explore our provider comparisons and Real Cost Scores.
+          Research considers starting prices, growth costs, additional
+          fees, pricing transparency and ease of exit.
+        </p>
+      </article>
+
+      <article class="step">
+        <span class="step-number">3</span>
+        <h3>Make an Informed Decision</h3>
+        <p>
+          Read the relevant buyer guides and provider research before
+          committing. Check the provider's own website for the latest
+          plans, conditions and final prices.
+        </p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- PERSONAL LINK TRACKER -->
+<section class="tracker-section" id="provider-links">
+  <div class="container">
+
+    <div class="section-head">
+      <h2>Explore Selected Software Providers</h2>
+      <p>
+        Visit the official provider websites to explore their products,
+        plans and available features. Use our independent research to
+        understand the costs before making a decision.
+      </p>
+    </div>
+
+    <div class="tracker-grid">
+
+      <article class="tracker-card">
+        <h3>Bluehost Web Hosting</h3>
+        <p>
+          Explore website hosting plans and compare introductory offers,
+          renewal pricing and hosting features.
+        </p>
+        <a class="provider-link"
+           href="https://bluehost.sjv.io/c/7706622/2147547/11352"
+           target="_blank"
+           rel="nofollow sponsored noopener">
+          Visit Bluehost →
+        </a>
+        <a class="research-link" href="/bluehost-real-cost.html">
+          Read Bluehost Real Cost Research →
+        </a>
+        <a class="research-link" href="/bluehost-renewal-hidden-fees">
+          Understand Bluehost Renewal Costs →
+        </a>
+      </article>
+
+      <article class="tracker-card">
+        <h3>Bluehost AI Website Builder</h3>
+        <p>
+          Explore Bluehost's AI-assisted website builder and review
+          the available website creation options.
+        </p>
+        <a class="provider-link"
+           href="https://bluehost.sjv.io/c/7706622/4131511/11352"
+           target="_blank"
+           rel="nofollow sponsored noopener">
+          Visit Bluehost AI →
+        </a>
+        <a class="research-link" href="/bluehost-real-cost.html">
+          Read Bluehost Cost Research →
+        </a>
+      </article>
+
+      <article class="tracker-card">
+        <h3>Kit Email Marketing</h3>
+        <p>
+          Explore email marketing tools for creators and businesses.
+          Consider how subscriber growth and paid features can affect
+          your total email marketing costs.
+        </p>
+        <a class="provider-link"
+           href="https://partners.kit.com/sf35s0p1xm0a"
+           target="_blank"
+           rel="nofollow sponsored noopener">
+          Visit Kit →
+        </a>
+        <a class="research-link" href="/kit-real-cost.html">
+          Read Kit Real Cost Research →
+        </a>
+        <a class="research-link" href="/kit-cancellation-hidden-fees">
+          Read Kit Cancellation Research →
+        </a>
+      </article>
+
+      <article class="tracker-card">
+        <h3>Zoho CRM</h3>
+        <p>
+          Explore Zoho CRM plans and features for managing customers,
+          sales activities and business relationships.
+        </p>
+        <a class="provider-link"
+           href="https://go.zoho.com/uVbu"
+           target="_blank"
+           rel="nofollow sponsored noopener">
+          Visit Zoho CRM →
+        </a>
+        <a class="research-link" href="/zoho-crm-real-cost.html">
+          Read Zoho CRM Real Cost Research →
+        </a>
+        <a class="research-link" href="/zoho-crm-cancellation-hidden-fees">
+          Read Zoho CRM Cancellation Research →
+        </a>
+      </article>
+
+    </div>
+
+    <p class="tracker-note">
+      Provider links may be affiliate links. SaaSRealCost may earn a
+      commission if you purchase through qualifying links, at no additional
+      cost to you.
+    </p>
+
+  </div>
+</section>
+
+<!-- LONG-TAIL SEO CONTENT -->
+<section class="seo-section">
+  <div class="container">
+    <div class="seo-content">
+
+      <h2>Understand the True Cost of SaaS Software</h2>
+
+      <p>
+        Choosing business software involves more than comparing monthly
+        subscription prices. The true cost of SaaS software can include
+        additional users, premium features, usage limits, integrations,
+        onboarding, annual billing requirements and renewal price increases.
+        SaaSRealCost provides independent research to help businesses
+        compare software pricing and understand the potential long-term cost
+        before committing to a provider.
+      </p>
+
+      <h3>Compare CRM Pricing and Hidden Software Costs</h3>
+
+      <p>
+        If you are comparing CRM software pricing, it is important to
+        understand how the total cost changes as your business grows.
+        Per-user charges, contact limits, automation features and paid
+        upgrades can make a significant difference. Our
+        <a href="/guide-crm.html">CRM software comparison guides</a>
+        and individual provider research help explain these costs.
+      </p>
+
+      <h3>Understand Web Hosting Renewal Costs</h3>
+
+      <p>
+        Low introductory web hosting prices do not always reflect the
+        amount you will pay over several years. Renewal rates, domain
+        costs, backups, security features and other extras can affect
+        the total price. Explore our
+        <a href="/guide-hosting.html">web hosting cost guides</a>
+        to understand hosting prices, renewal costs and potential extras
+        before purchasing a hosting plan.
+      </p>
+
+      <h3>Compare Email Marketing Software Pricing</h3>
+
+      <p>
+        Email marketing costs can change as your subscriber list grows.
+        Monthly subscriber limits, automation tools, integrations and
+        premium features may affect the price of an email marketing
+        platform. Our
+        <a href="/guide-email-marketing.html">email marketing research</a>
+        helps explain the factors to consider when comparing providers.
+      </p>
+
+      <h3>Make Better Long-Term Software Decisions</h3>
+
+      <p>
+        Whether you are researching affordable CRM software, comparing
+        SaaS subscription costs, checking web hosting renewal prices or
+        looking for email marketing software for a growing business,
+        the goal is the same: understand the full cost before you commit.
+        Explore the relevant
+        <a href="/real-cost-scores.html">Real Cost Scores</a>,
+        <a href="/real-cost-methodology-v2">research methodology</a>
+        and provider comparisons through the menu.
+      </p>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTINUOUS RESEARCH AND DISCLOSURE -->
+<section class="disclosure">
+  <div class="container">
+    <p>
+      <strong>Independent, Continuously Reviewed Research.</strong>
+      Pricing, plans, limits, discounts, taxes, add-ons and fees can change
+      at any time. SaaSRealCost reviews pricing information and publishes
+      research to help visitors understand software costs. Always verify
+      current prices, billing terms, seat requirements and included
+      features with the provider before committing. SaaSRealCost may earn
+      a commission through certain provider links. Affiliate relationships
+      do not determine the outcome of our research or scoring.
+    </p>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container footer-grid">
+
+    <div>
+      <a class="logo" href="/">SaaS<span>Real</span>Cost</a>
+      <p>Compare the real cost before you commit.</p>
+      <p>
+        Independent research into SaaS pricing, software subscriptions,
+        renewal costs and hidden fees.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <a href="/real-cost-scores.html">Real Cost Scores</a>
+      <a href="/real-cost-report">Live Pricing</a>
+      <a href="/guide-crm.html">Buyer Guides</a>
+      <a href="/about.html">About</a>
+      <a href="/subscribe.html">Subscribe</a>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+/* EXPANDABLE MENU */
+(function(){
+  const button = document.getElementById("menuButton");
+  const menu = document.getElementById("mainMenu");
+
+  if(!button || !menu) return;
+
+  function closeMenu(){
+    menu.classList.remove("open");
+    button.setAttribute("aria-expanded","false");
+  }
+
+  button.addEventListener("click",function(){
+    const isOpen = menu.classList.toggle("open");
+    button.setAttribute("aria-expanded",String(isOpen));
+  });
+
+  menu.addEventListener("click",function(event){
+    if(event.target.closest("a")){
+      closeMenu();
+    }
+  });
+
+  document.addEventListener("click",function(event){
+    if(!menu.contains(event.target) && !button.contains(event.target)){
+      closeMenu();
+    }
+  });
+
+  document.addEventListener("keydown",function(event){
+    if(event.key === "Escape"){
+      closeMenu();
+      button.focus();
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
