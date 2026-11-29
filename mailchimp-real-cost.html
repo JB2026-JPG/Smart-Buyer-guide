@@ -1,442 +1,1417 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Mailchimp Real Cost: What Will You Actually Pay?</title>
+  <title>Mailchimp Real Cost: Pricing, Growth Costs & Hidden Extras | SaaS Real Cost</title>
+  <meta name="description" content="Is Mailchimp worth the cost as your email list grows? Explore its plans, contact limits, growth costs, hidden extras and our independent 6.8/10 Real Cost Score.">
 
-<meta name="description" content="Independent Mailchimp Real Cost research: pricing, contact-based growth costs, limits, hidden extras, transparency and exit flexibility.">
+  <link rel="canonical" href="https://saasrealcost.com/mailchimp-real-cost">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#101827">
 
-<link rel="canonical" href="https://saasrealcost.com/mailchimp-real-cost">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Mailchimp Real Cost: What Will You Actually Pay?">
+  <meta property="og:description" content="An independent look at Mailchimp pricing, contact growth, plan limits and long-term costs.">
+  <meta property="og:url" content="https://saasrealcost.com/mailchimp-real-cost">
 
-<meta property="og:title" content="Mailchimp Real Cost: What Will You Actually Pay?">
-<meta property="og:description" content="See what Mailchimp can really cost as your contact list grows, not just the advertised starting price.">
-<meta property="og:url" content="https://saasrealcost.com/mailchimp-real-cost">
+  <style>
+    :root {
+      --navy: #101827;
+      --navy-light: #1b2940;
+      --ink: #182334;
+      --muted: #64748b;
+      --line: #e2e8f0;
+      --soft: #f5f7fb;
+      --blue: #2563eb;
+      --blue-dark: #1d4ed8;
+      --green: #16835d;
+      --amber: #b7791f;
+      --white: #ffffff;
+      --radius: 16px;
+      --shadow: 0 8px 28px rgba(15, 23, 42, .07);
+    }
 
-<style>
-:root{
-  --blue:#2864d7;
-  --navy:#172033;
-  --green:#198754;
-  --bg:#f7f9fc;
-  --card:#fff;
-  --muted:#5d6878;
-  --border:#e4e9f0;
-}
+    * {
+      box-sizing: border-box;
+    }
 
-*{box-sizing:border-box}
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
 
-body{
-  margin:0;
-  font-family:Inter,Arial,sans-serif;
-  background:var(--bg);
-  color:var(--navy);
-  line-height:1.65;
-}
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
 
-header{
-  background:#fff;
-  border-bottom:1px solid var(--border);
-  padding:18px 20px;
-}
+    a {
+      color: var(--blue);
+      text-decoration: none;
+    }
 
-nav{
-  max-width:1080px;
-  margin:auto;
-  display:flex;
-  gap:20px;
-  align-items:center;
-  flex-wrap:wrap;
-}
+    a:hover {
+      text-decoration: underline;
+    }
 
-nav a{
-  color:var(--navy);
-  text-decoration:none;
-  font-weight:700;
-}
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
 
-nav .brand{
-  color:var(--blue);
-  font-size:1.1rem;
-  margin-right:auto;
-}
+    .header-inner {
+      max-width: 1160px;
+      margin: auto;
+      padding: 13px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
 
-.wrap{
-  max-width:900px;
-  margin:0 auto;
-  padding:48px 20px;
-}
+    .brand {
+      color: var(--navy);
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.7px;
+    }
 
-.eyebrow{
-  color:var(--blue);
-  font-weight:800;
-  text-transform:uppercase;
-  letter-spacing:.06em;
-  font-size:.82rem;
-}
+    .brand span {
+      color: var(--blue);
+    }
 
-h1{
-  font-size:clamp(2rem,5vw,3.2rem);
-  line-height:1.12;
-  margin:10px 0 18px;
-}
+    .menu-button {
+      border: 1px solid #d5deeb;
+      background: white;
+      color: var(--navy);
+      padding: 10px 15px;
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
 
-h2{
-  margin-top:42px;
-  font-size:1.7rem;
-}
+    .menu-button:hover {
+      background: var(--soft);
+    }
 
-h3{
-  margin-top:28px;
-}
+    .menu-icon {
+      display: inline-flex;
+      flex-direction: column;
+      gap: 4px;
+    }
 
-.lead{
-  font-size:1.18rem;
-  color:#3e4959;
-}
+    .menu-icon span {
+      display: block;
+      width: 17px;
+      height: 2px;
+      background: currentColor;
+      border-radius: 3px;
+    }
 
-.score{
-  display:flex;
-  align-items:center;
-  gap:18px;
-  background:var(--navy);
-  color:#fff;
-  border-radius:14px;
-  padding:20px 24px;
-  margin:28px 0;
-}
+    .menu-panel {
+      display: none;
+      position: absolute;
+      right: max(20px, calc((100% - 1116px) / 2));
+      top: calc(100% + 5px);
+      width: min(390px, calc(100vw - 32px));
+      max-height: 75vh;
+      overflow-y: auto;
+      padding: 19px;
+      background: white;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      box-shadow: 0 15px 40px rgba(15,23,42,.16);
+    }
 
-.score strong{
-  font-size:2.1rem;
-}
+    .menu-panel.open {
+      display: block;
+    }
 
-.card{
-  background:var(--card);
-  border:1px solid var(--border);
-  border-radius:14px;
-  padding:24px;
-  margin:20px 0;
-  box-shadow:0 4px 14px rgba(23,32,51,.04);
-}
+    .menu-group {
+      margin-bottom: 16px;
+    }
 
-.grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:14px;
-}
+    .menu-group:last-child {
+      margin-bottom: 0;
+    }
 
-.metric{
-  border:1px solid var(--border);
-  border-radius:12px;
-  padding:18px;
-  background:#fff;
-}
+    .menu-group strong {
+      display: block;
+      margin-bottom: 7px;
+      color: var(--navy);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .8px;
+    }
 
-.metric b{
-  font-size:1.35rem;
-}
+    .menu-group a {
+      display: block;
+      padding: 5px 0;
+      color: #475569;
+      font-size: 14px;
+    }
 
-.btn{
-  display:inline-block;
-  background:var(--blue);
-  color:#fff!important;
-  text-decoration:none;
-  font-weight:800;
-  padding:12px 18px;
-  border-radius:9px;
-}
+    .container {
+      width: min(1080px, calc(100% - 40px));
+      margin: auto;
+    }
 
-.note{
-  font-size:.92rem;
-  color:var(--muted);
-}
+    .hero {
+      background: linear-gradient(135deg, #101827, #1d3150);
+      color: white;
+      padding: 65px 0 60px;
+    }
 
-table{
-  width:100%;
-  border-collapse:collapse;
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:10px;
-  overflow:hidden;
-}
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 14px;
+      color: #a9c7ff;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
 
-th,td{
-  text-align:left;
-  padding:13px;
-  border-bottom:1px solid var(--border);
-}
+    h1 {
+      max-width: 820px;
+      margin: 0 0 18px;
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.12;
+      letter-spacing: -1.6px;
+    }
 
-th{
-  background:#f0f3f8;
-}
+    .hero-intro {
+      max-width: 720px;
+      margin: 0;
+      color: #d7e1ef;
+      font-size: 18px;
+    }
 
-footer{
-  max-width:900px;
-  margin:auto;
-  padding:0 20px 45px;
-  color:var(--muted);
-  font-size:.9rem;
-}
+    .hero-score-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 25px;
+      margin-top: 32px;
+    }
 
-ul{
-  padding-left:22px;
-}
+    .score-display {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
 
-@media(max-width:600px){
-  .score{
-    align-items:flex-start;
-    flex-direction:column;
+    .score-number {
+      font-size: 52px;
+      line-height: 1;
+      font-weight: 800;
+      color: white;
+    }
+
+    .score-denominator {
+      color: #cbd5e1;
+      font-size: 15px;
+    }
+
+    .score-caption {
+      color: #e2e8f0;
+      font-size: 14px;
+    }
+
+    .hero-button {
+      display: inline-block;
+      padding: 12px 19px;
+      border-radius: 9px;
+      background: #fff;
+      color: var(--navy);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .hero-button:hover {
+      background: #eaf1ff;
+      text-decoration: none;
+    }
+
+    .breadcrumb {
+      padding: 17px 0;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .breadcrumb a {
+      color: var(--muted);
+    }
+
+    main {
+      padding-bottom: 55px;
+    }
+
+    section {
+      margin-top: 48px;
+    }
+
+    h2 {
+      margin: 0 0 15px;
+      color: var(--navy);
+      font-size: clamp(25px, 3vw, 32px);
+      line-height: 1.25;
+      letter-spacing: -.5px;
+    }
+
+    h3 {
+      margin: 0 0 9px;
+      color: var(--navy);
+      font-size: 19px;
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 0 0 15px;
+    }
+
+    .section-intro {
+      max-width: 790px;
+      color: #526174;
+      font-size: 16px;
+    }
+
+    .decision-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .decision-card {
+      padding: 23px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: white;
+      box-shadow: var(--shadow);
+    }
+
+    .decision-card.best {
+      border-top: 4px solid var(--green);
+    }
+
+    .decision-card.not-ideal {
+      border-top: 4px solid var(--amber);
+    }
+
+    .decision-card ul {
+      margin: 10px 0 0;
+      padding-left: 19px;
+      color: #475569;
+    }
+
+    .decision-card li {
+      margin: 7px 0;
+    }
+
+    .verdict {
+      margin-top: 20px;
+      padding: 23px 25px;
+      border-radius: var(--radius);
+      background: #eef4ff;
+      border: 1px solid #d7e5ff;
+    }
+
+    .verdict strong {
+      color: var(--navy);
+    }
+
+    .verdict p:last-child {
+      margin-bottom: 0;
+    }
+
+    .score-section {
+      padding: 28px;
+      background: var(--soft);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    .score-list {
+      display: grid;
+      gap: 17px;
+      margin-top: 23px;
+    }
+
+    .score-item {
+      display: grid;
+      grid-template-columns: 180px 1fr 48px;
+      align-items: center;
+      gap: 14px;
+      font-size: 14px;
+    }
+
+    .score-label {
+      font-weight: 700;
+    }
+
+    .score-track {
+      height: 10px;
+      overflow: hidden;
+      background: #dfe6ef;
+      border-radius: 20px;
+    }
+
+    .score-fill {
+      height: 100%;
+      background: var(--blue);
+      border-radius: 20px;
+    }
+
+    .score-value {
+      text-align: right;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .score-note {
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .plan-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 22px;
+    }
+
+    .plan-card {
+      padding: 20px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: white;
+    }
+
+    .plan-card.featured {
+      border: 2px solid var(--blue);
+    }
+
+    .plan-name {
+      font-weight: 800;
+      color: var(--navy);
+      font-size: 17px;
+    }
+
+    .plan-price {
+      margin: 12px 0 5px;
+      font-size: 25px;
+      line-height: 1.2;
+      font-weight: 800;
+      color: var(--navy);
+    }
+
+    .plan-price small {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .plan-card p {
+      margin-top: 12px;
+      color: #64748b;
+      font-size: 13px;
+    }
+
+    .plan-tag {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 4px 8px;
+      background: #eaf1ff;
+      color: var(--blue-dark);
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .price-note {
+      margin-top: 17px;
+      padding: 16px 18px;
+      background: #fff8e9;
+      border: 1px solid #f4e3b9;
+      border-radius: 10px;
+      color: #72531d;
+      font-size: 14px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 20px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 550px;
+      background: white;
+    }
+
+    th, td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      font-size: 14px;
+    }
+
+    th {
+      background: #f3f6fa;
+      color: var(--navy);
+      font-weight: 800;
+    }
+
+    tr:last-child td {
+      border-bottom: 0;
+    }
+
+    .cost-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 22px;
+    }
+
+    .cost-card {
+      padding: 21px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+    }
+
+    .cost-card p {
+      margin: 0;
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    .cost-icon {
+      display: inline-flex;
+      width: 34px;
+      height: 34px;
+      margin-bottom: 12px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 9px;
+      background: #edf3ff;
+      color: var(--blue);
+      font-weight: 800;
+    }
+
+    .checklist {
+      padding: 25px;
+      background: var(--soft);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+    }
+
+    .checklist ul {
+      margin: 15px 0 0;
+      padding-left: 21px;
+    }
+
+    .checklist li {
+      margin: 10px 0;
+    }
+
+    .comparison-links {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .comparison-links a {
+      display: block;
+      padding: 15px 17px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      color: var(--navy);
+      font-weight: 700;
+      background: white;
+    }
+
+    .comparison-links a:hover {
+      border-color: var(--blue);
+      text-decoration: none;
+    }
+
+    .cta {
+      margin-top: 45px;
+      padding: 30px;
+      border-radius: var(--radius);
+      background: var(--navy);
+      color: white;
+      text-align: center;
+    }
+
+    .cta h2 {
+      color: white;
+    }
+
+    .cta p {
+      max-width: 670px;
+      margin: 0 auto 20px;
+      color: #d4deeb;
+    }
+
+    .cta a {
+      display: inline-block;
+      padding: 12px 20px;
+      border-radius: 8px;
+      background: white;
+      color: var(--navy);
+      font-weight: 800;
+    }
+
+    .cta a:hover {
+      background: #eaf1ff;
+      text-decoration: none;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 12px;
+      margin-top: 20px;
+    }
+
+    details {
+      padding: 17px 19px;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      background: white;
+    }
+
+    summary {
+      cursor: pointer;
+      color: var(--navy);
+      font-weight: 700;
+    }
+
+    details p {
+      margin: 12px 0 0;
+      color: #526174;
+    }
+
+    .method-note {
+      margin-top: 30px;
+      padding-top: 20px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    footer {
+      background: #f5f7fb;
+      border-top: 1px solid var(--line);
+      padding: 35px 0;
+    }
+
+    .footer-inner {
+      width: min(1080px, calc(100% - 40px));
+      margin: auto;
+    }
+
+    .footer-brand {
+      color: var(--navy);
+      font-size: 19px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 17px;
+      margin: 15px 0;
+      font-size: 13px;
+    }
+
+    .footer-links a {
+      color: #526174;
+    }
+
+    .disclosure {
+      max-width: 850px;
+      color: #64748b;
+      font-size: 12px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 850px) {
+      .plan-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 620px) {
+      .container {
+        width: min(100% - 30px, 1080px);
+      }
+
+      .header-inner {
+        padding: 12px 15px;
+      }
+
+      .brand {
+        font-size: 19px;
+      }
+
+      .hero {
+        padding: 48px 0 43px;
+      }
+
+      .hero-intro {
+        font-size: 16px;
+      }
+
+      .hero-score-row {
+        gap: 18px;
+      }
+
+      .decision-grid,
+      .cost-grid,
+      .comparison-links {
+        grid-template-columns: 1fr;
+      }
+
+      .score-section {
+        padding: 20px 16px;
+      }
+
+      .score-item {
+        grid-template-columns: 1fr 42px;
+        gap: 7px 10px;
+      }
+
+      .score-track {
+        grid-column: 1 / 3;
+        grid-row: 2;
+      }
+
+      .score-value {
+        grid-column: 2;
+        grid-row: 1;
+      }
+
+      .plan-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+
+      .plan-card {
+        padding: 15px;
+      }
+
+      .plan-price {
+        font-size: 22px;
+      }
+
+      .cta {
+        padding: 25px 18px;
+      }
+    }
+
+    @media (max-width: 380px) {
+      .plan-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Mailchimp Real Cost: What Will You Actually Pay?",
+    "description": "An independent review of Mailchimp pricing, contact growth costs, plan limits and hidden extras.",
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://saasrealcost.com/mailchimp-real-cost"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "SaaS Real Cost",
+      "url": "https://saasrealcost.com/"
+    }
   }
-
-  th,td{
-    padding:10px;
-    font-size:.92rem;
-  }
-}
-</style>
+  </script>
 </head>
 
 <body>
 
-<header>
-<nav>
-<a class="brand" href="/">SaaSRealCost</a>
-<a href="/real-cost-scores">Real Cost Score</a>
-<a href="/guide-email-marketing">Guides</a>
-<a href="/crm-cost-calculator">Calculator</a>
-<a href="/about">About</a>
-</nav>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/">SaaS<span>RealCost</span></a>
+
+    <button class="menu-button" id="menuButton"
+      type="button" aria-expanded="false" aria-controls="siteMenu">
+      <span class="menu-icon" aria-hidden="true">
+        <span></span><span></span><span></span>
+      </span>
+      Menu
+    </button>
+  </div>
+
+  <nav class="menu-panel" id="siteMenu" aria-label="Main navigation">
+
+    <div class="menu-group">
+      <strong>Real Cost Scores</strong>
+      <a href="/real-cost-scores.html">All Real Cost Scores</a>
+      <a href="/real-cost-methodology-v2">Our Scoring Methodology</a>
+      <a href="/pricing-change-log">Pricing Change Log</a>
+      <a href="/crm-real-cost-scenarios">CRM Cost Scenarios</a>
+    </div>
+
+    <div class="menu-group">
+      <strong>Comparisons & Categories</strong>
+      <a href="/guide-crm.html">CRM Software Guide</a>
+      <a href="/guide-hosting.html">Web Hosting Guide</a>
+      <a href="/guide-email-marketing.html">Email Marketing Guide</a>
+      <a href="/guide-business-software.html">Business Software Guide</a>
+    </div>
+
+    <div class="menu-group">
+      <strong>Buyer Guides</strong>
+      <a href="/saas-buying-commitment-checklist">SaaS Buying Checklist</a>
+      <a href="/guide-hosting-small-business.html">Hosting for Small Business</a>
+      <a href="/guide-hosting-beginners.html">Hosting for Beginners</a>
+      <a href="/guide-hosting-cheap.html">Cheap Hosting Guide</a>
+      <a href="/web-hosting-costs-explained">Web Hosting Costs Explained</a>
+    </div>
+
+    <div class="menu-group">
+      <strong>Provider Research</strong>
+      <a href="/pipedrive-real-cost.html">Pipedrive Real Cost</a>
+      <a href="/zoho-crm-real-cost.html">Zoho CRM Real Cost</a>
+      <a href="/freshsales-real-cost">Freshsales Real Cost</a>
+      <a href="/monday-crm-real-cost.html">monday CRM Real Cost</a>
+      <a href="/hubspot-real-cost.html">HubSpot Real Cost</a>
+      <a href="/mailchimp-real-cost">Mailchimp Real Cost</a>
+      <a href="/bluehost-real-cost">Bluehost Real Cost</a>
+      <a href="/kit-real-cost">Kit Real Cost</a>
+    </div>
+
+    <div class="menu-group">
+      <strong>Cancellation & Renewal</strong>
+      <a href="/hubspot-cancellation-hidden-fees">HubSpot Cancellation</a>
+      <a href="/pipedrive-cancellation-hidden-fees">Pipedrive Cancellation</a>
+      <a href="/zoho-cancellation-hidden-fees">Zoho Cancellation</a>
+      <a href="/freshsales-cancellation-hidden-fees">Freshsales Cancellation</a>
+      <a href="/monday-cancellation-hidden-fees">monday CRM Cancellation</a>
+      <a href="/bluehost-renewal-hidden-fees">Bluehost Renewal Costs</a>
+      <a href="/kit-cancellation-hidden-fees">Kit Cancellation</a>
+    </div>
+
+    <div class="menu-group">
+      <strong>Tools & Calculators</strong>
+      <a href="/real-cost-report">Real Cost Report</a>
+      <a href="/crm-cost-calculator">CRM Cost Calculator</a>
+    </div>
+
+    <div class="menu-group">
+      <strong>About & Information</strong>
+      <a href="/about.html">About SaaS Real Cost</a>
+      <a href="/real-cost-methodology-v2">How We Score Providers</a>
+      <a href="/subscribe.html">Subscribe</a>
+    </div>
+
+  </nav>
 </header>
 
-<main class="wrap">
+<div class="hero">
+  <div class="container">
+    <span class="eyebrow">Independent Provider Research</span>
 
-<div class="eyebrow">Email Marketing • Independent Research</div>
+    <h1>Mailchimp Real Cost: What Will You Actually Pay?</h1>
 
-<h1>Mailchimp Real Cost: What Will You Actually Pay?</h1>
+    <p class="hero-intro">
+      Mailchimp offers email marketing, automation and audience tools.
+      But is it still a cost-effective choice when your contact list grows?
+      We look beyond the starting price to assess the longer-term cost.
+    </p>
 
-<p class="lead">
-Mailchimp can look inexpensive at the entry level. The more important question is what happens when your audience grows. This page separates the advertised starting price from the cost drivers that can change your bill.
-</p>
+    <div class="hero-score-row">
+      <div class="score-display">
+        <div class="score-number">6.8</div>
+        <div>
+          <div class="score-denominator">/ 10</div>
+          <div class="score-caption">Real Cost Score</div>
+        </div>
+      </div>
 
-<div class="score">
-<strong>6.8/10</strong>
-<span>
-<b>Mailchimp Real Cost Score™</b><br>
-Strong platform, but contact-based pricing and a much smaller free tier make growth more expensive.
-</span>
+      <a class="hero-button" href="#our-verdict">See our verdict</a>
+    </div>
+  </div>
 </div>
 
-<p class="note">
-<b>Pricing and research checked: September 15, 2026.</b>
-Prices are shown in USD where published. Mailchimp pricing can vary by contact count, plan, billing arrangement, promotions and applicable taxes.
-</p>
+<main class="container">
 
-<h2>The price you see vs. the cost you can reach</h2>
+  <div class="breadcrumb">
+    <a href="/">Home</a> /
+    <a href="/real-cost-scores.html">Real Cost Scores</a> /
+    Mailchimp
+  </div>
 
-<div class="card">
+  <section id="quick-verdict">
+    <h2>Is Mailchimp worth the cost?</h2>
 
-<div class="grid">
+    <p class="section-intro">
+      Mailchimp can be a convenient choice for businesses that want email
+      campaigns, audience management and marketing automation in one platform.
+      Its main cost consideration is how your subscription changes as your
+      audience becomes larger and your marketing needs become more advanced.
+    </p>
 
-<div class="metric">
-<span>Free</span><br>
-<b>$0/month</b><br>
-<span class="note">Up to 250 contacts; sending limits apply.</span>
-</div>
+    <div class="decision-grid">
 
-<div class="metric">
-<span>Essentials</span><br>
-<b>from $13/month</b><br>
-<span class="note">Base tier shown for up to 500 contacts.</span>
-</div>
+      <div class="decision-card best">
+        <h3>Best for</h3>
+        <ul>
+          <li>Businesses that want an established email marketing platform.</li>
+          <li>Teams that value integrations and broader marketing features.</li>
+          <li>Users who need campaign tools and automation in one place.</li>
+          <li>Businesses willing to pay for convenience and a wider feature set.</li>
+        </ul>
+      </div>
 
-<div class="metric">
-<span>Standard</span><br>
-<b>from $20/month</b><br>
-<span class="note">Base tier shown for up to 500 contacts.</span>
-</div>
+      <div class="decision-card not-ideal">
+        <h3>Not ideal for</h3>
+        <ul>
+          <li>Very small businesses looking for the lowest possible long-term cost.</li>
+          <li>Creators with rapidly growing contact lists and tight budgets.</li>
+          <li>Users who need highly predictable pricing as their audience expands.</li>
+          <li>Businesses that only need straightforward email newsletters.</li>
+        </ul>
+      </div>
 
-<div class="metric">
-<span>Premium</span><br>
-<b>from $350/month</b><br>
-<span class="note">Displayed base configuration; larger lists can cost more.</span>
-</div>
+    </div>
 
-</div>
+    <div class="verdict" id="our-verdict">
+      <h3>Our advice</h3>
+      <p>
+        <strong>Choose Mailchimp if you will actually use its broader marketing
+        features.</strong> If you mainly want to send newsletters and build an
+        email list, compare the cost with simpler alternatives before committing.
+      </p>
+      <p>
+        Do not judge the subscription by its entry price alone. Calculate the
+        cost at your expected contact count, check your sending allowance and
+        consider which features you may need as your business grows.
+      </p>
+    </div>
+  </section>
 
-<p>
-Mailchimp's current pricing is fundamentally contact-based. The starting paid prices are therefore not a reliable forecast of what a growing business will pay.
-</p>
+  <section id="score">
+    <div class="score-section">
+      <h2>Mailchimp Real Cost Score: 6.8/10</h2>
 
-</div>
+      <p class="section-intro">
+        Our score considers five cost-related factors. Each category carries
+        an equal weight of 20%. It is designed to help buyers understand
+        affordability and flexibility, rather than measure marketing features
+        or campaign performance.
+      </p>
 
-<h2>How the cost changes as your list grows</h2>
+      <div class="score-list">
 
-<div class="card">
+        <div class="score-item">
+          <div class="score-label">Starting price</div>
+          <div class="score-track"><div class="score-fill" style="width:70%"></div></div>
+          <div class="score-value">7/10</div>
+        </div>
 
-<table>
-<thead>
-<tr>
-<th>Contacts</th>
-<th>Essentials</th>
-<th>Standard</th>
-</tr>
-</thead>
+        <div class="score-item">
+          <div class="score-label">Growth cost</div>
+          <div class="score-track"><div class="score-fill" style="width:60%"></div></div>
+          <div class="score-value">6/10</div>
+        </div>
 
-<tbody>
-<tr>
-<td>500</td>
-<td>$13/month</td>
-<td>$20/month</td>
-</tr>
+        <div class="score-item">
+          <div class="score-label">Hidden extras</div>
+          <div class="score-track"><div class="score-fill" style="width:60%"></div></div>
+          <div class="score-value">6/10</div>
+        </div>
 
-<tr>
-<td>2,500</td>
-<td>$45/month</td>
-<td>$60/month</td>
-</tr>
+        <div class="score-item">
+          <div class="score-label">Cost transparency</div>
+          <div class="score-track"><div class="score-fill" style="width:70%"></div></div>
+          <div class="score-value">7/10</div>
+        </div>
 
-<tr>
-<td>5,000</td>
-<td>$75/month</td>
-<td>$100/month</td>
-</tr>
+        <div class="score-item">
+          <div class="score-label">Ease of exit</div>
+          <div class="score-track"><div class="score-fill" style="width:80%"></div></div>
+          <div class="score-value">8/10</div>
+        </div>
 
-<tr>
-<td>10,000</td>
-<td>$110/month</td>
-<td>$135/month</td>
-</tr>
-</tbody>
-</table>
+      </div>
 
-<p class="note">
-These are monthly USD reference prices for the published contact tiers checked in September 2026. Your actual price can differ with the selected plan, account configuration, promotions, taxes and billing terms.
-</p>
+      <p class="score-note">
+        Overall score: 6.8/10. Calculation: (7 + 6 + 6 + 7 + 8) ÷ 5.
+        Each category has equal weighting.
+      </p>
 
-</div>
+      <p class="score-note">
+        Read how the scoring works in our
+        <a href="/real-cost-methodology-v2">Real Cost Methodology</a>.
+      </p>
+    </div>
+  </section>
 
-<h2>What makes Mailchimp more expensive than the starting number suggests?</h2>
+  <section id="pricing">
+    <h2>Mailchimp pricing: what do the plans cost?</h2>
 
-<ul>
+    <p class="section-intro">
+      Mailchimp uses contact-based pricing. The amount you pay depends on
+      the plan, the size of your audience and your account configuration.
+      The figures below show advertised starting prices in USD, not a quote
+      for every contact tier.
+    </p>
 
-<li>
-<b>Your contact count matters.</b>
-Growing the audience moves you into higher pricing tiers.
-</li>
+    <div class="plan-grid">
 
-<li>
-<b>Inactive contacts can matter.</b>
-Mailchimp's pricing model counts contacts beyond simply the people who currently receive your campaigns, so list hygiene can affect cost.
-</li>
+      <div class="plan-card">
+        <div class="plan-name">Free</div>
+        <div class="plan-price">$0<small> / month</small></div>
+        <span class="plan-tag">Up to 250 contacts</span>
+        <p>
+          A limited starting option for small audiences. Sending and feature
+          limits apply.
+        </p>
+      </div>
 
-<li>
-<b>Email volume matters too.</b>
-Each plan has sending limits and overage rules.
-</li>
+      <div class="plan-card featured">
+        <div class="plan-name">Essentials</div>
+        <div class="plan-price">From $13<small> / month</small></div>
+        <span class="plan-tag">Entry paid plan</span>
+        <p>
+          Adds paid email marketing features, including campaign testing
+          and scheduling options.
+        </p>
+      </div>
 
-<li>
-<b>The free plan is small.</b>
-The current Free plan is limited to 250 contacts, making the move to paid pricing relevant much earlier than it once was.
-</li>
+      <div class="plan-card">
+        <div class="plan-name">Standard</div>
+        <div class="plan-price">From $20<small> / month</small></div>
+        <span class="plan-tag">More automation</span>
+        <p>
+          Designed for businesses that need additional automation,
+          personalization and optimization tools.
+        </p>
+      </div>
 
-<li>
-<b>SMS and other services can be separate.</b>
-Mailchimp identifies SMS as an add-on in eligible markets rather than something automatically included in every plan.
-</li>
+      <div class="plan-card">
+        <div class="plan-name">Premium</div>
+        <div class="plan-price">From $350<small> / month</small></div>
+        <span class="plan-tag">Advanced plan</span>
+        <p>
+          A higher-cost option for businesses that need more advanced
+          capabilities and priority support.
+        </p>
+      </div>
 
-</ul>
+    </div>
 
-<h2>Real Cost Score™ breakdown</h2>
+    <div class="price-note">
+      <strong>Important pricing detail:</strong> These are advertised US-dollar
+      starting prices. They are not guaranteed prices for every account or
+      contact count. Mailchimp also displays prices in other currencies.
+      Taxes, promotions, billing choices and account configuration can affect
+      the final amount. Always check the price shown for your own account
+      before purchasing.
+    </div>
 
-<div class="grid">
+    <p style="margin-top:18px">
+      <a href="https://mailchimp.com/pricing/marketing/"
+         target="_blank" rel="noopener noreferrer">
+        Check Mailchimp's official pricing and calculate your plan →
+      </a>
+    </p>
+  </section>
 
-<div class="metric">
-<b>7/10</b><br>
-Starting price
-</div>
+  <section id="growth-cost">
+    <h2>Why Mailchimp can become more expensive as you grow</h2>
 
-<div class="metric">
-<b>6/10</b><br>
-Growth cost
-</div>
+    <p class="section-intro">
+      The starting price does not tell you what your email marketing will
+      cost when your list reaches several thousand contacts. Contact-based
+      pricing means that audience growth should be part of your buying decision.
+    </p>
 
-<div class="metric">
-<b>6/10</b><br>
-Hidden extras
-</div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>What changes?</th>
+            <th>Why it matters</th>
+            <th>What to check</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>More contacts</td>
+            <td>Your account may move into a higher pricing tier.</td>
+            <td>Price at your expected audience size.</td>
+          </tr>
+          <tr>
+            <td>More email sends</td>
+            <td>Monthly sending limits depend on your plan.</td>
+            <td>Compare your planned sends with the plan allowance.</td>
+          </tr>
+          <tr>
+            <td>More advanced marketing</td>
+            <td>You may need a higher plan for additional features.</td>
+            <td>Check which plan includes the tools you need.</td>
+          </tr>
+          <tr>
+            <td>Additional services</td>
+            <td>Optional services can increase your total bill.</td>
+            <td>Check SMS and other optional charges.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
 
-<div class="metric">
-<b>7/10</b><br>
-Cost transparency
-</div>
+    <p style="margin-top:18px">
+      A useful way to compare plans is to calculate your expected cost at
+      three stages: your current list size, your likely list size in six
+      months and your expected list size in twelve months.
+    </p>
 
-<div class="metric">
-<b>8/10</b><br>
-Ease of exit
-</div>
+    <p>
+      For example, a plan that looks affordable for a small audience may
+      become less attractive if your subscriber list grows quickly.
+      The important number is not just today's subscription price, but
+      the price you can realistically expect to pay later.
+    </p>
+  </section>
 
-</div>
+  <section id="extra-costs">
+    <h2>Mailchimp costs and extras to check before subscribing</h2>
 
-<p>
-<b>Overall: 6.8/10.</b>
-Each criterion carries equal weight (20%). The score is designed to show the cost structure, not to rank a provider on features alone.
-</p>
+    <p class="section-intro">
+      The subscription price is only one part of your total email marketing
+      cost. These are the areas worth checking before choosing a plan.
+    </p>
 
-<h2>Who should consider Mailchimp?</h2>
+    <div class="cost-grid">
 
-<div class="card">
+      <div class="cost-card">
+        <div class="cost-icon">01</div>
+        <h3>Contact count and list hygiene</h3>
+        <p>
+          Review how Mailchimp counts contacts. Inactive or duplicate
+          audience records can affect your contact total and potentially
+          your subscription tier. Keep your list clean.
+        </p>
+      </div>
 
-<p>
-Mailchimp can make sense when you want a mature email-marketing platform with broad integrations, automation and marketing tools in one ecosystem. It is less attractive if your main priority is keeping the long-term cost of a growing subscriber list as low and predictable as possible.
-</p>
+      <div class="cost-card">
+        <div class="cost-icon">02</div>
+        <h3>Email sending allowance</h3>
+        <p>
+          Plans have monthly email sending limits. If your campaigns become
+          more frequent, check whether your chosen plan still provides enough
+          sending capacity.
+        </p>
+      </div>
 
-</div>
+      <div class="cost-card">
+        <div class="cost-icon">03</div>
+        <h3>Plan upgrades</h3>
+        <p>
+          You may need to upgrade when you want more advanced automation,
+          personalization or other features. Compare the next plan's price
+          before you depend on those tools.
+        </p>
+      </div>
 
-<h2>Before you commit</h2>
+      <div class="cost-card">
+        <div class="cost-icon">04</div>
+        <h3>SMS and optional services</h3>
+        <p>
+          SMS marketing is a separate consideration and availability can
+          depend on your market. Check any additional charges before
+          enabling optional services.
+        </p>
+      </div>
 
-<ul>
+      <div class="cost-card">
+        <div class="cost-icon">05</div>
+        <h3>Multiple audiences</h3>
+        <p>
+          Contacts appearing in more than one audience may count more than
+          once. Check your audience structure so that you understand how
+          it affects your total contact count.
+        </p>
+      </div>
 
-<li>Check the price at your expected contact count, not only the entry price.</li>
+      <div class="cost-card">
+        <div class="cost-icon">06</div>
+        <h3>Taxes and billing terms</h3>
+        <p>
+          Displayed prices may exclude applicable taxes. Check the billing
+          period, promotional terms and renewal price before confirming
+          your subscription.
+        </p>
+      </div>
 
-<li>Decide how often you will clean or archive inactive contacts.</li>
+    </div>
+  </section>
 
-<li>Check the monthly sending allowance against your campaign frequency.</li>
+  <section id="before-you-buy">
+    <div class="checklist">
+      <h2>Before you buy Mailchimp: five checks</h2>
 
-<li>Separate core email cost from optional SMS or other paid services.</li>
+      <p>
+        Use this short checklist before selecting a plan. It can help you
+        avoid choosing based only on the advertised starting price.
+      </p>
 
-<li>Compare the expected cost at 1,000, 5,000 and 10,000 contacts before choosing a platform.</li>
+      <ul>
+        <li>Calculate the price using your actual number of contacts.</li>
+        <li>Estimate how many contacts you expect to have within twelve months.</li>
+        <li>Check the monthly email sending allowance for your plan.</li>
+        <li>Review whether inactive contacts or multiple audiences affect your count.</li>
+        <li>Confirm the cost of optional services, taxes and the renewal price.</li>
+      </ul>
+    </div>
+  </section>
 
-</ul>
+  <section id="alternatives">
+    <h2>Should you compare Mailchimp with other email platforms?</h2>
 
-<p>
-<a class="btn" href="https://mailchimp.com/pricing/marketing/">
-Check Mailchimp's current pricing
-</a>
-</p>
+    <p class="section-intro">
+      Yes. Mailchimp is not automatically the best-value option for every
+      business. If your main priority is predictable costs, compare what
+      other providers offer at the same audience size and with similar
+      sending requirements.
+    </p>
 
-<h2>How we score providers</h2>
+    <div class="comparison-links">
+      <a href="/kit-real-cost">
+        Kit Real Cost →
+        <br><small style="font-weight:400;color:#64748b">
+          Explore an alternative for creators and email-focused businesses.
+        </small>
+      </a>
 
-<p>
-The Real Cost Score™ uses five equally weighted criteria:
-starting price, growth cost, hidden extras, cost transparency and ease of exit.
-Every provider is assessed using the same framework.
-</p>
+      <a href="/guide-email-marketing.html">
+        Email Marketing Guide →
+        <br><small style="font-weight:400;color:#64748b">
+          Compare email marketing approaches and provider options.
+        </small>
+      </a>
 
-<p>
-<a href="/real-cost-scores">See all Real Cost Scores →</a>
-</p>
+      <a href="/real-cost-scores.html">
+        All Real Cost Scores →
+        <br><small style="font-weight:400;color:#64748b">
+          Compare providers using the same scoring framework.
+        </small>
+      </a>
+
+      <a href="/real-cost-methodology-v2">
+        Our Methodology →
+        <br><small style="font-weight:400;color:#64748b">
+          Understand how the Real Cost Score is calculated.
+        </small>
+      </a>
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2>Mailchimp pricing: frequently asked questions</h2>
+
+    <div class="faq-list">
+
+      <details>
+        <summary>Is Mailchimp free?</summary>
+        <p>
+          Mailchimp offers a Free plan for up to 250 contacts. It has
+          limitations, including sending and feature restrictions.
+          Check the official pricing page for the current terms.
+        </p>
+      </details>
+
+      <details>
+        <summary>Does Mailchimp charge more when your email list grows?</summary>
+        <p>
+          Mailchimp uses contact-based pricing. A larger audience can move
+          your account into a higher pricing tier. Check the price at your
+          expected contact count rather than relying on the entry price.
+        </p>
+      </details>
+
+      <details>
+        <summary>What is the cheapest paid Mailchimp plan?</summary>
+        <p>
+          Essentials is advertised from $13 per month in the US pricing
+          display. This is a starting price for a limited contact allowance.
+          Your actual price depends on your audience size and account details.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can Mailchimp become expensive for a growing business?</summary>
+        <p>
+          It can become more expensive as your contact list grows or you
+          need higher sending limits and more advanced features. Compare
+          the cost at several audience sizes before committing.
+        </p>
+      </details>
+
+      <details>
+        <summary>Are SMS messages included in the standard subscription?</summary>
+        <p>
+          Do not assume SMS is included in your email subscription. SMS
+          availability and charges can depend on your location and selected
+          services. Check the applicable terms before using it.
+        </p>
+      </details>
+
+      <details>
+        <summary>Is Mailchimp worth it for a small business?</summary>
+        <p>
+          It can be worthwhile if you need its broader marketing tools,
+          integrations and automation. If you only need basic newsletters,
+          compare simpler alternatives and their long-term costs first.
+        </p>
+      </details>
+
+      <details>
+        <summary>Where can I check the current Mailchimp prices?</summary>
+        <p>
+          Use Mailchimp's official pricing page. Select your audience size
+          and plan to see the applicable price and terms:
+          <a href="https://mailchimp.com/pricing/marketing/"
+             target="_blank" rel="noopener noreferrer">
+            Mailchimp official pricing
+          </a>.
+        </p>
+      </details>
+
+    </div>
+  </section>
+
+  <div class="cta">
+    <h2>Check the real price before you commit</h2>
+    <p>
+      Compare Mailchimp's plans using your actual contact count and expected
+      email volume. The right plan is the one that fits your needs today
+      without creating an unpleasant cost surprise as you grow.
+    </p>
+    <a href="https://mailchimp.com/pricing/marketing/"
+       target="_blank" rel="noopener noreferrer">
+      Visit Mailchimp Pricing
+    </a>
+  </div>
+
+  <div class="method-note">
+    <strong>How we assess providers:</strong>
+    SaaS Real Cost evaluates starting price, growth cost, hidden extras,
+    cost transparency and ease of exit. Each category has equal weighting.
+    Our score is an independent cost assessment, not a review of every
+    product feature or a guarantee of future pricing.
+
+    <br><br>
+
+    Pricing and terms can change. Always confirm current prices, limits,
+    taxes and contract conditions directly with the provider before buying.
+  </div>
 
 </main>
 
 <footer>
+  <div class="footer-inner">
 
-<p>
-Independent research. SaaSRealCost may earn a commission from some provider links.
-A provider's score is based on the five criteria above, not on whether an affiliate relationship exists.
-</p>
+    <div class="footer-brand">SaaS Real Cost</div>
 
+    <p style="color:#64748b;font-size:13px">
+      Compare the real cost before you commit.
+    </p>
+
+    <div class="footer-links">
+      <a href="/">Home</a>
+      <a href="/real-cost-scores.html">Real Cost Scores</a>
+      <a href="/real-cost-methodology-v2">Methodology</a>
+      <a href="/about.html">About</a>
+      <a href="/subscribe.html">Subscribe</a>
+    </div>
+
+    <p class="disclosure">
+      <strong>Affiliate disclosure:</strong>
+      SaaS Real Cost may earn a commission if you purchase a product
+      through certain links on this website. This does not affect how
+      providers are assessed or how Real Cost Scores are calculated.
+      Scores are based on our five cost criteria and are not increased
+      because of an affiliate relationship. Where no affiliate relationship
+      exists, links may lead directly to the provider's website.
+    </p>
+
+    <p class="disclosure" style="margin-top:12px">
+      © <span id="currentYear"></span> SaaS Real Cost. All rights reserved.
+    </p>
+
+  </div>
 </footer>
+
+<script>
+  const menuButton = document.getElementById("menuButton");
+  const siteMenu = document.getElementById("siteMenu");
+
+  menuButton.addEventListener("click", function () {
+    const isOpen = siteMenu.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  document.addEventListener("click", function (event) {
+    if (
+      !siteMenu.contains(event.target) &&
+      !menuButton.contains(event.target)
+    ) {
+      siteMenu.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      siteMenu.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+      menuButton.focus();
+    }
+  });
+
+  siteMenu.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+      siteMenu.classList.remove("open");
+      menuButton.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  document.getElementById("currentYear").textContent =
+    new Date().getFullYear();
+</script>
 
 </body>
 </html>
