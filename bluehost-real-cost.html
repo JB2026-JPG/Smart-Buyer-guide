@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -19,6 +20,130 @@ content="Is Bluehost worth it? See Bluehost's starting and renewal prices, inclu
 content="See Bluehost's real cost, renewal pricing, included features and who Bluehost is best suited for before you buy.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://saasrealcost.com/bluehost-real-cost">
+
+<style>
+/* HEADER — MATCHING THE MAIN SAASREALCOST DESIGN */
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  min-height: 72px;
+}
+
+.brand {
+  color: #172033;
+  text-decoration: none;
+  font-size: 21px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -.7px;
+}
+
+.brand span {
+  color: #2563eb;
+}
+
+.brand:hover {
+  text-decoration: none;
+}
+
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #172033;
+  color: #ffffff;
+  border: 0;
+  border-radius: 7px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.menu-toggle:hover {
+  background: #2563eb;
+}
+
+.main-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% - 1px);
+  right: 0;
+  z-index: 1000;
+  min-width: 240px;
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.10);
+}
+
+.main-menu.open {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.main-menu a {
+  display: block;
+  padding: 11px 12px;
+  color: #172033;
+  text-decoration: none;
+  font-size: 14px;
+  border-radius: 6px;
+}
+
+.main-menu a:hover {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+/* TOP HERO ACCENTS */
+
+.eyebrow {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+/* MOBILE MENU */
+
+@media (max-width: 699px) {
+  .header-inner {
+    min-height: 66px;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .menu-toggle {
+    padding: 9px 13px;
+  }
+
+  .main-menu {
+    left: 0;
+    right: 0;
+    min-width: 0;
+  }
+}
+
+@media (min-width: 700px) {
+  .header-inner {
+    min-height: 76px;
+  }
+}
+</style>
 
 <script type="application/ld+json">
 {
@@ -42,19 +167,30 @@ content="See Bluehost's real cost, renewal pricing, included features and who Bl
 <body>
 
 <header class="site-header">
-<div class="container">
+  <div class="container header-inner">
 
-<a href="/" class="logo">SaaS Real Cost</a>
+    <a class="brand" href="/">
+      SaaS<span>RealCost</span>
+    </a>
 
-<nav>
-<a href="/">Home</a>
-<a href="/guide-hosting">Hosting Guide</a>
-<a href="/guide-crm">CRM Guide</a>
-<a href="/guide-email-marketing">Email Marketing</a>
-<a href="/about">About</a>
-</nav>
+    <button class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="main-menu">
+      ☰ Menu
+    </button>
 
-</div>
+    <nav id="main-menu" class="main-menu">
+      <a href="/">Home</a>
+      <a href="/real-cost-scores">Real Cost Scores</a>
+      <a href="/guide-hosting">Web Hosting Guide</a>
+      <a href="/guide-crm">CRM Guide</a>
+      <a href="/guide-email-marketing">Email Marketing Guide</a>
+      <a href="/guide-business-software">Business Software Guide</a>
+      <a href="/about">About</a>
+    </nav>
+
+  </div>
 </header>
 
 
@@ -65,7 +201,7 @@ content="See Bluehost's real cost, renewal pricing, included features and who Bl
 <section class="hero">
 <div class="container">
 
-<p class="eyebrow">REAL COST CHECK</p>
+<p class="eyebrow">INDEPENDENT SAAS COST RESEARCH</p>
 
 <h1>Bluehost Real Cost: Is It Worth It?</h1>
 
@@ -298,7 +434,7 @@ before applying them to your live website.
 </div>
 
 <div class="card">
-<h3>SSL & Security</h3>
+<h3>SSL &amp; Security</h3>
 <p>
 Free SSL, malware scanning, malware removal, a web application firewall and
 DDoS protection are among the listed security features.
@@ -306,7 +442,7 @@ DDoS protection are among the listed security features.
 </div>
 
 <div class="card">
-<h3>Migration & Updates</h3>
+<h3>Migration &amp; Updates</h3>
 <p>
 Bluehost includes a free site migration tool and managed WordPress updates,
 which can make the initial setup easier for less technical users.
@@ -815,7 +951,7 @@ How to Start a Blog With Bluehost →
 </a>
 
 <a href="/real-cost-report">
-See Current SaaS & Hosting Pricing →
+See Current SaaS &amp; Hosting Pricing →
 </a>
 
 </div>
@@ -847,6 +983,28 @@ at no additional cost to you.
 
 </div>
 </footer>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const button = document.querySelector(".menu-toggle");
+  const menu = document.querySelector("#main-menu");
+
+  if (button && menu) {
+    button.addEventListener("click", function () {
+      const isOpen = menu.classList.toggle("open");
+      button.setAttribute("aria-expanded", isOpen);
+    });
+
+    document.addEventListener("click", function (event) {
+      if (!button.contains(event.target) && !menu.contains(event.target)) {
+        menu.classList.remove("open");
+        button.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+});
+</script>
 
 </body>
 </html>
