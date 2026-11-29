@@ -1,24 +1,26 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
-<title>Which Web Hosting Is Right for You? | SaaS Real Cost</title>
-
-<meta name="description" content="Choose the right web hosting for your website, WordPress site, small business or technical project. Compare hosting options by real cost, features, control and ease of use.">
+<title>Which Web Hosting Is Right for You? Compare Hosting Options | SaaS Real Cost</title>
+<meta name="description" content="Not sure which web hosting to choose? Compare Bluehost, Hostinger, Kinsta and DigitalOcean by website type, control, support and long-term cost.">
 
 <link rel="canonical" href="https://saasrealcost.com/guide-hosting">
 
 <meta property="og:title" content="Which Web Hosting Is Right for You? | SaaS Real Cost">
-<meta property="og:description" content="Compare web hosting options by real cost, features, control and ease of use.">
+<meta property="og:description" content="Find the right hosting approach for your website. Compare hosting options by real cost, features, control and ease of use.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://saasrealcost.com/guide-hosting">
+
+<meta name="robots" content="index,follow">
 
 <style>
 :root{
   --bg:#f7f9fc;
-  --card:#ffffff;
+  --card:#fff;
   --text:#172033;
   --muted:#667085;
   --border:#e4e8ef;
@@ -26,44 +28,32 @@
   --accent-dark:#0f4fae;
   --soft:#eef5ff;
   --success:#147a4b;
-  --shadow:0 8px 28px rgba(20,35,60,.07);
+  --shadow:0 8px 28px rgba(20,35,60,.06);
   --radius:16px;
   --max:1120px;
 }
 
-*{
-  box-sizing:border-box;
-}
+*{box-sizing:border-box}
 
-html{
-  scroll-behavior:smooth;
-}
+html{scroll-behavior:smooth}
 
 body{
   margin:0;
   background:var(--bg);
   color:var(--text);
   font-family:Arial,Helvetica,sans-serif;
-  line-height:1.6;
+  line-height:1.65;
 }
 
-a{
-  color:var(--accent);
-  text-decoration:none;
-}
-
-a:hover{
-  text-decoration:underline;
-}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
 
 .container{
   width:min(var(--max),calc(100% - 32px));
   margin:0 auto;
 }
 
-/* =========================
-   HEADER / MENU
-========================= */
+/* HEADER */
 
 .site-header{
   background:#fff;
@@ -88,13 +78,9 @@ a:hover{
   white-space:nowrap;
 }
 
-.brand:hover{
-  text-decoration:none;
-}
+.brand:hover{text-decoration:none}
 
-.menu-wrap{
-  position:relative;
-}
+.menu-wrap{position:relative}
 
 .menu-toggle{
   appearance:none;
@@ -108,7 +94,7 @@ a:hover{
   cursor:pointer;
   display:flex;
   align-items:center;
-  gap:8px;
+  gap:9px;
 }
 
 .menu-toggle:hover{
@@ -135,17 +121,9 @@ a:hover{
   border-radius:2px;
 }
 
-.menu-icon span{
-  top:5px;
-}
-
-.menu-icon::before{
-  top:0;
-}
-
-.menu-icon::after{
-  top:10px;
-}
+.menu-icon span{top:5px}
+.menu-icon::before{top:0}
+.menu-icon::after{top:10px}
 
 .menu-panel{
   display:none;
@@ -153,6 +131,8 @@ a:hover{
   top:calc(100% + 10px);
   right:0;
   width:min(430px,calc(100vw - 32px));
+  max-height:75vh;
+  overflow-y:auto;
   background:#fff;
   border:1px solid var(--border);
   border-radius:14px;
@@ -160,17 +140,10 @@ a:hover{
   padding:18px;
 }
 
-.menu-panel.open{
-  display:block;
-}
+.menu-panel.open{display:block}
 
-.menu-section{
-  margin-bottom:16px;
-}
-
-.menu-section:last-child{
-  margin-bottom:0;
-}
+.menu-section{margin-bottom:16px}
+.menu-section:last-child{margin-bottom:0}
 
 .menu-section-title{
   font-size:12px;
@@ -195,13 +168,11 @@ a:hover{
   color:var(--accent);
 }
 
-/* =========================
-   HERO
-========================= */
+/* HERO */
 
 .hero{
   background:#fff;
-  padding:62px 0 58px;
+  padding:62px 0 56px;
   border-bottom:1px solid var(--border);
 }
 
@@ -215,57 +186,135 @@ a:hover{
 }
 
 .hero h1{
-  max-width:760px;
-  margin:0 0 16px;
-  font-size:clamp(34px,5vw,52px);
-  line-height:1.08;
-  letter-spacing:-1.6px;
+  max-width:790px;
+  margin:0 0 17px;
+  font-size:clamp(34px,5vw,51px);
+  line-height:1.1;
+  letter-spacing:-1.5px;
 }
 
 .hero p{
-  max-width:720px;
+  max-width:760px;
   margin:0;
   color:var(--muted);
   font-size:19px;
   line-height:1.65;
 }
 
-/* =========================
-   MAIN
-========================= */
-
-main{
-  padding:52px 0 70px;
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:25px;
 }
 
-.section{
-  margin-bottom:58px;
+.hero-link{
+  display:inline-block;
+  padding:11px 16px;
+  border:1px solid var(--border);
+  border-radius:9px;
+  font-weight:700;
+  font-size:14px;
+  color:var(--text);
+  background:#fff;
 }
 
-.section-heading{
-  margin-bottom:24px;
+.hero-link.primary{
+  background:var(--accent);
+  border-color:var(--accent);
+  color:#fff;
 }
+
+.hero-link.primary:hover{
+  background:var(--accent-dark);
+  text-decoration:none;
+}
+
+/* MAIN */
+
+main{padding:48px 0 70px}
+
+.section{margin-bottom:58px}
+
+.section-heading{margin-bottom:23px}
 
 .section-heading h2{
   margin:0 0 8px;
-  font-size:30px;
+  font-size:29px;
   line-height:1.2;
-  letter-spacing:-.7px;
+  letter-spacing:-.6px;
 }
 
 .section-heading p{
   margin:0;
   color:var(--muted);
-  max-width:700px;
+  max-width:760px;
 }
 
-/* =========================
-   HOSTING CHOICES
-========================= */
+/* QUICK ANSWER */
+
+.quick-answer{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:25px 27px;
+  box-shadow:var(--shadow);
+}
+
+.quick-answer h2{
+  font-size:22px;
+  margin:0 0 10px;
+}
+
+.quick-answer p{
+  color:var(--muted);
+  margin:0 0 15px;
+}
+
+.quick-answer ul{
+  margin:0;
+  padding-left:20px;
+}
+
+.quick-answer li{margin:7px 0}
+
+/* HOSTING TYPES */
+
+.type-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:17px;
+}
+
+.type-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:22px;
+}
+
+.type-card h3{
+  font-size:18px;
+  margin:0 0 9px;
+}
+
+.type-card p{
+  color:var(--muted);
+  font-size:14px;
+  margin:0 0 12px;
+}
+
+.type-card strong{
+  display:block;
+  font-size:13px;
+  margin-top:13px;
+}
+
+/* PROVIDER CHOICES */
 
 .choice-grid{
   display:grid;
-  grid-template-columns:repeat(4,1fr);
+  grid-template-columns:repeat(2,1fr);
   gap:18px;
 }
 
@@ -273,11 +322,10 @@ main{
   background:var(--card);
   border:1px solid var(--border);
   border-radius:var(--radius);
-  padding:24px;
+  padding:25px;
   box-shadow:var(--shadow);
   display:flex;
   flex-direction:column;
-  min-height:285px;
 }
 
 .choice-label{
@@ -291,42 +339,84 @@ main{
 
 .choice-card h3{
   margin:0 0 10px;
-  font-size:20px;
+  font-size:23px;
   line-height:1.25;
 }
 
-.choice-card p{
-  margin:0 0 18px;
+.choice-card>p{
+  margin:0 0 17px;
   color:var(--muted);
   font-size:14px;
 }
 
-.choice-meta{
-  margin-top:auto;
-  padding-top:14px;
+.advice-block{
   border-top:1px solid var(--border);
+  padding-top:13px;
+  margin-top:12px;
 }
 
-.choice-meta strong{
+.advice-block strong{
   display:block;
-  font-size:12px;
+  font-size:13px;
   margin-bottom:3px;
 }
 
-.choice-meta span{
+.advice-block span{
   color:var(--muted);
-  font-size:13px;
+  font-size:14px;
 }
 
 .choice-link{
-  margin-top:17px;
+  margin-top:18px;
   font-weight:700;
   font-size:14px;
 }
 
-/* =========================
-   BLUEHOST CTA
-========================= */
+/* DECISION TABLE */
+
+.table-wrap{
+  overflow-x:auto;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:14px;
+}
+
+.comparison-table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:690px;
+}
+
+.comparison-table th,
+.comparison-table td{
+  padding:15px 16px;
+  text-align:left;
+  border-bottom:1px solid var(--border);
+  vertical-align:top;
+  font-size:14px;
+}
+
+.comparison-table th{
+  background:#f8fafc;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:.4px;
+}
+
+.comparison-table tr:last-child td{border-bottom:0}
+
+.comparison-table td:first-child{
+  font-weight:700;
+  white-space:nowrap;
+}
+
+.table-note{
+  margin-top:11px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+/* CTA */
 
 .cta{
   background:var(--soft);
@@ -347,7 +437,7 @@ main{
 .cta p{
   margin:0;
   color:var(--muted);
-  max-width:680px;
+  max-width:690px;
 }
 
 .cta-actions{
@@ -355,7 +445,7 @@ main{
   display:flex;
   flex-direction:column;
   align-items:center;
-  gap:8px;
+  gap:9px;
 }
 
 .button{
@@ -366,7 +456,7 @@ main{
   border-radius:10px;
   font-weight:700;
   font-size:14px;
-  white-space:nowrap;
+  text-align:center;
 }
 
 .button:hover{
@@ -375,32 +465,34 @@ main{
   text-decoration:none;
 }
 
-.small-link{
-  font-size:12px;
-}
+.small-link{font-size:12px}
 
 .disclosure{
-  margin-top:10px;
+  margin-top:12px;
   font-size:12px;
   color:#7a8495;
 }
 
-/* =========================
-   CALCULATOR
-========================= */
+/* CALCULATOR */
 
 .calculator{
   background:#fff;
   border:1px solid var(--border);
   border-radius:18px;
   box-shadow:var(--shadow);
-  padding:30px;
+  padding:29px;
+}
+
+.calc-intro{
+  margin:0 0 21px;
+  color:var(--muted);
+  font-size:14px;
 }
 
 .calc-grid{
   display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:16px;
+  grid-template-columns:repeat(3,1fr);
+  gap:17px;
 }
 
 .field label{
@@ -427,7 +519,7 @@ main{
 }
 
 .calc-button{
-  margin-top:20px;
+  margin-top:21px;
   border:0;
   background:var(--text);
   color:#fff;
@@ -438,9 +530,7 @@ main{
   font-size:14px;
 }
 
-.calc-button:hover{
-  opacity:.9;
-}
+.calc-button:hover{opacity:.9}
 
 .result{
   display:none;
@@ -451,14 +541,12 @@ main{
   border-radius:12px;
 }
 
-.result.visible{
-  display:block;
-}
+.result.visible{display:block}
 
 .result-main{
   font-size:30px;
   font-weight:800;
-  margin-bottom:4px;
+  margin-bottom:5px;
 }
 
 .result p{
@@ -467,9 +555,31 @@ main{
   font-size:14px;
 }
 
-/* =========================
-   BEFORE COMMIT
-========================= */
+.result-details{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  margin-top:18px;
+}
+
+.result-detail{
+  padding:12px;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:9px;
+}
+
+.result-detail strong{
+  display:block;
+  font-size:17px;
+}
+
+.result-detail span{
+  color:var(--muted);
+  font-size:12px;
+}
+
+/* BUYING CHECKLIST */
 
 .simple-list{
   background:#fff;
@@ -478,16 +588,14 @@ main{
   padding:8px 24px;
 }
 
-.simple-list div{
+.simple-list .item{
   padding:17px 0;
   border-bottom:1px solid var(--border);
   display:flex;
   gap:15px;
 }
 
-.simple-list div:last-child{
-  border-bottom:0;
-}
+.simple-list .item:last-child{border-bottom:0}
 
 .check{
   color:var(--success);
@@ -505,9 +613,7 @@ main{
   font-size:14px;
 }
 
-/* =========================
-   SPECIFIC GUIDES
-========================= */
+/* GUIDES */
 
 .guide-grid{
   display:grid;
@@ -538,9 +644,32 @@ main{
   font-size:14px;
 }
 
-/* =========================
-   FOOTER
-========================= */
+/* FAQ */
+
+.faq-list{
+  display:grid;
+  gap:11px;
+}
+
+.faq-list details{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:16px 19px;
+}
+
+.faq-list summary{
+  cursor:pointer;
+  font-weight:700;
+}
+
+.faq-list details p{
+  margin:12px 0 0;
+  color:var(--muted);
+  font-size:14px;
+}
+
+/* FOOTER */
 
 footer{
   background:#fff;
@@ -555,9 +684,7 @@ footer{
   gap:20px;
 }
 
-.footer-brand{
-  font-weight:800;
-}
+.footer-brand{font-weight:800}
 
 .footer-links{
   display:flex;
@@ -566,121 +693,71 @@ footer{
   font-size:13px;
 }
 
-.footer-links a{
+.footer-links a{color:var(--muted)}
+
+.footer-disclosure{
+  margin-top:20px;
+  padding-top:16px;
+  border-top:1px solid var(--border);
   color:var(--muted);
+  font-size:12px;
 }
 
-/* =========================
-   MOBILE
-========================= */
+/* MOBILE */
 
-@media(max-width:900px){
-
-  .choice-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .calc-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
+@media(max-width:850px){
+  .type-grid{grid-template-columns:repeat(2,1fr)}
+  .calc-grid{grid-template-columns:repeat(2,1fr)}
 }
 
 @media(max-width:650px){
-
-  .container{
-    width:min(var(--max),calc(100% - 24px));
-  }
-
-  .header-inner{
-    min-height:64px;
-  }
-
-  .brand{
-    font-size:18px;
-  }
-
-  .hero{
-    padding:44px 0 42px;
-  }
-
-  .hero h1{
-    font-size:36px;
-  }
-
-  .hero p{
-    font-size:17px;
-  }
-
-  main{
-    padding:38px 0 55px;
-  }
-
-  .section{
-    margin-bottom:44px;
-  }
-
-  .section-heading h2{
-    font-size:26px;
-  }
-
+  .container{width:min(var(--max),calc(100% - 24px))}
+  .header-inner{min-height:64px}
+  .brand{font-size:18px}
+  .hero{padding:43px 0 40px}
+  .hero h1{font-size:36px}
+  .hero p{font-size:17px}
+  main{padding:36px 0 54px}
+  .section{margin-bottom:44px}
+  .section-heading h2{font-size:25px}
   .choice-grid,
+  .type-grid,
   .guide-grid,
-  .calc-grid{
-    grid-template-columns:1fr;
-  }
-
-  .choice-card{
-    min-height:auto;
-  }
-
+  .calc-grid{grid-template-columns:1fr}
+  .choice-card{padding:22px}
   .cta{
     flex-direction:column;
     align-items:flex-start;
     padding:24px;
   }
-
   .cta-actions{
     align-items:flex-start;
     width:100%;
   }
-
-  .button{
-    text-align:center;
-    width:100%;
-  }
-
-  .simple-list{
-    padding:4px 18px;
-  }
-
+  .button{width:100%}
+  .simple-list{padding:4px 17px}
+  .calculator{padding:21px}
+  .result-details{grid-template-columns:1fr}
   .footer-inner{
     flex-direction:column;
     align-items:flex-start;
   }
-
-  .menu-panel{
-    right:-8px;
-  }
-
+  .menu-panel{right:-8px}
 }
 </style>
 
 <script src="/affiliate-config.js" defer></script>
 <script src="/demand-finder.js" defer></script>
-
 </head>
 
 <body>
 
 <header class="site-header">
-
   <div class="container header-inner">
 
     <a class="brand" href="/">SaaS Real Cost</a>
 
     <div class="menu-wrap">
-
       <button
         class="menu-toggle"
         id="menuToggle"
@@ -692,7 +769,7 @@ footer{
         Menu
       </button>
 
-      <div class="menu-panel" id="menuPanel">
+      <nav class="menu-panel" id="menuPanel" aria-label="Main menu">
 
         <div class="menu-section">
           <div class="menu-section-title">Real Cost Scores</div>
@@ -711,12 +788,16 @@ footer{
         </div>
 
         <div class="menu-section">
-          <div class="menu-section-title">Buyer Guides</div>
-          <a href="/saas-buying-commitment-checklist">SaaS Buying Checklist</a>
+          <div class="menu-section-title">Hosting Guides</div>
           <a href="/guide-hosting-small-business.html">Hosting for Small Business</a>
           <a href="/guide-hosting-beginners.html">Hosting for Beginners</a>
           <a href="/guide-hosting-cheap.html">Cheap Hosting Guide</a>
           <a href="/web-hosting-costs-explained">Web Hosting Costs</a>
+        </div>
+
+        <div class="menu-section">
+          <div class="menu-section-title">Buyer Guides</div>
+          <a href="/saas-buying-commitment-checklist">SaaS Buying Checklist</a>
         </div>
 
         <div class="menu-section">
@@ -753,455 +834,627 @@ footer{
           <a href="/subscribe.html">Subscribe</a>
         </div>
 
-      </div>
+      </nav>
     </div>
-
   </div>
-
 </header>
 
-
 <section class="hero">
-
   <div class="container">
 
-    <span class="eyebrow">HOSTING BUYING GUIDE</span>
+    <span class="eyebrow">WEB HOSTING BUYING GUIDE</span>
 
     <h1>Which web hosting is right for you?</h1>
 
     <p>
-      Choose hosting based on what you actually need—not just the lowest advertised price.
-      The right choice depends on your website, technical needs, budget and how much control you want.
+      The best hosting choice depends on the website you want to run,
+      how much technical control you need and what you expect to pay over time.
+      Compare the hosting approaches before choosing a provider.
     </p>
 
-  </div>
+    <div class="hero-actions">
+      <a class="hero-link primary" href="#provider-comparison">Compare hosting options</a>
+      <a class="hero-link" href="#calculator">Calculate your hosting cost</a>
+    </div>
 
+  </div>
 </section>
 
-
 <main>
+<div class="container">
 
-  <div class="container">
+  <!-- QUICK BUYING ADVICE -->
 
+  <section class="section">
+    <div class="quick-answer">
+      <h2>Start with the type of website you want to run</h2>
 
-    <!-- CHOICES -->
+      <p>
+        You do not need the most powerful hosting package by default.
+        Paying for infrastructure or management features you will not use
+        can make your website more expensive without giving you much practical benefit.
+      </p>
 
-    <section class="section">
+      <ul>
+        <li><strong>Personal website or first blog:</strong> start by comparing beginner-friendly shared hosting.</li>
+        <li><strong>Small business website:</strong> look at reliability, support, backups and the cost of renewal.</li>
+        <li><strong>Business-critical WordPress site:</strong> consider whether managed hosting is worth the higher cost.</li>
+        <li><strong>Custom application or technical project:</strong> consider cloud infrastructure if you can manage it.</li>
+      </ul>
+    </div>
+  </section>
 
-      <div class="section-heading">
-        <h2>Choose by what you need</h2>
+  <!-- HOSTING TYPES -->
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>Understand the main types of web hosting</h2>
+      <p>
+        Hosting providers do not all sell the same kind of service.
+        Understanding the difference helps you avoid comparing packages on price alone.
+      </p>
+    </div>
+
+    <div class="type-grid">
+
+      <article class="type-card">
+        <h3>Shared hosting</h3>
         <p>
-          These are the four most useful starting points when comparing hosting.
+          Your website shares server resources with other websites.
+          It is commonly used for smaller sites and projects with modest requirements.
         </p>
-      </div>
+        <strong>Consider it if:</strong>
+        <p>You want a relatively simple starting point and do not need advanced server control.</p>
+      </article>
 
+      <article class="type-card">
+        <h3>Managed WordPress hosting</h3>
+        <p>
+          The hosting provider takes responsibility for more of the WordPress
+          hosting environment, with services that may include managed updates,
+          backups, security features and performance support.
+        </p>
+        <strong>Consider it if:</strong>
+        <p>You value managed services and support enough to justify the additional cost.</p>
+      </article>
 
-      <div class="choice-grid">
+      <article class="type-card">
+        <h3>Cloud and VPS hosting</h3>
+        <p>
+          You get more control over the server environment and configuration.
+          Depending on the provider, you may also be responsible for maintenance and security.
+        </p>
+        <strong>Consider it if:</strong>
+        <p>You have the technical skills or support needed to manage the infrastructure.</p>
+      </article>
 
-        <article class="choice-card">
+    </div>
+  </section>
 
-          <div class="choice-label">Best for simple websites</div>
+  <!-- PROVIDER COMPARISON -->
 
-          <h3>Bluehost</h3>
+  <section class="section" id="provider-comparison">
+    <div class="section-heading">
+      <h2>Which hosting provider should you consider?</h2>
+      <p>
+        These providers represent different hosting approaches.
+        The right choice depends on your requirements, not simply on which brand has the lowest advertised price.
+      </p>
+    </div>
 
-          <p>
-            A straightforward option for personal websites, blogs and small business websites.
-          </p>
+    <div class="choice-grid">
 
-          <div class="choice-meta">
-            <strong>Best for</strong>
-            <span>Beginners and simple WordPress websites</span>
-          </div>
-
-          <div class="choice-meta">
-            <strong>Not ideal for</strong>
-            <span>Users needing maximum server control</span>
-          </div>
-
-          <a class="choice-link" href="/bluehost-real-cost.html">
-            See Bluehost real cost →
-          </a>
-
-        </article>
-
-
-        <article class="choice-card">
-
-          <div class="choice-label">Best budget choice</div>
-
-          <h3>Hostinger</h3>
-
-          <p>
-            A low-cost option for users who want affordable hosting with an easy-to-use setup.
-          </p>
-
-          <div class="choice-meta">
-            <strong>Best for</strong>
-            <span>Budget-conscious websites and small projects</span>
-          </div>
-
-          <div class="choice-meta">
-            <strong>Not ideal for</strong>
-            <span>Advanced infrastructure requirements</span>
-          </div>
-
-          <a class="choice-link" href="/guide-hosting-cheap.html">
-            See budget hosting guide →
-          </a>
-
-        </article>
-
-
-        <article class="choice-card">
-
-          <div class="choice-label">Best for WordPress</div>
-
-          <h3>Kinsta</h3>
-
-          <p>
-            A managed hosting option focused on WordPress performance, security and support.
-          </p>
-
-          <div class="choice-meta">
-            <strong>Best for</strong>
-            <span>Businesses that prioritize managed WordPress hosting</span>
-          </div>
-
-          <div class="choice-meta">
-            <strong>Not ideal for</strong>
-            <span>Very tight hosting budgets</span>
-          </div>
-
-          <a class="choice-link" href="/guide-hosting-small-business.html">
-            Explore hosting options →
-          </a>
-
-        </article>
-
-
-        <article class="choice-card">
-
-          <div class="choice-label">Best for maximum control</div>
-
-          <h3>DigitalOcean</h3>
-
-          <p>
-            A developer-focused option for users who want more control over infrastructure and servers.
-          </p>
-
-          <div class="choice-meta">
-            <strong>Best for</strong>
-            <span>Developers and technical projects</span>
-          </div>
-
-          <div class="choice-meta">
-            <strong>Not ideal for</strong>
-            <span>Beginners who want everything managed</span>
-          </div>
-
-          <a class="choice-link" href="/guide-hosting-beginners.html">
-            Compare hosting approaches →
-          </a>
-
-        </article>
-
-      </div>
-
-    </section>
-
-
-    <!-- BLUEHOST CTA -->
-
-    <section class="section">
-
-      <div class="cta">
-
-        <div>
-
-          <h2>Looking for a simple hosting option?</h2>
-
-          <p>
-            Bluehost is worth considering if you want an easy setup for a website or WordPress site.
-            Check the offer before committing and compare the renewal cost with the introductory price.
-          </p>
-
-          <div class="disclosure">
-            This page contains affiliate links. If you purchase through a qualifying link, we may earn a commission.
-          </div>
-
-        </div>
-
-        <div class="cta-actions">
-
-          <a
-            class="button"
-            href="https://bluehost.sjv.io/xJvPrd"
-            target="_blank"
-            rel="nofollow sponsored noopener"
-          >
-            Check Bluehost hosting
-          </a>
-
-          <a class="small-link" href="/bluehost-real-cost.html">
-            See our Bluehost cost analysis
-          </a>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- CALCULATOR -->
-
-    <section class="section" id="calculator">
-
-      <div class="section-heading">
-
-        <h2>Calculate your real hosting cost</h2>
+      <article class="choice-card">
+        <div class="choice-label">Consider for beginner-friendly websites</div>
+        <h3>Bluehost</h3>
 
         <p>
-          Enter the introductory price and renewal price to see the average monthly cost over your chosen period.
+          Bluehost is worth comparing if you want a relatively straightforward
+          route to setting up a personal website, blog or WordPress site.
         </p>
 
-      </div>
-
-
-      <div class="calculator">
-
-        <div class="calc-grid">
-
-          <div class="field">
-            <label for="introPrice">Intro price per month</label>
-            <input
-              id="introPrice"
-              type="number"
-              min="0"
-              step="0.01"
-              value="3.99"
-            >
-          </div>
-
-          <div class="field">
-            <label for="introMonths">Introductory months</label>
-            <input
-              id="introMonths"
-              type="number"
-              min="0"
-              step="1"
-              value="12"
-            >
-          </div>
-
-          <div class="field">
-            <label for="renewPrice">Renewal price per month</label>
-            <input
-              id="renewPrice"
-              type="number"
-              min="0"
-              step="0.01"
-              value="9.99"
-            >
-          </div>
-
-          <div class="field">
-            <label for="years">Compare over years</label>
-            <input
-              id="years"
-              type="number"
-              min="1"
-              step="1"
-              value="3"
-            >
-          </div>
-
+        <div class="advice-block">
+          <strong>Best for</strong>
+          <span>Beginners, personal websites and smaller WordPress projects.</span>
         </div>
 
-
-        <button class="calc-button" id="calculateButton" type="button">
-          Calculate real cost
-        </button>
-
-
-        <div class="result" id="result">
-
-          <div class="result-main" id="averageCost">$0.00/month</div>
-
-          <p id="resultText"></p>
-
+        <div class="advice-block">
+          <strong>Not ideal for</strong>
+          <span>Users who need extensive server-level control or a highly customized infrastructure.</span>
         </div>
 
-      </div>
+        <div class="advice-block">
+          <strong>Our advice</strong>
+          <span>Compare the renewal price, included services and contract terms before choosing an introductory offer.</span>
+        </div>
 
-    </section>
+        <a class="choice-link" href="/bluehost-real-cost.html">
+          Read the Bluehost real cost analysis →
+        </a>
+      </article>
 
-
-    <!-- BEFORE COMMIT -->
-
-    <section class="section">
-
-      <div class="section-heading">
-
-        <h2>Before you commit</h2>
+      <article class="choice-card">
+        <div class="choice-label">Consider for budget-conscious projects</div>
+        <h3>Hostinger</h3>
 
         <p>
-          A low introductory price does not tell you the full cost of hosting.
+          Hostinger is one option to investigate when keeping the initial hosting
+          budget low is important. Check the package limits and renewal terms carefully.
         </p>
 
-      </div>
-
-
-      <div class="simple-list">
-
-        <div>
-          <span class="check">✓</span>
-          <div>
-            <strong>Check the renewal price</strong>
-            <span>Find out what the hosting costs after the introductory period.</span>
-          </div>
+        <div class="advice-block">
+          <strong>Best for</strong>
+          <span>Smaller websites and users comparing lower-cost hosting packages.</span>
         </div>
 
-        <div>
-          <span class="check">✓</span>
-          <div>
-            <strong>Check what is actually included</strong>
-            <span>Look at backups, SSL, storage, email, migrations and other limits.</span>
-          </div>
+        <div class="advice-block">
+          <strong>Not ideal for</strong>
+          <span>Projects that need specialist infrastructure or extensive server customization.</span>
         </div>
 
-        <div>
-          <span class="check">✓</span>
-          <div>
-            <strong>Check whether you need managed hosting</strong>
-            <span>Beginners may value simplicity, while technical users may prefer more control.</span>
-          </div>
+        <div class="advice-block">
+          <strong>Our advice</strong>
+          <span>Compare the full contract cost and included features rather than relying on the lowest monthly headline price.</span>
         </div>
 
-        <div>
-          <span class="check">✓</span>
-          <div>
-            <strong>Check how easy it is to leave</strong>
-            <span>Understand migration, cancellation and renewal terms before signing up.</span>
-          </div>
-        </div>
+        <a class="choice-link" href="/guide-hosting-cheap.html">
+          Read the cheap hosting guide →
+        </a>
+      </article>
 
-      </div>
-
-    </section>
-
-
-    <!-- MORE HOSTING GUIDES -->
-
-    <section class="section">
-
-      <div class="section-heading">
-
-        <h2>More hosting guides</h2>
+      <article class="choice-card">
+        <div class="choice-label">Consider for managed WordPress</div>
+        <h3>Kinsta</h3>
 
         <p>
-          Use these guides if you want to narrow the choice further.
+          Kinsta is a managed WordPress hosting provider to consider when
+          performance, managed services and specialist WordPress support are important.
         </p>
 
-      </div>
+        <div class="advice-block">
+          <strong>Best for</strong>
+          <span>Businesses that want a managed WordPress hosting environment.</span>
+        </div>
 
+        <div class="advice-block">
+          <strong>Not ideal for</strong>
+          <span>Very small projects where a higher-priced managed service is difficult to justify.</span>
+        </div>
 
-      <div class="guide-grid">
+        <div class="advice-block">
+          <strong>Our advice</strong>
+          <span>Check visitor limits, overage charges, backups, migration terms and the services included in your plan.</span>
+        </div>
 
-        <article class="guide-card">
+        <a class="choice-link" href="/guide-hosting-small-business.html">
+          Explore hosting for small businesses →
+        </a>
+      </article>
 
-          <h3>Hosting for small business</h3>
-
-          <p>
-            What matters most when hosting a business website.
-          </p>
-
-          <a href="/guide-hosting-small-business.html">
-            Read the guide →
-          </a>
-
-        </article>
-
-
-        <article class="guide-card">
-
-          <h3>Hosting for beginners</h3>
-
-          <p>
-            A simpler way to understand hosting choices without the technical jargon.
-          </p>
-
-          <a href="/guide-hosting-beginners.html">
-            Read the guide →
-          </a>
-
-        </article>
-
-
-        <article class="guide-card">
-
-          <h3>Cheap web hosting</h3>
-
-          <p>
-            Compare low-cost hosting without focusing only on the advertised starting price.
-          </p>
-
-          <a href="/guide-hosting-cheap.html">
-            Read the guide →
-          </a>
-
-        </article>
-
-      </div>
-
-    </section>
-
-
-    <!-- COST EXPLANATION -->
-
-    <section class="section">
-
-      <div class="section-heading">
-
-        <h2>Want to understand the full cost?</h2>
+      <article class="choice-card">
+        <div class="choice-label">Consider for technical control</div>
+        <h3>DigitalOcean</h3>
 
         <p>
-          See how introductory pricing, renewal pricing and additional services can affect the real cost of web hosting.
+          DigitalOcean is a cloud infrastructure option for developers and
+          technically confident users who want more control over their environment.
         </p>
+
+        <div class="advice-block">
+          <strong>Best for</strong>
+          <span>Developers, custom applications and projects needing configurable infrastructure.</span>
+        </div>
+
+        <div class="advice-block">
+          <strong>Not ideal for</strong>
+          <span>Beginners who want a fully managed website without server administration.</span>
+        </div>
+
+        <div class="advice-block">
+          <strong>Our advice</strong>
+          <span>Include backups, monitoring, security, maintenance and your own time when estimating the total cost.</span>
+        </div>
+
+        <a class="choice-link" href="/guide-hosting-beginners.html">
+          Understand hosting approaches →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- COMPARISON TABLE -->
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>Compare the hosting approaches</h2>
+      <p>
+        Use this overview to narrow your shortlist.
+        It is a guide to typical use cases, not a guarantee that every plan includes the same features.
+      </p>
+    </div>
+
+    <div class="table-wrap">
+      <table class="comparison-table">
+        <thead>
+          <tr>
+            <th>Provider</th>
+            <th>Typical approach</th>
+            <th>Worth considering when</th>
+            <th>Check carefully</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Bluehost</td>
+            <td>Beginner-friendly website hosting</td>
+            <td>You want a straightforward website or WordPress setup.</td>
+            <td>Renewal pricing, plan limits and extras.</td>
+          </tr>
+          <tr>
+            <td>Hostinger</td>
+            <td>Budget-oriented website hosting</td>
+            <td>Your starting budget is a major consideration.</td>
+            <td>Renewal terms, resource limits and included services.</td>
+          </tr>
+          <tr>
+            <td>Kinsta</td>
+            <td>Managed WordPress hosting</td>
+            <td>You value managed WordPress services and support.</td>
+            <td>Plan limits, overages and total monthly cost.</td>
+          </tr>
+          <tr>
+            <td>DigitalOcean</td>
+            <td>Cloud infrastructure</td>
+            <td>You need configuration flexibility and technical control.</td>
+            <td>Administration, backups, security and maintenance costs.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p class="table-note">
+      Hosting plans change over time. Confirm the current features, limits and contract terms directly with each provider before purchasing.
+    </p>
+  </section>
+
+  <!-- BLUEHOST CTA -->
+
+  <section class="section">
+    <div class="cta">
+      <div>
+        <h2>Considering Bluehost for your website?</h2>
+
+        <p>
+          Bluehost may be a practical option if you want a straightforward
+          starting point for a website or WordPress project.
+          Before signing up, compare the introductory offer with the renewal price
+          and check which services are included in the package.
+        </p>
+
+        <div class="disclosure">
+          We may earn a commission if you purchase through our Bluehost affiliate link.
+          This does not change the price you pay.
+        </div>
+      </div>
+
+      <div class="cta-actions">
+        <a
+          class="button"
+          href="https://bluehost.sjv.io/xJvPrd"
+          target="_blank"
+          rel="nofollow sponsored noopener"
+        >
+          Check Bluehost hosting
+        </a>
+
+        <a class="small-link" href="/bluehost-real-cost.html">
+          Read our Bluehost cost analysis
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- COST CALCULATOR -->
+
+  <section class="section" id="calculator">
+    <div class="section-heading">
+      <h2>Calculate your real hosting cost</h2>
+      <p>
+        A low introductory price can hide a much higher long-term cost.
+        Estimate the average monthly cost using the introductory price,
+        renewal price and any additional expenses.
+      </p>
+    </div>
+
+    <div class="calculator">
+
+      <p class="calc-intro">
+        Enter the amounts in the same currency. The calculator does not retrieve provider prices automatically.
+      </p>
+
+      <div class="calc-grid">
+
+        <div class="field">
+          <label for="currency">Currency symbol</label>
+          <input id="currency" type="text" value="€" maxlength="5">
+        </div>
+
+        <div class="field">
+          <label for="introPrice">Introductory price per month</label>
+          <input id="introPrice" type="number" min="0" step="0.01" value="3.99">
+        </div>
+
+        <div class="field">
+          <label for="introMonths">Introductory period (months)</label>
+          <input id="introMonths" type="number" min="0" step="1" value="12">
+        </div>
+
+        <div class="field">
+          <label for="renewPrice">Renewal price per month</label>
+          <input id="renewPrice" type="number" min="0" step="0.01" value="9.99">
+        </div>
+
+        <div class="field">
+          <label for="years">Comparison period (years)</label>
+          <input id="years" type="number" min="1" max="20" step="1" value="3">
+        </div>
+
+        <div class="field">
+          <label for="extraMonthly">Additional monthly costs</label>
+          <input id="extraMonthly" type="number" min="0" step="0.01" value="0">
+        </div>
+
+        <div class="field">
+          <label for="setupCost">One-time setup costs</label>
+          <input id="setupCost" type="number" min="0" step="0.01" value="0">
+        </div>
 
       </div>
 
-      <a class="button" href="/web-hosting-costs-explained">
-        See web hosting costs explained
-      </a>
+      <button class="calc-button" id="calculateButton" type="button">
+        Calculate total hosting cost
+      </button>
 
-    </section>
+      <div class="result" id="result" aria-live="polite">
+        <div class="result-main" id="averageCost"></div>
+        <p id="resultText"></p>
 
+        <div class="result-details">
+          <div class="result-detail">
+            <strong id="totalCost"></strong>
+            <span>Total estimated cost</span>
+          </div>
 
-  </div>
+          <div class="result-detail">
+            <strong id="hostingCost"></strong>
+            <span>Hosting charges</span>
+          </div>
 
+          <div class="result-detail">
+            <strong id="extrasCost"></strong>
+            <span>Additional costs</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BUYING CHECKLIST -->
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>What to check before you buy hosting</h2>
+      <p>
+        These details can make a meaningful difference to your total cost
+        and to how easy the service is to manage.
+      </p>
+    </div>
+
+    <div class="simple-list">
+
+      <div class="item">
+        <span class="check">✓</span>
+        <div>
+          <strong>Introductory and renewal prices</strong>
+          <span>Check how long the promotional price lasts and what you will pay when the contract renews.</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <span class="check">✓</span>
+        <div>
+          <strong>Included features and limits</strong>
+          <span>Check storage, bandwidth or visitor limits, email, SSL, backups and the number of websites allowed.</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <span class="check">✓</span>
+        <div>
+          <strong>Additional services</strong>
+          <span>Look for optional security products, paid backups, domain renewals, migration services and other extras.</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <span class="check">✓</span>
+        <div>
+          <strong>Support and management</strong>
+          <span>Understand what the provider manages for you and what you are expected to maintain yourself.</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <span class="check">✓</span>
+        <div>
+          <strong>Backups and recovery</strong>
+          <span>Check how often backups are made, how long they are retained and whether restoring a website costs extra.</span>
+        </div>
+      </div>
+
+      <div class="item">
+        <span class="check">✓</span>
+        <div>
+          <strong>Cancellation and migration</strong>
+          <span>Review cancellation terms and make sure you understand how to move your website and domain elsewhere.</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MORE GUIDES -->
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>Find the hosting guide that matches your situation</h2>
+      <p>
+        These more focused guides help you investigate a particular hosting need.
+      </p>
+    </div>
+
+    <div class="guide-grid">
+
+      <article class="guide-card">
+        <h3>Hosting for small business</h3>
+        <p>
+          Compare the practical hosting requirements of a business website,
+          including reliability, support and room to grow.
+        </p>
+        <a href="/guide-hosting-small-business.html">
+          Read the small business guide →
+        </a>
+      </article>
+
+      <article class="guide-card">
+        <h3>Hosting for beginners</h3>
+        <p>
+          Understand the basics of web hosting and what to look for
+          when setting up your first website.
+        </p>
+        <a href="/guide-hosting-beginners.html">
+          Read the beginner guide →
+        </a>
+      </article>
+
+      <article class="guide-card">
+        <h3>Cheap web hosting</h3>
+        <p>
+          Learn how to compare low-cost hosting plans without overlooking
+          renewal prices, restrictions and extras.
+        </p>
+        <a href="/guide-hosting-cheap.html">
+          Read the cheap hosting guide →
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- COST EXPLANATION -->
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>Understand the full cost of web hosting</h2>
+      <p>
+        Hosting costs can include more than the monthly package.
+        Learn how renewal pricing, domains, add-ons and other services
+        affect what you actually pay.
+      </p>
+    </div>
+
+    <a class="button" href="/web-hosting-costs-explained">
+      Read web hosting costs explained
+    </a>
+  </section>
+
+  <!-- FAQ -->
+
+  <section class="section">
+    <div class="section-heading">
+      <h2>Web hosting questions</h2>
+      <p>Answers to common questions before choosing a hosting provider.</p>
+    </div>
+
+    <div class="faq-list">
+
+      <details>
+        <summary>What is the best web hosting for beginners?</summary>
+        <p>
+          Beginners often benefit from hosting that is straightforward to set up
+          and manage. Compare the control panel, support, WordPress setup,
+          renewal price and included features before choosing.
+        </p>
+      </details>
+
+      <details>
+        <summary>Is cheap web hosting always the best value?</summary>
+        <p>
+          No. A low introductory price may increase at renewal, and some services
+          may cost extra. Compare the total cost over the period you expect to use
+          the hosting, including necessary add-ons.
+        </p>
+      </details>
+
+      <details>
+        <summary>Do I need managed WordPress hosting?</summary>
+        <p>
+          Not necessarily. Managed WordPress hosting can be useful when you value
+          provider-managed services and specialist support. A smaller website
+          may not need those additional services.
+        </p>
+      </details>
+
+      <details>
+        <summary>What is the difference between shared hosting and cloud hosting?</summary>
+        <p>
+          Shared hosting places your website on a server with other customers'
+          websites. Cloud hosting provides configurable infrastructure and may
+          require more technical administration. The right option depends on
+          your website and your ability to manage it.
+        </p>
+      </details>
+
+      <details>
+        <summary>How do I compare hosting providers fairly?</summary>
+        <p>
+          Compare equivalent contract periods and include renewal prices,
+          resources, backups, support, security, migration and any extra services
+          you actually need. Do not compare only the advertised starting price.
+        </p>
+      </details>
+
+    </div>
+  </section>
+
+</div>
 </main>
 
-
 <footer>
+  <div class="container">
 
-  <div class="container footer-inner">
+    <div class="footer-inner">
+      <div class="footer-brand">SaaS Real Cost</div>
 
-    <div class="footer-brand">
-      SaaS Real Cost
+      <div class="footer-links">
+        <a href="/about.html">About</a>
+        <a href="/real-cost-methodology-v2">Methodology</a>
+        <a href="/real-cost-report">Live Pricing Reporter</a>
+        <a href="/subscribe.html">Subscribe</a>
+      </div>
     </div>
 
-    <div class="footer-links">
-      <a href="/about.html">About</a>
-      <a href="/real-cost-methodology-v2">Methodology</a>
-      <a href="/real-cost-report">Live Pricing Reporter</a>
-      <a href="/subscribe.html">Subscribe</a>
+    <div class="footer-disclosure">
+      Disclosure: Some links on this website are affiliate links.
+      If you purchase through these links, we may earn a commission at no
+      additional cost to you. Our content is intended to help readers compare
+      products and understand costs before making a decision.
     </div>
 
   </div>
-
 </footer>
-
 
 <script>
 (function(){
@@ -1209,85 +1462,111 @@ footer{
   const menuToggle = document.getElementById("menuToggle");
   const menuPanel = document.getElementById("menuPanel");
 
-  menuToggle.addEventListener("click", function(){
-
+  menuToggle.addEventListener("click",function(){
     const isOpen = menuPanel.classList.toggle("open");
-
-    menuToggle.setAttribute(
-      "aria-expanded",
-      isOpen ? "true" : "false"
-    );
-
+    menuToggle.setAttribute("aria-expanded",isOpen ? "true" : "false");
   });
 
-
-  document.addEventListener("click", function(event){
-
+  document.addEventListener("click",function(event){
     if(
       !menuPanel.contains(event.target) &&
       !menuToggle.contains(event.target)
     ){
-
       menuPanel.classList.remove("open");
-
-      menuToggle.setAttribute(
-        "aria-expanded",
-        "false"
-      );
-
+      menuToggle.setAttribute("aria-expanded","false");
     }
-
   });
 
+  document.addEventListener("keydown",function(event){
+    if(event.key === "Escape"){
+      menuPanel.classList.remove("open");
+      menuToggle.setAttribute("aria-expanded","false");
+      menuToggle.focus();
+    }
+  });
 
   const calculateButton = document.getElementById("calculateButton");
 
-  calculateButton.addEventListener("click", function(){
+  calculateButton.addEventListener("click",function(){
+
+    const currencyInput =
+      document.getElementById("currency").value.trim();
+
+    const currency = currencyInput || "€";
 
     const introPrice =
-      parseFloat(document.getElementById("introPrice").value) || 0;
+      Number(document.getElementById("introPrice").value);
 
     const introMonths =
-      parseInt(document.getElementById("introMonths").value) || 0;
+      Number(document.getElementById("introMonths").value);
 
     const renewPrice =
-      parseFloat(document.getElementById("renewPrice").value) || 0;
+      Number(document.getElementById("renewPrice").value);
 
     const years =
-      parseInt(document.getElementById("years").value) || 1;
+      Number(document.getElementById("years").value);
 
+    const extraMonthly =
+      Number(document.getElementById("extraMonthly").value);
+
+    const setupCost =
+      Number(document.getElementById("setupCost").value);
+
+    const values = [
+      introPrice,
+      introMonths,
+      renewPrice,
+      years,
+      extraMonthly,
+      setupCost
+    ];
+
+    const invalid =
+      values.some(value => !Number.isFinite(value) || value < 0) ||
+      years < 1 ||
+      years > 20 ||
+      !Number.isInteger(years) ||
+      !Number.isInteger(introMonths);
+
+    if(invalid){
+      alert("Please enter valid non-negative amounts and a comparison period of 1 to 20 whole years.");
+      return;
+    }
 
     const totalMonths = years * 12;
 
-    const introPeriod = Math.min(
-      Math.max(introMonths, 0),
-      totalMonths
-    );
+    const introPeriod = Math.min(introMonths,totalMonths);
+    const renewalMonths = totalMonths - introPeriod;
 
-    const renewalMonths =
-      Math.max(totalMonths - introPeriod, 0);
+    const introductoryCost = introPrice * introPeriod;
+    const renewalCost = renewPrice * renewalMonths;
+    const hostingCost = introductoryCost + renewalCost;
 
-    const totalCost =
-      (introPrice * introPeriod) +
-      (renewPrice * renewalMonths);
+    const extrasCost = (extraMonthly * totalMonths) + setupCost;
+    const totalCost = hostingCost + extrasCost;
+    const averageMonthly = totalCost / totalMonths;
 
-    const averageMonthly =
-      totalCost / totalMonths;
-
+    function money(value){
+      return currency + value.toFixed(2);
+    }
 
     document.getElementById("averageCost").textContent =
-      "$" + averageMonthly.toFixed(2) + "/month";
-
+      money(averageMonthly) + " / month";
 
     document.getElementById("resultText").textContent =
-      "Estimated total cost over " +
-      years +
-      " year" +
-      (years === 1 ? "" : "s") +
-      ": $" +
-      totalCost.toFixed(2) +
-      ". This uses the prices you entered and does not include taxes or optional extras.";
+      "Estimated cost over " + years +
+      (years === 1 ? " year: " : " years: ") +
+      money(totalCost) +
+      ". This estimate uses the amounts you entered and excludes taxes or costs you have not included.";
 
+    document.getElementById("totalCost").textContent =
+      money(totalCost);
+
+    document.getElementById("hostingCost").textContent =
+      money(hostingCost);
+
+    document.getElementById("extrasCost").textContent =
+      money(extrasCost);
 
     document.getElementById("result").classList.add("visible");
 
@@ -1295,7 +1574,6 @@ footer{
 
 })();
 </script>
-
 
 </body>
 </html>
