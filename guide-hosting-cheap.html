@@ -3,41 +3,26 @@
 <head>
 
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Cheap Web Hosting: What to Check Before You Buy | SaaSRealCost</title>
 
-<meta
-  name="description"
-  content="Cheap hosting isn't always cheap long-term. Learn what to check—renewal pricing, hidden add-ons, domain fees—before choosing a budget host."
->
+<meta name="description"
+content="Cheap web hosting can become expensive after renewal. Learn what to check before you buy, including renewal pricing, domain fees, backups, email, SSL and hidden add-ons.">
 
 <link rel="canonical" href="https://saasrealcost.com/guide-hosting-cheap">
 
-<meta
-  property="og:title"
-  content="Cheap Web Hosting: What to Check Before You Buy"
->
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cheap Web Hosting: What to Check Before You Buy | SaaSRealCost">
+<meta property="og:description"
+content="What looks cheap at signup can cost more later. Learn how to compare web hosting prices, renewals, included features and hidden extras.">
+<meta property="og:url" content="https://saasrealcost.com/guide-hosting-cheap">
+<meta property="og:site_name" content="SaaSRealCost">
 
-<meta
-  property="og:description"
-  content="Learn what to check—renewal pricing, hidden add-ons, domain fees—before choosing a budget host."
->
-
-<meta property="og:type" content="website">
-
-<meta
-  property="og:url"
-  content="https://saasrealcost.com/guide-hosting-cheap"
->
-
-<meta
-  property="og:image"
-  content="https://saasrealcost.com/icon-hosting.svg"
->
-
-<link rel="stylesheet" href="/style.css">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cheap Web Hosting: What to Check Before You Buy | SaaSRealCost">
+<meta name="twitter:description"
+content="A practical guide to comparing cheap web hosting, renewal prices, included features and hidden costs.">
 
 <!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-89RYYZGH1F"></script>
@@ -49,836 +34,1072 @@ gtag('config', 'G-89RYYZGH1F');
 </script>
 
 <style>
-
 :root{
---src-ink:#172033;
---src-muted:#667085;
---src-blue:#1769e0;
---src-border:#e4e8ef;
---src-soft:#f7f9fc;
+  --src-ink:#172033;
+  --src-muted:#667085;
+  --src-blue:#1769e0;
+  --src-blue-dark:#0f56bf;
+  --src-border:#e4e8ef;
+  --src-soft:#f7f9fc;
+  --src-white:#ffffff;
 }
 
 *{
-box-sizing:border-box;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
 }
 
 body{
-margin:0;
-background:#fff;
-color:var(--src-ink);
-font-family:Arial,Helvetica,sans-serif;
-line-height:1.65;
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--src-ink);
+  background:#fff;
+  line-height:1.65;
 }
 
-.wrap{
-max-width:1080px;
-margin:0 auto;
-padding-left:24px;
-padding-right:24px;
+a{
+  color:var(--src-blue);
+  text-decoration:none;
 }
 
-.nav{
-min-height:74px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:24px;
-border-bottom:1px solid var(--src-border);
+a:hover{
+  text-decoration:underline;
 }
 
-.brand{
-font-size:21px;
-font-weight:800;
-letter-spacing:-.4px;
-color:var(--src-ink);
-text-decoration:none;
-white-space:nowrap;
+.container{
+  width:min(1080px,calc(100% - 40px));
+  margin:0 auto;
 }
 
-.brand span{
-color:var(--src-blue);
+/* HEADER */
+
+.site-header{
+  border-bottom:1px solid var(--src-border);
+  background:#fff;
 }
 
-.navlinks{
-display:flex;
-align-items:center;
-gap:20px;
-font-size:14px;
-font-weight:700;
+.header-inner{
+  min-height:72px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:24px;
 }
 
-.navlinks a{
-color:var(--src-ink);
-text-decoration:none;
+.logo{
+  font-size:23px;
+  font-weight:800;
+  letter-spacing:-.6px;
+  white-space:nowrap;
 }
 
-.navlinks a:hover{
-color:var(--src-blue);
+.logo .saas{
+  color:var(--src-ink);
+}
+
+.logo .realcost{
+  color:var(--src-blue);
+}
+
+.main-nav{
+  display:flex;
+  align-items:center;
+  gap:22px;
+}
+
+.main-nav a{
+  color:var(--src-ink);
+  font-size:14px;
+  font-weight:600;
+}
+
+.main-nav a:hover{
+  color:var(--src-blue);
+  text-decoration:none;
 }
 
 .menu{
-position:relative;
+  position:relative;
 }
 
 .menu summary{
-list-style:none;
-cursor:pointer;
-font-weight:700;
-color:var(--src-ink);
+  list-style:none;
+  cursor:pointer;
+  font-size:14px;
+  font-weight:600;
+  color:var(--src-ink);
 }
 
 .menu summary::-webkit-details-marker{
-display:none;
-}
-
-.menu summary::after{
-content:" ▾";
-color:var(--src-blue);
+  display:none;
 }
 
 .menu-panel{
-position:absolute;
-right:0;
-top:30px;
-width:220px;
-background:#fff;
-border:1px solid var(--src-border);
-border-radius:12px;
-box-shadow:0 12px 30px rgba(23,32,51,.10);
-padding:10px;
-z-index:20;
+  position:absolute;
+  right:0;
+  top:34px;
+  z-index:20;
+  width:230px;
+  padding:10px;
+  background:#fff;
+  border:1px solid var(--src-border);
+  border-radius:12px;
+  box-shadow:0 12px 30px rgba(23,32,51,.10);
 }
 
 .menu-panel a{
-display:block;
-padding:9px 10px;
-border-radius:8px;
-font-weight:600;
+  display:block;
+  padding:9px 10px;
+  border-radius:8px;
+  font-size:13px;
 }
 
 .menu-panel a:hover{
-background:var(--src-soft);
+  background:var(--src-soft);
+  text-decoration:none;
 }
+
+/* HERO */
 
 .hero{
-padding:70px 0 58px;
-max-width:850px;
-}
-
-.hero-icon{
-width:56px;
-height:56px;
-margin-bottom:18px;
+  padding:70px 0 42px;
 }
 
 .eyebrow{
-font-size:12px;
-font-weight:800;
-letter-spacing:1.4px;
-color:var(--src-blue);
-margin-bottom:14px;
+  margin:0 0 12px;
+  color:var(--src-blue);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:1.3px;
+  text-transform:uppercase;
 }
 
 h1{
-font-size:48px;
-line-height:1.08;
-letter-spacing:-1.6px;
-margin:0 0 20px;
-color:var(--src-ink);
-}
-
-h2{
-font-size:30px;
-line-height:1.2;
-letter-spacing:-.7px;
-margin:0 0 16px;
-}
-
-h3{
-font-size:20px;
-line-height:1.3;
-margin:0 0 12px;
-}
-
-p{
-margin:0 0 18px;
+  max-width:820px;
+  margin:0;
+  font-size:48px;
+  line-height:1.08;
+  letter-spacing:-1.6px;
+  color:var(--src-ink);
 }
 
 .lead{
-font-size:20px;
-line-height:1.65;
-color:var(--src-muted);
-max-width:800px;
+  max-width:780px;
+  margin:22px 0 0;
+  color:var(--src-muted);
+  font-size:19px;
+  line-height:1.65;
 }
 
-.muted{
-color:var(--src-muted);
+/* MAIN */
+
+main{
+  padding-bottom:70px;
 }
 
 .section{
-padding:34px 0;
+  margin-top:28px;
 }
 
 .card{
-background:#fff;
-border:1px solid var(--src-border);
-border-radius:16px;
-padding:26px;
+  background:#fff;
+  border:1px solid var(--src-border);
+  border-radius:16px;
+  padding:30px;
 }
 
-.guide-card{
-max-width:900px;
-}
-
-.notice{
-background:var(--src-soft);
-border:1px solid var(--src-border);
-border-radius:16px;
-padding:24px;
-margin-bottom:28px;
-}
-
-.notice strong,
-.notice b{
-color:var(--src-ink);
-}
-
-.notice a,
-.card a:not(.btn),
-.section a{
-color:var(--src-blue);
-font-weight:800;
-text-decoration:none;
-}
-
-.notice a:hover,
-.card a:not(.btn):hover,
-.section a:hover{
-text-decoration:underline;
-}
-
-.content-grid{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:18px;
-margin:24px 0;
-}
-
-.content-card{
-background:#fff;
-border:1px solid var(--src-border);
-border-radius:16px;
-padding:24px;
-}
-
-.content-card h3{
-margin-top:0;
-}
-
-.btn{
-display:inline-block;
-background:var(--src-blue);
-color:#fff !important;
-text-decoration:none !important;
-font-weight:800;
-padding:13px 20px;
-border-radius:10px;
-border:1px solid var(--src-blue);
-transition:.15s ease;
-}
-
-.btn:hover{
-background:#1258bf;
-border-color:#1258bf;
-text-decoration:none !important;
-}
-
-ul{
-padding-left:22px;
-}
-
-li{
-margin-bottom:12px;
-}
-
-details.card{
-padding:22px 24px;
-}
-
-details summary{
-color:var(--src-ink);
-}
-
-footer{
-padding-top:40px;
-padding-bottom:45px;
-margin-top:30px;
-border-top:1px solid var(--src-border);
-color:var(--src-muted);
-font-size:14px;
-}
-
-footer a{
-color:var(--src-muted);
-text-decoration:none;
-}
-
-footer a:hover{
-color:var(--src-blue);
-}
-
-@media(max-width:760px){
-
-.wrap{
-padding-left:18px;
-padding-right:18px;
-}
-
-.nav{
-min-height:68px;
-}
-
-.navlinks > a{
-display:none;
-}
-
-.hero{
-padding:50px 0 42px;
-}
-
-h1{
-font-size:38px;
-letter-spacing:-1.1px;
+.soft{
+  background:var(--src-soft);
+  border:1px solid var(--src-border);
+  border-radius:16px;
+  padding:30px;
 }
 
 h2{
-font-size:27px;
+  margin:0 0 14px;
+  font-size:28px;
+  line-height:1.2;
+  letter-spacing:-.6px;
 }
 
-.lead{
-font-size:18px;
+h3{
+  margin:0 0 8px;
+  font-size:19px;
+  line-height:1.3;
 }
 
-.content-grid{
-grid-template-columns:1fr;
+p{
+  margin:0 0 16px;
 }
 
-.section{
-padding:27px 0;
+p:last-child{
+  margin-bottom:0;
 }
 
-.menu-panel{
-right:-4px;
+ul{
+  margin:14px 0 0;
+  padding-left:22px;
 }
 
+li{
+  margin:7px 0;
 }
 
+.muted{
+  color:var(--src-muted);
+}
+
+.small{
+  font-size:14px;
+}
+
+/* GRID */
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:16px;
+}
+
+.grid-3{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:16px;
+}
+
+.mini-card{
+  border:1px solid var(--src-border);
+  border-radius:14px;
+  padding:22px;
+  background:#fff;
+}
+
+.mini-card p{
+  color:var(--src-muted);
+  font-size:15px;
+}
+
+/* CTA */
+
+.cta{
+  margin-top:28px;
+  padding:30px;
+  border-radius:16px;
+  background:var(--src-soft);
+  border:1px solid var(--src-border);
+}
+
+.cta h2{
+  margin-bottom:10px;
+}
+
+.button{
+  display:inline-block;
+  margin-top:10px;
+  padding:13px 20px;
+  border-radius:9px;
+  background:var(--src-blue);
+  color:#fff;
+  font-size:14px;
+  font-weight:700;
+  text-decoration:none;
+}
+
+.button:hover{
+  background:var(--src-blue-dark);
+  color:#fff;
+  text-decoration:none;
+}
+
+/* CALCULATOR */
+
+.calculator{
+  margin-top:28px;
+  padding:30px;
+  background:var(--src-soft);
+  border:1px solid var(--src-border);
+  border-radius:16px;
+}
+
+.calculator-grid{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
+  margin-top:20px;
+}
+
+.field label{
+  display:block;
+  margin-bottom:7px;
+  font-size:13px;
+  font-weight:700;
+}
+
+.field input{
+  width:100%;
+  padding:12px 13px;
+  border:1px solid #d5dbe5;
+  border-radius:8px;
+  font-size:15px;
+  background:#fff;
+}
+
+.result{
+  margin-top:20px;
+  padding:18px;
+  background:#fff;
+  border:1px solid var(--src-border);
+  border-radius:12px;
+}
+
+.result strong{
+  color:var(--src-blue);
+}
+
+/* FAQ */
+
+.faq{
+  border-top:1px solid var(--src-border);
+}
+
+.faq details{
+  padding:17px 0;
+  border-bottom:1px solid var(--src-border);
+}
+
+.faq summary{
+  cursor:pointer;
+  font-weight:700;
+}
+
+.faq p{
+  margin:12px 0 0;
+  color:var(--src-muted);
+}
+
+/* NOTICE */
+
+.notice{
+  padding:18px 20px;
+  background:var(--src-soft);
+  border:1px solid var(--src-border);
+  border-radius:12px;
+  color:var(--src-muted);
+  font-size:14px;
+}
+
+.notice strong{
+  color:var(--src-ink);
+}
+
+/* FOOTER */
+
+.site-footer{
+  border-top:1px solid var(--src-border);
+  padding:34px 0 42px;
+  background:#fff;
+}
+
+.footer-inner{
+  display:flex;
+  align-items:flex-start;
+  justify-content:space-between;
+  gap:30px;
+}
+
+.footer-brand{
+  max-width:420px;
+}
+
+.footer-brand p{
+  margin-top:8px;
+  color:var(--src-muted);
+  font-size:13px;
+}
+
+.footer-links{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:flex-end;
+  gap:10px 18px;
+}
+
+.footer-links a{
+  color:var(--src-muted);
+  font-size:13px;
+}
+
+.footer-bottom{
+  margin-top:24px;
+  padding-top:20px;
+  border-top:1px solid var(--src-border);
+  color:var(--src-muted);
+  font-size:12px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:760px){
+
+  .container{
+    width:min(100% - 28px,1080px);
+  }
+
+  .header-inner{
+    min-height:64px;
+  }
+
+  .main-nav{
+    gap:14px;
+  }
+
+  .main-nav > a:first-child{
+    display:none;
+  }
+
+  .hero{
+    padding:48px 0 30px;
+  }
+
+  h1{
+    font-size:36px;
+    letter-spacing:-1px;
+  }
+
+  .lead{
+    font-size:17px;
+  }
+
+  .card,
+  .soft,
+  .cta,
+  .calculator{
+    padding:23px;
+  }
+
+  .grid,
+  .grid-3,
+  .calculator-grid{
+    grid-template-columns:1fr;
+  }
+
+  h2{
+    font-size:25px;
+  }
+
+  .footer-inner{
+    flex-direction:column;
+  }
+
+  .footer-links{
+    justify-content:flex-start;
+  }
+}
 </style>
 
+<script src="/affiliate-config.js" defer></script>
+<script src="/demand-finder.js" defer></script>
+
+<!-- Article structured data -->
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"Cheap Web Hosting: What to Check Before You Buy",
-  "description":"Learn what to check—renewal pricing, hidden add-ons, domain fees—before choosing a budget host.",
-  "publisher":{
-    "@type":"Organization",
-    "name":"SaaSRealCost"
-  },
+  "description":"Cheap web hosting can become expensive after renewal. Learn what to check before you buy, including renewal pricing, domain fees, backups, email, SSL and hidden add-ons.",
   "mainEntityOfPage":{
     "@type":"WebPage",
     "@id":"https://saasrealcost.com/guide-hosting-cheap"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"SaaSRealCost",
+    "url":"https://saasrealcost.com"
+  },
+  "author":{
+    "@type":"Organization",
+    "name":"SaaSRealCost"
   }
+}
+</script>
+
+<!-- FAQ structured data -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {
+      "@type":"Question",
+      "name":"Is cheap web hosting really cheaper?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"It can be, especially for a small website, but the introductory price is only part of the total cost. Renewal pricing, domain fees, backups, email and other extras can make a large difference."
+      }
+    },
+    {
+      "@type":"Question",
+      "name":"What should I check before buying cheap hosting?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Check the renewal price, contract length, domain renewal cost, email, backups, SSL, migration options, storage limits and any paid add-ons."
+      }
+    },
+    {
+      "@type":"Question",
+      "name":"Is free SSL included with cheap hosting?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Many hosting providers include SSL, but you should verify exactly what is included in the plan you are considering."
+      }
+    },
+    {
+      "@type":"Question",
+      "name":"Can I switch hosting providers later?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Yes. A website can usually be moved to another hosting provider, although the difficulty depends on the platform, website setup and migration tools available."
+      }
+    }
+  ]
 }
 </script>
 
 </head>
 
-
 <body>
 
-<main class="wrap">
+<header class="site-header">
+  <div class="container header-inner">
 
+    <a href="/" class="logo" aria-label="SaaSRealCost home">
+      <span class="saas">SaaS</span><span class="realcost">RealCost</span>
+    </a>
 
-<!-- HEADER -->
+    <nav class="main-nav">
 
-<nav class="nav">
+      <a href="/">Home</a>
 
-<a class="brand" href="/">
-SaaS<span>RealCost</span>
-</a>
+      <a href="/guide-hosting">Hosting Guide</a>
 
-<div class="navlinks">
+      <details class="menu">
+        <summary>Menu</summary>
 
-<a href="/">
-Home
-</a>
+        <div class="menu-panel">
+          <a href="/guide-business-software">Business Software Guide</a>
+          <a href="/guide-crm">CRM Guide</a>
+          <a href="/guide-email-marketing">Email Marketing Guide</a>
+          <a href="/guide-hosting">Hosting Guide</a>
+          <a href="/real-cost-scores">Real Cost Scores</a>
+          <a href="/about">About &amp; Methodology</a>
+        </div>
 
-<a href="/guide-hosting">
-Hosting Guide
-</a>
+      </details>
 
-<details class="menu">
+    </nav>
 
-<summary>
-Menu
-</summary>
+  </div>
+</header>
 
-<div class="menu-panel">
-
-<a href="/guide-business-software">
-Business Software Guide
-</a>
-
-<a href="/guide-crm">
-CRM Guide
-</a>
-
-<a href="/guide-email-marketing">
-Email Marketing Guide
-</a>
-
-<a href="/guide-hosting">
-Hosting Guide
-</a>
-
-<a href="/real-cost-scores">
-Real Cost Scores
-</a>
-
-<a href="/about">
-About & Methodology
-</a>
-
-</div>
-
-</details>
-
-</div>
-
-</nav>
-
-
-<!-- HERO -->
 
 <section class="hero">
+  <div class="container">
 
-<img
-class="hero-icon"
-src="/icon-hosting.svg"
-alt=""
-width="56"
-height="56"
->
+    <p class="eyebrow">CHEAP HOSTING GUIDE</p>
 
-<div class="eyebrow">
-CHEAP HOSTING GUIDE
-</div>
+    <h1>Cheap web hosting: what to check before you buy.</h1>
 
-<h1>
-Cheap web hosting: what to check before you buy.
-</h1>
+    <p class="lead">
+      Cheap hosting can be a smart choice when you know what you are actually paying for.
+      The important question is not only the signup price, but what the service costs after
+      the introductory period and what is included along the way.
+    </p>
 
-<p class="lead">
-Cheap doesn't always mean cheap. A low sticker price can hide costs
-that show up later—here's what to verify first.
-</p>
-
+  </div>
 </section>
 
 
-<!-- MAIN GUIDE -->
+<main>
 
-<section class="section">
+  <div class="container">
 
-<article class="card guide-card">
 
+    <!-- INTRODUCTION -->
 
-<!-- AFFILIATE DISCLOSURE -->
+    <section class="section">
+      <div class="card">
 
-<div class="notice">
+        <h2>Cheap does not always mean cheap</h2>
 
-<b>Affiliate disclosure:</b>
+        <p>
+          Web hosting companies often advertise a very low monthly price to attract new
+          customers. That price can be useful, but it may only apply to the initial term.
+          Once the introductory period ends, the renewal price can be considerably higher.
+        </p>
 
-This page contains affiliate links. If you purchase through one of these
-links, we may earn a commission at no additional cost to you.
-This does not affect our editorial recommendations.
+        <p>
+          That is why the best way to compare cheap hosting is to look beyond the headline
+          price and consider the <strong>real cost of keeping your website online</strong>.
+        </p>
 
-</div>
+        <p>
+          Before buying, check the renewal price, domain costs, included email, backups,
+          SSL, migration options and any features that become paid extras.
+        </p>
 
+      </div>
+    </section>
 
-<!-- INTRO PRICE -->
 
-<h2>
-The introductory price isn't the real price
-</h2>
+    <!-- WHAT IS INCLUDED -->
 
-<p>
-Budget hosts often advertise a heavily discounted first term.
-Always find the renewal price—usually listed in smaller text or in the
-terms—before you commit.
-</p>
+    <section class="section">
 
+      <div class="card">
 
-<!-- WHAT IS INCLUDED -->
+        <h2>What should be included?</h2>
 
-<h2>
-Check what's actually included
-</h2>
+        <p class="muted">
+          A low monthly price is more useful when the essentials are already included.
+          Check these items before comparing providers.
+        </p>
 
-<div class="content-grid">
+        <div class="grid-3" style="margin-top:22px;">
 
-<div class="content-card">
+          <div class="mini-card">
+            <h3>Domain renewal</h3>
+            <p>
+              A free domain for the first year does not necessarily mean the domain
+              remains free. Check the renewal price.
+            </p>
+          </div>
 
-<h3>
-Domain renewal
-</h3>
+          <div class="mini-card">
+            <h3>Email</h3>
+            <p>
+              Some plans include professional email accounts while others charge
+              separately or require another service.
+            </p>
+          </div>
 
-<p class="muted">
-A "free domain" is often only free for year one.
-Check the renewal cost.
-</p>
+          <div class="mini-card">
+            <h3>Backups</h3>
+            <p>
+              Automatic backups can be valuable if your website is damaged or something
+              goes wrong during an update.
+            </p>
+          </div>
 
-</div>
+          <div class="mini-card">
+            <h3>SSL certificate</h3>
+            <p>
+              HTTPS is essential for modern websites. Check whether SSL is included
+              rather than assuming it is.
+            </p>
+          </div>
 
+          <div class="mini-card">
+            <h3>Site migration</h3>
+            <p>
+              If you already have a website, a migration tool or assisted migration
+              can make switching providers considerably easier.
+            </p>
+          </div>
 
-<div class="content-card">
+          <div class="mini-card">
+            <h3>Support</h3>
+            <p>
+              Cheap hosting is less attractive if solving a basic technical problem
+              requires hours of work or additional paid help.
+            </p>
+          </div>
 
-<h3>
-Email
-</h3>
+        </div>
 
-<p class="muted">
-Some cheap plans don't include email hosting at all,
-or limit you to one mailbox.
-</p>
+      </div>
 
-</div>
+    </section>
 
 
-<div class="content-card">
+    <!-- HIDDEN ADD-ONS -->
 
-<h3>
-Backups
-</h3>
+    <section class="section">
 
-<p class="muted">
-Automatic backups are sometimes a paid add-on on budget plans.
-</p>
+      <div class="soft">
 
-</div>
+        <h2>Watch for hidden add-ons</h2>
 
+        <p>
+          A hosting plan can look inexpensive while important features are offered as
+          upgrades. Common examples include:
+        </p>
 
-<div class="content-card">
+        <ul>
+          <li>Premium backup services</li>
+          <li>Advanced security features</li>
+          <li>Extra storage</li>
+          <li>Additional website capacity</li>
+          <li>Professional email</li>
+          <li>Domain privacy or other domain-related services</li>
+          <li>Website migration assistance</li>
+        </ul>
 
-<h3>
-SSL certificate
-</h3>
+        <p style="margin-top:18px;">
+          None of these extras automatically make a provider bad. The important thing is
+          knowing whether you actually need them and whether they are included in the
+          advertised price.
+        </p>
 
-<p class="muted">
-Should be free—if it's not, that's a sign to look elsewhere.
-</p>
+      </div>
 
-</div>
+    </section>
 
 
-<div class="content-card">
+    <!-- WHEN CHEAP HOSTING MAKES SENSE -->
 
-<h3>
-Site migration
-</h3>
+    <section class="section">
 
-<p class="muted">
-Moving to a cheap host is often free;
-moving away later may not be.
-</p>
+      <div class="card">
 
-</div>
+        <h2>When cheap hosting makes sense</h2>
 
-</div>
+        <p>
+          Cheap hosting can be perfectly reasonable for a personal website, small business
+          site, portfolio, blog or first WordPress website.
+        </p>
 
+        <p>
+          It can also be a sensible way to start if you do not yet know how much traffic
+          your website will receive.
+        </p>
 
-<!-- HIDDEN ADD-ONS -->
+        <p>
+          The key is to avoid choosing purely on the lowest introductory price. A slightly
+          more expensive plan can sometimes provide better value if it includes the
+          features you would otherwise need to purchase separately.
+        </p>
 
-<h2>
-Hidden add-ons to watch for
-</h2>
+      </div>
 
-<p>
-Some budget providers use upsells during checkout—security add-ons,
-extra backups, priority support—that can significantly increase the
-advertised price. Read the checkout page carefully before confirming
-payment.
-</p>
+    </section>
 
 
-<!-- WHEN CHEAP MAKES SENSE -->
+    <!-- BLUEHOST CTA -->
 
-<h2>
-When cheap hosting makes sense
-</h2>
+    <section class="section">
 
-<p>
-For a personal blog, portfolio, or low-traffic hobby site, a budget host
-is often perfectly fine. For a business site where downtime costs money,
-the cheapest option is rarely the best value.
-</p>
+      <div class="cta">
 
+        <p class="eyebrow">ONE OPTION TO COMPARE</p>
 
-<!-- BLUEHOST / REAL COST CTA -->
+        <h2>Bluehost</h2>
 
-<div
-id="cta"
-class="card"
-style="margin-top:30px;background:#f7f9fc"
->
+        <p>
+          Bluehost is one of the established hosting options for beginners and small
+          websites. If you are comparing providers, look at both its introductory price
+          and its renewal cost rather than judging it only by the signup offer.
+        </p>
 
-<h2>
-Before you choose the cheapest host
-</h2>
+        <p class="small muted">
+          Check the current offer and plan details directly before making a decision.
+        </p>
 
-<p class="muted">
-A low introductory price can look attractive, but the renewal price
-and included features matter more over time. See how Bluehost compares
-before choosing a budget host.
-</p>
+        <a
+          class="button"
+          href="https://bluehost.sjv.io/xJvPrd"
+          target="_blank"
+          rel="nofollow sponsored noopener"
+        >
+          Check Bluehost Pricing →
+        </a>
 
-<a
-class="btn"
-href="/bluehost-real-cost"
->
-See Bluehost's Real Cost →
-</a>
+      </div>
 
-<p
-class="muted"
-style="margin-top:12px;font-size:14px"
->
+    </section>
 
-Want to check Bluehost's current offer directly?
 
-<a
-href="https://bluehost.sjv.io/xJvPrd"
-target="_blank"
-rel="nofollow sponsored noopener"
->
-Check Bluehost hosting
-</a>
+    <!-- REAL COST CALCULATOR -->
 
-</p>
+    <section class="section">
 
-</div>
+      <div class="calculator">
 
+        <p class="eyebrow">REAL COST CHECK</p>
 
-</article>
+        <h2>Calculate the difference between intro and renewal pricing</h2>
 
-</section>
+        <p class="muted">
+          A quick calculation can show why a low introductory price should not be the only
+          number you compare.
+        </p>
 
+        <div class="calculator-grid">
 
-<!-- CALCULATOR -->
+          <div class="field">
+            <label for="introPrice">Introductory monthly price</label>
+            <input
+              id="introPrice"
+              type="number"
+              min="0"
+              step="0.01"
+              value="3.99"
+            >
+          </div>
 
-<section class="section">
+          <div class="field">
+            <label for="renewalPrice">Renewal monthly price</label>
+            <input
+              id="renewalPrice"
+              type="number"
+              min="0"
+              step="0.01"
+              value="9.99"
+            >
+          </div>
 
-<div class="card">
+          <div class="field">
+            <label for="introMonths">Introductory months</label>
+            <input
+              id="introMonths"
+              type="number"
+              min="1"
+              step="1"
+              value="36"
+            >
+          </div>
 
-<h2>
-Run the numbers first
-</h2>
+          <div class="field">
+            <label for="renewalMonths">Renewal months</label>
+            <input
+              id="renewalMonths"
+              type="number"
+              min="1"
+              step="1"
+              value="36"
+            >
+          </div>
 
-<p>
-Before choosing based on price alone, use our
-<a href="/guide-hosting">
-hosting cost calculator
-</a>
-to see the real total cost over 2–3 years, including renewal pricing.
-</p>
+        </div>
 
-</div>
+        <div class="result" id="hostingResult">
+          Total cost over 72 months:
+          <strong id="totalCost">$503.28</strong>
+        </div>
 
-</section>
+      </div>
 
+    </section>
 
-<!-- FAQ -->
 
-<section class="section">
+    <!-- FAQ -->
 
-<h2>
-Frequently asked
-</h2>
+    <section class="section">
 
+      <div class="card">
 
-<details
-class="card"
-style="margin-bottom:12px"
->
+        <p class="eyebrow">FAQ</p>
 
-<summary
-style="font-weight:700;cursor:pointer"
->
-Is the cheapest host always the worst choice?
-</summary>
+        <h2>Cheap web hosting questions</h2>
 
-<p
-class="muted"
-style="margin-top:10px"
->
-Not necessarily—some budget hosts offer solid value.
-The key is checking renewal pricing and included features rather than
-judging by the intro price alone.
-</p>
+        <div class="faq">
 
-</details>
+          <details>
+            <summary>Is cheap web hosting really cheaper?</summary>
+            <p>
+              It can be, especially for a small website. However, the introductory price
+              is only one part of the total cost. Renewal pricing, domain fees, backups,
+              email and other extras can make a significant difference.
+            </p>
+          </details>
 
+          <details>
+            <summary>What should I check before buying cheap hosting?</summary>
+            <p>
+              Check the renewal price, contract length, domain renewal cost, email,
+              backups, SSL, migration options, storage limits and any paid add-ons.
+            </p>
+          </details>
 
-<details class="card">
+          <details>
+            <summary>Is free SSL included with cheap hosting?</summary>
+            <p>
+              Many hosting providers include SSL, but you should verify exactly what is
+              included with the specific plan you are considering.
+            </p>
+          </details>
 
-<summary
-style="font-weight:700;cursor:pointer"
->
-Why do prices increase so much after the first term?
-</summary>
+          <details>
+            <summary>Can I switch hosting providers later?</summary>
+            <p>
+              Yes. Websites can generally be moved to another hosting provider. The
+              difficulty depends on your website setup and the migration tools available.
+            </p>
+          </details>
 
-<p
-class="muted"
-style="margin-top:10px"
->
-Hosts use low intro pricing to attract new customers,
-similar to a subscription free trial.
-It's a standard industry practice—the key is knowing the real number
-in advance.
-</p>
+        </div>
 
-</details>
+      </div>
 
-</section>
+    </section>
 
 
-<!-- MORE HOSTING -->
+    <!-- CONTINUE RESEARCH -->
 
-<section class="section">
+    <section class="section">
 
-<div class="notice">
+      <div class="soft">
 
-<h2 style="margin-top:0">
-Continue your hosting research
-</h2>
+        <p class="eyebrow">CONTINUE YOUR RESEARCH</p>
 
-<p>
-Want the full comparison of hosting types and costs?
-Read our
-<a href="/guide-hosting">
-complete hosting buying guide
-</a>.
-</p>
+        <h2>Compare hosting beyond the headline price</h2>
 
-<p style="margin-bottom:0">
+        <p>
+          If you are still comparing providers, start with the broader
+          <a href="/guide-hosting">Web Hosting Guide</a>.
+          It explains the main hosting factors to consider before committing to a provider.
+        </p>
 
-You can also compare the long-term cost of hosting in our
-<a href="/web-hosting-costs-explained">
-Web Hosting Costs Explained
-</a>
-guide.
+        <p>
+          You can also compare the
+          <a href="/guide-hosting-beginners">best web hosting options for beginners</a>
+          if this is your first website.
+        </p>
 
-</p>
+      </div>
 
-</div>
+    </section>
 
-</section>
 
+    <!-- FINAL RULE -->
 
-<!-- FINAL ADVICE -->
+    <section class="section">
 
-<section class="section">
+      <div class="card">
 
-<div class="card">
+        <h2>The cheap hosting rule</h2>
 
-<h2>
-The cheap hosting rule
-</h2>
+        <p>
+          The cheapest hosting plan is not necessarily the one with the lowest advertised
+          monthly price.
+        </p>
 
-<p>
-The lowest advertised price is only useful if it still represents good
-value after renewal and after the essentials are included.
-</p>
+        <p>
+          A better comparison is:
+          <strong>introductory price + renewal price + required extras + switching flexibility.</strong>
+        </p>
 
-<p style="margin-bottom:0">
+        <p>
+          If you understand those four things before buying, you are much less likely to
+          be surprised by the real cost later.
+        </p>
 
-<strong>
-Before buying cheap hosting, check the renewal price, domain cost,
-backups, email, SSL, support and cancellation terms.
-</strong>
+      </div>
 
-</p>
+    </section>
 
-</div>
 
-</section>
+    <!-- AFFILIATE DISCLOSURE MOVED TO BOTTOM -->
 
+    <section class="section">
+
+      <div class="notice">
+
+        <strong>Affiliate disclosure:</strong>
+        Some links on this page are affiliate links. If you purchase through one of these
+        links, SaaSRealCost may earn a commission at no additional cost to you. This does
+        not change our approach to comparing pricing, features or real-world costs.
+
+      </div>
+
+    </section>
+
+
+  </div>
 
 </main>
 
 
-<!-- FOOTER -->
+<footer class="site-footer">
 
-<footer class="wrap">
+  <div class="container">
 
-Independent buyer information.
-Verify current pricing and terms with the provider.
+    <div class="footer-inner">
 
-· <a href="/about">
-About
-</a>
+      <div class="footer-brand">
 
-· <a href="/affiliate-disclosure">
-Affiliate disclosure
-</a>
+        <div class="logo">
+          <span class="saas">SaaS</span><span class="realcost">RealCost</span>
+        </div>
 
-· <a href="/privacy">
-Privacy
-</a>
+        <p>
+          Independent SaaS cost research to help you understand the real price
+          before you buy.
+        </p>
+
+      </div>
+
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/guide-business-software">Business Software Guide</a>
+        <a href="/guide-crm">CRM Guide</a>
+        <a href="/guide-email-marketing">Email Marketing Guide</a>
+        <a href="/guide-hosting">Hosting Guide</a>
+        <a href="/real-cost-scores">Real Cost Scores</a>
+        <a href="/about">About &amp; Methodology</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/affiliate-disclosure">Affiliate Disclosure</a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 SaaSRealCost. Independent research and buyer guidance.
+    </div>
+
+  </div>
 
 </footer>
 
 
-<!-- EXISTING SITE SCRIPTS -->
+<script>
+(function(){
 
-<script src="/affiliate-config.js"></script>
+  const introPrice = document.getElementById('introPrice');
+  const renewalPrice = document.getElementById('renewalPrice');
+  const introMonths = document.getElementById('introMonths');
+  const renewalMonths = document.getElementById('renewalMonths');
+  const totalCost = document.getElementById('totalCost');
 
-<script src="/demand-finder.js"></script>
+  function calculateHostingCost(){
 
+    const intro = parseFloat(introPrice.value) || 0;
+    const renewal = parseFloat(renewalPrice.value) || 0;
+    const introPeriod = parseInt(introMonths.value,10) || 0;
+    const renewalPeriod = parseInt(renewalMonths.value,10) || 0;
 
-<!-- FAQ STRUCTURED DATA -->
+    const total = (intro * introPeriod) + (renewal * renewalPeriod);
 
-<script type="application/ld+json">
+    totalCost.textContent =
+      '$' + total.toFixed(2);
 
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
+  }
 
-    {
-      "@type": "Question",
-      "name": "Is the cheapest host always the worst choice?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Not necessarily—some budget hosts offer solid value. The key is checking renewal pricing and included features rather than judging by the intro price alone."
-      }
-    },
+  [
+    introPrice,
+    renewalPrice,
+    introMonths,
+    renewalMonths
+  ].forEach(function(input){
+    input.addEventListener('input', calculateHostingCost);
+  });
 
-    {
-      "@type": "Question",
-      "name": "Why do prices increase so much after the first term?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Hosts use low intro pricing to attract new customers, similar to a subscription free trial. It's a standard industry practice—the key is knowing the real number in advance."
-      }
-    }
+  calculateHostingCost();
 
-  ]
-}
-
+})();
 </script>
-
 
 </body>
 </html>
