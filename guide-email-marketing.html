@@ -1,8 +1,9 @@
+
 <!doctype html>
 <html lang="en">
 <head>
 
-<!-- Google tag (gtag.js) -->
+<!-- Google Analytics -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-89RYYZGH1F"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -14,13 +15,13 @@ gtag('config', 'G-89RYYZGH1F');
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<title>Which Email Marketing Software Is Right for You? | SaaS Real Cost</title>
+<title>Which Email Marketing Software Is Right for You? | SaaSRealCost</title>
 
-<meta name="description" content="Compare Mailchimp, Kit, ActiveCampaign and Klaviyo by who they are best for, automation, ecommerce features and real cost as your audience grows.">
+<meta name="description" content="Compare Mailchimp, Kit, ActiveCampaign and Klaviyo. Find the right email marketing platform for your business and understand how costs change as your audience grows.">
 
 <link rel="canonical" href="https://saasrealcost.com/guide-email-marketing">
 
-<meta property="og:title" content="Which Email Marketing Software Is Right for You? | SaaS Real Cost">
+<meta property="og:title" content="Which Email Marketing Software Is Right for You? | SaaSRealCost">
 <meta property="og:description" content="Compare Mailchimp, Kit, ActiveCampaign and Klaviyo by use case, features and real cost as your audience grows.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://saasrealcost.com/guide-email-marketing">
@@ -32,114 +33,116 @@ gtag('config', 'G-89RYYZGH1F');
 <style>
 
 /* =========================================
-   EMAIL MARKETING GUIDE
+   SAASREALCOST — SHARED PAGE DESIGN
 ========================================= */
 
-.guide-wrap{
-  max-width:1120px;
-  margin:0 auto;
-  padding:0 20px;
+:root{
+  --src-ink:#172033;
+  --src-muted:#667085;
+  --src-blue:#1769e0;
+  --src-border:#e4e8ef;
+  --src-soft:#f7f9fc;
+  --src-white:#ffffff;
 }
 
-.guide-hero{
-  padding:52px 0 42px;
+*{
+  box-sizing:border-box;
 }
 
-.guide-hero h1{
-  max-width:780px;
-  margin:0 0 14px;
-  font-size:clamp(34px,5vw,50px);
-  line-height:1.08;
-  letter-spacing:-1.3px;
+html{
+  scroll-behavior:smooth;
 }
 
-.guide-hero .lead{
-  max-width:720px;
-  font-size:18px;
-  line-height:1.65;
-  color:#667085;
+body{
   margin:0;
+  color:var(--src-ink);
+  background:#ffffff;
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.6;
 }
 
-.guide-eyebrow{
-  color:#1769e0;
-  font-size:12px;
-  font-weight:800;
-  letter-spacing:1px;
-  margin-bottom:12px;
+a{
+  color:var(--src-blue);
 }
 
-.guide-section{
-  margin:0 0 52px;
+a:hover{
+  text-decoration:underline;
 }
 
-.guide-section h2{
-  margin:0 0 9px;
-  font-size:29px;
-  line-height:1.2;
-  letter-spacing:-.5px;
-}
-
-.section-intro{
-  color:#667085;
-  max-width:720px;
-  margin:0 0 22px;
+.wrap,
+.guide-wrap{
+  width:100%;
+  max-width:1080px;
+  margin:0 auto;
+  padding-left:22px;
+  padding-right:22px;
 }
 
 /* =========================================
-   CLEAN MENU
+   HEADER AND MENU
 ========================================= */
 
-.nav{
+.site-header{
+  width:100%;
+  background:#ffffff;
+  border-bottom:1px solid var(--src-border);
   position:relative;
+  z-index:100;
+}
+
+.nav{
+  max-width:1080px;
+  min-height:68px;
+  margin:0 auto;
+  padding:0 22px;
   display:flex;
   align-items:center;
   justify-content:space-between;
-  min-height:68px;
-  padding:0 20px;
-  max-width:1120px;
-  margin:0 auto;
+  gap:20px;
 }
 
-.nav .brand{
-  font-size:21px;
-  font-weight:800;
-  color:#172033;
+.brand{
+  color:var(--src-ink);
   text-decoration:none;
-  letter-spacing:-.3px;
+  font-size:21px;
+  line-height:1.2;
+  font-weight:800;
+  letter-spacing:-.6px;
 }
 
-.navlinks{
-  display:flex;
-  align-items:center;
+.brand:hover{
+  color:var(--src-blue);
+  text-decoration:none;
+}
+
+.nav-menu{
   position:relative;
 }
 
 .menu-button{
   appearance:none;
   border:1px solid #dfe4eb;
-  background:#fff;
-  color:#172033;
-  border-radius:9px;
+  background:#ffffff;
+  color:var(--src-ink);
+  border-radius:8px;
   padding:9px 13px;
   font-size:14px;
   font-weight:700;
   cursor:pointer;
   display:flex;
   align-items:center;
-  gap:8px;
-  box-shadow:0 2px 6px rgba(20,35,60,.04);
+  gap:9px;
 }
 
 .menu-button:hover{
-  background:#f8fafc;
+  background:#f7f9fc;
   border-color:#cbd3df;
 }
 
 .menu-lines{
   width:16px;
   height:12px;
-  display:inline-flex;
+  display:flex;
   flex-direction:column;
   justify-content:space-between;
 }
@@ -149,11 +152,11 @@ gtag('config', 'G-89RYYZGH1F');
   height:2px;
   width:16px;
   border-radius:2px;
-  background:#172033;
+  background:var(--src-ink);
 }
 
 .menu-arrow{
-  font-size:11px;
+  font-size:10px;
   transition:transform .2s ease;
 }
 
@@ -165,14 +168,14 @@ gtag('config', 'G-89RYYZGH1F');
   display:none;
   position:absolute;
   right:0;
-  top:calc(100% + 9px);
-  width:360px;
+  top:calc(100% + 10px);
+  width:290px;
   max-width:calc(100vw - 28px);
-  background:#fff;
-  border:1px solid #e1e6ed;
-  border-radius:12px;
-  box-shadow:0 14px 35px rgba(20,35,60,.13);
-  padding:14px;
+  padding:10px;
+  background:#ffffff;
+  border:1px solid var(--src-border);
+  border-radius:10px;
+  box-shadow:0 12px 30px rgba(20,35,60,.12);
   z-index:999;
 }
 
@@ -180,83 +183,186 @@ gtag('config', 'G-89RYYZGH1F');
   display:block;
 }
 
-.menu-group{
-  margin-bottom:13px;
-}
-
-.menu-group:last-child{
-  margin-bottom:0;
-}
-
-.menu-group-title{
-  font-size:10px;
-  font-weight:800;
-  text-transform:uppercase;
-  letter-spacing:.7px;
-  color:#8a94a5;
-  padding:4px 8px 5px;
-}
-
 .menu-dropdown a{
   display:block;
-  padding:6px 8px;
-  border-radius:7px;
-  color:#172033;
-  font-size:13px;
-  line-height:1.35;
+  padding:9px 10px;
+  color:var(--src-ink);
+  font-size:14px;
   text-decoration:none;
+  border-radius:6px;
 }
 
 .menu-dropdown a:hover{
-  background:#f4f7fa;
-  color:#1769e0;
+  background:#f3f6fa;
+  color:var(--src-blue);
 }
 
 /* =========================================
-   RECOMMENDATIONS
+   HERO
+========================================= */
+
+.guide-hero{
+  padding-top:48px;
+  padding-bottom:43px;
+}
+
+.hero-icon{
+  display:block;
+  width:52px;
+  height:52px;
+  margin-bottom:15px;
+}
+
+.guide-eyebrow{
+  margin-bottom:10px;
+  color:var(--src-blue);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.guide-hero h1{
+  max-width:780px;
+  margin:0 0 16px;
+  font-size:clamp(34px,5vw,48px);
+  line-height:1.12;
+  letter-spacing:-1.3px;
+  color:var(--src-ink);
+}
+
+.guide-hero .lead{
+  max-width:740px;
+  margin:0;
+  color:var(--src-muted);
+  font-size:18px;
+  line-height:1.7;
+}
+
+.hero-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:23px;
+}
+
+.hero-link{
+  display:inline-block;
+  padding:10px 15px;
+  border:1px solid var(--src-border);
+  border-radius:7px;
+  color:var(--src-ink);
+  background:#ffffff;
+  font-size:14px;
+  font-weight:700;
+  text-decoration:none;
+}
+
+.hero-link.primary{
+  color:#ffffff;
+  background:var(--src-blue);
+  border-color:var(--src-blue);
+}
+
+.hero-link:hover{
+  text-decoration:none;
+  border-color:var(--src-blue);
+}
+
+/* =========================================
+   GENERAL SECTIONS
+========================================= */
+
+.guide-main{
+  padding-bottom:20px;
+}
+
+.guide-section{
+  margin:0 0 48px;
+}
+
+.guide-section h2{
+  margin:0 0 9px;
+  font-size:28px;
+  line-height:1.25;
+  letter-spacing:-.5px;
+  color:var(--src-ink);
+}
+
+.section-intro{
+  max-width:760px;
+  margin:0 0 22px;
+  color:var(--src-muted);
+  font-size:15px;
+  line-height:1.65;
+}
+
+.guide-section h3{
+  color:var(--src-ink);
+}
+
+/* =========================================
+   RECOMMENDATION CARDS
 ========================================= */
 
 .recommendation-grid{
   display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:16px;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:17px;
 }
 
 .recommendation-card{
-  background:#fff;
-  border:1px solid #e4e8ef;
-  border-radius:15px;
-  padding:22px;
-  box-shadow:0 7px 25px rgba(20,35,60,.06);
   display:flex;
   flex-direction:column;
+  padding:23px;
+  background:#ffffff;
+  border:1px solid var(--src-border);
+  border-radius:11px;
+  box-shadow:0 3px 13px rgba(20,35,60,.035);
 }
 
 .recommendation-label{
+  margin-bottom:8px;
+  color:var(--src-blue);
   font-size:11px;
   font-weight:800;
   letter-spacing:.7px;
-  color:#1769e0;
   text-transform:uppercase;
-  margin-bottom:9px;
 }
 
 .recommendation-card h3{
   margin:0 0 9px;
-  font-size:20px;
+  font-size:22px;
+  line-height:1.3;
 }
 
-.recommendation-card p{
-  margin:0 0 16px;
-  color:#667085;
+.recommendation-card > p{
+  margin:0 0 15px;
+  color:var(--src-muted);
   font-size:14px;
+  line-height:1.6;
+}
+
+.recommendation-detail{
+  margin:0 0 12px;
+  font-size:13px;
   line-height:1.55;
 }
 
+.recommendation-detail strong{
+  display:block;
+  margin-bottom:3px;
+  color:var(--src-ink);
+}
+
+.recommendation-detail span{
+  color:var(--src-muted);
+}
+
 .recommendation-advice{
-  border-top:1px solid #e7eaf0;
-  padding-top:13px;
   margin-top:auto;
+  padding-top:13px;
+  border-top:1px solid var(--src-border);
   font-size:13px;
 }
 
@@ -266,40 +372,41 @@ gtag('config', 'G-89RYYZGH1F');
 }
 
 .recommendation-advice span{
-  color:#667085;
+  color:var(--src-muted);
 }
 
 .recommendation-link{
   display:inline-block;
-  margin-top:15px;
+  margin-top:14px;
   font-size:14px;
   font-weight:700;
 }
 
 /* =========================================
-   KIT CTA
+   KIT FEATURE
 ========================================= */
 
 .kit-cta{
-  background:#eef6ff;
-  border:1px solid #d6e7ff;
-  border-radius:16px;
-  padding:25px;
   display:flex;
-  justify-content:space-between;
   align-items:center;
+  justify-content:space-between;
   gap:25px;
+  padding:25px;
+  background:#f4f8fd;
+  border:1px solid #dce7f4;
+  border-radius:11px;
 }
 
 .kit-cta h2{
   margin:0 0 7px;
-  font-size:24px;
+  font-size:23px;
 }
 
 .kit-cta p{
+  max-width:690px;
   margin:0;
-  color:#667085;
-  max-width:700px;
+  color:var(--src-muted);
+  font-size:14px;
 }
 
 .kit-action{
@@ -308,37 +415,38 @@ gtag('config', 'G-89RYYZGH1F');
 
 .kit-button{
   display:inline-block;
-  background:#1769e0;
-  color:#fff;
-  padding:12px 19px;
-  border-radius:8px;
+  padding:11px 17px;
+  color:#ffffff;
+  background:var(--src-blue);
+  border:1px solid var(--src-blue);
+  border-radius:7px;
+  font-size:14px;
   font-weight:700;
   text-decoration:none;
   white-space:nowrap;
 }
 
 .kit-button:hover{
-  background:#0f4fae;
-  color:#fff;
+  color:#ffffff;
+  background:#1056bd;
   text-decoration:none;
 }
 
 /* =========================================
-   COMPARISON TABLE
+   TABLES
 ========================================= */
 
 .comparison-card{
-  background:#fff;
-  border:1px solid #e4e8ef;
-  border-radius:15px;
   overflow-x:auto;
-  box-shadow:0 7px 25px rgba(20,35,60,.05);
+  background:#ffffff;
+  border:1px solid var(--src-border);
+  border-radius:10px;
 }
 
 .comparison-table{
   width:100%;
+  min-width:690px;
   border-collapse:collapse;
-  min-width:720px;
 }
 
 .comparison-table th,
@@ -346,16 +454,26 @@ gtag('config', 'G-89RYYZGH1F');
   padding:14px 15px;
   text-align:left;
   vertical-align:top;
-  border-bottom:1px solid #e7eaf0;
+  border-bottom:1px solid var(--src-border);
   font-size:14px;
+  line-height:1.5;
 }
 
 .comparison-table th{
-  font-size:12px;
+  color:#596273;
+  background:#f7f9fc;
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:.5px;
   text-transform:uppercase;
-  letter-spacing:.4px;
-  color:#667085;
-  background:#f8fafc;
+}
+
+.comparison-table td{
+  color:#465164;
+}
+
+.comparison-table td strong{
+  color:var(--src-ink);
 }
 
 .comparison-table tr:last-child td{
@@ -367,39 +485,40 @@ gtag('config', 'G-89RYYZGH1F');
 ========================================= */
 
 .calculator-card{
-  background:#fff;
-  border:1px solid #e4e8ef;
-  border-radius:16px;
-  padding:26px;
-  box-shadow:0 7px 25px rgba(20,35,60,.05);
+  padding:25px;
+  background:#ffffff;
+  border:1px solid var(--src-border);
+  border-radius:11px;
 }
 
 .calc-grid{
   display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:17px;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:18px;
 }
 
 .calc-label{
   display:block;
+  margin-bottom:7px;
+  color:var(--src-ink);
   font-size:13px;
   font-weight:700;
-  margin-bottom:7px;
 }
 
 .calc-input{
   width:100%;
-  padding:11px 12px;
+  min-height:43px;
+  padding:10px 12px;
+  color:var(--src-ink);
+  background:#ffffff;
   border:1px solid #ccd3de;
-  border-radius:8px;
+  border-radius:7px;
   font-size:15px;
-  background:#fff;
-  color:#172033;
 }
 
 .calc-input:focus{
   outline:none;
-  border-color:#1769e0;
+  border-color:var(--src-blue);
   box-shadow:0 0 0 3px rgba(23,105,224,.1);
 }
 
@@ -408,46 +527,49 @@ gtag('config', 'G-89RYYZGH1F');
 }
 
 .calc-result-box{
-  background:#f1f7f3;
-  border:1px solid #d8e9df;
-  border-radius:10px;
   padding:18px;
+  background:#f7f9fc;
+  border:1px solid var(--src-border);
+  border-radius:8px;
 }
 
 .calc-total{
+  margin-top:3px;
+  color:var(--src-ink);
   font-size:29px;
   font-weight:800;
-  margin-top:3px;
+  line-height:1.3;
 }
 
 .calc-muted{
-  color:#667085;
-  font-size:14px;
   margin-top:5px;
+  color:var(--src-muted);
+  font-size:14px;
 }
 
 .calc-note{
-  margin-top:16px;
-  font-size:12px;
+  margin-top:15px;
   color:#7a8495;
+  font-size:12px;
+  line-height:1.55;
 }
 
 /* =========================================
-   CHECK LIST
+   CHECKLIST AND FINAL ADVICE
 ========================================= */
 
 .check-list{
-  background:#fff;
-  border:1px solid #e4e8ef;
-  border-radius:15px;
-  padding:6px 23px;
+  padding:5px 22px;
+  background:#ffffff;
+  border:1px solid var(--src-border);
+  border-radius:10px;
 }
 
 .check-item{
   display:flex;
   gap:13px;
-  padding:17px 0;
-  border-bottom:1px solid #e7eaf0;
+  padding:16px 0;
+  border-bottom:1px solid var(--src-border);
 }
 
 .check-item:last-child{
@@ -455,19 +577,22 @@ gtag('config', 'G-89RYYZGH1F');
 }
 
 .check{
-  color:#147a4b;
-  font-weight:800;
   flex:0 0 auto;
+  color:var(--src-blue);
+  font-weight:800;
 }
 
 .check-item strong{
   display:block;
-  margin-bottom:2px;
+  margin-bottom:3px;
+  color:var(--src-ink);
 }
 
 .check-item span{
-  color:#667085;
+  display:block;
+  color:var(--src-muted);
   font-size:14px;
+  line-height:1.55;
 }
 
 /* =========================================
@@ -475,22 +600,25 @@ gtag('config', 'G-89RYYZGH1F');
 ========================================= */
 
 .faq{
-  background:#fff;
-  border:1px solid #e4e8ef;
-  border-radius:12px;
-  padding:17px 19px;
   margin-bottom:10px;
+  padding:16px 18px;
+  background:#ffffff;
+  border:1px solid var(--src-border);
+  border-radius:9px;
 }
 
 .faq summary{
-  cursor:pointer;
+  color:var(--src-ink);
+  font-size:15px;
   font-weight:700;
+  cursor:pointer;
 }
 
 .faq p{
-  color:#667085;
-  margin:12px 0 0;
+  margin:11px 0 0;
+  color:var(--src-muted);
   font-size:14px;
+  line-height:1.65;
 }
 
 /* =========================================
@@ -498,12 +626,12 @@ gtag('config', 'G-89RYYZGH1F');
 ========================================= */
 
 .bottom-disclosure{
-  border-top:1px solid #e4e8ef;
-  margin-top:10px;
-  padding:25px 0 0;
+  margin-top:15px;
+  padding:22px 0 25px;
   color:#7a8495;
+  border-top:1px solid var(--src-border);
   font-size:12px;
-  line-height:1.6;
+  line-height:1.65;
 }
 
 .bottom-disclosure strong{
@@ -511,55 +639,96 @@ gtag('config', 'G-89RYYZGH1F');
 }
 
 /* =========================================
-   MOBILE
+   FOOTER
 ========================================= */
 
-@media(max-width:950px){
-
-  .recommendation-grid{
-    grid-template-columns:1fr 1fr;
-  }
-
+.site-footer{
+  margin-top:10px;
+  padding:24px 22px;
+  color:#7a8495;
+  background:#f7f9fc;
+  border-top:1px solid var(--src-border);
+  font-size:12px;
+  line-height:1.7;
 }
 
-@media(max-width:650px){
+.footer-inner{
+  max-width:1080px;
+  margin:0 auto;
+}
+
+.footer-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px 15px;
+  margin-top:8px;
+}
+
+.footer-links a{
+  color:#596273;
+  text-decoration:none;
+}
+
+.footer-links a:hover{
+  color:var(--src-blue);
+  text-decoration:underline;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media(max-width:700px){
+
+  .wrap,
+  .guide-wrap{
+    padding-left:16px;
+    padding-right:16px;
+  }
 
   .nav{
-    padding:0 14px;
+    min-height:64px;
+    padding:0 16px;
   }
 
-  .nav .brand{
-    font-size:18px;
-  }
-
-  .menu-dropdown{
-    right:-3px;
-    width:330px;
-  }
-
-  .guide-wrap{
-    padding:0 14px;
+  .brand{
+    font-size:19px;
   }
 
   .guide-hero{
-    padding:40px 0 35px;
+    padding-top:38px;
+    padding-bottom:34px;
   }
 
   .guide-hero h1{
-    font-size:36px;
+    font-size:35px;
+    letter-spacing:-.9px;
   }
 
   .guide-hero .lead{
-    font-size:17px;
+    font-size:16px;
+  }
+
+  .guide-section{
+    margin-bottom:39px;
+  }
+
+  .guide-section h2{
+    font-size:25px;
   }
 
   .recommendation-grid{
     grid-template-columns:1fr;
   }
 
+  .recommendation-card{
+    padding:20px;
+  }
+
   .kit-cta{
     flex-direction:column;
     align-items:flex-start;
+    padding:21px;
   }
 
   .kit-action{
@@ -569,37 +738,59 @@ gtag('config', 'G-89RYYZGH1F');
   .kit-button{
     display:block;
     text-align:center;
+    white-space:normal;
   }
 
   .calc-grid{
     grid-template-columns:1fr;
+    gap:14px;
   }
 
+  .calculator-card{
+    padding:19px;
+  }
+
+  .menu-dropdown{
+    right:-2px;
+    width:290px;
+  }
+
+  .check-list{
+    padding-left:17px;
+    padding-right:17px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+  html{
+    scroll-behavior:auto;
+  }
+
+  *{
+    transition:none!important;
+  }
 }
 
 </style>
 
 </head>
 
-
 <body>
 
+<!-- =========================================
+     HEADER
+========================================= -->
 
-<main class="wrap">
+<header class="site-header">
 
-
-<!-- =========================
-     NAVIGATION
-========================= -->
-
-<nav class="nav">
+<nav class="nav" aria-label="Main navigation">
 
 <a class="brand" href="/">
-SaaS Real Cost
+SaaSRealCost
 </a>
 
-
-<div class="navlinks">
+<div class="nav-menu">
 
 <button
 class="menu-button"
@@ -609,7 +800,7 @@ aria-expanded="false"
 aria-controls="siteMenu"
 >
 
-<span class="menu-lines">
+<span class="menu-lines" aria-hidden="true">
 <span></span>
 <span></span>
 <span></span>
@@ -617,203 +808,37 @@ aria-controls="siteMenu"
 
 Menu
 
-<span class="menu-arrow">▼</span>
+<span class="menu-arrow" aria-hidden="true">▼</span>
 
 </button>
 
+<div class="menu-dropdown" id="siteMenu">
 
-<div
-class="menu-dropdown"
-id="siteMenu"
->
+<a href="/">Home</a>
+<a href="/real-cost-scores.html">Real Cost Scores</a>
+<a href="/real-cost-methodology-v2">Our Methodology</a>
+<a href="/pricing-change-log">Pricing Change Log</a>
 
+<a href="/guide-business-software.html">Business Software Guide</a>
+<a href="/guide-crm.html">CRM Guide</a>
+<a href="/guide-email-marketing.html">Email Marketing Guide</a>
+<a href="/guide-hosting.html">Web Hosting Guide</a>
 
-<div class="menu-group">
+<a href="/saas-buying-commitment-checklist">SaaS Buying Checklist</a>
 
-<div class="menu-group-title">
-Real Cost Scores
-</div>
+<a href="/pipedrive-real-cost.html">Pipedrive</a>
+<a href="/zoho-crm-real-cost.html">Zoho CRM</a>
+<a href="/freshsales-real-cost.html">Freshsales</a>
+<a href="/monday-crm-real-cost.html">monday CRM</a>
+<a href="/hubspot-real-cost.html">HubSpot</a>
+<a href="/bluehost-real-cost.html">Bluehost</a>
+<a href="/kit-real-cost.html">Kit</a>
 
-<a href="/real-cost-scores.html">
-Real Cost Scores
-</a>
+<a href="/real-cost-report">Live Pricing Reporter</a>
+<a href="/crm-cost-calculator1">CRM Cost Calculator</a>
 
-<a href="/real-cost-methodology-v2">
-Our Methodology
-</a>
-
-<a href="/pricing-change-log">
-Pricing Change Log
-</a>
-
-<a href="/crm-real-cost-scenarios">
-CRM Cost Scenarios
-</a>
-
-</div>
-
-
-<div class="menu-group">
-
-<div class="menu-group-title">
-Comparisons & Categories
-</div>
-
-<a href="/guide-crm.html">
-CRM Comparison
-</a>
-
-<a href="/guide-hosting.html">
-Web Hosting Guide
-</a>
-
-<a href="/guide-email-marketing.html">
-Email Marketing
-</a>
-
-<a href="/guide-business-software.html">
-Business Software
-</a>
-
-</div>
-
-
-<div class="menu-group">
-
-<div class="menu-group-title">
-Buyer Guides
-</div>
-
-<a href="/saas-buying-commitment-checklist">
-SaaS Buying Checklist
-</a>
-
-<a href="/guide-hosting-small-business.html">
-Hosting for Small Business
-</a>
-
-<a href="/guide-hosting-beginners.html">
-Hosting for Beginners
-</a>
-
-<a href="/guide-hosting-cheap.html">
-Cheap Hosting Guide
-</a>
-
-<a href="/web-hosting-costs-explained">
-Web Hosting Costs
-</a>
-
-</div>
-
-
-<div class="menu-group">
-
-<div class="menu-group-title">
-Provider Research
-</div>
-
-<a href="/pipedrive-real-cost.html">
-Pipedrive
-</a>
-
-<a href="/zoho-crm-real-cost.html">
-Zoho CRM
-</a>
-
-<a href="/freshsales-real-cost.html">
-Freshsales
-</a>
-
-<a href="/monday-crm-real-cost.html">
-monday CRM
-</a>
-
-<a href="/hubspot-real-cost.html">
-HubSpot
-</a>
-
-<a href="/bluehost-real-cost.html">
-Bluehost
-</a>
-
-<a href="/kit-real-cost.html">
-Kit
-</a>
-
-</div>
-
-
-<div class="menu-group">
-
-<div class="menu-group-title">
-Cancellation & Renewal
-</div>
-
-<a href="/hubspot-cancellation-hidden-fees">
-HubSpot
-</a>
-
-<a href="/pipedrive-cancellation-hidden-fees">
-Pipedrive
-</a>
-
-<a href="/zoho-cancellation-hidden-fees">
-Zoho CRM
-</a>
-
-<a href="/freshsales-cancellation-hidden-fees">
-Freshsales
-</a>
-
-<a href="/monday-cancellation-hidden-fees">
-monday CRM
-</a>
-
-<a href="/bluehost-renewal-hidden-fees">
-Bluehost
-</a>
-
-<a href="/kit-cancellation-hidden-fees">
-Kit
-</a>
-
-</div>
-
-
-<div class="menu-group">
-
-<div class="menu-group-title">
-Tools & Calculators
-</div>
-
-<a href="/real-cost-report">
-Live Pricing Reporter
-</a>
-
-<a href="/crm-cost-calculator1">
-CRM Cost Calculator
-</a>
-
-</div>
-
-
-<div class="menu-group">
-
-<div class="menu-group-title">
-About
-</div>
-
-<a href="/about.html">
-About SaaS Real Cost
-</a>
-
-<a href="/subscribe.html">
-Subscribe
-</a>
-
-</div>
-
+<a href="/about.html">About SaaSRealCost</a>
+<a href="/subscribe.html">Subscribe</a>
 
 </div>
 
@@ -821,19 +846,20 @@ Subscribe
 
 </nav>
 
+</header>
 
-<!-- =========================
+<!-- =========================================
      HERO
-========================= -->
+========================================= -->
 
 <section class="guide-wrap guide-hero">
 
 <img
+class="hero-icon"
 src="/icon-email.svg"
 alt=""
-width="56"
-height="56"
-style="margin-bottom:12px"
+width="52"
+height="52"
 >
 
 <div class="guide-eyebrow">
@@ -845,176 +871,161 @@ Which email marketing software is right for you?
 </h1>
 
 <p class="lead">
-The best email platform depends on what you are trying to build.
-Choose based on your audience, automation needs, business model and how the cost changes as you grow.
+The best email platform depends on what you are trying to build. Compare Mailchimp, Kit, ActiveCampaign and Klaviyo based on your business model, automation needs and how the cost changes as your audience grows.
 </p>
+
+<div class="hero-links">
+<a class="hero-link primary" href="#recommendations">Compare the platforms</a>
+<a class="hero-link" href="#growth-calculator">Calculate growth costs</a>
+</div>
 
 </section>
 
+<!-- =========================================
+     MAIN CONTENT
+========================================= -->
 
-<!-- =========================
-     MAIN
-========================= -->
-
-<div class="guide-wrap">
-
+<main class="guide-wrap guide-main">
 
 <!-- DIRECT RECOMMENDATIONS -->
 
-<section class="guide-section">
+<section class="guide-section" id="recommendations">
 
-<h2>
-Which one should you choose?
-</h2>
+<h2>Which email marketing platform should you choose?</h2>
 
 <p class="section-intro">
-Start with your use case rather than comparing every feature. These are the strongest starting points for four common types of users.
+Start with your business model rather than comparing every feature. These four platforms serve different needs. The right choice depends on what you need now and what you expect to need as your business grows.
 </p>
-
 
 <div class="recommendation-grid">
 
-
 <article class="recommendation-card">
 
-<div class="recommendation-label">
-Best for beginners
-</div>
+<div class="recommendation-label">Best for beginners</div>
 
-<h3>
-Mailchimp
-</h3>
+<h3>Mailchimp</h3>
 
 <p>
-A familiar and relatively easy starting point for small businesses and users who want straightforward email marketing.
+A familiar starting point for small businesses that want to create campaigns, manage contacts and get started with straightforward email marketing.
 </p>
 
-<div class="recommendation-advice">
-
-<strong>Our advice</strong>
-
-<span>
-Choose Mailchimp if simplicity and an easy start matter more than advanced automation.
-</span>
-
+<div class="recommendation-detail">
+<strong>Best for</strong>
+<span>Small businesses, first-time email marketers and users who value a familiar campaign-building experience.</span>
 </div>
 
-<a
-class="recommendation-link"
-href="/mailchimp-real-cost.html"
->
+<div class="recommendation-detail">
+<strong>Not ideal for</strong>
+<span>Businesses that need highly tailored automation or want to minimize costs as a large contact list grows.</span>
+</div>
+
+<div class="recommendation-advice">
+<strong>Our advice</strong>
+<span>Choose Mailchimp if you want a straightforward starting point. Before committing, compare the cost at your expected contact count rather than relying only on the entry-level price.</span>
+</div>
+
+<a class="recommendation-link" href="/mailchimp-real-cost.html">
 See Mailchimp real cost →
 </a>
 
 </article>
 
-
 <article class="recommendation-card">
 
-<div class="recommendation-label">
-Best for creators
-</div>
+<div class="recommendation-label">Best for creators</div>
 
-<h3>
-Kit
-</h3>
+<h3>Kit</h3>
 
 <p>
-Designed around creators, newsletters, audience building and selling products or services to an audience.
+Designed around creators, newsletters, audience building and selling products or services to an engaged audience.
 </p>
 
-<div class="recommendation-advice">
-
-<strong>Our advice</strong>
-
-<span>
-Choose Kit if your email list is part of a creator or content-based business.
-</span>
-
+<div class="recommendation-detail">
+<strong>Best for</strong>
+<span>Newsletter publishers, independent creators, bloggers and businesses built around an audience.</span>
 </div>
 
-<a
-class="recommendation-link"
-href="/kit-real-cost.html"
->
+<div class="recommendation-detail">
+<strong>Not ideal for</strong>
+<span>Businesses that primarily need complex ecommerce reporting or a broad enterprise marketing suite.</span>
+</div>
+
+<div class="recommendation-advice">
+<strong>Our advice</strong>
+<span>Choose Kit if your email list is an important part of your creator business. Check the subscriber limits and paid features before your list outgrows the plan.</span>
+</div>
+
+<a class="recommendation-link" href="/kit-real-cost.html">
 See Kit real cost →
 </a>
 
 </article>
 
-
 <article class="recommendation-card">
 
-<div class="recommendation-label">
-Best for automation
-</div>
+<div class="recommendation-label">Best for advanced automation</div>
 
-<h3>
-ActiveCampaign
-</h3>
+<h3>ActiveCampaign</h3>
 
 <p>
-A stronger choice when automated customer journeys, segmentation and behavior-based campaigns are central to your marketing.
+A strong option when automated customer journeys, segmentation and behavior-based campaigns are central to your marketing.
 </p>
 
-<div class="recommendation-advice">
-
-<strong>Our advice</strong>
-
-<span>
-Choose ActiveCampaign when basic email sequences are no longer enough.
-</span>
-
+<div class="recommendation-detail">
+<strong>Best for</strong>
+<span>Growing businesses that need targeted campaigns, more involved automations and customer follow-up workflows.</span>
 </div>
 
-<a
-class="recommendation-link"
-href="/activecampaign-real-cost.html"
->
+<div class="recommendation-detail">
+<strong>Not ideal for</strong>
+<span>Users who only send occasional newsletters and do not need advanced automation features.</span>
+</div>
+
+<div class="recommendation-advice">
+<strong>Our advice</strong>
+<span>Choose ActiveCampaign when automation can make a measurable difference to your business. Make sure the plan you select includes the workflows and features you actually intend to use.</span>
+</div>
+
+<a class="recommendation-link" href="/activecampaign-real-cost.html">
 See ActiveCampaign real cost →
 </a>
 
 </article>
 
-
 <article class="recommendation-card">
 
-<div class="recommendation-label">
-Best for ecommerce
-</div>
+<div class="recommendation-label">Best for ecommerce</div>
 
-<h3>
-Klaviyo
-</h3>
+<h3>Klaviyo</h3>
 
 <p>
 Built around ecommerce data, customer behavior and revenue-focused email and SMS marketing.
 </p>
 
-<div class="recommendation-advice">
-
-<strong>Our advice</strong>
-
-<span>
-Choose Klaviyo when your store and customer data need to drive your campaigns.
-</span>
-
+<div class="recommendation-detail">
+<strong>Best for</strong>
+<span>Online stores that want to use customer activity, purchase history and store data in their marketing.</span>
 </div>
 
-<a
-class="recommendation-link"
-href="/klaviyo-real-cost.html"
->
+<div class="recommendation-detail">
+<strong>Not ideal for</strong>
+<span>Creators, small newsletter publishers or businesses that do not need ecommerce-specific marketing features.</span>
+</div>
+
+<div class="recommendation-advice">
+<strong>Our advice</strong>
+<span>Choose Klaviyo when your store data needs to drive your campaigns. Model both contact growth and messaging costs before relying on it long term.</span>
+</div>
+
+<a class="recommendation-link" href="/klaviyo-real-cost.html">
 See Klaviyo real cost →
 </a>
 
 </article>
 
-
 </div>
 
 </section>
-
 
 <!-- KIT CTA -->
 
@@ -1024,16 +1035,13 @@ See Klaviyo real cost →
 
 <div>
 
-<h2>
-Building an audience as a creator?
-</h2>
+<h2>Building an audience as a creator?</h2>
 
 <p>
-Kit is particularly interesting if you want to build a newsletter, grow an audience and connect email marketing with your creator business.
+Kit is particularly interesting if you want to build a newsletter, grow an audience and connect email marketing with your creator business. Review its current plans and features before choosing a subscription.
 </p>
 
 </div>
-
 
 <div class="kit-action">
 
@@ -1052,88 +1060,57 @@ Check Kit's Current Pricing →
 
 </section>
 
-
 <!-- QUICK COMPARISON -->
 
-<section class="guide-section">
+<section class="guide-section" id="comparison">
 
-<h2>
-Quick comparison
-</h2>
+<h2>Compare the four platforms</h2>
 
 <p class="section-intro">
-The main difference is not simply the starting price. It is what each platform is designed to help you do.
+The main difference is not simply the starting price. It is what each platform is designed to help you do, and which costs or limitations may matter as your business grows.
 </p>
-
 
 <div class="comparison-card">
 
 <table class="comparison-table">
 
 <thead>
-
 <tr>
-
-<th>Tool</th>
+<th>Platform</th>
 <th>Best for</th>
 <th>Main strength</th>
-<th>Watch out for</th>
-
+<th>What to check</th>
 </tr>
-
 </thead>
 
 <tbody>
 
 <tr>
-
 <td><strong>Mailchimp</strong></td>
-
-<td>Beginners</td>
-
-<td>Simple setup and familiar email marketing tools</td>
-
-<td>Costs can increase as your audience grows</td>
-
+<td>Beginners and small businesses</td>
+<td>Familiar email campaign tools and straightforward setup</td>
+<td>Contact limits, plan features and the cost of a larger list</td>
 </tr>
 
-
 <tr>
-
 <td><strong>Kit</strong></td>
-
-<td>Creators</td>
-
-<td>Audience building, newsletters and creator-focused workflows</td>
-
-<td>Check what happens when you move beyond the free tier</td>
-
+<td>Creators and newsletter publishers</td>
+<td>Audience building and creator-focused workflows</td>
+<td>Subscriber limits and which features require a paid plan</td>
 </tr>
 
-
 <tr>
-
 <td><strong>ActiveCampaign</strong></td>
-
-<td>Automation</td>
-
-<td>Advanced automation and segmentation</td>
-
-<td>Advanced functionality may require a higher tier</td>
-
+<td>Businesses needing advanced automation</td>
+<td>Automation, segmentation and customer journeys</td>
+<td>Which subscription tier includes the automation features you need</td>
 </tr>
 
-
 <tr>
-
 <td><strong>Klaviyo</strong></td>
-
-<td>Ecommerce</td>
-
+<td>Ecommerce businesses</td>
 <td>Store data, customer behavior and revenue-focused marketing</td>
-
-<td>Costs can rise as contacts and messaging volume increase</td>
-
+<td>Contact limits, message volume and future list growth</td>
 </tr>
 
 </tbody>
@@ -1144,66 +1121,52 @@ The main difference is not simply the starting price. It is what each platform i
 
 </section>
 
+<!-- GROWTH COST CALCULATOR -->
 
-<!-- CALCULATOR -->
+<section class="guide-section" id="growth-calculator">
 
-<section class="guide-section">
-
-<h2>
-Calculate your growth cost
-</h2>
+<h2>Calculate your email marketing growth cost</h2>
 
 <p class="section-intro">
-An email platform can look inexpensive at the beginning and become much more expensive as your subscriber list grows.
+An email platform can look inexpensive at the beginning and become more expensive as your subscriber list grows. Use this calculator to estimate the impact of a price increase.
 </p>
-
 
 <div class="calculator-card">
 
 <div class="calc-grid">
 
-
 <div>
-
 <label class="calc-label" for="currentPrice">
 Current price per month
 </label>
-
 <input
 class="calc-input"
 type="number"
 id="currentPrice"
-placeholder="e.g. 0"
+placeholder="e.g. 15"
 step="0.01"
 min="0"
 >
-
 </div>
 
-
 <div>
-
 <label class="calc-label" for="currentMonths">
-Months at current list size
+Months at current price
 </label>
-
 <input
 class="calc-input"
 type="number"
 id="currentMonths"
 placeholder="e.g. 6"
 min="0"
+step="1"
 >
-
 </div>
 
-
 <div>
-
 <label class="calc-label" for="growthPrice">
 Expected price after growth
 </label>
-
 <input
 class="calc-input"
 type="number"
@@ -1212,124 +1175,87 @@ placeholder="e.g. 45"
 step="0.01"
 min="0"
 >
-
 </div>
 
-
 <div>
-
 <label class="calc-label" for="totalYears">
 Compare over how many years?
 </label>
-
 <input
 class="calc-input"
 type="number"
 id="totalYears"
 placeholder="e.g. 2"
 min="1"
+max="20"
+step="1"
 value="2"
 >
+</div>
 
 </div>
 
-
-</div>
-
-
-<div id="calcResult" class="calc-result"></div>
-
+<div id="calcResult" class="calc-result" aria-live="polite"></div>
 
 <div class="calc-note">
-This is an estimate based on the prices you enter. Actual provider pricing can vary by subscriber count, plan, billing cycle, features and other factors.
+Enter all prices in the same currency. The calculator uses the currency and amounts you enter; it does not retrieve live provider prices. Actual costs can vary by subscriber count, plan, billing cycle, features and other factors.
 </div>
 
 </div>
 
 </section>
 
-
-<!-- REAL COST -->
+<!-- REAL COST COMPARISON -->
 
 <section class="guide-section">
 
-<h2>
-Real cost comparison
-</h2>
+<h2>Where can the real cost increase?</h2>
 
 <p class="section-intro">
-The important question is not only what you pay today, but how the cost changes as your audience and marketing requirements grow.
+The important question is not only what you pay today, but how the cost changes as your audience and marketing requirements grow. The details below are areas to investigate in each provider's current pricing.
 </p>
-
 
 <div class="comparison-card">
 
 <table class="comparison-table">
 
 <thead>
-
 <tr>
-
-<th>Tool</th>
-<th>Free option</th>
+<th>Platform</th>
+<th>Entry-level options</th>
 <th>Growth consideration</th>
 <th>Potential cost pressure</th>
-
 </tr>
-
 </thead>
 
 <tbody>
 
 <tr>
-
 <td><strong>Mailchimp</strong></td>
-
-<td>Available for smaller audiences</td>
-
-<td>Pricing changes as contact limits increase</td>
-
-<td>Larger lists can move into higher pricing tiers</td>
-
+<td>Offers entry-level options for smaller users; availability and limits depend on current terms.</td>
+<td>Contact limits and plan features can change as your list grows.</td>
+<td>A larger list or the need for additional features may move you into a higher-priced plan.</td>
 </tr>
 
-
 <tr>
-
 <td><strong>Kit</strong></td>
-
-<td>Available</td>
-
-<td>The free tier has a subscriber limit</td>
-
-<td>Cost becomes relevant when your audience exceeds the free allowance</td>
-
+<td>Offers a free option subject to its current subscriber and feature limits.</td>
+<td>Check what happens when your subscriber count exceeds the included allowance.</td>
+<td>Paid plans become relevant as your audience and feature requirements increase.</td>
 </tr>
 
-
 <tr>
-
 <td><strong>ActiveCampaign</strong></td>
-
-<td>Limited / trial-based depending on current offer</td>
-
-<td>Automation requirements can influence the plan you need</td>
-
-<td>Advanced functionality may require a higher tier</td>
-
+<td>Trial and plan availability can change.</td>
+<td>Your contact count and automation requirements influence the subscription you need.</td>
+<td>Advanced functionality may require a higher subscription tier.</td>
 </tr>
 
-
 <tr>
-
 <td><strong>Klaviyo</strong></td>
-
-<td>Available for smaller audiences</td>
-
-<td>Contacts and messaging volume affect cost</td>
-
-<td>Ecommerce businesses with growing audiences should model future costs</td>
-
+<td>Offers entry-level options subject to current limits and terms.</td>
+<td>Contact count and messaging volume are important cost drivers.</td>
+<td>Ecommerce businesses with growing audiences should model future contact and message costs.</td>
 </tr>
 
 </tbody>
@@ -1338,301 +1264,196 @@ The important question is not only what you pay today, but how the cost changes 
 
 </div>
 
+<p class="calc-note">
+Plan names, free allowances and pricing rules can change. Verify current limits and conditions directly with each provider before purchasing.
+</p>
+
 </section>
 
-
-<!-- BEFORE COMMIT -->
+<!-- BUYING CHECKLIST -->
 
 <section class="guide-section">
 
-<h2>
-Before you commit
-</h2>
+<h2>Before you commit</h2>
 
 <p class="section-intro">
-Four things are worth checking before moving your email list to a new platform.
+A low starting price does not automatically make a platform the best long-term choice. Check these four points before moving your email list.
 </p>
-
 
 <div class="check-list">
 
+<div class="check-item">
+<span class="check">✓</span>
+<div>
+<strong>Check the pricing curve</strong>
+<span>Calculate what you would pay at two or three times your current subscriber count. Include the features you expect to need.</span>
+</div>
+</div>
 
 <div class="check-item">
-
 <span class="check">✓</span>
-
 <div>
-
-<strong>
-Check the pricing curve
-</strong>
-
-<span>
-Calculate what you would pay at 2x or 3x your current subscriber count.
-</span>
-
+<strong>Check automation requirements</strong>
+<span>Make sure the plan includes the sequences, triggers and segmentation you actually need. Do not pay for advanced features you will not use.</span>
 </div>
-
 </div>
-
 
 <div class="check-item">
-
 <span class="check">✓</span>
-
 <div>
-
-<strong>
-Check automation requirements
-</strong>
-
-<span>
-Make sure the plan includes the sequences, triggers and segmentation you actually need.
-</span>
-
+<strong>Check deliverability and authentication</strong>
+<span>Look for support for sender authentication such as SPF, DKIM and DMARC, and understand what setup is required for your domain.</span>
 </div>
-
 </div>
-
 
 <div class="check-item">
-
 <span class="check">✓</span>
-
 <div>
-
-<strong>
-Check deliverability and authentication
-</strong>
-
-<span>
-Look for proper support for sender authentication such as SPF, DKIM and DMARC.
-</span>
-
+<strong>Check your exit route</strong>
+<span>Review how you can export subscriber data, unsubscribe records and other important information if you decide to change providers.</span>
 </div>
-
 </div>
-
-
-<div class="check-item">
-
-<span class="check">✓</span>
-
-<div>
-
-<strong>
-Check your exit route
-</strong>
-
-<span>
-Make sure you can export your subscriber data if you decide to change providers later.
-</span>
-
-</div>
-
-</div>
-
 
 </div>
 
 </section>
-
 
 <!-- FAQ -->
 
 <section class="guide-section">
 
-<h2>
-Frequently asked questions
-</h2>
-
+<h2>Frequently asked questions</h2>
 
 <details class="faq">
-
-<summary>
-Which email marketing platform is best for beginners?
-</summary>
-
+<summary>Which email marketing platform is best for beginners?</summary>
 <p>
-Mailchimp is a sensible starting point if you want a familiar interface and straightforward email marketing tools without needing advanced automation immediately.
+Mailchimp is a sensible starting point if you want a familiar interface and straightforward email marketing tools without needing advanced automation immediately. Compare its current contact limits and plan costs before committing.
 </p>
-
 </details>
-
 
 <details class="faq">
-
-<summary>
-Which email marketing platform is best for creators?
-</summary>
-
+<summary>Which email marketing platform is best for creators?</summary>
 <p>
-Kit is particularly suited to creators who want to build an audience through newsletters and connect email marketing with their content or business.
+Kit is particularly suited to creators who want to build an audience through newsletters and connect email marketing with their content or business. Check its current subscriber limits and paid features as your audience grows.
 </p>
-
 </details>
-
 
 <details class="faq">
-
-<summary>
-Which platform is best for automation?
-</summary>
-
+<summary>Which platform is best for automation?</summary>
 <p>
-ActiveCampaign is the stronger choice when advanced automation, segmentation and behavior-based customer journeys are central to your marketing.
+ActiveCampaign is worth considering when advanced automation, segmentation and behavior-based customer journeys are central to your marketing. It may be more than you need if you only send occasional newsletters.
 </p>
-
 </details>
-
 
 <details class="faq">
-
-<summary>
-Which platform is best for ecommerce?
-</summary>
-
+<summary>Which platform is best for ecommerce?</summary>
 <p>
-Klaviyo is designed around ecommerce data and customer behavior, making it a strong choice for online stores that want marketing tied closely to sales activity.
+Klaviyo is designed around ecommerce data and customer behavior, making it a strong option for online stores that want marketing tied closely to sales activity. Consider contact and messaging costs as your store grows.
 </p>
-
 </details>
-
 
 <details class="faq">
-
-<summary>
-Why can my email marketing bill increase so quickly?
-</summary>
-
+<summary>Why can my email marketing bill increase so quickly?</summary>
 <p>
-Most providers use pricing tiers based on subscribers, contacts or messaging volume. As your audience grows, you can move into a higher pricing bracket even without adding new features.
+Providers may base pricing on subscribers, contacts, sending volume or the features included in your plan. As your audience grows, you can move into a higher pricing bracket even if you do not add new features.
 </p>
-
 </details>
 
+<details class="faq">
+<summary>Should I choose the cheapest email marketing platform?</summary>
+<p>
+Not necessarily. A cheaper plan may lack the automation, segmentation or ecommerce features you need. Compare the total cost of the plan that actually fits your business, including the likely cost as your audience grows.
+</p>
+</details>
 
 </section>
-
 
 <!-- FINAL RECOMMENDATION -->
 
 <section class="guide-section">
 
-<h2>
-Our simple recommendation
-</h2>
+<h2>Our recommendation: choose based on your business model</h2>
 
 <p class="section-intro">
-If you want the shortest possible answer, start here.
+There is no single best email marketing platform for every business. Use your main requirement to narrow down the choice.
 </p>
-
 
 <div class="check-list">
 
-
 <div class="check-item">
-
 <span class="check">→</span>
-
 <div>
-
 <strong>Choose Mailchimp</strong>
-
-<span>
-if you are a beginner and want a simple starting point.
-</span>
-
+<span>If you are a beginner or small business looking for a familiar and straightforward email marketing starting point.</span>
 </div>
-
 </div>
-
 
 <div class="check-item">
-
 <span class="check">→</span>
-
 <div>
-
 <strong>Choose Kit</strong>
-
-<span>
-if you are a creator building a newsletter or audience-based business.
-</span>
-
+<span>If you are a creator, blogger or newsletter publisher building an audience-based business.</span>
 </div>
-
 </div>
-
 
 <div class="check-item">
-
 <span class="check">→</span>
-
 <div>
-
-<strong>Choose ActiveCampaign</strong>
-
-<span>
-if sophisticated automation is your main priority.
-</span>
-
+<strong>Consider ActiveCampaign</strong>
+<span>If sophisticated automation and customer journeys are important enough to justify the additional complexity and cost.</span>
 </div>
-
 </div>
-
 
 <div class="check-item">
-
 <span class="check">→</span>
-
 <div>
-
 <strong>Choose Klaviyo</strong>
-
-<span>
-if ecommerce data and revenue-focused marketing are central to your business.
-</span>
-
+<span>If ecommerce data, customer behavior and revenue-focused marketing are central to your online store.</span>
 </div>
-
 </div>
-
 
 </div>
 
 </section>
 
-
-<!-- AFFILIATE DISCLOSURE AT BOTTOM -->
+<!-- AFFILIATE DISCLOSURE -->
 
 <div class="bottom-disclosure">
 
 <strong>Affiliate disclosure:</strong>
-SaaS Real Cost may earn a commission when you purchase certain products or services through links on this page. This does not affect the price you pay or our editorial recommendations.
+SaaSRealCost may earn a commission when you purchase certain products or services through links on this page. This does not affect the price you pay or our editorial recommendations. Our comparisons are intended to help readers evaluate software costs, features and long-term commitments.
 
 </div>
 
+</main>
 
+<!-- =========================================
+     FOOTER
+========================================= -->
+
+<footer class="site-footer">
+
+<div class="footer-inner">
+
+<div>
+Independent buyer information. Always verify current pricing, features and terms with the provider.
 </div>
 
+<div class="footer-links">
+<a href="/">Home</a>
+<a href="/about">About</a>
+<a href="/real-cost-methodology-v2">How It Works</a>
+<a href="/real-cost-scores.html">Real Cost Scores</a>
+<a href="/affiliate-disclosure">Affiliate Disclosure</a>
+<a href="/privacy">Privacy</a>
+</div>
 
-<!-- FOOTER -->
-
-<footer class="wrap">
-
-Independent buyer information. Verify current pricing and terms with the provider.
-
-· <a href="/about">About</a>
-· <a href="/affiliate-disclosure">Affiliate disclosure</a>
-· <a href="/privacy">Privacy</a>
+</div>
 
 </footer>
 
-
 <script src="/affiliate-config.js"></script>
 <script src="/demand-finder.js"></script>
-
 
 <script>
 
@@ -1640,48 +1461,46 @@ Independent buyer information. Verify current pricing and terms with the provide
    MENU
 ========================================= */
 
-const menuButton =
-document.getElementById('menuButton');
-
-const siteMenu =
-document.getElementById('siteMenu');
-
+const menuButton = document.getElementById('menuButton');
+const siteMenu = document.getElementById('siteMenu');
 
 menuButton.addEventListener('click', function(){
 
-const open =
-siteMenu.classList.toggle('open');
+  const isOpen = siteMenu.classList.toggle('open');
 
-menuButton.classList.toggle('open', open);
-
-menuButton.setAttribute(
-'aria-expanded',
-open ? 'true' : 'false'
-);
+  menuButton.classList.toggle('open', isOpen);
+  menuButton.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
 
 });
-
 
 document.addEventListener('click', function(event){
 
-if(
-!siteMenu.contains(event.target) &&
-!menuButton.contains(event.target)
-){
+  if(
+    !siteMenu.contains(event.target) &&
+    !menuButton.contains(event.target)
+  ){
 
-siteMenu.classList.remove('open');
+    siteMenu.classList.remove('open');
+    menuButton.classList.remove('open');
+    menuButton.setAttribute('aria-expanded','false');
 
-menuButton.classList.remove('open');
-
-menuButton.setAttribute(
-'aria-expanded',
-'false'
-);
-
-}
+  }
 
 });
 
+document.addEventListener('keydown', function(event){
+
+  if(event.key === 'Escape'){
+
+    siteMenu.classList.remove('open');
+    menuButton.classList.remove('open');
+    menuButton.setAttribute('aria-expanded','false');
+
+    menuButton.focus();
+
+  }
+
+});
 
 /* =========================================
    GROWTH COST CALCULATOR
@@ -1689,164 +1508,182 @@ menuButton.setAttribute(
 
 function calcGrowth(){
 
-const cur =
-parseFloat(
-document.getElementById('currentPrice').value
-) || 0;
+  const currentPrice = parseFloat(
+    document.getElementById('currentPrice').value
+  );
 
-const curM =
-parseInt(
-document.getElementById('currentMonths').value
-) || 0;
+  const currentMonths = parseInt(
+    document.getElementById('currentMonths').value,
+    10
+  );
 
-const grow =
-parseFloat(
-document.getElementById('growthPrice').value
-) || 0;
+  const growthPrice = parseFloat(
+    document.getElementById('growthPrice').value
+  );
 
-const years =
-parseInt(
-document.getElementById('totalYears').value
-) || 1;
+  const years = parseInt(
+    document.getElementById('totalYears').value,
+    10
+  );
 
-const totalMonths =
-Math.max(1, years * 12);
+  const result = document.getElementById('calcResult');
 
-const curMonthsUsed =
-Math.min(
-Math.max(curM,0),
-totalMonths
-);
+  const values = [
+    currentPrice,
+    currentMonths,
+    growthPrice,
+    years
+  ];
 
-const growMonthsUsed =
-Math.max(
-0,
-totalMonths - curMonthsUsed
-);
+  if(values.some(value => !Number.isFinite(value) || value < 0)){
+    result.innerHTML = '';
+    return;
+  }
 
-const total =
-(cur * curMonthsUsed) +
-(grow * growMonthsUsed);
+  if(
+    document.getElementById('currentPrice').value === '' ||
+    document.getElementById('currentMonths').value === '' ||
+    document.getElementById('growthPrice').value === '' ||
+    document.getElementById('totalYears').value === ''
+  ){
+    result.innerHTML = '';
+    return;
+  }
 
-const avgMonthly =
-total / totalMonths;
+  if(years < 1 || years > 20){
+    result.innerHTML =
+      '<p class="calc-note">Please enter a comparison period between 1 and 20 years.</p>';
+    return;
+  }
 
-const el =
-document.getElementById('calcResult');
+  const totalMonths = years * 12;
 
+  const monthsAtCurrentPrice = Math.min(
+    currentMonths,
+    totalMonths
+  );
 
-if(cur === 0 && grow === 0){
+  const monthsAtGrowthPrice = Math.max(
+    0,
+    totalMonths - monthsAtCurrentPrice
+  );
 
-el.innerHTML = '';
+  const totalCost =
+    (currentPrice * monthsAtCurrentPrice) +
+    (growthPrice * monthsAtGrowthPrice);
 
-return;
+  const averageMonthly = totalCost / totalMonths;
+
+  const formatter = new Intl.NumberFormat(undefined,{
+    minimumFractionDigits:2,
+    maximumFractionDigits:2
+  });
+
+  result.innerHTML =
+
+    '<div class="calc-result-box">' +
+
+      '<div style="font-size:13px;color:#667085">' +
+        'Estimated total cost over ' +
+        years +
+        ' year' +
+        (years === 1 ? '' : 's') +
+      '</div>' +
+
+      '<div class="calc-total">' +
+        formatter.format(totalCost) +
+      '</div>' +
+
+      '<div class="calc-muted">' +
+        'Average cost: ' +
+        formatter.format(averageMonthly) +
+        ' per month' +
+      '</div>' +
+
+      '<div class="calc-note">' +
+        monthsAtCurrentPrice +
+        ' month(s) at the current price and ' +
+        monthsAtGrowthPrice +
+        ' month(s) at the expected growth price.' +
+      '</div>' +
+
+    '</div>';
 
 }
 
+[
+  'currentPrice',
+  'currentMonths',
+  'growthPrice',
+  'totalYears'
+].forEach(function(id){
 
-el.innerHTML =
+  document.getElementById(id).addEventListener('input',calcGrowth);
 
-'<div class="calc-result-box">' +
-
-'<div style="font-size:13px;color:#667085">' +
-'Estimated total cost over ' +
-years +
-' year' +
-(years === 1 ? '' : 's') +
-'</div>' +
-
-'<div class="calc-total">' +
-'$' +
-total.toFixed(2) +
-'</div>' +
-
-'<div class="calc-muted">' +
-'Average cost: $' +
-avgMonthly.toFixed(2) +
-' per month' +
-'</div>' +
-
-'</div>';
-
-}
-
-
-document
-.getElementById('currentPrice')
-.addEventListener('input',calcGrowth);
-
-document
-.getElementById('currentMonths')
-.addEventListener('input',calcGrowth);
-
-document
-.getElementById('growthPrice')
-.addEventListener('input',calcGrowth);
-
-document
-.getElementById('totalYears')
-.addEventListener('input',calcGrowth);
+});
 
 </script>
 
+<!-- =========================================
+     FAQ STRUCTURED DATA
+========================================= -->
 
 <script type="application/ld+json">
-
 {
-"@context":"https://schema.org",
-"@type":"FAQPage",
-"mainEntity":[
-
-{
-"@type":"Question",
-"name":"Which email marketing platform is best for beginners?",
-"acceptedAnswer":{
-"@type":"Answer",
-"text":"Mailchimp is a sensible starting point if you want a familiar interface and straightforward email marketing tools without needing advanced automation immediately."
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {
+      "@type":"Question",
+      "name":"Which email marketing platform is best for beginners?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Mailchimp is a sensible starting point if you want a familiar interface and straightforward email marketing tools without needing advanced automation immediately. Compare its current contact limits and plan costs before committing."
+      }
+    },
+    {
+      "@type":"Question",
+      "name":"Which email marketing platform is best for creators?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Kit is particularly suited to creators who want to build an audience through newsletters and connect email marketing with their content or business. Check its current subscriber limits and paid features as your audience grows."
+      }
+    },
+    {
+      "@type":"Question",
+      "name":"Which platform is best for automation?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"ActiveCampaign is worth considering when advanced automation, segmentation and behavior-based customer journeys are central to your marketing. It may be more than you need if you only send occasional newsletters."
+      }
+    },
+    {
+      "@type":"Question",
+      "name":"Which platform is best for ecommerce?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Klaviyo is designed around ecommerce data and customer behavior, making it a strong option for online stores that want marketing tied closely to sales activity. Consider contact and messaging costs as your store grows."
+      }
+    },
+    {
+      "@type":"Question",
+      "name":"Why can my email marketing bill increase so quickly?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Providers may base pricing on subscribers, contacts, sending volume or the features included in your plan. As your audience grows, you can move into a higher pricing bracket even if you do not add new features."
+      }
+    },
+    {
+      "@type":"Question",
+      "name":"Should I choose the cheapest email marketing platform?",
+      "acceptedAnswer":{
+        "@type":"Answer",
+        "text":"Not necessarily. A cheaper plan may lack the automation, segmentation or ecommerce features you need. Compare the total cost of the plan that actually fits your business, including the likely cost as your audience grows."
+      }
+    }
+  ]
 }
-},
-
-{
-"@type":"Question",
-"name":"Which email marketing platform is best for creators?",
-"acceptedAnswer":{
-"@type":"Answer",
-"text":"Kit is particularly suited to creators who want to build an audience through newsletters and connect email marketing with their content or business."
-}
-},
-
-{
-"@type":"Question",
-"name":"Which platform is best for automation?",
-"acceptedAnswer":{
-"@type":"Answer",
-"text":"ActiveCampaign is the stronger choice when advanced automation, segmentation and behavior-based customer journeys are central to your marketing."
-}
-},
-
-{
-"@type":"Question",
-"name":"Which platform is best for ecommerce?",
-"acceptedAnswer":{
-"@type":"Answer",
-"text":"Klaviyo is designed around ecommerce data and customer behavior, making it a strong choice for online stores that want marketing tied closely to sales activity."
-}
-},
-
-{
-"@type":"Question",
-"name":"Why can my email marketing bill increase so quickly?",
-"acceptedAnswer":{
-"@type":"Answer",
-"text":"Most providers use pricing tiers based on subscribers, contacts or messaging volume. As your audience grows, you can move into a higher pricing bracket even without adding new features."
-}
-}
-
-]
-}
-
 </script>
-
 
 </body>
 </html>
