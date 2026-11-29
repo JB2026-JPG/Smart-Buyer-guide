@@ -86,14 +86,25 @@ a:focus-visible{
   outline:3px solid #8bb2ff;
   outline-offset:3px;
 }
+
+/* SCROLLABLE EXPANDABLE MENU */
 .menu-panel{
   display:none;
   background:#fff;
   border-top:1px solid var(--border);
   box-shadow:var(--shadow);
   padding:25px 0 30px;
+
+  max-height:calc(100vh - 80px);
+  max-height:calc(100dvh - 80px);
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+  scrollbar-width:thin;
 }
-.menu-panel.open{display:block}
+.menu-panel.open{
+  display:block;
+}
 .menu-grid{
   display:grid;
   grid-template-columns:repeat(4,minmax(0,1fr));
