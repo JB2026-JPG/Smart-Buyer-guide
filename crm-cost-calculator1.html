@@ -1,19 +1,20 @@
 <!doctype html>
 <html lang="en">
 <head>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
 <title>CRM Cost Calculator | SaaSRealCost</title>
 
-<meta name="description" content="Estimate CRM subscription cost by users, monthly extras and annual commitment.">
+<meta name="description" content="Calculate CRM subscription costs by users, extras and annual discounts. Compare how CRM costs change as your team grows.">
 
-<link rel="canonical" href="https://saasrealcost.com/crm-cost-calculator1.html">
+<link rel="canonical" href="https://saasrealcost.com/crm-cost-calculator1">
 
 <meta property="og:type" content="website">
 <meta property="og:title" content="CRM Cost Calculator | SaaSRealCost">
-<meta property="og:description" content="Estimate CRM cost as your team grows, including extras and annual commitment.">
-<meta property="og:url" content="https://saasrealcost.com/crm-cost-calculator1.html">
+<meta property="og:description" content="Estimate CRM costs as your team grows, including user costs, extras and annual discounts.">
+<meta property="og:url" content="https://saasrealcost.com/crm-cost-calculator1">
 <meta property="og:site_name" content="SaaSRealCost">
 
 <style>
@@ -29,6 +30,7 @@
   --border:#e2e7ef;
   --soft-blue:#eef4ff;
   --soft-green:#eef9f3;
+  --soft-yellow:#fff8e8;
 }
 
 *{
@@ -81,7 +83,7 @@ nav{
 }
 
 main{
-  max-width:900px;
+  max-width:920px;
   width:92%;
   margin:auto;
   padding:52px 0 70px;
@@ -105,20 +107,42 @@ h1{
 h2{
   font-size:1.55rem;
   color:var(--navy);
-  margin:40px 0 12px;
+  margin:42px 0 12px;
+}
+
+h3{
+  color:var(--navy);
+  margin-top:0;
+}
+
+p{
+  margin:0 0 16px;
 }
 
 .lede{
   font-size:1.12rem;
   color:#475467;
+  max-width:760px;
 }
 
 .calculator{
   background:#fff;
   border:1px solid var(--border);
   border-radius:16px;
-  padding:24px;
+  padding:26px;
+  margin-top:30px;
   box-shadow:0 8px 30px rgba(16,37,77,.05);
+}
+
+.calculator-title{
+  margin:0 0 6px;
+  font-size:1.3rem;
+  color:var(--navy);
+}
+
+.calculator-intro{
+  color:var(--muted);
+  margin-bottom:22px;
 }
 
 .grid{
@@ -132,6 +156,13 @@ h2{
   font-weight:700;
   color:var(--navy);
   margin-bottom:6px;
+}
+
+.field small{
+  display:block;
+  color:var(--muted);
+  font-size:.82rem;
+  margin-top:5px;
 }
 
 input,
@@ -151,7 +182,7 @@ select:focus{
 }
 
 .toggle{
-  margin-top:18px;
+  margin-top:20px;
   display:flex;
   align-items:center;
   gap:8px;
@@ -166,13 +197,35 @@ select:focus{
   border:1px solid #cfe9dc;
   border-radius:14px;
   padding:20px;
-  margin-top:20px;
+  margin-top:22px;
+}
+
+.result-label{
+  color:#426052;
+  font-size:.92rem;
+  font-weight:700;
 }
 
 .big{
-  font-size:2.2rem;
+  font-size:2.35rem;
+  line-height:1.2;
   font-weight:800;
   color:var(--navy);
+  margin:4px 0;
+}
+
+.secondary-result{
+  color:#475467;
+}
+
+.preset-note{
+  margin-top:14px;
+  padding:12px 14px;
+  background:#f7f9fc;
+  border:1px solid var(--border);
+  border-radius:9px;
+  font-size:.9rem;
+  color:#475467;
 }
 
 table{
@@ -200,11 +253,17 @@ td:first-child{
 }
 
 .share{
-  margin-top:18px;
-  padding:14px;
+  margin-top:20px;
+  padding:16px;
   border:1px solid var(--border);
   border-radius:10px;
   background:#fff;
+}
+
+.share-url{
+  margin-top:8px;
+  color:#475467;
+  font-size:.88rem;
   word-break:break-all;
 }
 
@@ -228,15 +287,45 @@ button:hover{
   border:1px solid #d8e5ff;
   border-radius:14px;
   padding:20px;
-  margin:26px 0;
+  margin:28px 0;
 }
 
 .warning{
-  background:#fff8e8;
+  background:var(--soft-yellow);
   border:1px solid #f0dfb2;
   border-radius:14px;
   padding:20px;
-  margin:26px 0;
+  margin:28px 0;
+}
+
+.info-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:16px;
+  margin:24px 0;
+}
+
+.info-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:20px;
+}
+
+.info-card p:last-child{
+  margin-bottom:0;
+}
+
+.score-link{
+  display:inline-block;
+  margin-top:6px;
+  font-weight:700;
+}
+
+.disclaimer{
+  color:var(--muted);
+  font-size:.9rem;
+  margin-top:28px;
 }
 
 footer{
@@ -253,6 +342,13 @@ footer{
   font-size:.9rem;
 }
 
+.footer-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:16px;
+  margin-bottom:12px;
+}
+
 @media(max-width:700px){
 
   nav{
@@ -261,7 +357,8 @@ footer{
     padding:14px 0;
   }
 
-  .grid{
+  .grid,
+  .info-grid{
     grid-template-columns:1fr;
   }
 
@@ -308,10 +405,11 @@ About
 
 </header>
 
+
 <main>
 
 <div class="eyebrow">
-Tool
+Free Tool
 </div>
 
 <h1>
@@ -319,10 +417,20 @@ CRM Cost Calculator
 </h1>
 
 <p class="lede">
-Estimate seat-based CRM cost as your team grows. User costs, extras and annual commitment are kept separate.
+Estimate what a seat-based CRM could cost as your team grows. Compare user costs, recurring extras and annual discounts before you commit to a plan.
 </p>
 
+
 <div class="calculator">
+
+<h2 class="calculator-title">
+Build your CRM cost estimate
+</h2>
+
+<p class="calculator-intro">
+Choose a provider preset or enter your own pricing. The calculator is designed to show how quickly CRM costs can change when your number of users increases.
+</p>
+
 
 <div class="grid">
 
@@ -339,28 +447,33 @@ Custom
 </option>
 
 <option value="pipedrive">
-Pipedrive
+Pipedrive — Lite
 </option>
 
 <option value="zoho">
-Zoho CRM
+Zoho CRM — Standard
 </option>
 
 <option value="freshsales">
-Freshsales
+Freshsales — Growth
 </option>
 
 <option value="monday">
-monday CRM
+monday CRM — Basic
 </option>
 
 <option value="hubspot">
-HubSpot Sales Hub
+HubSpot Sales Hub — Starter
 </option>
 
 </select>
 
+<small id="providerNote">
+Enter your own price if your actual plan differs.
+</small>
+
 </div>
+
 
 <div class="field">
 
@@ -376,7 +489,12 @@ step="1"
 value="5"
 >
 
+<small>
+Number of paid CRM users.
+</small>
+
 </div>
+
 
 <div class="field">
 
@@ -392,7 +510,12 @@ step="0.01"
 value="14"
 >
 
+<small>
+Use the price for the plan you are considering.
+</small>
+
 </div>
+
 
 <div class="field">
 
@@ -408,7 +531,12 @@ step="0.01"
 value="0"
 >
 
+<small>
+Add-ons or recurring costs not included in the seat price.
+</small>
+
 </div>
+
 
 <div class="field">
 
@@ -424,7 +552,12 @@ step="0.01"
 value="0"
 >
 
+<small>
+For example, onboarding or implementation fees.
+</small>
+
 </div>
+
 
 <div class="field">
 
@@ -441,9 +574,14 @@ step="0.1"
 value="0"
 >
 
+<small>
+Enter the actual annual discount if applicable.
+</small>
+
 </div>
 
 </div>
+
 
 <div class="toggle">
 
@@ -453,14 +591,15 @@ type="checkbox"
 >
 
 <label for="annual">
-<strong>Show annual commitment estimate</strong>
+<strong>Use annual seat pricing in the estimate</strong>
 </label>
 
 </div>
 
+
 <div class="result">
 
-<div>
+<div class="result-label">
 Estimated monthly cost
 </div>
 
@@ -471,18 +610,32 @@ id="monthly"
 $0.00
 </div>
 
-<div id="annualText">
+<div
+class="secondary-result"
+id="annualText"
+>
+Estimated 12-month cost: $0.00
 </div>
 
 </div>
+
+
+<div
+class="preset-note"
+id="presetInfo"
+>
+Preset pricing is an estimate based on the selected plan. Always verify the provider's current pricing and billing terms before purchasing.
+</div>
+
 
 <h2>
 Growth cost
 </h2>
 
 <p>
-See how the same price behaves at 5, 10 and 25 users. Monthly extras are kept separate and are not automatically discounted.
+The entry price is only one part of CRM cost. Use the table below to see how the same seat price behaves at 5, 10 and 25 users. Monthly extras remain unchanged in these scenarios.
 </p>
+
 
 <table>
 
@@ -491,7 +644,7 @@ See how the same price behaves at 5, 10 and 25 users. Monthly extras are kept se
 <tr>
 <th>Users</th>
 <th>Monthly</th>
-<th>Annual</th>
+<th>12 months</th>
 </tr>
 
 </thead>
@@ -501,13 +654,17 @@ See how the same price behaves at 5, 10 and 25 users. Monthly extras are kept se
 
 </table>
 
+
 <div class="share">
 
 <strong>
 Share this estimate
 </strong>
 
-<div id="share">
+<div
+class="share-url"
+id="share"
+>
 </div>
 
 <p>
@@ -522,43 +679,289 @@ Copy link
 
 </div>
 
-<div class="callout">
 
-<strong>How to use this:</strong>
+<h2>
+What this CRM calculator actually measures
+</h2>
 
-Enter the price basis that applies to the plan you are actually considering. The calculator does not automatically include VAT, taxes, usage-based charges, provider minimum-seat rules or implementation fees.
+<p>
+This tool focuses on the part of SaaS cost that is easiest to underestimate: the relationship between users, recurring extras and team growth. A CRM that looks inexpensive for five users can become substantially more expensive at 10 or 25 users.
+</p>
+
+<div class="info-grid">
+
+<div class="info-card">
+
+<h3>
+Included
+</h3>
+
+<p>
+Seat-based subscription cost, recurring monthly extras, annual seat discounts and one-time or annual setup costs that you enter.
+</p>
 
 </div>
+
+
+<div class="info-card">
+
+<h3>
+Not automatically included
+</h3>
+
+<p>
+VAT or sales tax, usage-based charges, provider-specific minimum seats, implementation services, optional integrations, contact limits and feature-based upgrades.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="callout">
+
+<strong>
+The important number is not always the starting price.
+</strong>
+
+<p>
+Before choosing a CRM, calculate what happens when your team grows and when you need features that are only available on a higher plan. That is why SaaSRealCost looks beyond the advertised entry price.
+</p>
+
+<a
+class="score-link"
+href="https://saasrealcost.com/real-cost-scores"
+>
+See the Real Cost Scores →
+</a>
+
+</div>
+
+
+<h2>
+Why the provider presets use specific plans
+</h2>
+
+<p>
+The presets are intended as practical starting points rather than complete provider comparisons. Each preset represents a particular plan, so changing the plan can change the result significantly.
+</p>
+
+<table>
+
+<thead>
+
+<tr>
+<th>Provider</th>
+<th>Preset plan</th>
+<th>Price basis</th>
+</tr>
+
+</thead>
+
+<tbody>
+
+<tr>
+<td>Pipedrive</td>
+<td>Lite</td>
+<td>$14/user/month annually</td>
+</tr>
+
+<tr>
+<td>Zoho CRM</td>
+<td>Standard</td>
+<td>$14/user/month annually</td>
+</tr>
+
+<tr>
+<td>Freshsales</td>
+<td>Growth</td>
+<td>$9/user/month annually</td>
+</tr>
+
+<tr>
+<td>monday CRM</td>
+<td>Basic</td>
+<td>$12/user/month annually</td>
+</tr>
+
+<tr>
+<td>HubSpot Sales Hub</td>
+<td>Starter</td>
+<td>$20/user/month standard annual price</td>
+</tr>
+
+</tbody>
+
+</table>
+
 
 <div class="warning">
 
-<strong>Why Kit is not a preset:</strong>
+<strong>
+Do not treat these five prices as an apples-to-apples CRM ranking.
+</strong>
 
-Kit uses subscriber tiers rather than a simple per-user CRM model. Treating its price as a per-user figure would produce a misleading estimate.
+<p>
+The plans differ in features, limits, included functionality and pricing structure. For example, HubSpot currently also displays promotional Starter pricing for eligible new customers, while monday CRM uses different pricing for Basic, Standard and Pro. ([hubspot.com](https://www.hubspot.com/pricing/sales?tier=starter&utm_source=chatgpt.com))
+</p>
+
+<p>
+The calculator therefore helps you model cost. It does not replace the full Real Cost analysis of each provider.
+</p>
 
 </div>
 
+
+<h2>
+What the calculator does not tell you
+</h2>
+
+<p>
+A lower subscription estimate does not automatically mean a lower real cost. You may need a higher plan for automation, reporting, integrations, AI features or other capabilities. Some providers also use different rules for minimum seats, usage or add-ons.
+</p>
+
+<p>
+For a broader decision, compare the five factors used by SaaSRealCost:
+<strong>starting price, growth cost, hidden extras, cost transparency and ease of exit.</strong>
+</p>
+
+<p>
+<a
+href="https://saasrealcost.com/real-cost-methodology-v2"
+>
+Read the Real Cost Methodology →
+</a>
+</p>
+
+
+<h2>
+Use the calculator with the full CRM research
+</h2>
+
+<p>
+Once you have an estimate, compare it with the provider-specific research rather than choosing purely on price.
+</p>
+
+<p>
+
+<a href="https://saasrealcost.com/pipedrive-real-cost.html">
+Pipedrive Real Cost
+</a>
+<br>
+
+<a href="https://saasrealcost.com/zoho-crm-real-cost.html">
+Zoho CRM Real Cost
+</a>
+<br>
+
+<a href="https://saasrealcost.com/freshsales-real-cost">
+Freshsales Real Cost
+</a>
+<br>
+
+<a href="https://saasrealcost.com/monday-crm-real-cost.html">
+monday CRM Real Cost
+</a>
+<br>
+
+<a href="https://saasrealcost.com/hubspot-real-cost.html">
+HubSpot Sales Hub Real Cost
+</a>
+
+</p>
+
+
+<div class="callout">
+
+<strong>
+Best way to use this tool:
+</strong>
+
+<p>
+First calculate the cost for your current team. Then test the same CRM at 10 and 25 users. Finally, add the recurring extras and any higher plan you may realistically need. That gives you a much more useful picture than looking only at the advertised starting price.
+</p>
+
+</div>
+
+
+<p class="disclaimer">
+Pricing shown by the presets is intended as a calculation starting point and may change. Provider pricing, promotions, taxes, minimums, features and billing terms can vary by location and over time. Verify the provider's current terms before purchasing.
+</p>
+
 </main>
+
 
 <footer>
 
 <div class="foot">
+
+<div class="footer-links">
+
+<a href="https://saasrealcost.com/">
+Home
+</a>
+
+<a href="https://saasrealcost.com/real-cost-scores">
+Real Cost Scores
+</a>
+
+<a href="https://saasrealcost.com/real-cost-report">
+Live Pricing Reporter
+</a>
+
+<a href="https://saasrealcost.com/about">
+About
+</a>
+
+</div>
+
 © 2026 SaaSRealCost · Independent SaaS cost research
+
 </div>
 
 </footer>
 
+
 <script>
 
 const presets = {
-  pipedrive:14,
-  zoho:14,
-  freshsales:9,
-  monday:10,
-  hubspot:20
+
+  pipedrive:{
+    price:14,
+    name:"Pipedrive Lite",
+    note:"Pipedrive Lite is currently shown at $14 per user/month when billed annually."
+  },
+
+  zoho:{
+    price:14,
+    name:"Zoho CRM Standard",
+    note:"Zoho CRM Standard is currently shown at $14 per user/month."
+  },
+
+  freshsales:{
+    price:9,
+    name:"Freshsales Growth",
+    note:"Freshsales Growth is currently shown at $9 per user/month when billed annually."
+  },
+
+  monday:{
+    price:12,
+    name:"monday CRM Basic",
+    note:"monday CRM Basic is currently shown at $12 per seat/month on annual billing."
+  },
+
+  hubspot:{
+    price:20,
+    name:"HubSpot Sales Hub Starter",
+    note:"HubSpot Sales Hub Starter is currently shown at $20 per seat/month as the standard annual price. Promotional pricing may differ."
+  }
+
 };
 
-const $ = id => document.getElementById(id);
+
+const $ = id =>
+  document.getElementById(id);
+
 
 const money = number =>
   new Intl.NumberFormat(
@@ -569,87 +972,133 @@ const money = number =>
     }
   ).format(number);
 
+
 function calculate(){
 
   const users =
     Math.max(
       1,
-      parseInt($("users").value || 1,10)
+      parseInt(
+        $("users").value || 1,
+        10
+      )
     );
+
 
   const price =
     Math.max(
       0,
-      parseFloat($("price").value) || 0
+      parseFloat(
+        $("price").value
+      ) || 0
     );
+
 
   const extras =
     Math.max(
       0,
-      parseFloat($("extras").value) || 0
+      parseFloat(
+        $("extras").value
+      ) || 0
     );
+
 
   const setup =
     Math.max(
       0,
-      parseFloat($("setup").value) || 0
+      parseFloat(
+        $("setup").value
+      ) || 0
     );
+
 
   const discount =
     Math.min(
       100,
       Math.max(
         0,
-        parseFloat($("discount").value) || 0
+        parseFloat(
+          $("discount").value
+        ) || 0
       )
     ) / 100;
+
 
   const discountedSeatPrice =
     price * (1 - discount);
 
+
   const monthly =
-    discountedSeatPrice * users + extras;
+    discountedSeatPrice *
+    users +
+    extras;
+
 
   const annual =
-    monthly * 12 + setup;
+    monthly * 12 +
+    setup;
+
 
   $("monthly").textContent =
     money(monthly);
+
 
   $("annualText").textContent =
     "Estimated 12-month cost: " +
     money(annual);
 
-  const growthUsers = [5,10,25];
+
+  const growthUsers =
+    [5,10,25];
+
 
   $("growth").innerHTML =
-    growthUsers.map(function(userCount){
+    growthUsers.map(
+      function(userCount){
 
-      const monthlyGrowth =
-        discountedSeatPrice * userCount + extras;
+        const monthlyGrowth =
+          discountedSeatPrice *
+          userCount +
+          extras;
 
-      const annualGrowth =
-        monthlyGrowth * 12 + setup;
 
-      return `
-        <tr>
-          <td>${userCount}</td>
-          <td>${money(monthlyGrowth)}</td>
-          <td>${money(annualGrowth)}</td>
-        </tr>
-      `;
+        const annualGrowth =
+          monthlyGrowth *
+          12 +
+          setup;
 
-    }).join("");
+
+        return `
+          <tr>
+            <td>${userCount}</td>
+            <td>${money(monthlyGrowth)}</td>
+            <td>${money(annualGrowth)}</td>
+          </tr>
+        `;
+
+      }
+    ).join("");
+
 
   const params =
     new URLSearchParams({
+
       p:price.toFixed(2),
+
       u:String(users),
+
       e:extras.toFixed(2),
+
       s:setup.toFixed(2),
+
       d:discount.toFixed(3),
-      a:$("annual").checked ? "1" : "0"
+
+      a:$("annual").checked
+        ? "1"
+        : "0"
+
     });
+
 
   const shareUrl =
     location.origin +
@@ -657,15 +1106,19 @@ function calculate(){
     "?" +
     params.toString();
 
+
   $("share").textContent =
     shareUrl;
+
 
   history.replaceState(
     null,
     "",
     shareUrl
   );
+
 }
+
 
 $("provider").addEventListener(
   "change",
@@ -674,17 +1127,40 @@ $("provider").addEventListener(
     const provider =
       $("provider").value;
 
+
     if(
       presets[provider] !== undefined
     ){
+
       $("price").value =
-        presets[provider];
+        presets[provider].price;
+
+
+      $("providerNote").textContent =
+        presets[provider].note;
+
+
+      $("presetInfo").textContent =
+        presets[provider].note +
+        " Always verify the provider's current pricing and billing terms before purchasing.";
+
+    }else{
+
+      $("providerNote").textContent =
+        "Enter your own price if your actual plan differs.";
+
+
+      $("presetInfo").textContent =
+        "Custom pricing entered manually. Always verify the provider's current pricing and billing terms before purchasing.";
+
     }
+
 
     calculate();
 
   }
 );
+
 
 [
   "users",
@@ -693,14 +1169,17 @@ $("provider").addEventListener(
   "setup",
   "discount",
   "annual"
-].forEach(function(id){
+].forEach(
+  function(id){
 
-  $(id).addEventListener(
-    "input",
-    calculate
-  );
+    $(id).addEventListener(
+      "input",
+      calculate
+    );
 
-});
+  }
+);
+
 
 $("copy").addEventListener(
   "click",
@@ -712,16 +1191,21 @@ $("copy").addEventListener(
         $("share").textContent
       );
 
+
       $("copy").textContent =
         "Copied";
 
+
       setTimeout(
         function(){
+
           $("copy").textContent =
             "Copy link";
+
         },
         1200
       );
+
 
     }catch(error){
 
@@ -733,34 +1217,44 @@ $("copy").addEventListener(
   }
 );
 
+
 const query =
   new URLSearchParams(
     location.search
   );
 
+
 if(query.has("p"))
   $("price").value =
     query.get("p");
+
 
 if(query.has("u"))
   $("users").value =
     query.get("u");
 
+
 if(query.has("e"))
   $("extras").value =
     query.get("e");
+
 
 if(query.has("s"))
   $("setup").value =
     query.get("s");
 
+
 if(query.has("d"))
   $("discount").value =
-    Number(query.get("d")) * 100;
+    Number(
+      query.get("d")
+    ) * 100;
+
 
 if(query.get("a") === "1")
   $("annual").checked =
     true;
+
 
 calculate();
 
