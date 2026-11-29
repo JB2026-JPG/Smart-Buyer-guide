@@ -1,226 +1,243 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+  <!-- MAIN SITE -->
+
   <url>
     <loc>https://saasrealcost.com/</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/guide-business-software</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/guide-crm</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/guide-email-marketing</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/guide-hosting</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/guide-hosting-beginners</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/guide-hosting-cheap</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/guide-hosting-small-business</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/web-hosting-costs-explained</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/guide-wordpress-mail-hosting</loc>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
+
+
+  <!-- ABOUT / METHODOLOGY / TRUST -->
 
   <url>
     <loc>https://saasrealcost.com/about</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/how-it-works</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/privacy</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/affiliate-disclosure</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
+
+
+  <!-- PROVIDER RESEARCH -->
 
   <url>
     <loc>https://saasrealcost.com/bluehost-real-cost</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/hostinger-real-cost</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/kit-real-cost</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/mailchimp-real-cost</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/kit-vs-mailchimp-real-cost</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/kit-craft-commerce-2026</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
+
 
   <!-- REAL COST SCORE DATABASE -->
 
   <url>
     <loc>https://saasrealcost.com/real-cost-report</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
-  
+
   <url>
     <loc>https://saasrealcost.com/real-cost-scores</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/real-cost-scores-crm</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
+
 
   <!-- CRM PROVIDER RESEARCH -->
 
   <url>
     <loc>https://saasrealcost.com/pipedrive-real-cost</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/zoho-crm-real-cost</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/freshsales-real-cost</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/monday-crm-real-cost</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/hubspot-real-cost</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
+
 
   <!-- CRM RESEARCH / METHODOLOGY -->
 
   <url>
     <loc>https://saasrealcost.com/crm-real-cost-scenarios</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/real-cost-methodology-v2</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/pricing-change-log</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/saas-buying-commitment-checklist</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
-  <!-- CRM CALCULATOR -->
+
+  <!-- CRM CALCULATORS -->
 
   <url>
     <loc>https://saasrealcost.com/crm-cost-calculator</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
+  <url>
+    <loc>https://saasrealcost.com/crm-cost-calculator1</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+
+
   <!-- CANCELLATION / RENEWAL RESEARCH -->
+  <!-- These pages have not changed. -->
 
   <url>
     <loc>https://saasrealcost.com/hubspot-cancellation-hidden-fees</loc>
-    <changefreq>monthly</changefreq>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/pipedrive-cancellation-hidden-fees</loc>
-    <changefreq>monthly</changefreq>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/zoho-crm-cancellation-hidden-fees</loc>
-    <changefreq>monthly</changefreq>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/freshsales-cancellation-hidden-fees</loc>
-    <changefreq>monthly</changefreq>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/monday-cancellation-hidden-fees</loc>
-    <changefreq>monthly</changefreq>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/bluehost-renewal-hidden-fees</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
   <url>
     <loc>https://saasrealcost.com/kit-cancellation-hidden-fees</loc>
-    <changefreq>monthly</changefreq>
   </url>
+
 
   <!-- OTHER RESEARCH -->
 
   <url>
     <loc>https://saasrealcost.com/how-to-start-a-blog-with-bluehost</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
+
+
+  <!-- SUBSCRIBE -->
 
   <url>
     <loc>https://saasrealcost.com/subscribe</loc>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-29</lastmod>
   </url>
 
 </urlset>
