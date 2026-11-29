@@ -1,28 +1,309 @@
 <!doctype html>
 <html lang="en">
 <head>
+
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
-<title>Affiliate Disclosure | SaaS Real Cost</title>
+<title>Affiliate Disclosure | SaaSRealCost</title>
 
-<meta name="description" content="Affiliate disclosure for SaaS Real Cost.">
+<meta name="description"
+content="Affiliate disclosure for SaaSRealCost. Learn how affiliate links work, how providers are selected and how affiliate relationships affect editorial independence.">
 
 <link rel="canonical" href="https://saasrealcost.com/affiliate-disclosure">
 <meta property="og:url" content="https://saasrealcost.com/affiliate-disclosure">
 
-<link rel="stylesheet" href="style.css">
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-89RYYZGH1F"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-89RYYZGH1F');
+</script>
+
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+<style>
+:root{
+  --src-ink:#172033;
+  --src-muted:#667085;
+  --src-blue:#1769e0;
+  --src-border:#e4e8ef;
+  --src-soft:#f7f9fc;
+  --src-white:#ffffff;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:#fff;
+  color:var(--src-ink);
+  font-family:Arial,Helvetica,sans-serif;
+  line-height:1.65;
+}
+
+a{
+  color:var(--src-blue);
+  text-decoration:none;
+}
+
+a:hover{
+  text-decoration:underline;
+}
+
+.wrap{
+  width:min(1080px,calc(100% - 40px));
+  margin:0 auto;
+}
+
+/* HEADER */
+
+.nav{
+  min-height:72px;
+  display:flex;
+  align-items:center;
+  gap:28px;
+  border-bottom:1px solid var(--src-border);
+}
+
+.brand{
+  margin-right:auto;
+  color:var(--src-ink);
+  font-size:21px;
+  font-weight:800;
+  letter-spacing:-.4px;
+}
+
+.brand span{
+  color:var(--src-blue);
+}
+
+.nav > a:not(.brand){
+  color:#344054;
+  font-size:14px;
+  font-weight:600;
+}
+
+.menu{
+  position:relative;
+}
+
+.menu summary{
+  list-style:none;
+  cursor:pointer;
+  color:#344054;
+  font-size:14px;
+  font-weight:600;
+}
+
+.menu summary::-webkit-details-marker{
+  display:none;
+}
+
+.menu-box{
+  position:absolute;
+  right:0;
+  top:30px;
+  width:230px;
+  padding:10px;
+  background:#fff;
+  border:1px solid var(--src-border);
+  border-radius:12px;
+  box-shadow:0 12px 30px rgba(16,24,40,.10);
+  z-index:20;
+}
+
+.menu-box a{
+  display:block;
+  padding:9px 10px;
+  border-radius:8px;
+  color:#344054;
+  font-size:14px;
+}
+
+.menu-box a:hover{
+  background:var(--src-soft);
+  text-decoration:none;
+}
+
+/* HERO */
+
+.hero{
+  padding:76px 0 52px;
+  max-width:820px;
+}
+
+.eyebrow{
+  margin-bottom:16px;
+  color:var(--src-blue);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.12em;
+}
+
+h1{
+  margin:0 0 20px;
+  font-size:clamp(38px,6vw,58px);
+  line-height:1.08;
+  letter-spacing:-1.8px;
+  color:var(--src-ink);
+}
+
+.lead{
+  margin:0;
+  max-width:760px;
+  color:var(--src-muted);
+  font-size:20px;
+  line-height:1.6;
+}
+
+/* CONTENT */
+
+.card{
+  margin-bottom:70px;
+  padding:42px;
+  background:var(--src-white);
+  border:1px solid var(--src-border);
+  border-radius:18px;
+  box-shadow:0 8px 25px rgba(16,24,40,.04);
+}
+
+h2{
+  margin:34px 0 12px;
+  font-size:25px;
+  line-height:1.25;
+  letter-spacing:-.5px;
+}
+
+h2:first-child{
+  margin-top:0;
+}
+
+p{
+  margin:0 0 20px;
+  color:#475467;
+}
+
+.notice{
+  margin:30px 0 4px;
+  padding:22px 24px;
+  background:var(--src-soft);
+  border:1px solid var(--src-border);
+  border-radius:12px;
+}
+
+.notice strong{
+  display:block;
+  margin-bottom:6px;
+  color:var(--src-ink);
+}
+
+/* FOOTER */
+
+footer{
+  padding:30px 0 45px;
+  border-top:1px solid var(--src-border);
+  color:#98a2b3;
+  font-size:13px;
+}
+
+footer a{
+  color:#667085;
+}
+
+/* MOBILE */
+
+@media(max-width:700px){
+
+  .wrap{
+    width:min(100% - 28px,1080px);
+  }
+
+  .nav{
+    min-height:64px;
+    gap:16px;
+  }
+
+  .brand{
+    font-size:19px;
+  }
+
+  .nav > a:not(.brand){
+    display:none;
+  }
+
+  .hero{
+    padding:56px 0 38px;
+  }
+
+  h1{
+    font-size:40px;
+    letter-spacing:-1.2px;
+  }
+
+  .lead{
+    font-size:18px;
+  }
+
+  .card{
+    padding:28px 22px;
+    margin-bottom:50px;
+    border-radius:14px;
+  }
+
+  h2{
+    font-size:22px;
+  }
+
+  .menu-box{
+    right:-4px;
+  }
+}
+</style>
+
 </head>
 
 <body>
 
-<main class="wrap">
+<header class="wrap">
 
 <nav class="nav">
-<a class="brand" href="index.html">SaaS Real Cost</a>
-<a href="index.html">Home</a>
+
+<a class="brand" href="/">
+SaaS<span>RealCost</span>
+</a>
+
+<a href="/">Home</a>
+
+<details class="menu">
+<summary>Menu</summary>
+
+<div class="menu-box">
+
+<a href="/guide-business-software">Business Software Guide</a>
+<a href="/guide-crm">CRM Guide</a>
+<a href="/guide-email-marketing">Email Marketing Guide</a>
+<a href="/guide-hosting">Hosting Guide</a>
+<a href="/real-cost-scores">Real Cost Scores</a>
+<a href="/about">About &amp; Methodology</a>
+
+</div>
+</details>
+
 </nav>
+
+</header>
+
+
+<main class="wrap">
 
 <section class="hero">
 
@@ -36,6 +317,7 @@ Some links on this site may be affiliate links. If you purchase through one of t
 
 </section>
 
+
 <article class="card">
 
 <h2>How affiliate links work</h2>
@@ -45,8 +327,9 @@ This page contains affiliate links. If you purchase through one of these links, 
 </p>
 
 <p>
-Affiliate URLs are supplied by the relevant affiliate program after approval. SaaS Real Cost does not invent or alter affiliate tracking URLs.
+Affiliate URLs are supplied by the relevant affiliate program after approval. SaaSRealCost does not invent or alter affiliate tracking URLs.
 </p>
+
 
 <h2>How links are selected</h2>
 
@@ -54,11 +337,13 @@ Affiliate URLs are supplied by the relevant affiliate program after approval. Sa
 We aim to select providers and products based on their relevance to the buyer guide, pricing, features, terms and overall fit. Affiliate availability does not determine whether a provider is included in a comparison.
 </p>
 
+
 <h2>Editorial independence</h2>
 
 <p>
 A commission does not mean a provider is best for every buyer. Our recommendations are intended to help you compare options based on real cost, features, contract terms and alternatives before purchasing.
 </p>
+
 
 <h2>Prices and offers can change</h2>
 
@@ -66,14 +351,29 @@ A commission does not mean a provider is best for every buyer. Our recommendatio
 Provider prices, features, promotions, cancellation terms and affiliate offers can change. Always verify the current details directly with the provider before making a purchase.
 </p>
 
+
+<div class="notice">
+
+<strong>Our approach</strong>
+
+<p style="margin-bottom:0;">
+SaaSRealCost is designed to help buyers understand the real cost of software and online services before committing. Affiliate relationships are disclosed so you can distinguish commercial relationships from our research and recommendations.
+</p>
+
+</div>
+
 </article>
 
 </main>
 
+
 <footer class="wrap">
-SaaS Real Cost ·
-<a href="index.html">Home</a> ·
-<a href="privacy">Privacy</a>
+
+SaaSRealCost ·
+<a href="/">Home</a> ·
+<a href="/privacy">Privacy</a> ·
+<a href="/about">About &amp; Methodology</a>
+
 </footer>
 
 </body>
