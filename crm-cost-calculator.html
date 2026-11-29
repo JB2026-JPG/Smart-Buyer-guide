@@ -1,475 +1,1018 @@
 <!doctype html>
+
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-
-<title>CRM Cost Calculator | Calculate Your Real CRM Cost</title>
-
-<meta name="description" content="Use the SaaS Real Cost CRM calculator to estimate monthly and annual CRM costs based on seats, plan price and additional costs.">
-
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CRM Cost Calculator | Calculate Your Real CRM Cost | SaaSRealCost</title>
+<meta name="description" content="Calculate your estimated CRM cost based on users, pricing and extras. Compare CRM costs as your team grows and see why the starting price is not the whole cost.">
 <link rel="canonical" href="https://saasrealcost.com/crm-cost-calculator">
-
-<meta property="og:title" content="CRM Cost Calculator | SaaS Real Cost">
-<meta property="og:description" content="Estimate your CRM's real monthly and annual cost.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://saasrealcost.com/crm-cost-calculator">
-
-<link rel="stylesheet" href="style.css">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <style>
-.article{
-  max-width:850px;
-  margin:0 auto;
+:root{
+  --text:#172033;
+  --muted:#667085;
+  --light:#f6f8fb;
+  --border:#dfe4ec;
+  --blue:#2457d6;
+  --blue-dark:#173fa5;
+  --green:#087443;
+  --green-bg:#edf9f3;
+  --yellow:#fff8df;
+  --white:#ffffff;
+  --shadow:0 12px 35px rgba(20,35,70,.08);
+  --radius:16px;
 }
-
-.article-hero{
-  padding:65px 0 35px;
+*{
+  box-sizing:border-box;
 }
-
-.article-intro{
-  font-size:19px;
-  color:var(--muted);
-  max-width:760px;
+html{
+  scroll-behavior:smooth;
 }
-
-.price-date{
-  background:#faf4e6;
-  border:1px solid #e9d9a8;
-  padding:16px 18px;
-  border-radius:12px;
-  margin:22px 0;
-}
-
-.calculator-card{
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
   background:#fff;
-  border:1px solid var(--line);
-  border-radius:16px;
-  padding:30px;
-  box-shadow:0 8px 24px rgba(28,43,36,.05);
+  line-height:1.6;
 }
-
-.calculator-field{
-  margin-bottom:20px;
-}
-
-.calculator-field select,
-.calculator-field input{
-  width:100%;
-  padding:13px 14px;
-  border:1px solid #cbd1c9;
-  border-radius:9px;
-  font-size:16px;
-  background:#fff;
-}
-
-.calculator-field select:focus,
-.calculator-field input:focus{
-  outline:2px solid rgba(23,105,170,.18);
-  border-color:var(--brand);
-}
-
-.calculator-result{
-  margin-top:25px;
-  padding:24px;
-  border-radius:14px;
-  background:#eaf3ee;
-  border:1px solid #bfdccb;
-}
-
-.calculator-result-label{
-  color:var(--muted);
-  font-size:13px;
-  font-weight:700;
-  text-transform:uppercase;
-  letter-spacing:.04em;
-}
-
-.calculator-total{
-  font-family:'Source Serif 4',Georgia,serif;
-  font-size:40px;
-  font-weight:700;
-  line-height:1.1;
-  margin:6px 0;
-}
-
-.calculator-per-seat{
-  color:var(--muted);
-}
-
-.disclosure{
-  margin-top:40px;
-  padding:18px;
-  background:#f8f8f6;
-  border:1px solid var(--line);
-  border-radius:12px;
-  color:var(--muted);
-}
-
-.back-link{
-  display:inline-block;
-  margin-top:25px;
-  color:var(--brand);
-  font-weight:700;
+a{
+  color:var(--blue);
   text-decoration:none;
 }
-
-@media(max-width:700px){
-  .calculator-card{
-    padding:22px;
+a:hover{
+  text-decoration:underline;
+}
+.container{
+  width:min(1100px,calc(100% - 32px));
+  margin:auto;
+}
+/* HEADER */
+.site-header{
+  border-bottom:1px solid var(--border);
+  background:#fff;
+  position:relative;
+  z-index:20;
+}
+.header-inner{
+  min-height:72px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.logo{
+  font-size:22px;
+  font-weight:800;
+  letter-spacing:-.5px;
+  color:var(--text);
+}
+.logo span{
+  color:var(--blue);
+}
+.menu-button{
+  border:1px solid var(--border);
+  background:#fff;
+  color:var(--text);
+  border-radius:10px;
+  padding:10px 15px;
+  font-size:14px;
+  font-weight:700;
+  cursor:pointer;
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.menu-button:hover{
+  background:var(--light);
+}
+.menu-icon{
+  font-size:18px;
+  line-height:1;
+}
+.menu-panel{
+  display:none;
+  position:absolute;
+  right:16px;
+  top:68px;
+  width:min(430px,calc(100% - 32px));
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:14px;
+  box-shadow:var(--shadow);
+  padding:20px;
+}
+.menu-panel.open{
+  display:block;
+}
+.menu-title{
+  font-size:13px;
+  font-weight:800;
+  color:var(--muted);
+  text-transform:uppercase;
+  letter-spacing:.6px;
+  margin:0 0 12px;
+}
+.menu-group{
+  margin-bottom:18px;
+}
+.menu-group:last-child{
+  margin-bottom:0;
+}
+.menu-group a{
+  display:block;
+  padding:7px 0;
+  font-size:14px;
+  color:var(--text);
+}
+.menu-group a:hover{
+  color:var(--blue);
+  text-decoration:none;
+}
+/* HERO */
+.hero{
+  background:linear-gradient(180deg,#f7f9fd 0%,#fff 100%);
+  padding:60px 0 40px;
+  text-align:center;
+}
+.eyebrow{
+  display:inline-block;
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:var(--blue);
+  margin-bottom:12px;
+}
+.hero h1{
+  font-size:clamp(34px,5vw,54px);
+  line-height:1.08;
+  letter-spacing:-1.5px;
+  margin:0 auto 18px;
+  max-width:760px;
+}
+.hero p{
+  max-width:700px;
+  margin:0 auto;
+  color:var(--muted);
+  font-size:18px;
+}
+/* CALCULATOR */
+.calculator-section{
+  padding:20px 0 65px;
+}
+.calculator{
+  max-width:900px;
+  margin:-10px auto 0;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:20px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+}
+.calculator-top{
+  padding:28px 30px 22px;
+  border-bottom:1px solid var(--border);
+}
+.calculator-top h2{
+  margin:0 0 6px;
+  font-size:24px;
+}
+.calculator-top p{
+  margin:0;
+  color:var(--muted);
+}
+.form-area{
+  padding:28px 30px;
+}
+.form-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+}
+.field label{
+  display:block;
+  font-size:13px;
+  font-weight:800;
+  margin-bottom:7px;
+}
+.field select,
+.field input{
+  width:100%;
+  height:48px;
+  border:1px solid #cfd6e2;
+  border-radius:10px;
+  padding:0 13px;
+  background:#fff;
+  font-size:16px;
+  color:var(--text);
+}
+.field small{
+  display:block;
+  color:var(--muted);
+  margin-top:6px;
+  font-size:12px;
+}
+.provider-note{
+  margin-top:18px;
+  background:var(--light);
+  border-radius:10px;
+  padding:12px 14px;
+  font-size:13px;
+  color:#475467;
+}
+.result{
+  margin:0 30px 30px;
+  border-radius:16px;
+  background:var(--green-bg);
+  border:1px solid #cdebdc;
+  padding:25px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+  align-items:center;
+}
+.result-label{
+  font-size:13px;
+  font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.6px;
+  color:var(--green);
+}
+.result-price{
+  font-size:38px;
+  font-weight:800;
+  line-height:1.1;
+  margin:4px 0;
+}
+.result-sub{
+  color:#4c6357;
+  font-size:14px;
+}
+.result-details{
+  border-left:1px solid #cdebdc;
+  padding-left:25px;
+}
+.result-details div{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  padding:6px 0;
+  font-size:14px;
+}
+.result-details strong{
+  color:var(--text);
+}
+/* GROWTH */
+.section{
+  padding:65px 0;
+}
+.section.alt{
+  background:var(--light);
+}
+.section-heading{
+  max-width:720px;
+  margin-bottom:30px;
+}
+.section-heading h2{
+  margin:0 0 10px;
+  font-size:30px;
+  line-height:1.2;
+  letter-spacing:-.6px;
+}
+.section-heading p{
+  margin:0;
+  color:var(--muted);
+}
+.growth-table{
+  overflow-x:auto;
+  border:1px solid var(--border);
+  border-radius:14px;
+  background:#fff;
+}
+table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:650px;
+}
+th,td{
+  padding:15px 18px;
+  text-align:left;
+  border-bottom:1px solid var(--border);
+}
+th{
+  background:#f8fafc;
+  font-size:13px;
+  text-transform:uppercase;
+  letter-spacing:.4px;
+}
+td{
+  font-size:15px;
+}
+tr:last-child td{
+  border-bottom:0;
+}
+.total{
+  font-weight:800;
+}
+/* INFO CARDS */
+.info-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.info-card{
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:23px;
+  background:#fff;
+}
+.info-card h3{
+  margin:0 0 9px;
+  font-size:19px;
+}
+.info-card p{
+  margin:0;
+  color:var(--muted);
+  font-size:14px;
+}
+/* WHY */
+.two-column{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+  align-items:start;
+}
+.two-column h2{
+  margin:0 0 15px;
+  font-size:30px;
+  line-height:1.2;
+}
+.two-column p{
+  color:var(--muted);
+}
+.check-list{
+  list-style:none;
+  padding:0;
+  margin:0;
+}
+.check-list li{
+  padding:12px 0 12px 28px;
+  border-bottom:1px solid var(--border);
+  position:relative;
+  font-size:15px;
+}
+.check-list li::before{
+  content:"✓";
+  position:absolute;
+  left:0;
+  top:12px;
+  font-weight:800;
+  color:var(--green);
+}
+/* CTA */
+.cta{
+  background:#172033;
+  color:#fff;
+  border-radius:18px;
+  padding:38px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+}
+.cta h2{
+  margin:0 0 7px;
+  font-size:28px;
+}
+.cta p{
+  margin:0;
+  color:#c8cfdb;
+}
+.button{
+  display:inline-block;
+  background:#fff;
+  color:#172033;
+  font-weight:800;
+  padding:12px 18px;
+  border-radius:9px;
+  white-space:nowrap;
+}
+.button:hover{
+  text-decoration:none;
+  background:#f0f3f8;
+}
+/* PROVIDERS */
+.provider-links{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:12px;
+}
+.provider-link{
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:16px;
+  text-align:center;
+  font-weight:700;
+  background:#fff;
+}
+.provider-link:hover{
+  border-color:#b9c7e9;
+  text-decoration:none;
+  box-shadow:0 5px 15px rgba(20,35,70,.06);
+}
+/* DISCLOSURE */
+.disclosure{
+  padding:35px 0;
+  border-top:1px solid var(--border);
+}
+.disclosure p{
+  max-width:850px;
+  margin:0;
+  font-size:12px;
+  line-height:1.6;
+  color:var(--muted);
+}
+/* FOOTER */
+footer{
+  background:#f7f8fa;
+  border-top:1px solid var(--border);
+  padding:25px 0;
+}
+.footer-inner{
+  display:flex;
+  justify-content:space-between;
+  gap:20px;
+  flex-wrap:wrap;
+  font-size:13px;
+  color:var(--muted);
+}
+.footer-links{
+  display:flex;
+  gap:18px;
+  flex-wrap:wrap;
+}
+/* MOBILE */
+@media(max-width:800px){
+  .hero{
+    padding:45px 0 30px;
   }
-
-  .calculator-total{
+  .form-grid,
+  .result,
+  .two-column{
+    grid-template-columns:1fr;
+  }
+  .result-details{
+    border-left:0;
+    border-top:1px solid #cdebdc;
+    padding-left:0;
+    padding-top:16px;
+  }
+  .info-grid{
+    grid-template-columns:1fr;
+  }
+  .provider-links{
+    grid-template-columns:1fr 1fr;
+  }
+  .cta{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+}
+@media(max-width:500px){
+  .container{
+    width:min(100% - 22px,1100px);
+  }
+  .header-inner{
+    min-height:64px;
+  }
+  .logo{
+    font-size:20px;
+  }
+  .menu-panel{
+    right:11px;
+    top:61px;
+    width:calc(100% - 22px);
+  }
+  .hero h1{
     font-size:34px;
+  }
+  .hero p{
+    font-size:16px;
+  }
+  .calculator-top,
+  .form-area{
+    padding:22px 18px;
+  }
+  .result{
+    margin:0 18px 20px;
+    padding:20px;
+  }
+  .result-price{
+    font-size:32px;
+  }
+  .section{
+    padding:48px 0;
+  }
+  .provider-links{
+    grid-template-columns:1fr;
+  }
+  .cta{
+    padding:27px 22px;
   }
 }
 </style>
 </head>
-
 <body>
-
-<main class="wrap">
-
-<nav class="nav">
-
-<a class="brand" href="index.html">
-  SaaS Real Cost
-</a>
-
-<div class="navlinks">
-  <a href="index.html">Home</a>
-  <a href="real-cost-scores-crm.html">CRM Scores</a>
-  <a href="hubspot-real-cost.html">HubSpot</a>
-  <a href="pipedrive-real-cost.html">Pipedrive</a>
-</div>
-
-</nav>
-
-
-<article class="article">
-
-<section class="article-hero">
-
-<div class="eyebrow">CRM COST CALCULATOR</div>
-
-<h1>What could your CRM actually cost?</h1>
-
-<p class="article-intro">
-  Use this simple calculator to estimate your recurring CRM cost based
-  on seats and price per seat.
-</p>
-
-<div class="price-date">
-
-<strong>Pricing checked today — September 15, 2026.</strong><br>
-
-The calculator uses current example prices checked today.
-SaaS pricing can change at any time and may already be different
-the next day. Always verify the provider's current pricing before
-making a purchase.
-
-</div>
-
-</section>
-
-
-<section>
-
-<div class="calculator-card">
-
-<h2>Calculate your CRM cost</h2>
-
-<div class="calculator-field">
-
-<label class="label" for="provider">
-Provider
-</label>
-
-<select id="provider">
-
-<option value="pipedrive">Pipedrive — $14/seat/month</option>
-
-<option value="hubspot">
-HubSpot Starter — $7/seat/month
-</option>
-
-<option value="custom">
-Custom price
-</option>
-
-</select>
-
-</div>
-
-
-<div class="calculator-field">
-
-<label class="label" for="seats">
-Number of seats
-</label>
-
-<input
-  id="seats"
-  type="number"
-  min="1"
-  step="1"
-  value="5"
->
-
-</div>
-
-
-<div class="calculator-field">
-
-<label class="label" for="price">
-Price per seat per month
-</label>
-
-<input
-  id="price"
-  type="number"
-  min="0"
-  step="0.01"
-  value="14"
->
-
-</div>
-
-
-<button
-  class="btn"
-  type="button"
-  id="calculate"
->
-  Calculate real cost →
+<header class="site-header">
+  <div class="container header-inner">
+<a class="logo" href="/">SaaS<span>RealCost</span></a>
+<button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="menuPanel">
+  <span class="menu-icon">☰</span>
+  Menu
 </button>
-
-
-<div
-  class="calculator-result"
-  id="result"
->
-
-<div class="calculator-result-label">
-Estimated monthly cost
+  </div>
+  <div class="menu-panel" id="menuPanel">
+<div class="menu-group">
+  <div class="menu-title">Real Cost Scores</div>
+  <a href="/real-cost-scores.html">Real Cost Scores</a>
+  <a href="/real-cost-methodology-v2">Real Cost Methodology</a>
+  <a href="/pricing-change-log">Pricing Change Log</a>
+  <a href="/crm-real-cost-scenarios">CRM Real Cost Scenarios</a>
 </div>
-
-<div
-  class="calculator-total"
-  id="monthly"
->
-$70.00
+<div class="menu-group">
+  <div class="menu-title">Comparisons & Categories</div>
+  <a href="/guide-crm.html">CRM Guide</a>
+  <a href="/guide-hosting.html">Hosting Guide</a>
+  <a href="/guide-email-marketing.html">Email Marketing Guide</a>
+  <a href="/guide-business-software.html">Business Software Guide</a>
 </div>
-
-<div
-  class="calculator-per-seat"
-  id="annual"
->
-Estimated annual cost: $840.00
+<div class="menu-group">
+  <div class="menu-title">Buyer Guides</div>
+  <a href="/saas-buying-commitment-checklist">SaaS Buying Commitment Checklist</a>
+  <a href="/guide-hosting-small-business.html">Hosting for Small Business</a>
+  <a href="/guide-hosting-beginners.html">Hosting for Beginners</a>
+  <a href="/guide-hosting-cheap.html">Cheap Hosting Guide</a>
+  <a href="/web-hosting-costs-explained">Web Hosting Costs Explained</a>
 </div>
-
+<div class="menu-group">
+  <div class="menu-title">Provider Research</div>
+  <a href="/pipedrive-real-cost.html">Pipedrive Real Cost</a>
+  <a href="/zoho-crm-real-cost.html">Zoho CRM Real Cost</a>
+  <a href="/freshsales-real-cost">Freshsales Real Cost</a>
+  <a href="/monday-crm-real-cost.html">monday CRM Real Cost</a>
+  <a href="/hubspot-real-cost.html">HubSpot Real Cost</a>
+  <a href="/bluehost-real-cost">Bluehost Real Cost</a>
+  <a href="/kit-real-cost">Kit Real Cost</a>
 </div>
-
+<div class="menu-group">
+  <div class="menu-title">Cancellation & Renewal</div>
+  <a href="/hubspot-cancellation-hidden-fees">HubSpot Cancellation</a>
+  <a href="/pipedrive-cancellation-hidden-fees">Pipedrive Cancellation</a>
+  <a href="/zoho-cancellation-hidden-fees">Zoho Cancellation</a>
+  <a href="/freshsales-cancellation-hidden-fees">Freshsales Cancellation</a>
+  <a href="/monday-cancellation-hidden-fees">monday Cancellation</a>
+  <a href="/bluehost-renewal-hidden-fees">Bluehost Renewal</a>
+  <a href="/kit-cancellation-hidden-fees">Kit Cancellation</a>
 </div>
-
-</section>
-
-
-<section style="margin-top:45px">
-
-<h2>What this calculator does — and doesn't — include</h2>
-
+<div class="menu-group">
+  <div class="menu-title">Tools & Information</div>
+  <a href="/real-cost-report">Live Pricing Reporter</a>
+  <a href="/crm-cost-calculator">CRM Cost Calculator</a>
+  <a href="/about.html">About SaaSRealCost</a>
+  <a href="/subscribe.html">Subscribe</a>
+</div>
+  </div>
+</header>
+<main>
+<section class="hero">
+  <div class="container">
+    <div class="eyebrow">CRM Cost Calculator</div>
+<h1>What will your CRM really cost?</h1>
 <p>
-  This calculator is intentionally simple. It shows the recurring
-  seat-based subscription cost.
+  Enter your team size and CRM price to estimate your monthly and annual cost.
+  Then see how the cost changes as your team grows.
 </p>
-
-<p>
-  It does not automatically include VAT, taxes, add-ons, onboarding,
-  usage-based charges, discounts, implementation or other provider-specific
-  costs.
-</p>
-
-<p>
-  Those factors are exactly why SaaS Real Cost looks beyond the
-  headline subscription price.
-</p>
-
+  </div>
 </section>
-
-
-<section style="margin-top:45px">
-
-<div class="card">
-
-<h2>Compare the providers</h2>
-
-<p class="muted">
-  See the pricing context and Real Cost framework behind the numbers.
-</p>
-
-<a
-  class="btn secondary"
-  href="real-cost-scores-crm.html"
->
-  Compare CRM Real Cost Scores →
-</a>
-
+<section class="calculator-section">
+  <div class="container">
+<div class="calculator">
+  <div class="calculator-top">
+    <h2>Calculate your CRM cost</h2>
+    <p>
+      Start with a provider and adjust the numbers to match your situation.
+    </p>
+  </div>
+  <div class="form-area">
+    <div class="form-grid">
+      <div class="field">
+        <label for="provider">CRM provider</label>
+        <select id="provider">
+          <option value="pipedrive">Pipedrive — $14/user/month</option>
+          <option value="zoho">Zoho CRM — $14/user/month</option>
+          <option value="freshsales">Freshsales — $9/user/month</option>
+          <option value="monday">monday CRM — $12/seat/month</option>
+          <option value="hubspot">HubSpot Sales Hub — $20/user/month</option>
+          <option value="custom">Custom price</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="users">Number of users</label>
+        <input
+          id="users"
+          type="number"
+          min="1"
+          max="1000"
+          value="5"
+        >
+        <small>
+          Enter the number of people who need a paid CRM seat.
+        </small>
+      </div>
+      <div class="field">
+        <label for="price">Price per user / seat per month</label>
+        <input
+          id="price"
+          type="number"
+          min="0"
+          step="0.01"
+          value="14"
+        >
+        <small>
+          Adjust this if your actual plan price is different.
+        </small>
+      </div>
+      <div class="field">
+        <label for="extras">Monthly extras</label>
+        <input
+          id="extras"
+          type="number"
+          min="0"
+          step="0.01"
+          value="0"
+        >
+        <small>
+          Add-ons, extra services or other recurring CRM costs.
+        </small>
+      </div>
+      <div class="field">
+        <label for="setup">One-time setup cost</label>
+        <input
+          id="setup"
+          type="number"
+          min="0"
+          step="0.01"
+          value="0"
+        >
+        <small>
+          Optional implementation, migration or setup costs.
+        </small>
+      </div>
+      <div class="field">
+        <label for="discount">Annual discount</label>
+        <input
+          id="discount"
+          type="number"
+          min="0"
+          max="100"
+          step="0.1"
+          value="0"
+        >
+        <small>
+          Enter a discount only if it actually applies to your plan.
+        </small>
+      </div>
+    </div>
+    <div class="provider-note" id="providerNote">
+      Pipedrive is using an illustrative starting price. Always verify the current provider price before purchasing.
+    </div>
+  </div>
+  <div class="result">
+    <div>
+      <div class="result-label">Estimated monthly cost</div>
+      <div class="result-price" id="monthlyResult">$70.00</div>
+      <div class="result-sub">
+        Based on your current inputs.
+      </div>
+    </div>
+    <div class="result-details">
+      <div>
+        <span>Estimated annual cost</span>
+        <strong id="annualResult">$840.00</strong>
+      </div>
+      <div>
+        <span>First-year total incl. setup</span>
+        <strong id="firstYearResult">$840.00</strong>
+      </div>
+      <div>
+        <span>Users</span>
+        <strong id="userResult">5</strong>
+      </div>
+    </div>
+  </div>
 </div>
-
+  </div>
 </section>
-
-
-<div class="disclosure">
-
-<strong>Affiliate disclosure:</strong>
-This page contains affiliate links. If you purchase through one of
-these links, we may earn a commission at no additional cost to you.
-This does not affect our editorial recommendations.
-
+<section class="section alt">
+  <div class="container">
+<div class="section-heading">
+  <h2>What happens when your team grows?</h2>
+  <p>
+    A CRM can look inexpensive when you have only a few users.
+    The more useful question is what happens when your team gets bigger.
+  </p>
 </div>
-
-
-<a
-  class="back-link"
-  href="index.html"
->
-  ← Back to SaaS Real Cost
-</a>
-
-</article>
-
-
-<footer>
-  © 2026 SaaS Real Cost. All rights reserved.
-</footer>
-
+<div class="growth-table">
+  <table>
+    <thead>
+      <tr>
+        <th>Team size</th>
+        <th>Users</th>
+        <th>Monthly software cost</th>
+        <th>Estimated annual cost</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Small team</td>
+        <td>5</td>
+        <td id="growth5">$70.00</td>
+        <td id="growth5annual">$840.00</td>
+      </tr>
+      <tr>
+        <td>Growing team</td>
+        <td>10</td>
+        <td id="growth10">$140.00</td>
+        <td id="growth10annual">$1,680.00</td>
+      </tr>
+      <tr>
+        <td>Larger team</td>
+        <td>25</td>
+        <td id="growth25">$350.00</td>
+        <td id="growth25annual">$4,200.00</td>
+      </tr>
+      <tr>
+        <td>Large team</td>
+        <td>50</td>
+        <td id="growth50">$700.00</td>
+        <td id="growth50annual">$8,400.00</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+<p style="font-size:13px;color:#667085;margin-top:12px;">
+  These figures are estimates based on the price currently entered in the calculator.
+  They do not automatically account for provider-specific volume pricing, minimum seats,
+  plan upgrades or feature-based add-ons.
+</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+<div class="section-heading">
+  <h2>Why the starting price isn't the whole story</h2>
+  <p>
+    Two CRMs with a similar advertised price can produce very different costs
+    once your team, requirements and usage increase.
+  </p>
+</div>
+<div class="info-grid">
+  <div class="info-card">
+    <h3>Users and growth</h3>
+    <p>
+      Per-user pricing scales with your team. A small difference in price can
+      become significant when you have 10, 25 or 50 users.
+    </p>
+  </div>
+  <div class="info-card">
+    <h3>Add-ons</h3>
+    <p>
+      Phone credits, AI features, automation, storage and other extras can
+      increase the real cost beyond the base subscription.
+    </p>
+  </div>
+  <div class="info-card">
+    <h3>Plan upgrades</h3>
+    <p>
+      Your initial plan may work today but not later. Advanced reporting,
+      automation or administration can require a higher tier.
+    </p>
+  </div>
+</div>
+  </div>
+</section>
+<section class="section alt">
+  <div class="container">
+<div class="two-column">
+  <div>
+    <h2>Use the calculator as a starting point</h2>
+    <p>
+      The calculator gives you a quick cost estimate. It is not intended to
+      replace detailed provider research.
+    </p>
+    <p>
+      Before choosing a CRM, check the plan limits, billing terms, required
+      features, additional charges and what happens when your team grows.
+    </p>
+    <p>
+      That is why SaaSRealCost separates the basic subscription price from
+      the broader <strong>Real Cost</strong> of using a provider.
+    </p>
+  </div>
+  <div>
+    <ul class="check-list">
+      <li>Calculate the cost for your actual team size.</li>
+      <li>Test what happens at 5, 10, 25 and 50 users.</li>
+      <li>Add recurring extras if you know them.</li>
+      <li>Include one-time setup or migration costs.</li>
+      <li>Then compare the provider's broader Real Cost Score.</li>
+    </ul>
+  </div>
+</div>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+<div class="section-heading">
+  <h2>Compare CRM providers after calculating your cost</h2>
+  <p>
+    Price is only one part of the decision. SaaSRealCost also looks at growth
+    cost, hidden extras, pricing transparency and ease of exit.
+  </p>
+</div>
+<div class="provider-links">
+  <a class="provider-link" href="/pipedrive-real-cost.html">
+    Pipedrive
+  </a>
+  <a class="provider-link" href="/zoho-crm-real-cost.html">
+    Zoho CRM
+  </a>
+  <a class="provider-link" href="/freshsales-real-cost">
+    Freshsales
+  </a>
+  <a class="provider-link" href="/monday-crm-real-cost.html">
+    monday CRM
+  </a>
+  <a class="provider-link" href="/hubspot-real-cost.html">
+    HubSpot
+  </a>
+</div>
+  </div>
+</section>
+<section class="section alt">
+  <div class="container">
+<div class="cta">
+  <div>
+    <h2>Want the bigger picture?</h2>
+    <p>
+      See how the major CRM providers compare across all five Real Cost factors.
+    </p>
+  </div>
+  <a class="button" href="/real-cost-scores.html">
+    Compare Real Cost Scores →
+  </a>
+</div>
+  </div>
+</section>
+<section class="disclosure">
+  <div class="container">
+<p>
+  <strong>Affiliate disclosure:</strong>
+  Some links on SaaSRealCost may be affiliate links. If you purchase through
+  one of these links, SaaSRealCost may earn a commission at no additional cost
+  to you. Affiliate relationships do not determine our scoring or editorial
+  conclusions. Prices and terms can change, so verify current details with the
+  provider before making a purchase.
+</p>
+  </div>
+</section>
 </main>
-
-
+<footer>
+  <div class="container footer-inner">
+<div>
+  © 2026 SaaSRealCost
+</div>
+<div class="footer-links">
+  <a href="/about.html">About</a>
+  <a href="/real-cost-methodology-v2">Methodology</a>
+  <a href="/real-cost-report">Live Pricing</a>
+  <a href="/subscribe.html">Subscribe</a>
+</div>
+  </div>
+</footer>
 <script>
-
-const provider =
-  document.getElementById("provider");
-
-const seats =
-  document.getElementById("seats");
-
-const price =
-  document.getElementById("price");
-
-const calculate =
-  document.getElementById("calculate");
-
-const monthly =
-  document.getElementById("monthly");
-
-const annual =
-  document.getElementById("annual");
-
-
-function formatCurrency(value){
-
-  return new Intl.NumberFormat(
-    "en-US",
-    {
-      style:"currency",
-      currency:"USD",
-      minimumFractionDigits:2,
-      maximumFractionDigits:2
-    }
-  ).format(value);
-
+const provider = document.getElementById("provider");
+const users = document.getElementById("users");
+const price = document.getElementById("price");
+const extras = document.getElementById("extras");
+const setup = document.getElementById("setup");
+const discount = document.getElementById("discount");
+const monthlyResult = document.getElementById("monthlyResult");
+const annualResult = document.getElementById("annualResult");
+const firstYearResult = document.getElementById("firstYearResult");
+const userResult = document.getElementById("userResult");
+const providerNote = document.getElementById("providerNote");
+const providerPrices = {
+  pipedrive: 14,
+  zoho: 14,
+  freshsales: 9,
+  monday: 12,
+  hubspot: 20
+};
+const providerNotes = {
+  pipedrive:
+    "Pipedrive is using an illustrative starting price. Always verify the current provider price before purchasing.",
+  zoho:
+    "Zoho CRM is using an illustrative starting price. Your actual cost can depend on plan, billing term and required features.",
+  freshsales:
+    "Freshsales is using an illustrative Growth-plan price. Check the current plan details and any additional services you need.",
+  monday:
+    "monday CRM is using an illustrative starting price. Actual pricing can depend on plan, seats and billing term.",
+  hubspot:
+    "HubSpot is using an illustrative Sales Hub starting price. Check the current plan, billing structure and required features before purchasing.",
+  custom:
+    "Enter the actual price you are considering. The calculator will use your custom figure."
+};
+function money(value){
+  return "$" + Number(value).toLocaleString("en-US", {
+    minimumFractionDigits:2,
+    maximumFractionDigits:2
+  });
 }
-
-
-function updateProviderPrice(){
-
-  if(provider.value === "pipedrive"){
-
-    price.value = "14";
-
-  }
-
-  else if(provider.value === "hubspot"){
-
-    price.value = "7";
-
-  }
-
-  else if(provider.value === "custom"){
-
-    price.value = "";
-
-    price.focus();
-
-  }
-
-  calculateCost();
-
+function getNumber(element){
+  const value = parseFloat(element.value);
+  return Number.isFinite(value) ? value : 0;
 }
-
-
-function calculateCost(){
-
-  const seatCount =
-    Math.max(
-      1,
-      Number(seats.value) || 1
-    );
-
-  const seatPrice =
-    Math.max(
-      0,
-      Number(price.value) || 0
-    );
-
-  const totalMonthly =
-    seatCount * seatPrice;
-
-  const totalAnnual =
-    totalMonthly * 12;
-
-
-  monthly.textContent =
-    formatCurrency(totalMonthly);
-
-
-  annual.textContent =
-    "Estimated annual cost: " +
-    formatCurrency(totalAnnual);
-
+function calculate(){
+  const userCount = Math.max(1, getNumber(users));
+  const pricePerUser = Math.max(0, getNumber(price));
+  const monthlyExtras = Math.max(0, getNumber(extras));
+  const setupCost = Math.max(0, getNumber(setup));
+  const annualDiscount = Math.min(100, Math.max(0, getNumber(discount)));
+  const baseMonthly = userCount * pricePerUser;
+  const monthly = baseMonthly + monthlyExtras;
+  const annualBeforeDiscount = monthly * 12;
+  const annualDiscountAmount =
+    annualBeforeDiscount * (annualDiscount / 100);
+  const annual =
+    annualBeforeDiscount - annualDiscountAmount;
+  const firstYear =
+    annual + setupCost;
+  monthlyResult.textContent = money(monthly);
+  annualResult.textContent = money(annual);
+  firstYearResult.textContent = money(firstYear);
+  userResult.textContent = userCount;
+  updateGrowth(5, "growth5", "growth5annual");
+  updateGrowth(10, "growth10", "growth10annual");
+  updateGrowth(25, "growth25", "growth25annual");
+  updateGrowth(50, "growth50", "growth50annual");
 }
-
-
-provider.addEventListener(
-  "change",
-  updateProviderPrice
-);
-
-
-calculate.addEventListener(
-  "click",
-  calculateCost
-);
-
-
-seats.addEventListener(
-  "input",
-  calculateCost
-);
-
-
-price.addEventListener(
-  "input",
-  calculateCost
-);
-
-
-calculateCost();
-
+function updateGrowth(teamSize, monthlyId, annualId){
+  const pricePerUser = Math.max(0, getNumber(price));
+  const monthlyExtras = Math.max(0, getNumber(extras));
+  const annualDiscount = Math.min(100, Math.max(0, getNumber(discount)));
+  const monthly = (teamSize * pricePerUser) + monthlyExtras;
+  const annualBeforeDiscount = monthly * 12;
+  const annual =
+    annualBeforeDiscount -
+    (annualBeforeDiscount * annualDiscount / 100);
+  document.getElementById(monthlyId).textContent = money(monthly);
+  document.getElementById(annualId).textContent = money(annual);
+}
+provider.addEventListener("change", function(){
+  const selected = provider.value;
+  if(selected !== "custom"){
+    price.value = providerPrices[selected];
+  }
+  providerNote.textContent = providerNotes[selected];
+  calculate();
+});
+users.addEventListener("input", calculate);
+price.addEventListener("input", calculate);
+extras.addEventListener("input", calculate);
+setup.addEventListener("input", calculate);
+discount.addEventListener("input", calculate);
+/* MENU */
+const menuButton = document.getElementById("menuButton");
+const menuPanel = document.getElementById("menuPanel");
+menuButton.addEventListener("click", function(){
+  const open = menuPanel.classList.toggle("open");
+  menuButton.setAttribute(
+    "aria-expanded",
+    open ? "true" : "false"
+  );
+});
+document.addEventListener("click", function(event){
+  if(
+    !menuPanel.contains(event.target) &&
+    !menuButton.contains(event.target)
+  ){
+    menuPanel.classList.remove("open");
+    menuButton.setAttribute("aria-expanded","false");
+  }
+});
+calculate();
 </script>
-
 </body>
 </html>
