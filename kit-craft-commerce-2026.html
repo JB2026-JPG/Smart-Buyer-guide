@@ -3,234 +3,1080 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kit Just Made Your Email List a Lot More Valuable: Everything New From Craft + Commerce 2026 | SaaSRealCost</title>
-<meta name="description" content="Kit announced Subscriber Signals, Kit MCP, Newsletter Sponsorships and more at Craft + Commerce 2026. Here's what's new, what it costs, and whether it's worth trying.">
-<link rel="stylesheet" href="style.css">
+
+<title>Kit Craft + Commerce 2026: What's New and What It Really Costs | SaaSRealCost</title>
+
+<meta name="description"
+content="Kit's Craft + Commerce 2026 launches include Subscriber Signals, Kit MCP, Engagement Analytics, Newsletter Sponsorships and more. See what's new, what each feature costs and whether Kit is worth considering.">
+
+<link rel="canonical" href="https://saasrealcost.com/kit-craft-commerce-2026">
+
+<link rel="stylesheet" href="/style.css">
+
+<style>
+:root{
+  --src-ink:#172033;
+  --src-muted:#667085;
+  --src-blue:#1769e0;
+  --src-blue-dark:#0f56bd;
+  --src-border:#e4e8ef;
+  --src-soft:#f7f9fc;
+  --src-white:#ffffff;
+  --src-green:#157347;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0 !important;
+  color:var(--src-ink) !important;
+  background:#ffffff !important;
+  font-family:Arial,Helvetica,sans-serif !important;
+  line-height:1.65;
+}
+
+.wrap{
+  width:min(1080px,calc(100% - 40px));
+  margin:0 auto;
+}
+
+.nav{
+  min-height:68px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  border-bottom:1px solid var(--src-border);
+  background:#ffffff;
+}
+
+.brand{
+  color:var(--src-ink) !important;
+  text-decoration:none;
+  font-weight:800;
+  font-size:21px;
+  letter-spacing:-.4px;
+}
+
+.navlinks{
+  display:flex;
+  align-items:center;
+  gap:22px;
+  flex-wrap:wrap;
+}
+
+.navlinks a{
+  color:var(--src-muted) !important;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:600;
+}
+
+.navlinks a:hover{
+  color:var(--src-blue) !important;
+}
+
+.hero{
+  padding:68px 0 58px;
+  background:#ffffff;
+  border-bottom:1px solid var(--src-border);
+}
+
+.eyebrow{
+  display:inline-block;
+  margin-bottom:15px;
+  color:var(--src-blue);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.12em;
+}
+
+h1{
+  max-width:900px;
+  margin:0;
+  color:var(--src-ink);
+  font-size:clamp(36px,5vw,56px);
+  line-height:1.08;
+  letter-spacing:-1.7px;
+}
+
+h2{
+  margin:0 0 14px;
+  color:var(--src-ink);
+  font-size:clamp(28px,4vw,38px);
+  line-height:1.15;
+  letter-spacing:-.8px;
+}
+
+h3{
+  margin:10px 0 8px;
+  color:var(--src-ink);
+  font-size:21px;
+  line-height:1.25;
+}
+
+p{
+  margin:0 0 17px;
+}
+
+.lead{
+  max-width:800px;
+  margin:22px 0 0;
+  color:var(--src-muted);
+  font-size:19px;
+  line-height:1.65;
+}
+
+.small{
+  font-size:13px;
+}
+
+.muted{
+  color:var(--src-muted);
+}
+
+.section{
+  padding:54px 0;
+}
+
+.card{
+  background:#ffffff !important;
+  border:1px solid var(--src-border);
+  border-radius:14px;
+  padding:26px;
+  box-shadow:0 4px 16px rgba(23,32,51,.035);
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+  margin-top:25px;
+}
+
+.stat{
+  margin:10px 0 8px;
+  color:var(--src-blue);
+  font-size:30px;
+  font-weight:800;
+  letter-spacing:-.8px;
+}
+
+.pill{
+  display:inline-block;
+  padding:5px 9px;
+  border-radius:999px;
+  background:#eef5ff;
+  color:var(--src-blue);
+  font-size:11px;
+  font-weight:800;
+  letter-spacing:.08em;
+}
+
+.actions{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:22px;
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:44px;
+  padding:0 18px;
+  border-radius:8px;
+  background:var(--src-blue);
+  color:#ffffff !important;
+  text-decoration:none;
+  font-weight:700;
+  font-size:14px;
+  border:1px solid var(--src-blue);
+}
+
+.btn:hover{
+  background:var(--src-blue-dark);
+  border-color:var(--src-blue-dark);
+}
+
+.btn.secondary{
+  background:#ffffff;
+  color:var(--src-blue) !important;
+  border-color:#cdd8e8;
+}
+
+.btn.secondary:hover{
+  background:#f7f9fc;
+}
+
+.notice{
+  margin:24px 0;
+  padding:20px 22px;
+  background:#f7f9fc;
+  border:1px solid var(--src-border);
+  border-left:4px solid var(--src-blue);
+  border-radius:10px;
+}
+
+.op{
+  margin:14px 0;
+  padding:19px 21px;
+  background:#ffffff;
+  border:1px solid var(--src-border);
+  border-radius:11px;
+}
+
+.op strong{
+  color:var(--src-ink);
+}
+
+ul{
+  padding-left:22px;
+}
+
+li{
+  margin:9px 0;
+}
+
+.price-table{
+  width:100%;
+  border-collapse:collapse;
+  margin-top:24px;
+  background:#ffffff;
+  border:1px solid var(--src-border);
+  border-radius:12px;
+  overflow:hidden;
+}
+
+.price-table th,
+.price-table td{
+  padding:15px 16px;
+  border-bottom:1px solid var(--src-border);
+  text-align:left;
+  vertical-align:top;
+}
+
+.price-table th{
+  background:var(--src-soft);
+  color:var(--src-ink);
+  font-size:13px;
+}
+
+.price-table td{
+  font-size:14px;
+}
+
+.price-table tr:last-child td{
+  border-bottom:none;
+}
+
+.score-comparison-link{
+  padding-top:20px;
+}
+
+.score-comparison-card{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:30px;
+  padding:30px;
+  background:#f7f9fc;
+  border:1px solid var(--src-border);
+  border-radius:16px;
+}
+
+.score-comparison-card h2{
+  margin-top:10px;
+}
+
+footer{
+  margin-top:40px;
+  padding:38px 0;
+  background:#f7f9fc;
+  border-top:1px solid var(--src-border);
+  color:var(--src-muted);
+  font-size:13px;
+}
+
+footer a{
+  color:var(--src-blue) !important;
+  text-decoration:none;
+}
+
+@media(max-width:800px){
+  .nav{
+    padding:14px 0;
+    align-items:flex-start;
+  }
+
+  .navlinks{
+    gap:10px 15px;
+  }
+
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .score-comparison-card{
+    flex-direction:column;
+    align-items:flex-start;
+  }
+
+  .price-table{
+    display:block;
+    overflow-x:auto;
+    white-space:normal;
+  }
+}
+
+@media(max-width:560px){
+  .wrap{
+    width:min(100% - 28px,1080px);
+  }
+
+  .hero{
+    padding:48px 0 42px;
+  }
+
+  .section{
+    padding:42px 0;
+  }
+
+  .nav{
+    display:block;
+  }
+
+  .brand{
+    display:block;
+    margin-bottom:12px;
+  }
+
+  .navlinks{
+    display:flex;
+  }
+
+  h1{
+    letter-spacing:-1px;
+  }
+
+  .card{
+    padding:21px;
+  }
+}
+</style>
 </head>
+
 <body>
 
 <div class="wrap">
   <nav class="nav">
     <a class="brand" href="/">SaaSRealCost</a>
+
     <div class="navlinks">
-      <a href="/real-cost-scores.html">Real Cost Score</a>
-      <a href="/guide-crm.html">Guides</a>
+      <a href="/real-cost-scores">Real Cost Score</a>
+      <a href="/guide-email-marketing">Guides</a>
       <a href="/#calculator">Calculator</a>
-      <a href="/real-cost-report.html">Live Pricing</a>
-      <a href="/about.html">About</a>
+      <a href="/real-cost-report">Live Pricing</a>
+      <a href="/about">About</a>
     </div>
   </nav>
 </div>
 
 <header class="hero">
   <div class="wrap">
-    <div class="eyebrow">LATEST INSIGHT · SEPTEMBER 15, 2026</div>
-    <h1>Kit Just Made Your Email List a Lot More Valuable</h1>
-    <p class="lead">Everything new from Craft + Commerce 2026 — Subscriber Signals, Kit MCP, Newsletter Sponsorships, and what it all actually costs.</p>
+
+    <div class="eyebrow">KIT PRODUCT UPDATE</div>
+
+    <h1>Kit Craft + Commerce 2026: What's New and What It Really Costs</h1>
+
+    <p class="lead">
+      Kit expanded well beyond traditional email marketing with Subscriber Signals,
+      Kit MCP, Engagement Analytics, Newsletter Sponsorships, abandoned checkout
+      and a growing creator-focused app ecosystem.
+    </p>
+
+    <div class="actions">
+      <a class="btn"
+         href="https://partners.kit.com/sf35s0p1xm0a"
+         target="_blank"
+         rel="nofollow sponsored noopener">
+        Try Kit Free →
+      </a>
+
+      <a class="btn secondary" href="/kit-real-cost">
+        See Kit Real Cost →
+      </a>
+    </div>
+
   </div>
 </header>
 
 <div class="wrap">
 
-  <div class="card" style="margin-bottom:28px;">
+  <div class="card" style="margin-top:32px;margin-bottom:28px;">
+
     <span class="pill">QUICK TAKE</span>
-    <p style="margin:14px 0 0;">If you're starting a list from scratch, Kit's free plan (up to 10,000 subscribers) makes this an easy tool to try before you've spent a cent — see the pricing breakdown below.</p>
+
+    <p style="margin:14px 0 0;">
+      Kit has become a much broader creator platform. The free plan still allows
+      creators to start with up to 10,000 subscribers, while paid plans add
+      automation, Kit MCP, advanced analytics, Subscriber Signals and other
+      growth and monetization tools.
+    </p>
+
     <div class="actions">
-      <a class="btn" href="https://partners.kit.com/sf35s0p1xm0a">Try Kit Free →</a>
+
+      <a class="btn"
+         href="https://partners.kit.com/sf35s0p1xm0a"
+         target="_blank"
+         rel="nofollow sponsored noopener">
+        Start Free on Kit →
+      </a>
+
     </div>
+
   </div>
 
-  <p class="small muted">Affiliate disclosure: This page contains affiliate links. If you purchase through one of these links, we may earn a commission at no additional cost to you. This does not affect our editorial recommendations.</p>
+  <p class="small muted">
+    Affiliate disclosure: This page contains affiliate links. If you purchase
+    through one of these links, we may earn a commission at no additional cost
+    to you. This does not affect our editorial recommendations.
+  </p>
 
-  <p>If you're a creator, solopreneur, or small business owner who lives and dies by your email list, you'll want to pay attention to what just happened at Craft + Commerce 2026.</p>
+  <p>
+    Kit — formerly known as ConvertKit — has expanded its platform significantly
+    around the needs of creators, newsletter businesses and digital entrepreneurs.
+  </p>
 
-  <p>Kit — the platform formerly known as ConvertKit — used its flagship event to announce one of its biggest waves of product launches yet.</p>
+  <p>
+    Its Craft + Commerce 2026 product launches introduced a collection of features
+    covering subscriber intelligence, analytics, AI, monetization, commerce,
+    automation and integrations.
+  </p>
 
-  <p>We've gone through the announcements to break down what's actually new, who it's for, what it costs, and whether Kit deserves a serious look if you're evaluating email marketing tools right now.</p>
+  <p>
+    The important question for buyers is not simply how many features Kit added.
+    It is whether those features create enough value to justify moving from the
+    free plan to a paid plan as your audience grows.
+  </p>
 
 </div>
 
 <section class="section">
   <div class="wrap">
-    <h2>What Kit Actually Costs</h2>
-    <p class="muted">Before diving into the new features, here's the pricing context that matters most when you're comparing tools.</p>
+
+    <h2>What Kit Costs Now</h2>
+
+    <p class="muted">
+      Kit's pricing is based on subscriber count, so the cost can change as your
+      audience grows. At 1,000 subscribers, the current standard starting prices
+      are $33/month for Creator and $66/month for Pro when billed monthly.
+    </p>
 
     <div class="grid">
+
       <div class="card">
         <span class="pill">FREE</span>
-        <h3>Newsletter</h3>
-        <div class="stat">$0</div>
-        <p class="muted small">Up to 10,000 subscribers. 1 basic automation included.</p>
+        <h3>Free Plan</h3>
+
+        <div class="stat">$0/mo</div>
+
+        <p class="muted small">
+          Up to 10,000 subscribers. Unlimited landing pages, forms and broadcasts,
+          plus audience tagging and segmentation.
+        </p>
       </div>
+
       <div class="card">
         <span class="pill">CREATOR</span>
-        <h3>From $33–39/mo</h3>
-        <div class="stat">1,000</div>
-        <p class="muted small">Scales with list size. Lower rate on annual billing.</p>
+        <h3>Creator</h3>
+
+        <div class="stat">$33/mo</div>
+
+        <p class="muted small">
+          Starting price at 1,000 subscribers. Adds Visual Automations,
+          sequences, Kit MCP and additional creator features.
+        </p>
       </div>
+
       <div class="card">
-        <span class="pill">CREATOR PRO</span>
-        <h3>From $66–79/mo</h3>
-        <div class="stat">1,000</div>
-        <p class="muted small">Advanced features. Subscriber-based pricing.</p>
+        <span class="pill">PRO</span>
+        <h3>Creator Pro</h3>
+
+        <div class="stat">$66/mo</div>
+
+        <p class="muted small">
+          Starting price at 1,000 subscribers. Adds Subscriber Signals,
+          Engagement Analytics, advanced reporting and other Pro features.
+        </p>
       </div>
+
     </div>
 
-    <p style="margin-top:18px;">The free plan is generous compared to most competitors — Mailchimp's free tier, for example, currently caps out at 250 contacts. For anyone still building a list, that's a meaningful difference in how long you can stay on $0/month.</p>
+    <p style="margin-top:20px;">
+      Kit's pricing page currently shows the standard starting prices above,
+      while promotional discounts may temporarily reduce the amount paid during
+      an introductory period. Promotions should therefore be treated separately
+      from the underlying plan price.
+    </p>
 
     <div class="actions">
-      <a class="btn secondary" href="https://partners.kit.com/sf35s0p1xm0a">See Kit's free plan →</a>
+
+      <a class="btn secondary"
+         href="https://partners.kit.com/sf35s0p1xm0a"
+         target="_blank"
+         rel="nofollow sponsored noopener">
+        Check Kit's Current Pricing →
+      </a>
+
     </div>
+
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <h2>What Was Announced at Craft + Commerce 2026?</h2>
-    <p>Kit's message this year is simple: your email list is more valuable than you think.</p>
-    <p>Instead of introducing just one headline feature, Kit announced a broad collection of updates covering subscriber intelligence, analytics, AI, monetization, automation, landing pages and integrations.</p>
 
-    <p><strong>Here are the biggest changes:</strong></p>
+    <h2>What Did Kit Launch?</h2>
+
+    <p>
+      The Craft + Commerce 2026 releases were broader than a normal email
+      marketing feature update. Kit introduced or expanded tools across audience
+      intelligence, AI, analytics, monetization, commerce and integrations.
+    </p>
 
     <div class="op">
-      <strong>Subscriber Signals</strong> — deeper subscriber intelligence that can help creators understand who is actually on their list, including professional, demographic and social information.
-    </div>
-    <div class="op">
-      <strong>Kit MCP</strong> — connects AI tools such as ChatGPT, Claude, Gemini and Cursor directly with Kit, allowing AI to work with real Kit data and perform supported actions with user-controlled permissions.
-    </div>
-    <div class="op">
-      <strong>Engagement Analytics</strong> — new reporting that shows how subscriber engagement changes over time and which sources bring in subscribers who actually stick around.
-    </div>
-    <div class="op">
-      <strong>Newsletter Sponsorships</strong> — a built-in way for eligible creators to find sponsorship opportunities and monetize their newsletters.
-    </div>
-    <div class="op">
-      <strong>Abandoned Checkout</strong> — automated recovery emails for abandoned purchases connected through Shopify, Fourthwall and Wix.
-    </div>
-    <div class="op">
-      <strong>New Landing Page Editor</strong> — a rebuilt landing-page editor with templates, customization options and Kit automation built directly into the experience.
-    </div>
-    <div class="op">
-      <strong>New App Store integrations</strong> — new integrations covering CRM, memberships, events, SMS and other parts of a creator's business.
+      <strong>Subscriber Signals</strong> — enriches subscriber information with
+      professional, demographic and social context and combines it with Kit
+      engagement data.
     </div>
 
-    <p style="margin-top:18px;">Kit also highlighted additional integrations and creator-focused infrastructure, showing that the platform is expanding beyond traditional email marketing.</p>
+    <div class="op">
+      <strong>Kit MCP</strong> — connects AI tools such as ChatGPT, Claude,
+      Gemini and Cursor with Kit so creators can work with their actual Kit
+      account and data.
+    </div>
+
+    <div class="op">
+      <strong>Engagement Analytics</strong> — provides deeper reporting on
+      subscriber engagement, audience cohorts and acquisition sources.
+    </div>
+
+    <div class="op">
+      <strong>Newsletter Sponsorships</strong> — gives eligible creators a
+      built-in way to discover and run newsletter sponsorship campaigns.
+    </div>
+
+    <div class="op">
+      <strong>Abandoned Checkout</strong> — lets creators send personalized
+      recovery emails for supported Shopify, Fourthwall and Wix purchases.
+    </div>
+
+    <div class="op">
+      <strong>New Landing Page Editor</strong> — a rebuilt landing page experience
+      with new templates and creator-focused customization.
+    </div>
+
+    <div class="op">
+      <strong>More App Store integrations</strong> — Kit expanded integrations
+      across CRM, memberships, events, SMS, social growth and other creator tools.
+    </div>
+
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <h2>Why This Matters If You're Comparing Email Tools</h2>
-    <p>Several of these updates stand out if you're comparing Kit with alternatives such as Mailchimp or Beehiiv.</p>
 
-    <ul>
-      <li><strong>Newsletter Sponsorships</strong> can turn an existing audience into another potential revenue stream.</li>
-      <li><strong>Subscriber Signals</strong> goes beyond simply counting subscribers by adding more context about the people on your list.</li>
-      <li><strong>Engagement Analytics</strong> focuses on long-term audience behavior rather than only looking at the results of an individual email.</li>
-      <li><strong>Kit MCP</strong> is particularly interesting for creators who already use AI for writing, research, analysis and marketing.</li>
-      <li><strong>Abandoned Checkout</strong> gives Kit a more direct connection between email automation and revenue recovery.</li>
-    </ul>
+    <h2>Which Features Matter Most?</h2>
 
-    <p>Taken together, these updates show that Kit is positioning itself as more than an email-sending platform. The goal is increasingly to give creators one place to manage, understand and monetize their audience.</p>
+    <p>
+      Not every new feature will matter equally to every Kit customer. The value
+      depends heavily on what you are trying to build.
+    </p>
+
+    <table class="price-table">
+
+      <thead>
+        <tr>
+          <th>Feature</th>
+          <th>Best For</th>
+          <th>Plan / Availability</th>
+          <th>Why It Matters</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr>
+          <td><strong>Subscriber Signals</strong></td>
+          <td>Creators researching their audience</td>
+          <td>Pro</td>
+          <td>Adds professional, demographic and social context to subscriber data.</td>
+        </tr>
+
+        <tr>
+          <td><strong>Kit MCP</strong></td>
+          <td>Creators using AI workflows</td>
+          <td>Creator & Pro</td>
+          <td>Allows supported AI tools to work directly with Kit data and actions.</td>
+        </tr>
+
+        <tr>
+          <td><strong>Engagement Analytics</strong></td>
+          <td>Growing newsletters</td>
+          <td>Pro</td>
+          <td>Helps identify where engaged subscribers come from and how engagement changes.</td>
+        </tr>
+
+        <tr>
+          <td><strong>Newsletter Sponsorships</strong></td>
+          <td>Creators monetizing newsletters</td>
+          <td>Creator & Pro</td>
+          <td>Creates another potential revenue stream from an established audience.</td>
+        </tr>
+
+        <tr>
+          <td><strong>Abandoned Checkout</strong></td>
+          <td>Creators selling products</td>
+          <td>Creator & Pro</td>
+          <td>Connects email automation directly with purchase recovery.</td>
+        </tr>
+
+        <tr>
+          <td><strong>Landing Page Editor</strong></td>
+          <td>List builders</td>
+          <td>All plans</td>
+          <td>Lets creators build signup pages inside the same platform.</td>
+        </tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+
+    <h2>Subscriber Signals: More Context Behind Your List</h2>
+
+    <p>
+      Subscriber Signals is one of Kit's most distinctive additions.
+    </p>
+
+    <p>
+      Instead of treating every subscriber as simply another email address,
+      Signals adds additional context such as professional information,
+      location, social presence and engagement data when available.
+    </p>
+
+    <p>
+      That can be particularly useful for creators looking for potential
+      partners, sponsors, customers, affiliates or highly engaged subscribers.
+    </p>
 
     <div class="notice">
-      <strong>Our take:</strong> for a creator just getting started, the free plan alone is worth trying — you don't need to touch the paid features to see if Kit's workflow fits how you write and send. The paid tier becomes worth it once Newsletter Sponsorships or Abandoned Checkout could plausibly generate revenue for you.
+      <strong>Important:</strong>
+      Subscriber Signals is currently part of the Pro plan. Kit's current
+      documentation says it is included in Pro rather than sold as a separate
+      add-on.
     </div>
 
-    <div class="actions">
-      <a class="btn" href="https://partners.kit.com/sf35s0p1xm0a">Start free on Kit →</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+
+    <h2>Kit MCP: AI Meets Your Actual Kit Account</h2>
+
+    <p>
+      Kit MCP is arguably one of the most significant changes because it moves
+      AI beyond generic content generation.
+    </p>
+
+    <p>
+      Kit says MCP can connect supported AI tools such as ChatGPT, Claude,
+      Gemini and Cursor directly to a Kit account. Depending on the supported
+      action and permissions, creators can work with subscriber data, segments,
+      tags, broadcasts and other Kit workflows from an AI interface.
+    </p>
+
+    <p>
+      The key difference is that the AI can work with the creator's actual Kit
+      environment rather than only producing generic advice.
+    </p>
+
+    <div class="notice">
+      <strong>Current availability:</strong>
+      Kit MCP is available on the Creator and Pro plans. Kit has continued
+      expanding the MCP functionality beyond its original beta release.
     </div>
+
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <h2>Subscriber Signals: More Than Just an Email List</h2>
-    <p>One of the more interesting announcements is Subscriber Signals.</p>
-    <p>Traditional email dashboards tell you how many people opened or clicked an email. Subscriber Signals is designed to add more context about who those subscribers actually are.</p>
-    <p>Kit says the feature can surface information such as professional context, location, social reach and engagement signals, helping creators identify high-value subscribers and potential opportunities hidden inside their existing audience.</p>
-    <p class="small muted"><em>Note: Subscriber Signals is currently a Pro-plan feature — see the pricing table above for what that tier costs.</em></p>
+
+    <h2>Engagement Analytics: Measuring More Than Opens</h2>
+
+    <p>
+      Traditional email reporting often focuses heavily on individual campaign
+      metrics such as opens and clicks.
+    </p>
+
+    <p>
+      Kit's Engagement Analytics takes a broader approach by looking at audience
+      behavior over time, including engagement cohorts and subscriber sources.
+    </p>
+
+    <p>
+      That can help answer a more useful question:
+      <strong>Which sources are bringing subscribers who actually stay engaged?</strong>
+    </p>
+
+    <div class="notice">
+      <strong>Current availability:</strong>
+      Engagement Analytics is a Pro feature.
+    </div>
+
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <h2>Kit MCP: AI Can Work With Your Actual Audience Data</h2>
-    <p>Kit MCP may be the most interesting update for people following the rapid growth of AI-powered workflows.</p>
-    <p>Rather than using AI only to generate generic email copy, Kit MCP connects supported AI tools directly with a Kit account.</p>
-    <p>Depending on permissions and the supported functionality, creators can use AI to work with real subscriber data, draft broadcasts, manage tags and perform other actions without constantly switching between tools.</p>
-    <p>The important distinction is that the AI can work with the creator's actual Kit data rather than giving advice based only on generic information.</p>
+
+    <h2>Newsletter Sponsorships: Turning Attention Into Revenue</h2>
+
+    <p>
+      Kit is also making newsletter monetization a larger part of its platform.
+    </p>
+
+    <p>
+      Newsletter Sponsorships allows eligible creators to discover sponsorship
+      opportunities inside Kit and decide which offers they want to accept.
+    </p>
+
+    <p>
+      For creators with a meaningful audience, this can make the email list
+      itself a revenue-producing asset rather than only a channel for promoting
+      products or services.
+    </p>
+
+    <div class="notice">
+      <strong>Current availability:</strong>
+      Newsletter Sponsorships is available on Creator and Pro plans, subject to
+      eligibility and campaign availability.
+    </div>
+
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <h2>Newsletter Sponsorships Could Add Another Revenue Stream</h2>
-    <p>Kit is also putting more emphasis on newsletter monetization.</p>
-    <p>With Newsletter Sponsorships, eligible creators can receive sponsorship opportunities matched to their audience and content.</p>
-    <p>Creators retain control over which sponsorships they accept, while Kit handles much of the matching and administrative process.</p>
-    <p>For a creator with a growing newsletter, this could turn an audience that was previously used mainly to sell products or services into another potential source of revenue.</p>
+
+    <h2>Abandoned Checkout: Connecting Email With Commerce</h2>
+
+    <p>
+      Kit's abandoned checkout functionality is designed for creators who sell
+      products through supported commerce platforms.
+    </p>
+
+    <p>
+      When a customer adds a product to a supported Shopify, Fourthwall or Wix
+      store but does not complete the purchase, Kit can use that information in
+      automated follow-up emails.
+    </p>
+
+    <p>
+      This is important because it connects email automation directly with a
+      measurable commercial event rather than treating email as a separate
+      marketing channel.
+    </p>
+
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <h2>Abandoned Checkout: Email Meets Revenue Recovery</h2>
-    <p>Kit's abandoned checkout functionality is another practical addition.</p>
-    <p>When a subscriber starts a purchase through supported platforms such as Shopify, Fourthwall or Wix but doesn't complete it, Kit can trigger an automated recovery sequence.</p>
-    <p>The emails can use information about the products the customer abandoned, making the follow-up more relevant than a generic reminder.</p>
+
+    <h2>Kit Is Becoming More Than an Email Platform</h2>
+
+    <p>
+      The common thread across these updates is that Kit wants to become the
+      operating layer around a creator's audience.
+    </p>
+
+    <p>
+      The platform now combines email broadcasts, automations, subscriber
+      intelligence, AI connections, analytics, commerce, sponsorships and
+      integrations.
+    </p>
+
+    <p>
+      That does not automatically make Kit the best choice for everyone.
+      Additional functionality can also mean a higher subscription cost as a
+      business grows.
+    </p>
+
+    <p>
+      The real question is whether you will actually use enough of the advanced
+      functionality to justify paying for it.
+    </p>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+
+    <h2>Who Should Consider Kit?</h2>
+
+    <div class="grid">
+
+      <div class="card">
+        <span class="pill">BEST FOR</span>
+        <h3>Creators Starting Out</h3>
+        <p class="muted small">
+          The free plan provides a long runway with up to 10,000 subscribers,
+          making Kit relatively easy to test before committing to a paid plan.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="pill">BEST FOR</span>
+        <h3>Newsletter Businesses</h3>
+        <p class="muted small">
+          Sponsorships, recommendations and audience analytics become more
+          relevant once the newsletter itself becomes a business asset.
+        </p>
+      </div>
+
+      <div class="card">
+        <span class="pill">BEST FOR</span>
+        <h3>AI-Driven Workflows</h3>
+        <p class="muted small">
+          Creator and Pro customers can use Kit MCP to connect supported AI tools
+          with their Kit account.
+        </p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+
+    <h2>Before You Upgrade</h2>
+
+    <div class="op">
+      <strong>1. Look at your subscriber growth.</strong>
+      <p class="muted">
+        Kit's pricing is subscriber-based, so your long-term cost can rise as
+        your audience grows.
+      </p>
+    </div>
+
+    <div class="op">
+      <strong>2. Decide whether you need Pro.</strong>
+      <p class="muted">
+        Subscriber Signals and Engagement Analytics are important differentiators,
+        but they are Pro features.
+      </p>
+    </div>
+
+    <div class="op">
+      <strong>3. Calculate the value of automation.</strong>
+      <p class="muted">
+        If automation, commerce recovery or sponsorship revenue can produce
+        measurable returns, a paid plan can make more sense.
+      </p>
+    </div>
+
+    <div class="op">
+      <strong>4. Compare the long-term cost.</strong>
+      <p class="muted">
+        Do not compare only today's introductory price. Compare what you expect
+        to pay as your subscriber count increases.
+      </p>
+    </div>
+
   </div>
 </section>
 
 <section class="section score-comparison-link">
   <div class="wrap">
+
     <div class="score-comparison-card">
+
       <div>
-        <span class="pill">SHOULD YOU TRY KIT?</span>
-        <h2>Want to see what Kit launched?</h2>
-        <p>If your business already depends on an email list — or you're serious about building one — Kit is becoming a more interesting option. It's combining email marketing with audience intelligence, AI, analytics, monetization and commerce, and with a free plan up to 10,000 subscribers, there's little reason not to try it first.</p>
+
+        <span class="pill">KIT REAL COST</span>
+
+        <h2>Want the full cost analysis?</h2>
+
+        <p>
+          Craft + Commerce shows where Kit is going. Our Kit Real Cost analysis
+          looks at what the platform can actually cost as your audience grows,
+          including pricing, growth costs and the features that can affect the
+          buying decision.
+        </p>
+
       </div>
-      <a class="btn" href="https://partners.kit.com/sf35s0p1xm0a">Try Kit Free →</a>
+
+      <a class="btn" href="/kit-real-cost">
+        See Kit Real Cost →
+      </a>
+
     </div>
+
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
+
     <h2>Frequently Asked Questions</h2>
 
     <div class="op">
       <strong>Is Kit still ConvertKit?</strong>
-      <p class="muted">Yes. Kit is the current name of the platform formerly known as ConvertKit.</p>
+      <p class="muted">
+        Yes. Kit is the current name of the platform formerly known as ConvertKit.
+      </p>
     </div>
+
     <div class="op">
       <strong>How much does Kit cost?</strong>
-      <p class="muted">Kit's Newsletter plan is free for up to 10,000 subscribers. Paid plans start around $33–39/month for the Creator tier and $66–79/month for Creator Pro, both scaling with subscriber count. See the pricing table above for details.</p>
+      <p class="muted">
+        Kit currently offers a free plan for up to 10,000 subscribers. At 1,000
+        subscribers, the standard starting price shown by Kit is $33/month for
+        Creator and $66/month for Pro.
+      </p>
     </div>
+
     <div class="op">
-      <strong>Do I need a paid plan to use the new features?</strong>
-      <p class="muted">Feature availability varies by product and plan. Some of the new features are available on paid plans, while other tools have free functionality. Check Kit's current plan details before subscribing.</p>
+      <strong>Is Kit MCP available on the free plan?</strong>
+      <p class="muted">
+        No. Kit currently lists Kit MCP as a feature of the Creator and Pro plans.
+      </p>
     </div>
+
     <div class="op">
-      <strong>Is Kit MCP available to everyone?</strong>
-      <p class="muted">Kit MCP is available on supported paid plans. Availability and supported functionality can change as Kit continues expanding the integration.</p>
+      <strong>Is Subscriber Signals included in Creator?</strong>
+      <p class="muted">
+        No. Subscriber Signals is currently included with Kit's Pro plan.
+      </p>
     </div>
+
     <div class="op">
-      <strong>Is Subscriber Signals available on every Kit plan?</strong>
-      <p class="muted">No. Kit currently positions Subscriber Signals as a Pro feature with access requirements.</p>
+      <strong>Is Engagement Analytics included in Creator?</strong>
+      <p class="muted">
+        No. Kit currently lists Engagement Analytics as a Pro feature.
+      </p>
     </div>
+
+    <div class="op">
+      <strong>Are Newsletter Sponsorships available on Kit Creator?</strong>
+      <p class="muted">
+        Yes. Kit currently lists Newsletter Sponsorships as available on Creator
+        and Pro, subject to eligibility and available campaigns.
+      </p>
+    </div>
+
+    <div class="op">
+      <strong>Is Kit worth trying if I am just starting?</strong>
+      <p class="muted">
+        For many creators, the free plan makes Kit relatively low-risk to test.
+        The more important question is whether the paid features become valuable
+        enough to justify the subscription as your audience grows.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+
+    <div class="card">
+
+      <span class="pill">OUR TAKE</span>
+
+      <h2 style="margin-top:12px;">
+        Kit is becoming a much broader creator platform.
+      </h2>
+
+      <p>
+        The strongest additions are not simply more email features. Subscriber
+        Signals, MCP, analytics, sponsorships and commerce tools make the
+        platform increasingly useful for creators who want their email list to
+        become a central business asset.
+      </p>
+
+      <p>
+        The free plan remains a strong entry point. But once your audience grows,
+        the right decision is to compare the additional revenue or productivity
+        the paid features can create against the recurring subscription cost.
+      </p>
+
+      <div class="actions">
+
+        <a class="btn"
+           href="https://partners.kit.com/sf35s0p1xm0a"
+           target="_blank"
+           rel="nofollow sponsored noopener">
+          Try Kit Free →
+        </a>
+
+        <a class="btn secondary" href="/kit-real-cost">
+          Read the Kit Real Cost Analysis →
+        </a>
+
+      </div>
+
+    </div>
+
   </div>
 </section>
 
 <div class="wrap">
-  <p class="muted small"><em>Have you tried any of Kit's new Craft + Commerce features yet? Which one looks most useful for your list?</em></p>
+
+  <p class="muted small">
+    <em>
+      Pricing, feature availability and promotional offers can change. SaaSRealCost
+      focuses on the real cost of SaaS tools and updates this page when material
+      changes affect the buying decision.
+    </em>
+  </p>
+
 </div>
 
 <footer>
+
   <div class="wrap">
-    <p>SaaSRealCost is independent. We may earn a commission when you purchase through certain links. Providers are scored using the same five-criteria framework, and our research is published regardless of the outcome.</p>
-    <p><a href="/">SaaSRealCost</a> — Compare the real cost before you commit.</p>
+
+    <p>
+      SaaSRealCost is independent. We may earn a commission when you purchase
+      through certain links. Providers are evaluated using the same research
+      framework, and our editorial recommendations are not determined by
+      affiliate relationships.
+    </p>
+
+    <p>
+      <a href="/">SaaSRealCost</a>
+      — Compare the real cost before you commit.
+    </p>
+
   </div>
+
 </footer>
 
 </body>
