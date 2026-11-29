@@ -4,28 +4,443 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 
-<title>Freshsales Real Cost — SaaSRealCost</title>
+<title>Freshsales Real Cost: Is It Worth It?</title>
 
-<meta name="description" content="Independent SaaSRealCost analysis of the real cost of Freshsales, including growth costs, extras, transparency and ease of exit.">
+<meta name="description"
+content="Is Freshsales worth it? See Freshsales pricing, plan differences, growth costs, add-ons, the Real Cost Score, and which businesses Freshsales is best suited for.">
 
-<link rel="canonical" href="https://saasrealcost.com/">
+<link rel="canonical" href="https://saasrealcost.com/freshsales-real-cost">
 
 <style>
-:root{--blue:#2864d7;--blue-dark:#174aa8;--navy:#172033;--green:#198754;--bg:#f7f9fc;--muted:#667289;--border:#e2e7ef;--white:#fff}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--navy);line-height:1.65}a{color:inherit;text-decoration:none}.container{width:min(1160px,92%);margin:auto}
-header{background:rgba(255,255,255,.97);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20;backdrop-filter:blur(10px)}.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-size:1.25rem;font-weight:800}.logo span{color:var(--blue)}nav{display:flex;gap:20px;font-size:.93rem;font-weight:700;color:#536078}nav a:hover{color:var(--blue)}
-.hero{padding:82px 0 62px;background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}.eyebrow,.kicker{display:inline-block;color:var(--blue);font-size:.78rem;font-weight:900;letter-spacing:.7px;text-transform:uppercase;margin-bottom:14px}h1{font-size:clamp(2.45rem,5vw,4.2rem);line-height:1.05;letter-spacing:-2.4px;margin:0 0 22px}h2{font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.12;letter-spacing:-1px;margin:0 0 14px}h3{margin:0 0 9px}.lead{font-size:1.15rem;color:#59657a;max-width:720px}.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 19px;border-radius:10px;font-weight:800}.primary{background:var(--blue);color:#fff;box-shadow:0 8px 22px rgba(40,100,215,.18)}.action{background:var(--green);color:#fff;box-shadow:0 8px 22px rgba(25,135,84,.18)}.secondary{background:#fff;border:1px solid #d8dfe9}.card{background:#fff;border:1px solid var(--border);border-radius:18px;padding:28px;box-shadow:0 10px 32px rgba(30,45,70,.05)}section{padding:72px 0}.section-head{max-width:800px;margin-bottom:32px}.muted{color:var(--muted)}.dark{background:var(--navy);color:#fff}.dark .muted{color:#b9c4d5}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.score-table-wrap{overflow:auto;background:var(--navy);border-radius:18px}.score-table{width:100%;border-collapse:collapse;min-width:720px}.score-table th,.score-table td{padding:16px 18px;text-align:left;border-bottom:1px solid rgba(255,255,255,.1)}.score-table th{font-size:.75rem;text-transform:uppercase;letter-spacing:.6px;color:#aeb9cc}.score-table td{color:#dfe6f0}.score-table td:first-child{color:#fff;font-weight:800}.badge{display:inline-flex;padding:6px 10px;border-radius:999px;background:#fff;color:var(--blue-dark);font-weight:900}.provider-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.provider-card{display:flex;flex-direction:column;background:#202b40;border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:25px;color:#fff}.provider-card p{color:#bdc7d7}.provider-card ul{color:#d4dbe6;padding-left:20px;flex:1}.provider-card .btn{margin-top:18px;background:#fff;color:var(--navy)}.score{margin:8px 0 16px;padding:13px 14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:11px}.score small{display:block;color:#aeb9cc;text-transform:uppercase;font-weight:800;font-size:.7rem}.score strong{font-size:1.55rem}.factor-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.factor{background:#fff;border:1px solid var(--border);border-radius:14px;padding:18px}.factor strong{display:block;margin-bottom:7px}.notice{padding:17px 19px;background:#edf3ff;border-left:4px solid var(--blue);border-radius:8px;color:#40506b}.price-box{background:#f4f7fb;border:1px solid var(--border);border-radius:16px;padding:22px}.price-list{display:grid;gap:10px;margin-top:15px}.price-row{display:flex;justify-content:space-between;gap:15px;padding:11px 0;border-bottom:1px solid #e5eaf1}.price-row:last-child{border:0}.verdict{background:#eef8f2;border:1px solid #d4eadc;border-radius:16px;padding:24px}.calc{background:#fff;border:1px solid var(--border);border-radius:18px;padding:28px}.calc-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}.calc label{font-weight:800;font-size:.82rem}.calc input{width:100%;margin-top:6px;padding:11px;border:1px solid #d5dce7;border-radius:9px;font:inherit}.result{margin-top:20px;background:var(--navy);color:#fff;border-radius:14px;padding:20px;display:flex;justify-content:space-between;gap:20px}.result strong{font-size:1.5rem}.footer{background:#111927;color:#aeb9cc;padding:34px 0;font-size:.86rem}.footer a{color:#e0e7f0}.small{font-size:.82rem}
+:root{
+  --blue:#2864d7;
+  --blue-dark:#174aa8;
+  --navy:#172033;
+  --green:#198754;
+  --bg:#f7f9fc;
+  --muted:#667289;
+  --border:#e2e7ef;
+  --white:#fff
+}
 
-@media(max-width:900px){.hero-grid,.grid,.provider-grid{grid-template-columns:1fr 1fr}.factor-grid,.calc-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:620px){nav{display:none}.hero{padding:60px 0 45px}.grid,.provider-grid,.factor-grid,.calc-grid{grid-template-columns:1fr}.result{flex-direction:column}section{padding:58px 0}h1{letter-spacing:-1.5px}}
+*{box-sizing:border-box}
+
+html{scroll-behavior:smooth}
+
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
+  background:var(--bg);
+  color:var(--navy);
+  line-height:1.65
+}
+
+a{
+  color:inherit;
+  text-decoration:none
+}
+
+.container{
+  width:min(1160px,92%);
+  margin:auto
+}
+
+header{
+  background:rgba(255,255,255,.97);
+  border-bottom:1px solid var(--border);
+  position:sticky;
+  top:0;
+  z-index:20;
+  backdrop-filter:blur(10px)
+}
+
+.nav{
+  min-height:72px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px
+}
+
+.logo{
+  font-size:1.25rem;
+  font-weight:800
+}
+
+.logo span{
+  color:var(--blue)
+}
+
+nav{
+  display:flex;
+  gap:20px;
+  font-size:.93rem;
+  font-weight:700;
+  color:#536078
+}
+
+nav a:hover{
+  color:var(--blue)
+}
+
+.hero{
+  padding:82px 0 62px;
+  background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)
+}
+
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:50px;
+  align-items:center
+}
+
+.eyebrow,
+.kicker{
+  display:inline-block;
+  color:var(--blue);
+  font-size:.78rem;
+  font-weight:900;
+  letter-spacing:.7px;
+  text-transform:uppercase;
+  margin-bottom:14px
+}
+
+h1{
+  font-size:clamp(2.45rem,5vw,4.2rem);
+  line-height:1.05;
+  letter-spacing:-2.4px;
+  margin:0 0 22px
+}
+
+h2{
+  font-size:clamp(1.9rem,3.5vw,2.8rem);
+  line-height:1.12;
+  letter-spacing:-1px;
+  margin:0 0 14px
+}
+
+h3{
+  margin:0 0 9px
+}
+
+.lead{
+  font-size:1.15rem;
+  color:#59657a;
+  max-width:760px
+}
+
+.buttons{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:26px
+}
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:46px;
+  padding:0 19px;
+  border-radius:10px;
+  font-weight:800
+}
+
+.primary{
+  background:var(--blue);
+  color:#fff;
+  box-shadow:0 8px 22px rgba(40,100,215,.18)
+}
+
+.action{
+  background:var(--green);
+  color:#fff;
+  box-shadow:0 8px 22px rgba(25,135,84,.18)
+}
+
+.secondary{
+  background:#fff;
+  border:1px solid #d8dfe9
+}
+
+.card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:28px;
+  box-shadow:0 10px 32px rgba(30,45,70,.05)
+}
+
+section{
+  padding:72px 0
+}
+
+.section-head{
+  max-width:800px;
+  margin-bottom:32px
+}
+
+.muted{
+  color:var(--muted)
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px
+}
+
+.score-table-wrap{
+  overflow:auto;
+  background:var(--navy);
+  border-radius:18px
+}
+
+.score-table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:720px
+}
+
+.score-table th,
+.score-table td{
+  padding:16px 18px;
+  text-align:left;
+  border-bottom:1px solid rgba(255,255,255,.1)
+}
+
+.score-table th{
+  font-size:.75rem;
+  text-transform:uppercase;
+  letter-spacing:.6px;
+  color:#aeb9cc
+}
+
+.score-table td{
+  color:#dfe6f0
+}
+
+.score-table td:first-child{
+  color:#fff;
+  font-weight:800
+}
+
+.badge{
+  display:inline-flex;
+  padding:6px 10px;
+  border-radius:999px;
+  background:#fff;
+  color:var(--blue-dark);
+  font-weight:900
+}
+
+.factor-grid{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:14px
+}
+
+.factor{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:18px
+}
+
+.factor strong{
+  display:block;
+  margin-bottom:7px
+}
+
+.notice{
+  padding:17px 19px;
+  background:#edf3ff;
+  border-left:4px solid var(--blue);
+  border-radius:8px;
+  color:#40506b
+}
+
+.price-box{
+  background:#f4f7fb;
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:22px
+}
+
+.price-list{
+  display:grid;
+  gap:10px;
+  margin-top:15px
+}
+
+.price-row{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  padding:11px 0;
+  border-bottom:1px solid #e5eaf1
+}
+
+.price-row:last-child{
+  border:0
+}
+
+.verdict{
+  background:#eef8f2;
+  border:1px solid #d4eadc;
+  border-radius:16px;
+  padding:24px
+}
+
+.decision-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px
+}
+
+.decision-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:26px
+}
+
+.decision-card ul{
+  margin-bottom:0
+}
+
+.plan-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px
+}
+
+.plan-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:18px;
+  padding:25px
+}
+
+.plan-card strong.price{
+  display:block;
+  font-size:1.65rem;
+  margin:8px 0 14px;
+  color:var(--blue-dark)
+}
+
+.plan-card ul{
+  padding-left:20px
+}
+
+.cost-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px
+}
+
+.cost-card{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:22px
+}
+
+.small{
+  font-size:.82rem
+}
+
+.related-links{
+  display:grid;
+  gap:12px
+}
+
+.related-links a{
+  color:var(--blue);
+  font-weight:800
+}
+
+.footer{
+  background:#111927;
+  color:#aeb9cc;
+  padding:34px 0;
+  font-size:.86rem
+}
+
+.footer a{
+  color:#e0e7f0
+}
+
+@media(max-width:900px){
+  .hero-grid,
+  .grid,
+  .plan-grid,
+  .decision-grid{
+    grid-template-columns:1fr 1fr
+  }
+
+  .factor-grid,
+  .cost-grid{
+    grid-template-columns:repeat(2,1fr)
+  }
+}
+
+@media(max-width:620px){
+  nav{
+    display:none
+  }
+
+  .hero{
+    padding:60px 0 45px
+  }
+
+  .grid,
+  .plan-grid,
+  .decision-grid,
+  .factor-grid,
+  .cost-grid{
+    grid-template-columns:1fr
+  }
+
+  section{
+    padding:58px 0
+  }
+
+  h1{
+    letter-spacing:-1.5px
+  }
+}
 </style>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Article",
+  "headline":"Freshsales Real Cost: Is It Worth It?",
+  "description":"An independent look at Freshsales pricing, plan differences, growth costs, add-ons and who Freshsales is best suited for.",
+  "publisher":{
+    "@type":"Organization",
+    "name":"SaaSRealCost"
+  },
+  "mainEntityOfPage":{
+    "@type":"WebPage",
+    "@id":"https://saasrealcost.com/freshsales-real-cost"
+  }
+}
+</script>
+
 </head>
 
 <body>
 
 <header>
 <div class="container nav">
-<a class="logo" href="/">SaaS <span>Real Cost</span></a>
+
+<a class="logo" href="/">
+SaaS <span>Real Cost</span>
+</a>
+
 <nav>
 <a href="/real-cost-scores.html">Real Cost Scores</a>
 <a href="/#providers">Providers</a>
@@ -33,130 +448,870 @@ header{background:rgba(255,255,255,.97);border-bottom:1px solid var(--border);po
 <a href="/#real-cost-calculator">Calculator</a>
 <a href="/about.html">About</a>
 </nav>
+
 </div>
 </header>
 
+
 <main>
+
+
+<!-- HERO -->
 
 <section class="hero">
 <div class="container">
-<span class="eyebrow">CRM REAL COST RESEARCH</span>
-<h1>Freshsales Real Cost</h1>
-<p class="lead">Freshsales combines a competitive entry price with more advanced sales functionality at higher tiers. Growth and paid add-ons are the key real-cost questions.</p>
 
-<div class="score">
-<small>SaaSREALCOST EDITORIAL SCORE™</small>
-<strong>8.4 / 10</strong>
-</div>
+<span class="eyebrow">CRM REAL COST RESEARCH</span>
+
+<h1>Freshsales Real Cost: Is It Worth It?</h1>
+
+<p class="lead">
+Freshsales offers a competitive entry point for sales teams, with a free
+plan for up to three users and paid plans that add progressively more
+automation, customization, reporting and sales functionality.
+</p>
+
+<p class="lead">
+The important question is not simply whether Freshsales starts at a low
+price. It is whether the plan you actually need remains good value as your
+team, workflows and CRM requirements grow.
+</p>
 
 <div class="buttons">
-<a class="btn primary" href="https://www.freshworks.com/crm/pricing/" target="_blank" rel="noopener">Check current Freshsales pricing →</a>
-<a class="btn secondary" href="/real-cost-scores-crm.html">Compare CRM Scores</a>
+
+<a class="btn primary"
+href="https://www.freshworks.com/crm/pricing/"
+target="_blank"
+rel="noopener">
+Check current Freshsales pricing →
+</a>
+
+<a class="btn secondary"
+href="/real-cost-scores.html">
+Compare CRM Scores
+</a>
+
 </div>
+
 </div>
 </section>
 
+
+<!-- QUICK DECISION -->
+
 <section>
 <div class="container">
+
 <div class="section-head">
-<span class="kicker">PRICING CHECKED SEPTEMBER 2026</span>
-<h2>What the pricing tells us</h2>
-<p class="muted">The figures below are a snapshot. Pricing can change at any time and may already be different the next day.</p>
-</div>
 
-<div class="price-box">
-<div class="price-row"><span>Growth</span><strong>$9/user/month annually</strong></div>
-<div class="price-row"><span>Pro</span><strong>$39/user/month annually</strong></div>
-<div class="price-row"><span>Enterprise</span><strong>$59/user/month annually</strong></div>
-<div class="price-row"><span>Branded Documents</span><strong>$19/user/month</strong></div>
-<div class="price-row"><span>Freddy AI Agent</span><strong>$49 / 100 sessions</strong></div>
-<div class="price-row"><span>Trial</span><strong>21 days</strong></div>
-</div>
-</div>
-</section>
+<span class="kicker">QUICK DECISION</span>
 
-<section style="background:#f0f4fa">
-<div class="container">
-<div class="section-head">
-<span class="kicker">THE FIVE FACTORS</span>
-<h2>Why Freshsales scores 8.4/10</h2>
-</div>
-
-<div class="factor-grid">
-<div class="factor"><strong>Price — 9/10</strong><span class="muted small">The $9 Growth entry price is competitive for a dedicated sales CRM.</span></div>
-<div class="factor"><strong>Growth cost — 8/10</strong><span class="muted small">The jump to Pro and Enterprise is significant, although the three-tier structure is clear.</span></div>
-<div class="factor"><strong>Hidden extras — 8/10</strong><span class="muted small">Paid document and AI add-ons can increase the real cost beyond the seat price.</span></div>
-<div class="factor"><strong>Transparency — 9/10</strong><span class="muted small">Plans, billing frequency and paid functionality are clearly listed.</span></div>
-<div class="factor"><strong>Ease of exit — 8/10</strong><span class="muted small">No unusual technical lock-in is assumed, although migration still creates normal work.</span></div>
-</div>
-</div>
-</section>
-
-<section>
-<div class="container">
-<div class="verdict">
-<h2>The SaaSRealCost verdict</h2>
-<p>Freshsales combines a competitive entry price with more advanced sales functionality at higher tiers. Growth and paid add-ons are the key real-cost questions.</p>
-<p><strong>Best suited for:</strong> Startups and SMB sales teams looking for a competitively priced dedicated CRM.</p>
-<p><strong>Watch carefully:</strong> Higher tiers and AI/document add-ons.</p>
-</div>
-</div>
-</section>
-
-<!-- ADDED INTERNAL LINKS -->
-<section>
-<div class="container card">
-
-<h2>Go Deeper Into CRM Real Cost</h2>
+<h2>Is Freshsales a good fit?</h2>
 
 <p class="muted">
-See how CRM costs can change as teams grow, requirements increase and
-additional features become necessary.
-</p>
-
-<p>
-<a href="/crm-real-cost-scenarios"
-style="color:var(--blue);font-weight:800">
-Explore CRM Real Cost Scenarios →
-</a>
-</p>
-
-<p>
-<a href="/real-cost-methodology-v2"
-style="color:var(--blue);font-weight:800">
-Read the full Real Cost Score™ methodology →
-</a>
-</p>
-
-<p style="margin-bottom:0">
-<a href="/pricing-change-log"
-style="color:var(--blue);font-weight:800">
-View the SaaS Pricing Change Log →
-</a>
+Freshsales is particularly interesting when you want a dedicated sales CRM
+without immediately moving into a high-priced enterprise platform.
 </p>
 
 </div>
+
+<div class="decision-grid">
+
+<div class="decision-card">
+
+<h3>Best for</h3>
+
+<ul>
+<li>startups and small businesses</li>
+<li>sales teams looking for a dedicated CRM</li>
+<li>businesses that want a low-cost starting point</li>
+<li>teams that expect to add automation as they grow</li>
+<li>companies that want built-in sales communication features</li>
+<li>buyers who want a clear progression from Growth to Pro to Enterprise</li>
+</ul>
+
+</div>
+
+
+<div class="decision-card">
+
+<h3>Not ideal for</h3>
+
+<ul>
+<li>teams that want the same advanced functionality at the lowest possible price</li>
+<li>businesses that will need many paid add-ons</li>
+<li>buyers who want a CRM with almost no configuration</li>
+<li>teams whose requirements already demand the highest tier</li>
+<li>buyers who only compare the entry price without checking feature limits</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
 </section>
+
+
+<!-- PRICING -->
+
+<section style="background:#f0f4fa">
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="kicker">CURRENT PRICING STRUCTURE</span>
+
+<h2>Freshsales pricing: what you actually need to compare</h2>
+
+<p class="muted">
+Freshworks currently lists a free plan for up to three users, followed by
+Growth, Pro and Enterprise paid plans. The paid plans are priced per user
+per month when billed annually.
+</p>
+
+</div>
+
+
+<div class="plan-grid">
+
+<div class="plan-card">
+
+<h3>Free</h3>
+
+<strong class="price">$0</strong>
+
+<p>
+Available for up to 3 users.
+</p>
+
+<ul>
+<li>Contact and account management</li>
+<li>Deal management</li>
+<li>Visual sales pipelines</li>
+<li>Basic dashboards</li>
+<li>Mobile apps</li>
+</ul>
+
+</div>
+
+
+<div class="plan-card">
+
+<h3>Growth</h3>
+
+<strong class="price">$9/user/month</strong>
+
+<p>
+Billed annually.
+</p>
+
+<ul>
+<li>Basic workflows</li>
+<li>Sales dashboard</li>
+<li>2 GB file storage per user</li>
+<li>Team inbox</li>
+<li>Sales emails</li>
+<li>Built-in phone features</li>
+</ul>
+
+</div>
+
+
+<div class="plan-card">
+
+<h3>Pro</h3>
+
+<strong class="price">$39/user/month</strong>
+
+<p>
+Billed annually.
+</p>
+
+<ul>
+<li>Advanced workflows</li>
+<li>Multiple sales pipelines</li>
+<li>Sales sequences</li>
+<li>Sales forecasting</li>
+<li>Advanced CRM customization</li>
+<li>Advanced reporting and dashboards</li>
+</ul>
+
+</div>
+
+
+<div class="plan-card">
+
+<h3>Enterprise</h3>
+
+<strong class="price">$59/user/month</strong>
+
+<p>
+Billed annually.
+</p>
+
+<ul>
+<li>Advanced sales functionality</li>
+<li>Additional customization</li>
+<li>Enterprise-level controls</li>
+<li>Expanded reporting capabilities</li>
+<li>Advanced administration features</li>
+</ul>
+
+</div>
+
+</div>
+
+
+<p class="small muted" style="margin-top:20px">
+Freshworks also offers monthly billing at higher per-user prices. Exact
+features, limits, currency and available add-ons can vary by plan and
+subscription configuration.
+</p>
+
+</div>
+
+</section>
+
+
+<!-- WHAT CHANGES AS YOU GROW -->
 
 <section>
+
 <div class="container">
-<div class="notice">
-<strong>Editorial note:</strong> This is a SaaSRealCost editorial assessment using five equally weighted factors. It is not supplied, approved or endorsed by the provider.<br>
-<span class="small">Pricing checked — September 2026. Always verify the provider's current pricing, taxes, billing terms and plan limits before committing.</span>
+
+<div class="section-head">
+
+<span class="kicker">THE REAL COST QUESTION</span>
+
+<h2>What happens as your sales team grows?</h2>
+
+<p class="muted">
+Freshsales can look very inexpensive at the entry level. The more important
+comparison is what happens when you need more users and more advanced CRM
+functionality.
+</p>
+
 </div>
+
+
+<div class="cost-grid">
+
+<div class="cost-card">
+
+<h3>1 user</h3>
+
+<p>
+At $9 per user per month annually, Growth has a low entry barrier for a
+small sales operation.
+</p>
+
 </div>
+
+
+<div class="cost-card">
+
+<h3>5 users</h3>
+
+<p>
+At the same Growth rate, five users would represent
+<strong>$45/month</strong> before taxes or additional paid services.
+</p>
+
+</div>
+
+
+<div class="cost-card">
+
+<h3>10 users</h3>
+
+<p>
+Ten Growth users would represent
+<strong>$90/month</strong> at the listed annual-billing rate.
+</p>
+
+</div>
+
+
+<div class="cost-card">
+
+<h3>Pro changes the equation</h3>
+
+<p>
+At $39/user/month annually, ten Pro users would represent
+<strong>$390/month</strong>. That is why the features you actually need
+matter more than the starting price.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="notice" style="margin-top:24px">
+
+<strong>The important comparison:</strong>
+A CRM can remain affordable while your requirements stay within the entry
+plan. The real cost can change significantly when you need advanced
+workflows, multiple pipelines, forecasting, sequences, customization or
+higher-tier functionality.
+
+</div>
+
+</div>
+
 </section>
+
+
+<!-- WHAT YOU GET -->
+
+<section style="background:#f0f4fa">
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="kicker">WHAT YOU GET</span>
+
+<h2>Where Freshsales offers strong value</h2>
+
+</div>
+
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Low entry barrier</h3>
+
+<p>
+Freshsales has a free plan for up to three users and a paid Growth plan
+starting at $9 per user per month when billed annually.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Built-in sales tools</h3>
+
+<p>
+Freshsales combines contact and deal management with sales pipelines,
+email, phone capabilities, dashboards and other sales-oriented tools.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Clear upgrade path</h3>
+
+<p>
+The progression from Growth to Pro to Enterprise makes it relatively easy
+to understand where additional functionality enters the pricing structure.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Automation</h3>
+
+<p>
+Growth includes basic workflows, while Pro adds more advanced workflow and
+automation capabilities.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Sales sequences</h3>
+
+<p>
+Pro adds sales sequences and higher communication limits, making the plan
+more relevant for teams with more structured outbound sales processes.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Customization</h3>
+
+<p>
+Higher plans add more advanced CRM customization, custom fields, assignment
+rules and other controls for teams with more complex sales processes.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- REAL COST FACTORS -->
+
+<section>
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="kicker">FIVE FACTORS</span>
+
+<h2>Why Freshsales scores 8.4/10</h2>
+
+<p class="muted">
+SaaSRealCost uses the same five criteria for every scored provider.
+</p>
+
+</div>
+
+
+<div class="factor-grid">
+
+<div class="factor">
+
+<strong>Price — 9/10</strong>
+
+<span class="muted small">
+The $9 Growth price is competitive for a dedicated sales CRM.
+</span>
+
+</div>
+
+
+<div class="factor">
+
+<strong>Growth Cost — 8/10</strong>
+
+<span class="muted small">
+The jump from Growth to Pro is substantial, but the upgrade path is clear.
+</span>
+
+</div>
+
+
+<div class="factor">
+
+<strong>Hidden Extras — 8/10</strong>
+
+<span class="muted small">
+Phone credits and other optional functionality can increase the actual bill.
+</span>
+
+</div>
+
+
+<div class="factor">
+
+<strong>Transparency — 9/10</strong>
+
+<span class="muted small">
+Plans, annual pricing and feature differences are clearly presented.
+</span>
+
+</div>
+
+
+<div class="factor">
+
+<strong>Ease of Exit — 8/10</strong>
+
+<span class="muted small">
+There is no unusual lock-in assumed, although moving CRM data still
+requires normal migration work.
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ADD-ONS -->
+
+<section style="background:#f0f4fa">
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="kicker">WATCH THE EXTRAS</span>
+
+<h2>Where Freshsales can cost more</h2>
+
+<p class="muted">
+The seat price is only part of the calculation. Depending on your setup,
+additional usage or functionality can increase the total cost.
+</p>
+
+</div>
+
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Phone credits</h3>
+
+<p>
+Freshsales lists phone credits as an additional purchase starting from
+$5. If your sales team relies heavily on built-in calling, include this
+in your budget.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>Higher-tier functionality</h3>
+
+<p>
+Some of the more advanced sales and automation capabilities appear only at
+Pro or Enterprise level. Moving up a tier can therefore have a larger
+impact than simply adding another user.
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h3>AI usage</h3>
+
+<p>
+Freshworks offers Freddy AI functionality and usage-based AI options.
+Freshworks currently lists Freddy AI Agent session packs at $49 per 100
+sessions, while new customers can receive an initial allocation on eligible
+plans.
+</p>
+
+</div>
+
+</div>
+
+
+<div class="notice" style="margin-top:24px">
+
+<strong>Buyer tip:</strong>
+Before choosing a plan, list the specific CRM functions your team actually
+needs. Then compare the cheapest Freshsales plan that includes those
+functions rather than choosing the lowest advertised price.
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- PLAN DECISION -->
+
+<section>
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="kicker">OUR ADVICE</span>
+
+<h2>Which Freshsales plan makes sense?</h2>
+
+</div>
+
+
+<div class="decision-grid">
+
+<div class="decision-card">
+
+<h3>Choose Free if…</h3>
+
+<p>
+You are testing Freshsales, have a very small team and your CRM needs are
+basic enough to stay within the free feature set.
+</p>
+
+</div>
+
+
+<div class="decision-card">
+
+<h3>Choose Growth if…</h3>
+
+<p>
+You want an affordable dedicated CRM with basic workflows, sales
+communication tools and a more capable sales workspace.
+</p>
+
+</div>
+
+
+<div class="decision-card">
+
+<h3>Choose Pro if…</h3>
+
+<p>
+Your team needs multiple pipelines, advanced workflows, sales sequences,
+forecasting and significantly more CRM customization.
+</p>
+
+</div>
+
+
+<div class="decision-card">
+
+<h3>Choose Enterprise if…</h3>
+
+<p>
+Your sales operation needs the higher level of administration,
+customization and enterprise-oriented functionality offered at the top
+tier.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- VERDICT -->
+
+<section>
+
+<div class="container">
+
+<div class="verdict">
+
+<h2>Our verdict</h2>
+
+<p>
+<strong>Freshsales is a strong option for startups and SMB sales teams that
+want a capable CRM without starting at an enterprise-level price.</strong>
+</p>
+
+<p>
+The biggest strength is the low entry point combined with a clear upgrade
+path. A small team can start with the free or Growth offering, while teams
+with more demanding sales processes can move into Pro or Enterprise.
+</p>
+
+<p>
+The main caution is that the $9 starting price does not tell you what your
+CRM will cost once you need advanced workflows, multiple pipelines,
+forecasting, sequences, greater customization or additional usage.
+</p>
+
+<p>
+<strong>Our conclusion: Freshsales deserves serious consideration for
+startups and growing sales teams, particularly when the Growth plan covers
+your requirements.</strong>
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- COMPARE -->
+
+<section style="background:#f0f4fa">
+
+<div class="container">
+
+<div class="section-head">
+
+<span class="kicker">COMPARE BEFORE YOU COMMIT</span>
+
+<h2>Freshsales versus other CRM options</h2>
+
+<p class="muted">
+The right CRM depends on what you value most. A higher score does not mean
+every provider is better for every business.
+</p>
+
+</div>
+
+
+<div class="grid">
+
+<div class="card">
+
+<h3>Pipedrive</h3>
+
+<p>
+Worth considering if straightforward sales pipeline management and
+predictable CRM workflows are your main priorities.
+</p>
+
+<a href="/pipedrive-real-cost.html"
+style="color:var(--blue);font-weight:800">
+See Pipedrive Real Cost →
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>Zoho CRM</h3>
+
+<p>
+Worth considering if you want broad CRM functionality and multiple editions
+with room to expand.
+</p>
+
+<a href="/zoho-crm-real-cost.html"
+style="color:var(--blue);font-weight:800">
+See Zoho CRM Real Cost →
+</a>
+
+</div>
+
+
+<div class="card">
+
+<h3>monday CRM</h3>
+
+<p>
+Worth considering if visual workflows and flexible setup are more important
+to you than a traditional sales CRM structure.
+</p>
+
+<a href="/monday-crm-real-cost.html"
+style="color:var(--blue);font-weight:800">
+See monday CRM Real Cost →
+</a>
+
+</div>
+
+</div>
+
+
+<p style="margin-top:26px">
+
+<a href="/real-cost-scores.html"
+style="color:var(--blue);font-weight:800">
+Compare all Real Cost Scores →
+</a>
+
+</p>
+
+</div>
+
+</section>
+
+
+<!-- DEEPER RESEARCH -->
+
+<section>
+
+<div class="container card">
+
+<h2>Go deeper into CRM Real Cost</h2>
+
+<p class="muted">
+Explore the broader research behind the Freshsales score and compare how
+CRM costs can change as your team grows.
+</p>
+
+<div class="related-links">
+
+<a href="/crm-real-cost-scenarios">
+Explore CRM Real Cost Scenarios →
+</a>
+
+<a href="/real-cost-methodology-v2">
+Read the full Real Cost Score™ methodology →
+</a>
+
+<a href="/pricing-change-log">
+View the SaaS Pricing Change Log →
+</a>
+
+<a href="/real-cost-report">
+See the Live Real Cost Reporter →
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- EDITORIAL NOTE -->
+
+<section>
+
+<div class="container">
+
+<div class="notice">
+
+<strong>Editorial note:</strong>
+This is a SaaSRealCost editorial assessment using five equally weighted
+factors: price, growth cost, hidden extras, transparency and ease of exit.
+It is not supplied, approved or endorsed by Freshworks.
+
+<br><br>
+
+<span class="small">
+Pricing, features, limits, taxes, discounts and add-ons can change.
+Always verify the provider's current pricing and plan details before
+committing.
+</span>
+
+</div>
+
+</div>
+
+</section>
+
 
 </main>
 
+
 <footer class="footer">
+
 <div class="container">
-© 2026 SaaSRealCost ·
+
+<strong>SaaSRealCost</strong> — Compare the Real Cost Before You Commit.
+
+<br><br>
+
 <a href="/about.html">About</a> ·
 <a href="/privacy.html">Privacy</a> ·
-<a href="/affiliate-disclosure.html">Affiliate Disclosure</a><br>
-<span class="small">Pricing, plans, limits, taxes, discounts and fees can change. Always verify current provider pricing before committing.</span>
+<a href="/affiliate-disclosure.html">Affiliate Disclosure</a>
+
+<br><br>
+
+<span class="small">
+SaaSRealCost is independent. We may earn a commission when users purchase
+through certain links. Providers are evaluated using the same
+five-criteria framework.
+</span>
+
 </div>
+
 </footer>
 
 </body>
