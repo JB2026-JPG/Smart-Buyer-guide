@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -23,6 +24,126 @@ content="See what Kit really costs as your audience grows, which plan fits diffe
 <meta property="og:url"
 content="https://saasrealcost.com/kit-real-cost">
 
+<style>
+/* HEADER — MATCHING THE OTHER SAASREALCOST PAGES */
+
+.site-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  min-height: 72px;
+}
+
+.brand {
+  color: #172033;
+  text-decoration: none;
+  font-size: 21px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -.7px;
+}
+
+.brand span {
+  color: #2563eb;
+}
+
+.brand:hover {
+  text-decoration: none;
+}
+
+.menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #172033;
+  color: #ffffff;
+  border: 0;
+  border-radius: 7px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.menu-toggle:hover {
+  background: #2563eb;
+}
+
+.main-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% - 1px);
+  right: 0;
+  z-index: 1000;
+  min-width: 240px;
+  padding: 10px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.10);
+}
+
+.main-menu.open {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.main-menu a {
+  display: block;
+  padding: 11px 12px;
+  color: #172033;
+  text-decoration: none;
+  font-size: 14px;
+  border-radius: 6px;
+}
+
+.main-menu a:hover {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.eyebrow {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 699px) {
+  .header-inner {
+    min-height: 66px;
+  }
+
+  .brand {
+    font-size: 20px;
+  }
+
+  .menu-toggle {
+    padding: 9px 13px;
+  }
+
+  .main-menu {
+    left: 0;
+    right: 0;
+    min-width: 0;
+  }
+}
+
+@media (min-width: 700px) {
+  .header-inner {
+    min-height: 76px;
+  }
+}
+</style>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,55 +166,43 @@ content="https://saasrealcost.com/kit-real-cost">
 <body>
 
 <header class="site-header">
-<div class="container">
+  <div class="container header-inner">
 
-<nav class="nav">
+    <a class="brand" href="/">
+      SaaS<span>RealCost</span>
+    </a>
 
-<a class="brand" href="/">
-SaaSRealCost
-</a>
+    <button class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="main-menu">
+      ☰ Menu
+    </button>
 
-<div class="navlinks">
+    <nav id="main-menu" class="main-menu">
+      <a href="/">Home</a>
+      <a href="/real-cost-scores">Real Cost Scores</a>
+      <a href="/guide-hosting">Web Hosting Guide</a>
+      <a href="/guide-crm">CRM Guide</a>
+      <a href="/guide-email-marketing">Email Marketing Guide</a>
+      <a href="/guide-business-software">Business Software Guide</a>
+      <a href="/real-cost-report">Live Pricing</a>
+      <a href="/about">About</a>
+    </nav>
 
-<a href="/real-cost-scores.html">
-Real Cost Score
-</a>
-
-<a href="/guide-crm.html">
-Guides
-</a>
-
-<a href="/#calculator">
-Calculator
-</a>
-
-<a href="/real-cost-report">
-Live Pricing
-</a>
-
-<a href="/about.html">
-About
-</a>
-
-</div>
-
-</nav>
-
-</div>
+  </div>
 </header>
 
 
 <main>
 
-
 <!-- HERO -->
 
 <section class="hero">
-
 <div class="container">
 
 <p class="eyebrow">
-REAL COST CHECK
+INDEPENDENT SAAS COST RESEARCH
 </p>
 
 <h1>
@@ -134,14 +243,12 @@ at no additional cost to you.
 </p>
 
 </div>
-
 </section>
 
 
 <!-- QUICK DECISION -->
 
 <section class="content-section">
-
 <div class="container">
 
 <p class="eyebrow">
@@ -156,61 +263,27 @@ Is Kit a good fit for you?
 
 <div class="decision-card">
 
-<h3>
-Best for
-</h3>
+<h3>Best for</h3>
 
 <ul>
-
-<li>
-Creators building an email audience
-</li>
-
-<li>
-Newsletters that need a generous free starting point
-</li>
-
-<li>
-Creators selling digital products or subscriptions
-</li>
-
-<li>
-Businesses that need landing pages, forms and broadcasts
-</li>
-
-<li>
-Users who want to delay monthly software costs while growing
-</li>
-
+<li>Creators building an email audience</li>
+<li>Newsletters that need a generous free starting point</li>
+<li>Creators selling digital products or subscriptions</li>
+<li>Businesses that need landing pages, forms and broadcasts</li>
+<li>Users who want to delay monthly software costs while growing</li>
 </ul>
 
 </div>
-
 
 <div class="decision-card">
 
-<h3>
-Not ideal for
-</h3>
+<h3>Not ideal for</h3>
 
 <ul>
-
-<li>
-Businesses that need highly complex enterprise automation
-</li>
-
-<li>
-Teams choosing software purely on the lowest paid-plan price
-</li>
-
-<li>
-Users who need features that are only available on higher plans
-</li>
-
-<li>
-Businesses that do not monitor subscriber growth and inactive contacts
-</li>
-
+<li>Businesses that need highly complex enterprise automation</li>
+<li>Teams choosing software purely on the lowest paid-plan price</li>
+<li>Users who need features that are only available on higher plans</li>
+<li>Businesses that do not monitor subscriber growth and inactive contacts</li>
 </ul>
 
 </div>
@@ -218,14 +291,12 @@ Businesses that do not monitor subscriber growth and inactive contacts
 </div>
 
 </div>
-
 </section>
 
 
 <!-- WHY KIT STANDS OUT -->
 
 <section class="content-section alt">
-
 <div class="container">
 
 <h2>
@@ -245,9 +316,7 @@ when you need paid features or move into higher subscriber tiers.
 
 <div class="info-box">
 
-<h3>
-The key question
-</h3>
+<h3>The key question</h3>
 
 <p>
 <strong>
@@ -265,14 +334,12 @@ a paid plan necessary.
 </p>
 
 </div>
-
 </section>
 
 
 <!-- PRICING -->
 
 <section class="content-section">
-
 <div class="container">
 
 <p class="eyebrow">
@@ -286,85 +353,35 @@ Kit plans at a glance
 <div class="table-wrapper">
 
 <table>
-
 <thead>
-
 <tr>
-
-<th>
-Plan
-</th>
-
-<th>
-Starting price
-</th>
-
-<th>
-Best suited to
-</th>
-
+<th>Plan</th>
+<th>Starting price</th>
+<th>Best suited to</th>
 </tr>
-
 </thead>
 
 <tbody>
 
 <tr>
-
-<td>
-<strong>
-Free
-</strong>
-</td>
-
-<td>
-$0/month
-</td>
-
-<td>
-Creators building an audience and sending broadcasts
-</td>
-
+<td><strong>Free</strong></td>
+<td>$0/month</td>
+<td>Creators building an audience and sending broadcasts</td>
 </tr>
 
 <tr>
-
-<td>
-<strong>
-Creator
-</strong>
-</td>
-
-<td>
-From the displayed 1,000-subscriber tier
-</td>
-
-<td>
-Creators who need automations and sequences
-</td>
-
+<td><strong>Creator</strong></td>
+<td>From the displayed 1,000-subscriber tier</td>
+<td>Creators who need automations and sequences</td>
 </tr>
 
 <tr>
-
-<td>
-<strong>
-Pro
-</strong>
-</td>
-
-<td>
-From the displayed 1,000-subscriber tier
-</td>
-
-<td>
-Creators needing more advanced analytics and growth features
-</td>
-
+<td><strong>Pro</strong></td>
+<td>From the displayed 1,000-subscriber tier</td>
+<td>Creators needing more advanced analytics and growth features</td>
 </tr>
 
 </tbody>
-
 </table>
 
 </div>
@@ -376,14 +393,12 @@ upgrading.
 </p>
 
 </div>
-
 </section>
 
 
 <!-- FREE PLAN -->
 
 <section class="content-section alt">
-
 <div class="container">
 
 <h2>
@@ -396,31 +411,12 @@ building their audience.
 </p>
 
 <ul>
-
-<li>
-Up to 10,000 subscribers on the current Free plan
-</li>
-
-<li>
-Unlimited landing pages and forms
-</li>
-
-<li>
-Unlimited email broadcasts
-</li>
-
-<li>
-Audience tagging and segmentation
-</li>
-
-<li>
-Digital products and subscriptions
-</li>
-
-<li>
-API access
-</li>
-
+<li>Up to 10,000 subscribers on the current Free plan</li>
+<li>Unlimited landing pages and forms</li>
+<li>Unlimited email broadcasts</li>
+<li>Audience tagging and segmentation</li>
+<li>Digital products and subscriptions</li>
+<li>API access</li>
 </ul>
 
 <p>
@@ -430,23 +426,19 @@ broadcast emails, it can potentially remain useful for a substantial period.
 </p>
 
 </div>
-
 </section>
 
 
 <!-- WHAT DRIVES COST -->
 
 <section class="content-section">
-
 <div class="container">
 
 <h2>
 What actually drives Kit's real cost?
 </h2>
 
-<h3>
-1. Subscriber growth
-</h3>
+<h3>1. Subscriber growth</h3>
 
 <p>
 Kit's paid pricing is linked to your subscriber count. As your audience
@@ -454,9 +446,7 @@ grows into higher pricing tiers, your potential monthly software cost can
 increase.
 </p>
 
-<h3>
-2. Features you need
-</h3>
+<h3>2. Features you need</h3>
 
 <p>
 The Free plan is attractive for newsletters and audience building, but
@@ -464,9 +454,7 @@ advanced automation and other capabilities can make a paid plan more
 relevant.
 </p>
 
-<h3>
-3. Your business model
-</h3>
+<h3>3. Your business model</h3>
 
 <p>
 A creator sending a simple newsletter has different requirements from a
@@ -474,9 +462,7 @@ creator running automated funnels, product launches and multiple subscriber
 journeys.
 </p>
 
-<h3>
-4. Inactive subscribers
-</h3>
+<h3>4. Inactive subscribers</h3>
 
 <p>
 On a subscriber-based pricing model, contacts who no longer engage can
@@ -485,14 +471,12 @@ matter financially as well as from a marketing perspective.
 </p>
 
 </div>
-
 </section>
 
 
 <!-- GROWTH -->
 
 <section class="content-section alt">
-
 <div class="container">
 
 <p class="eyebrow">
@@ -506,58 +490,39 @@ What happens as your audience grows?
 <div class="cards">
 
 <div class="card">
-
-<h3>
-Starting out
-</h3>
-
+<h3>Starting out</h3>
 <p>
 If you are building your first audience, Kit can potentially keep your
 email software cost at $0 while you focus on acquiring subscribers.
 </p>
-
 </div>
 
-
 <div class="card">
-
-<h3>
-Growing creator
-</h3>
-
+<h3>Growing creator</h3>
 <p>
 Once you need visual automations, automated sequences or other paid
 capabilities, the Creator plan becomes more relevant.
 </p>
-
 </div>
 
-
 <div class="card">
-
-<h3>
-Scaling business
-</h3>
-
+<h3>Scaling business</h3>
 <p>
 At higher subscriber counts, the software cost deserves more attention.
 The value of Kit then depends on whether the additional features and
 revenue opportunities justify the higher subscription cost.
 </p>
-
 </div>
 
 </div>
 
 </div>
-
 </section>
 
 
 <!-- PLAN DECISION -->
 
 <section class="content-section">
-
 <div class="container">
 
 <h2>
@@ -567,102 +532,44 @@ Which Kit plan makes sense?
 <div class="decision-grid">
 
 <div class="decision-card">
-
-<h3>
-Stay Free if...
-</h3>
-
+<h3>Stay Free if...</h3>
 <ul>
-
-<li>
-You mainly send newsletters
-</li>
-
-<li>
-Your audience is still growing
-</li>
-
-<li>
-You do not need advanced automations
-</li>
-
-<li>
-You want to keep software costs close to zero
-</li>
-
+<li>You mainly send newsletters</li>
+<li>Your audience is still growing</li>
+<li>You do not need advanced automations</li>
+<li>You want to keep software costs close to zero</li>
 </ul>
-
 </div>
-
 
 <div class="decision-card">
-
-<h3>
-Consider Creator if...
-</h3>
-
+<h3>Consider Creator if...</h3>
 <ul>
-
-<li>
-You need visual automations
-</li>
-
-<li>
-You want automated email sequences
-</li>
-
-<li>
-You are building more structured funnels
-</li>
-
-<li>
-Automation saves meaningful time
-</li>
-
+<li>You need visual automations</li>
+<li>You want automated email sequences</li>
+<li>You are building more structured funnels</li>
+<li>Automation saves meaningful time</li>
 </ul>
-
 </div>
-
 
 <div class="decision-card">
-
-<h3>
-Consider Pro if...
-</h3>
-
+<h3>Consider Pro if...</h3>
 <ul>
-
-<li>
-You need more advanced subscriber insights
-</li>
-
-<li>
-Advanced analytics matter to your business
-</li>
-
-<li>
-You need additional growth and reporting capabilities
-</li>
-
-<li>
-Your email operation has become a significant revenue channel
-</li>
-
+<li>You need more advanced subscriber insights</li>
+<li>Advanced analytics matter to your business</li>
+<li>You need additional growth and reporting capabilities</li>
+<li>Your email operation has become a significant revenue channel</li>
 </ul>
-
 </div>
 
 </div>
 
 </div>
-
 </section>
 
 
 <!-- REAL COST SCORE -->
 
 <section class="content-section alt">
-
 <div class="container">
 
 <p class="eyebrow">
@@ -682,89 +589,45 @@ That gives creators considerable room to grow.
 <div class="score-grid">
 
 <div class="score-card">
-
-<strong>
-Price
-</strong>
-
-<span>
-Excellent starting cost with a $0 Free plan.
-</span>
-
+<strong>Price</strong>
+<span>Excellent starting cost with a $0 Free plan.</span>
 </div>
 
-
 <div class="score-card">
-
-<strong>
-Growth Cost
-</strong>
-
-<span>
-Subscriber growth can eventually increase paid-plan costs.
-</span>
-
+<strong>Growth Cost</strong>
+<span>Subscriber growth can eventually increase paid-plan costs.</span>
 </div>
 
-
 <div class="score-card">
-
-<strong>
-Hidden Extras
-</strong>
-
-<span>
-The main consideration is which features require an upgrade.
-</span>
-
+<strong>Hidden Extras</strong>
+<span>The main consideration is which features require an upgrade.</span>
 </div>
 
-
 <div class="score-card">
-
-<strong>
-Transparency
-</strong>
-
-<span>
-Plan differences and subscriber-based pricing can be evaluated before upgrading.
-</span>
-
+<strong>Transparency</strong>
+<span>Plan differences and subscriber-based pricing can be evaluated before upgrading.</span>
 </div>
 
-
 <div class="score-card">
-
-<strong>
-Exit
-</strong>
-
-<span>
-Subscriber data and migration should be considered before making Kit central
-to your business.
-</span>
-
+<strong>Exit</strong>
+<span>Subscriber data and migration should be considered before making Kit central to your business.</span>
 </div>
 
 </div>
 
 <p>
-<strong>
-Our view:
-</strong>
+<strong>Our view:</strong>
 Kit is particularly attractive for creators who want to build an audience
 without immediately adding another fixed monthly software expense.
 </p>
 
 </div>
-
 </section>
 
 
 <!-- LIST HYGIENE -->
 
 <section class="content-section">
-
 <div class="container">
 
 <h2>
@@ -790,14 +653,12 @@ an audience that is valuable to your business.
 </p>
 
 </div>
-
 </section>
 
 
 <!-- COMPARISON -->
 
 <section class="content-section alt">
-
 <div class="container">
 
 <h2>
@@ -813,100 +674,52 @@ features or additional services.
 <div class="table-wrapper">
 
 <table>
-
 <thead>
-
 <tr>
-
-<th>
-Cost factor
-</th>
-
-<th>
-Why it matters
-</th>
-
+<th>Cost factor</th>
+<th>Why it matters</th>
 </tr>
-
 </thead>
 
 <tbody>
 
 <tr>
-
-<td>
-Subscribers
-</td>
-
-<td>
-A larger audience can move a paid account into a higher pricing tier.
-</td>
-
+<td>Subscribers</td>
+<td>A larger audience can move a paid account into a higher pricing tier.</td>
 </tr>
 
 <tr>
-
-<td>
-Email volume
-</td>
-
-<td>
-Some competing platforms use sending volume as an important cost factor.
-</td>
-
+<td>Email volume</td>
+<td>Some competing platforms use sending volume as an important cost factor.</td>
 </tr>
 
 <tr>
-
-<td>
-Automation
-</td>
-
-<td>
-Advanced workflows may require a paid plan.
-</td>
-
+<td>Automation</td>
+<td>Advanced workflows may require a paid plan.</td>
 </tr>
 
 <tr>
-
-<td>
-Analytics
-</td>
-
-<td>
-More advanced reporting can make higher plans more relevant.
-</td>
-
+<td>Analytics</td>
+<td>More advanced reporting can make higher plans more relevant.</td>
 </tr>
 
 <tr>
-
-<td>
-Inactive subscribers
-</td>
-
-<td>
-A poorly maintained list can increase costs without increasing revenue.
-</td>
-
+<td>Inactive subscribers</td>
+<td>A poorly maintained list can increase costs without increasing revenue.</td>
 </tr>
 
 </tbody>
-
 </table>
 
 </div>
 
 </div>
-
 </section>
 
 
 <!-- OUR VERDICT -->
 
 <section class="content-section">
-
 <div class="container">
 
 <p class="eyebrow">
@@ -931,9 +744,7 @@ features create enough value to justify the subscription.
 </p>
 
 <p>
-<strong>
-Our conclusion:
-</strong>
+<strong>Our conclusion:</strong>
 Kit is one of the stronger choices for creators who want a generous free
 starting point and a platform that can grow with an email-based business.
 Just keep an eye on subscriber tiers and the features you actually need.
@@ -949,14 +760,12 @@ Start Kit Free →
 </a>
 
 </div>
-
 </section>
 
 
 <!-- DEEPER RESEARCH -->
 
 <section class="content-section alt">
-
 <div class="container">
 
 <h2>
@@ -991,14 +800,12 @@ See all SaaSRealCost scores →
 </div>
 
 </div>
-
 </section>
 
 
 <!-- BUYER CHECKLIST -->
 
 <section class="content-section">
-
 <div class="container">
 
 <h2>
@@ -1006,46 +813,22 @@ Before choosing Kit
 </h2>
 
 <ul>
-
-<li>
-How many active subscribers do you have today?
-</li>
-
-<li>
-How quickly do you expect your audience to grow?
-</li>
-
-<li>
-Can the Free plan handle the features you actually need?
-</li>
-
-<li>
-When would automation become important to your business?
-</li>
-
-<li>
-What will your cost be at the next relevant subscriber tier?
-</li>
-
-<li>
-Are you regularly removing or reviewing inactive subscribers?
-</li>
-
-<li>
-Can you export your audience if you eventually decide to move?
-</li>
-
+<li>How many active subscribers do you have today?</li>
+<li>How quickly do you expect your audience to grow?</li>
+<li>Can the Free plan handle the features you actually need?</li>
+<li>When would automation become important to your business?</li>
+<li>What will your cost be at the next relevant subscriber tier?</li>
+<li>Are you regularly removing or reviewing inactive subscribers?</li>
+<li>Can you export your audience if you eventually decide to move?</li>
 </ul>
 
 </div>
-
 </section>
 
 
 <!-- FINAL CTA -->
 
 <section class="cta-section">
-
 <div class="container">
 
 <h2>
@@ -1072,9 +855,7 @@ purchase at no additional cost to you.
 </p>
 
 </div>
-
 </section>
-
 
 </main>
 
@@ -1082,14 +863,10 @@ purchase at no additional cost to you.
 <!-- FOOTER -->
 
 <footer class="site-footer">
-
 <div class="container">
 
 <p>
-<strong>
-SaaS Real Cost
-</strong>
-— See the real price before you buy.
+<strong>SaaS Real Cost</strong> — See the real price before you buy.
 </p>
 
 <p>
@@ -1098,25 +875,35 @@ at no additional cost to you.
 </p>
 
 <div>
-
-<a href="/about.html">
-About
-</a>
-
-<a href="/privacy">
-Privacy
-</a>
-
-<a href="/affiliate-disclosure">
-Affiliate Disclosure
-</a>
-
+<a href="/about.html">About</a>
+<a href="/privacy">Privacy</a>
+<a href="/affiliate-disclosure">Affiliate Disclosure</a>
 </div>
 
 </div>
-
 </footer>
 
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  const button = document.querySelector(".menu-toggle");
+  const menu = document.querySelector("#main-menu");
+
+  if (button && menu) {
+    button.addEventListener("click", function () {
+      const isOpen = menu.classList.toggle("open");
+      button.setAttribute("aria-expanded", isOpen);
+    });
+
+    document.addEventListener("click", function (event) {
+      if (!button.contains(event.target) && !menu.contains(event.target)) {
+        menu.classList.remove("open");
+        button.setAttribute("aria-expanded", "false");
+      }
+    });
+  }
+});
+</script>
 
 </body>
 </html>
