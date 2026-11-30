@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -36,7 +35,9 @@
   --radius:14px;
 }
 
-*{box-sizing:border-box}
+*{
+  box-sizing:border-box;
+}
 
 html{
   scroll-behavior:smooth;
@@ -68,6 +69,7 @@ button{
   width:min(1120px,92%);
   margin:auto;
 }
+
 
 /* HEADER AND EXPANDABLE MENU */
 
@@ -119,6 +121,7 @@ a:focus-visible{
   outline-offset:3px;
 }
 
+
 /* EXISTING MENU — UNCHANGED */
 
 .menu-panel{
@@ -165,6 +168,7 @@ a:focus-visible{
 .menu-group a:hover{
   color:var(--blue);
 }
+
 
 /* LIVE PRICING */
 
@@ -240,6 +244,7 @@ a:focus-visible{
   color:var(--muted);
   font-size:.82rem;
 }
+
 
 /* HERO */
 
@@ -321,6 +326,7 @@ a:focus-visible{
   text-decoration:none;
 }
 
+
 /* ACTION BLOCKS */
 
 .action-section{
@@ -373,6 +379,7 @@ a:focus-visible{
   font-weight:800;
   font-size:.88rem;
 }
+
 
 /* COMPARE SOFTWARE COSTS */
 
@@ -432,6 +439,11 @@ a:focus-visible{
   font-size:.88rem;
 }
 
+.compare-card a + a{
+  margin-left:14px;
+}
+
+
 /* PROVIDERS */
 
 .provider-section{
@@ -472,6 +484,7 @@ a:focus-visible{
   margin-top:7px;
 }
 
+
 /* WHY SAASREALCOST */
 
 .why-section{
@@ -497,6 +510,7 @@ a:focus-visible{
   font-size:.96rem;
 }
 
+
 /* DISCLOSURE */
 
 .disclosure{
@@ -514,6 +528,7 @@ a:focus-visible{
 .disclosure strong{
   color:var(--text);
 }
+
 
 /* FOOTER */
 
@@ -555,6 +570,7 @@ footer p{
   color:#dce4f0;
   font-size:.84rem;
 }
+
 
 /* RESPONSIVE */
 
@@ -611,6 +627,11 @@ footer p{
     font-size:1.65rem;
   }
 
+  .compare-card a{
+    display:block;
+    margin-left:0;
+  }
+
 }
 
 @media(max-width:420px){
@@ -630,6 +651,7 @@ footer p{
 }
 </style>
 </head>
+
 
 <body>
 
@@ -651,6 +673,7 @@ footer p{
 
   </div>
 
+
   <!-- EXISTING MENU — UNCHANGED -->
 
   <nav class="menu-panel" id="mainMenu" aria-label="Main navigation">
@@ -658,69 +681,194 @@ footer p{
     <div class="container menu-grid">
 
       <div class="menu-group">
+
         <h3>Real Cost Scores</h3>
-        <a href="/real-cost-scores.html">All Real Cost Scores</a>
-        <a href="/real-cost-methodology-v2">Scoring Methodology</a>
-        <a href="/pricing-change-log">Pricing Change Log</a>
-        <a href="/crm-real-cost-scenarios">CRM Cost Scenarios</a>
+
+        <a href="/real-cost-scores.html">
+          All Real Cost Scores
+        </a>
+
+        <a href="/real-cost-methodology-v2">
+          Scoring Methodology
+        </a>
+
+        <a href="/pricing-change-log">
+          Pricing Change Log
+        </a>
+
+        <a href="/crm-real-cost-scenarios">
+          CRM Cost Scenarios
+        </a>
+
       </div>
 
+
       <div class="menu-group">
+
         <h3>Comparisons & Categories</h3>
-        <a href="/guide-crm.html">CRM Software</a>
-        <a href="/guide-hosting.html">Web Hosting</a>
-        <a href="/guide-email-marketing.html">Email Marketing</a>
-        <a href="/guide-business-software.html">Business Software</a>
+
+        <a href="/guide-crm.html">
+          CRM Software
+        </a>
+
+        <a href="/guide-hosting.html">
+          Web Hosting
+        </a>
+
+        <a href="/guide-email-marketing.html">
+          Email Marketing
+        </a>
+
+        <a href="/guide-business-software.html">
+          Business Software
+        </a>
+
       </div>
 
+
       <div class="menu-group">
+
         <h3>Buyer Guides</h3>
-        <a href="/saas-buying-commitment-checklist">SaaS Buying Checklist</a>
-        <a href="/guide-hosting-small-business.html">Hosting for Small Business</a>
-        <a href="/guide-hosting-beginners.html">Hosting for Beginners</a>
-        <a href="/guide-hosting-cheap.html">Cheap Web Hosting</a>
-        <a href="/web-hosting-costs-explained">Hosting Costs Explained</a>
+
+        <a href="/saas-buying-commitment-checklist">
+          SaaS Buying Checklist
+        </a>
+
+        <a href="/guide-hosting-small-business.html">
+          Hosting for Small Business
+        </a>
+
+        <a href="/guide-hosting-beginners.html">
+          Hosting for Beginners
+        </a>
+
+        <a href="/guide-hosting-cheap.html">
+          Cheap Web Hosting
+        </a>
+
+        <a href="/web-hosting-costs-explained">
+          Hosting Costs Explained
+        </a>
+
       </div>
 
+
       <div class="menu-group">
+
         <h3>Provider Research</h3>
-        <a href="/pipedrive-real-cost.html">Pipedrive Real Cost</a>
-        <a href="/zoho-crm-real-cost.html">Zoho CRM Real Cost</a>
-        <a href="/freshsales-real-cost.html">Freshsales Real Cost</a>
-        <a href="/monday-crm-real-cost.html">monday CRM Real Cost</a>
-        <a href="/hubspot-real-cost.html">HubSpot Real Cost</a>
-        <a href="/bluehost-real-cost.html">Bluehost Real Cost</a>
-        <a href="/kit-real-cost.html">Kit Real Cost</a>
+
+        <a href="/pipedrive-real-cost.html">
+          Pipedrive Real Cost
+        </a>
+
+        <a href="/zoho-crm-real-cost.html">
+          Zoho CRM Real Cost
+        </a>
+
+        <a href="/freshsales-real-cost.html">
+          Freshsales Real Cost
+        </a>
+
+        <a href="/monday-crm-real-cost.html">
+          monday CRM Real Cost
+        </a>
+
+        <a href="/hubspot-real-cost.html">
+          HubSpot Real Cost
+        </a>
+
+        <a href="/bluehost-real-cost.html">
+          Bluehost Real Cost
+        </a>
+
+        <a href="/kit-real-cost.html">
+          Kit Real Cost
+        </a>
+
       </div>
 
+
       <div class="menu-group">
+
         <h3>Cancellation & Renewal</h3>
-        <a href="/hubspot-cancellation-hidden-fees">HubSpot Cancellation</a>
-        <a href="/pipedrive-cancellation-hidden-fees">Pipedrive Cancellation</a>
-        <a href="/zoho-crm-cancellation-hidden-fees">Zoho Cancellation</a>
-        <a href="/freshsales-cancellation-hidden-fees">Freshsales Cancellation</a>
-        <a href="/monday-cancellation-hidden-fees">monday CRM Cancellation</a>
-        <a href="/bluehost-renewal-hidden-fees">Bluehost Renewal Costs</a>
-        <a href="/kit-cancellation-hidden-fees">Kit Cancellation</a>
+
+        <a href="/hubspot-cancellation-hidden-fees">
+          HubSpot Cancellation
+        </a>
+
+        <a href="/pipedrive-cancellation-hidden-fees">
+          Pipedrive Cancellation
+        </a>
+
+        <a href="/zoho-crm-cancellation-hidden-fees">
+          Zoho Cancellation
+        </a>
+
+        <a href="/freshsales-cancellation-hidden-fees">
+          Freshsales Cancellation
+        </a>
+
+        <a href="/monday-cancellation-hidden-fees">
+          monday CRM Cancellation
+        </a>
+
+        <a href="/bluehost-renewal-hidden-fees">
+          Bluehost Renewal Costs
+        </a>
+
+        <a href="/kit-cancellation-hidden-fees">
+          Kit Cancellation
+        </a>
+
       </div>
 
+
       <div class="menu-group">
+
         <h3>Tools & Calculators</h3>
-        <a href="/real-cost-report">Live Pricing Reporter</a>
-        <a href="/crm-cost-calculator1">CRM Cost Calculator</a>
+
+        <a href="/real-cost-report">
+          Live Pricing Reporter
+        </a>
+
+        <a href="/crm-cost-calculator1">
+          CRM Cost Calculator
+        </a>
+
       </div>
 
+
       <div class="menu-group">
+
         <h3>Latest Insights</h3>
-        <a href="/kit-craft-commerce-2026.html">Kit Craft + Commerce 2026</a>
-        <a href="/kit-real-cost.html">Kit Real Cost Research</a>
+
+        <a href="/kit-craft-commerce-2026.html">
+          Kit Craft + Commerce 2026
+        </a>
+
+        <a href="/kit-real-cost.html">
+          Kit Real Cost Research
+        </a>
+
       </div>
 
+
       <div class="menu-group">
+
         <h3>About & Information</h3>
-        <a href="/about.html">About SaaSRealCost</a>
-        <a href="/real-cost-methodology-v2">How We Research</a>
-        <a href="/subscribe.html">Subscribe</a>
+
+        <a href="/about.html">
+          About SaaSRealCost
+        </a>
+
+        <a href="/real-cost-methodology-v2">
+          How We Research
+        </a>
+
+        <a href="/subscribe.html">
+          Subscribe
+        </a>
+
       </div>
 
     </div>
@@ -729,7 +877,9 @@ footer p{
 
 </header>
 
+
 <main>
+
 
 <!-- MAIN INTRODUCTION — NOW FIRST -->
 
@@ -807,10 +957,12 @@ footer p{
 
     </div>
 
+
     <a class="live-report-link"
        href="/real-cost-report">
       View Live SaaS Pricing & Cost Comparison →
     </a>
+
 
     <p class="live-report-note">
       Pricing information is continuously reviewed. Always verify final
@@ -833,9 +985,13 @@ footer p{
       <a class="action-card"
          href="/real-cost-scores.html">
 
-        <div class="action-icon">🔎</div>
+        <div class="action-icon">
+          🔎
+        </div>
 
-        <h3>Compare</h3>
+        <h3>
+          Compare
+        </h3>
 
         <p>
           Compare providers and Real Cost Scores to understand which
@@ -852,9 +1008,13 @@ footer p{
       <a class="action-card"
          href="/real-cost-report">
 
-        <div class="action-icon">💰</div>
+        <div class="action-icon">
+          💰
+        </div>
 
-        <h3>Calculate</h3>
+        <h3>
+          Calculate
+        </h3>
 
         <p>
           See estimated 1-, 3- and 5-year costs based on available
@@ -871,9 +1031,13 @@ footer p{
       <a class="action-card"
          href="/guide-business-software.html">
 
-        <div class="action-icon">📊</div>
+        <div class="action-icon">
+          📊
+        </div>
 
-        <h3>Research</h3>
+        <h3>
+          Research
+        </h3>
 
         <p>
           Understand renewals, additional fees, cancellation conditions
@@ -914,13 +1078,23 @@ footer p{
 
     <div class="compare-grid">
 
+
+      <!-- CRM -->
+
       <article class="compare-card">
 
-        <h3>CRM</h3>
+        <h3>
+          CRM
+        </h3>
 
         <p>
-          Compare providers, growth costs, user pricing and hidden fees.
+          Find out what CRM software can cost for 5, 10, 25 or 50 users,
+          including annual costs, growth and higher-tier pricing.
         </p>
+
+        <a href="/crm-cost-by-team-size">
+          CRM Cost by Team Size →
+        </a>
 
         <a href="/guide-crm.html">
           Compare CRM software →
@@ -929,9 +1103,13 @@ footer p{
       </article>
 
 
+      <!-- WEB HOSTING -->
+
       <article class="compare-card">
 
-        <h3>Web Hosting</h3>
+        <h3>
+          Web Hosting
+        </h3>
 
         <p>
           Compare introductory prices, renewals, extras and long-term
@@ -945,20 +1123,29 @@ footer p{
       </article>
 
 
+      <!-- EMAIL MARKETING -->
+
       <article class="compare-card">
 
-        <h3>Email Marketing</h3>
+        <h3>
+          Email Marketing
+        </h3>
 
         <p>
-          Compare subscriber-based pricing, premium features and growth
-          costs.
+          Compare email marketing costs at different subscriber counts,
+          including 1,000, 5,000, 10,000, 25,000 and 50,000 subscribers.
         </p>
+
+        <a href="/email-marketing-cost">
+          Email Marketing Cost →
+        </a>
 
         <a href="/guide-email-marketing.html">
           Compare email marketing →
         </a>
 
       </article>
+
 
     </div>
 
@@ -989,9 +1176,14 @@ footer p{
 
     <div class="provider-grid">
 
+
+      <!-- BLUEHOST -->
+
       <article class="provider-card">
 
-        <h3>Bluehost</h3>
+        <h3>
+          Bluehost
+        </h3>
 
         <p>
           Web hosting and website tools.
@@ -1014,9 +1206,13 @@ footer p{
       </article>
 
 
+      <!-- BLUEHOST AI -->
+
       <article class="provider-card">
 
-        <h3>Bluehost AI</h3>
+        <h3>
+          Bluehost AI
+        </h3>
 
         <p>
           AI-assisted website creation tools.
@@ -1035,9 +1231,13 @@ footer p{
       </article>
 
 
+      <!-- KIT -->
+
       <article class="provider-card">
 
-        <h3>Kit</h3>
+        <h3>
+          Kit
+        </h3>
 
         <p>
           Email marketing for creators and businesses.
@@ -1060,9 +1260,13 @@ footer p{
       </article>
 
 
+      <!-- ZOHO CRM -->
+
       <article class="provider-card">
 
-        <h3>Zoho CRM</h3>
+        <h3>
+          Zoho CRM
+        </h3>
 
         <p>
           CRM software for managing customers and sales.
@@ -1083,6 +1287,7 @@ footer p{
         </a>
 
       </article>
+
 
     </div>
 
@@ -1204,41 +1409,90 @@ footer p{
 
 <script>
 (function(){
+
   const button = document.getElementById("menuButton");
   const menu = document.getElementById("mainMenu");
 
   if(!button || !menu) return;
 
+
   function closeMenu(){
+
     menu.classList.remove("open");
-    button.setAttribute("aria-expanded","false");
+
+    button.setAttribute(
+      "aria-expanded",
+      "false"
+    );
+
   }
 
-  button.addEventListener("click",function(){
-    const isOpen = menu.classList.toggle("open");
-    button.setAttribute("aria-expanded",String(isOpen));
-  });
 
-  menu.addEventListener("click",function(event){
-    if(event.target.closest("a")){
-      closeMenu();
-    }
-  });
+  button.addEventListener(
+    "click",
+    function(){
 
-  document.addEventListener("click",function(event){
-    if(!menu.contains(event.target) && !button.contains(event.target)){
-      closeMenu();
-    }
-  });
+      const isOpen =
+        menu.classList.toggle("open");
 
-  document.addEventListener("keydown",function(event){
-    if(event.key === "Escape"){
-      closeMenu();
-      button.focus();
+      button.setAttribute(
+        "aria-expanded",
+        String(isOpen)
+      );
+
     }
-  });
+  );
+
+
+  menu.addEventListener(
+    "click",
+    function(event){
+
+      if(event.target.closest("a")){
+
+        closeMenu();
+
+      }
+
+    }
+  );
+
+
+  document.addEventListener(
+    "click",
+    function(event){
+
+      if(
+        !menu.contains(event.target) &&
+        !button.contains(event.target)
+      ){
+
+        closeMenu();
+
+      }
+
+    }
+  );
+
+
+  document.addEventListener(
+    "keydown",
+    function(event){
+
+      if(event.key === "Escape"){
+
+        closeMenu();
+
+        button.focus();
+
+      }
+
+    }
+  );
+
 })();
 </script>
+
 
 </body>
 </html>
