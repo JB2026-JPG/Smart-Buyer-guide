@@ -1,0 +1,2692 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-89RYYZGH1F"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-89RYYZGH1F');
+</script>
+
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>Free SaaS Spend Audit | Find Unused SaaS Costs & License Waste</title>
+
+<meta name="description" content="Use the free SaaS Spend Audit to review your software subscriptions, unused seats, utilization, renewals and possible SaaS cost waste. No account or integrations required.">
+
+<meta name="keywords" content="SaaS spend audit, SaaS cost audit, SaaS waste, unused SaaS licenses, SaaS license utilization, SaaS cost management, software subscription audit, SaaS spending">
+
+<meta name="robots" content="index,follow">
+
+<link rel="canonical" href="https://saasrealcost.com/saas-spend-audit.html">
+
+<style>
+
+:root{
+  --navy:#0b1f33;
+  --navy-2:#102b45;
+  --blue:#1769aa;
+  --blue-dark:#0f568d;
+  --blue-light:#eaf4fb;
+  --green:#237a52;
+  --green-light:#eaf7f0;
+  --orange:#b86b00;
+  --orange-light:#fff4df;
+  --red:#b33a3a;
+  --red-light:#fff0f0;
+
+  --bg:#f5f7fa;
+  --card:#ffffff;
+  --border:#dfe5eb;
+  --text:#17212b;
+  --muted:#617080;
+  --soft:#f8fafc;
+
+  --radius:14px;
+  --shadow:0 4px 18px rgba(11,31,51,.07);
+}
+
+*{
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+  line-height:1.55;
+}
+
+a{
+  color:var(--blue);
+  text-decoration:none;
+}
+
+a:hover{
+  text-decoration:underline;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.site-header{
+  background:var(--navy);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.header-inner{
+  max-width:1180px;
+  margin:0 auto;
+  padding:18px 22px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+
+.logo{
+  color:#fff;
+  font-size:22px;
+  font-weight:800;
+  letter-spacing:-.3px;
+  white-space:nowrap;
+}
+
+.logo:hover{
+  text-decoration:none;
+}
+
+.menu-button{
+  border:1px solid rgba(255,255,255,.22);
+  background:transparent;
+  color:#fff;
+  border-radius:9px;
+  padding:8px 13px;
+  font-size:14px;
+  cursor:pointer;
+}
+
+.menu-button:hover{
+  background:rgba(255,255,255,.08);
+}
+
+.site-nav{
+  display:none;
+  background:#102b45;
+  border-top:1px solid rgba(255,255,255,.08);
+}
+
+.site-nav.open{
+  display:block;
+}
+
+.nav-inner{
+  max-width:1180px;
+  margin:0 auto;
+  padding:20px 22px 24px;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:25px;
+}
+
+.nav-group h3{
+  margin:0 0 8px;
+  font-size:13px;
+  color:#9fc4e4;
+  text-transform:uppercase;
+  letter-spacing:.07em;
+}
+
+.nav-group a{
+  display:block;
+  color:#fff;
+  font-size:14px;
+  padding:4px 0;
+}
+
+.nav-group a:hover{
+  color:#b9ddf7;
+  text-decoration:none;
+}
+
+/* =========================
+   LAYOUT
+========================= */
+
+.container{
+  max-width:1180px;
+  margin:0 auto;
+  padding:0 22px;
+}
+
+.hero{
+  background:#fff;
+  border-bottom:1px solid var(--border);
+}
+
+.hero-inner{
+  max-width:1180px;
+  margin:0 auto;
+  padding:62px 22px 58px;
+}
+
+.eyebrow{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  padding:6px 11px;
+  border-radius:999px;
+  background:var(--blue-light);
+  color:var(--blue-dark);
+  font-size:12px;
+  font-weight:800;
+  letter-spacing:.04em;
+  text-transform:uppercase;
+  margin-bottom:15px;
+}
+
+.hero h1{
+  max-width:850px;
+  margin:0 0 18px;
+  font-size:clamp(34px,5vw,52px);
+  line-height:1.08;
+  letter-spacing:-1.6px;
+  color:var(--navy);
+}
+
+.hero p{
+  max-width:760px;
+  margin:0;
+  font-size:18px;
+  color:var(--muted);
+}
+
+.hero-note{
+  margin-top:22px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:9px;
+}
+
+.hero-note span{
+  padding:7px 11px;
+  background:#f4f7fa;
+  border:1px solid var(--border);
+  border-radius:8px;
+  font-size:13px;
+  color:#4e5e6d;
+}
+
+/* =========================
+   MAIN
+========================= */
+
+main{
+  padding:42px 0 70px;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:minmax(0,1.35fr) minmax(330px,.75fr);
+  gap:26px;
+  align-items:start;
+}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+
+.card-header{
+  padding:24px 25px 17px;
+  border-bottom:1px solid var(--border);
+}
+
+.card-header h2{
+  margin:0 0 5px;
+  color:var(--navy);
+  font-size:23px;
+  letter-spacing:-.3px;
+}
+
+.card-header p{
+  margin:0;
+  color:var(--muted);
+  font-size:14px;
+}
+
+.card-body{
+  padding:24px 25px;
+}
+
+/* =========================
+   FORM
+========================= */
+
+.subscription-list{
+  display:grid;
+  gap:18px;
+}
+
+.subscription{
+  border:1px solid var(--border);
+  border-radius:12px;
+  background:#fff;
+  overflow:hidden;
+}
+
+.subscription-top{
+  background:#f7f9fb;
+  border-bottom:1px solid var(--border);
+  padding:13px 15px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+}
+
+.subscription-title{
+  font-weight:800;
+  color:var(--navy);
+}
+
+.remove-btn{
+  border:0;
+  background:transparent;
+  color:#8a4650;
+  font-size:13px;
+  cursor:pointer;
+  padding:4px 6px;
+}
+
+.remove-btn:hover{
+  text-decoration:underline;
+}
+
+.subscription-fields{
+  padding:17px 15px;
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:15px;
+}
+
+.field{
+  min-width:0;
+}
+
+.field.full{
+  grid-column:1/-1;
+}
+
+label{
+  display:block;
+  font-size:12px;
+  font-weight:800;
+  color:#435361;
+  margin-bottom:6px;
+}
+
+input,
+select{
+  width:100%;
+  border:1px solid #cfd8e1;
+  background:#fff;
+  color:var(--text);
+  border-radius:8px;
+  padding:10px 11px;
+  font:inherit;
+  font-size:14px;
+  outline:none;
+}
+
+input:focus,
+select:focus{
+  border-color:var(--blue);
+  box-shadow:0 0 0 3px rgba(23,105,170,.10);
+}
+
+.help{
+  margin-top:5px;
+  font-size:11px;
+  color:#7a8793;
+}
+
+.add-button{
+  margin-top:18px;
+  width:100%;
+  border:1px dashed #9bbbd2;
+  background:#f5faff;
+  color:var(--blue-dark);
+  padding:12px 14px;
+  border-radius:9px;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.add-button:hover{
+  background:#edf7ff;
+}
+
+/* =========================
+   PRIMARY BUTTON
+========================= */
+
+.primary-button{
+  width:100%;
+  margin-top:20px;
+  border:0;
+  background:var(--blue);
+  color:#fff;
+  padding:14px 18px;
+  border-radius:9px;
+  font-size:15px;
+  font-weight:800;
+  cursor:pointer;
+  box-shadow:0 2px 6px rgba(23,105,170,.18);
+}
+
+.primary-button:hover{
+  background:var(--blue-dark);
+}
+
+/* =========================
+   RESULTS
+========================= */
+
+.results-card{
+  position:sticky;
+  top:18px;
+}
+
+.results-empty{
+  padding:28px 25px;
+  color:var(--muted);
+  font-size:14px;
+}
+
+.results-empty strong{
+  display:block;
+  color:var(--navy);
+  font-size:16px;
+  margin-bottom:6px;
+}
+
+.result-content{
+  display:none;
+}
+
+.result-content.active{
+  display:block;
+}
+
+.metric-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  border-bottom:1px solid var(--border);
+}
+
+.metric{
+  padding:18px;
+  border-right:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+
+.metric:nth-child(2n){
+  border-right:0;
+}
+
+.metric:nth-last-child(-n+2){
+  border-bottom:0;
+}
+
+.metric-label{
+  color:var(--muted);
+  font-size:11px;
+  font-weight:800;
+  text-transform:uppercase;
+  letter-spacing:.04em;
+}
+
+.metric-value{
+  margin-top:3px;
+  color:var(--navy);
+  font-size:23px;
+  line-height:1.2;
+  font-weight:850;
+}
+
+.metric-sub{
+  margin-top:3px;
+  color:#7a8793;
+  font-size:11px;
+}
+
+.score-wrap{
+  padding:20px;
+  border-bottom:1px solid var(--border);
+}
+
+.score-label{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  margin-bottom:8px;
+}
+
+.score-label strong{
+  color:var(--navy);
+}
+
+.score-number{
+  font-size:18px;
+  font-weight:850;
+  color:var(--blue);
+}
+
+.progress{
+  height:10px;
+  background:#e9eef3;
+  border-radius:999px;
+  overflow:hidden;
+}
+
+.progress-bar{
+  height:100%;
+  width:0;
+  background:var(--blue);
+  border-radius:999px;
+  transition:width .25s ease;
+}
+
+.result-section{
+  padding:20px;
+  border-bottom:1px solid var(--border);
+}
+
+.result-section:last-child{
+  border-bottom:0;
+}
+
+.result-section h3{
+  margin:0 0 10px;
+  font-size:15px;
+  color:var(--navy);
+}
+
+.notice{
+  padding:11px 12px;
+  border-radius:8px;
+  margin-bottom:8px;
+  font-size:13px;
+  border:1px solid;
+}
+
+.notice.good{
+  background:var(--green-light);
+  border-color:#c8e7d6;
+  color:#276343;
+}
+
+.notice.warning{
+  background:var(--orange-light);
+  border-color:#eed6a7;
+  color:#7b510f;
+}
+
+.notice.alert{
+  background:var(--red-light);
+  border-color:#efc6c6;
+  color:#8e3434;
+}
+
+.action{
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+  margin:0 0 12px;
+  font-size:13px;
+}
+
+.action:last-child{
+  margin-bottom:0;
+}
+
+.action-number{
+  flex:0 0 23px;
+  height:23px;
+  border-radius:50%;
+  background:var(--blue-light);
+  color:var(--blue-dark);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:850;
+  font-size:12px;
+}
+
+.review-item{
+  border:1px solid var(--border);
+  border-radius:9px;
+  padding:12px;
+  margin-bottom:9px;
+}
+
+.review-item:last-child{
+  margin-bottom:0;
+}
+
+.review-name{
+  font-weight:800;
+  color:var(--navy);
+  font-size:14px;
+}
+
+.review-reason{
+  margin-top:4px;
+  color:var(--muted);
+  font-size:12px;
+}
+
+.breakdown-row{
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+  padding:9px 0;
+  border-bottom:1px solid #edf0f3;
+  font-size:13px;
+}
+
+.breakdown-row:last-child{
+  border-bottom:0;
+}
+
+.breakdown-name{
+  color:#3e4d59;
+  min-width:0;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+.breakdown-value{
+  font-weight:800;
+  color:var(--navy);
+  white-space:nowrap;
+}
+
+/* =========================
+   EXPLANATION
+========================= */
+
+.explanation{
+  margin-top:28px;
+}
+
+.explanation .card-body{
+  padding:28px;
+}
+
+.explanation h2{
+  margin:0 0 12px;
+  font-size:24px;
+  color:var(--navy);
+}
+
+.explanation h3{
+  margin:25px 0 7px;
+  font-size:17px;
+  color:var(--navy);
+}
+
+.explanation p{
+  margin:0 0 12px;
+  color:#52616e;
+  font-size:14px;
+}
+
+.explanation ul{
+  margin:8px 0 0;
+  padding-left:20px;
+  color:#52616e;
+  font-size:14px;
+}
+
+.explanation li{
+  margin-bottom:7px;
+}
+
+.method-box{
+  margin-top:20px;
+  padding:15px;
+  background:#f5f8fb;
+  border:1px solid var(--border);
+  border-radius:9px;
+  font-size:13px;
+  color:#53616e;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+  background:var(--navy);
+  color:#c8d3dd;
+  margin-top:0;
+}
+
+.footer-inner{
+  max-width:1180px;
+  margin:0 auto;
+  padding:35px 22px;
+}
+
+.footer-brand{
+  color:#fff;
+  font-weight:800;
+  margin-bottom:7px;
+}
+
+.footer-text{
+  max-width:650px;
+  font-size:13px;
+  color:#aebdca;
+}
+
+.footer-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  margin-top:15px;
+}
+
+.footer-links a{
+  color:#c9d9e5;
+  font-size:13px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:850px){
+
+  .nav-inner{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .results-card{
+    position:static;
+  }
+
+}
+
+@media(max-width:600px){
+
+  .header-inner{
+    padding:15px 16px;
+  }
+
+  .logo{
+    font-size:19px;
+  }
+
+  .container{
+    padding:0 15px;
+  }
+
+  .hero-inner{
+    padding:42px 16px 40px;
+  }
+
+  .hero h1{
+    font-size:34px;
+    letter-spacing:-1px;
+  }
+
+  .hero p{
+    font-size:16px;
+  }
+
+  main{
+    padding:25px 0 45px;
+  }
+
+  .card-header{
+    padding:20px 18px 15px;
+  }
+
+  .card-body{
+    padding:18px;
+  }
+
+  .subscription-fields{
+    grid-template-columns:1fr;
+  }
+
+  .field.full{
+    grid-column:auto;
+  }
+
+  .metric-value{
+    font-size:19px;
+  }
+
+  .nav-inner{
+    grid-template-columns:1fr;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header class="site-header">
+
+  <div class="header-inner">
+
+    <a class="logo" href="https://saasrealcost.com/">
+      SaaS Real Cost
+    </a>
+
+    <button
+      class="menu-button"
+      id="menuButton"
+      type="button"
+      aria-expanded="false"
+      aria-controls="siteNav">
+      ☰ Menu
+    </button>
+
+  </div>
+
+  <nav class="site-nav" id="siteNav">
+
+    <div class="nav-inner">
+
+      <div class="nav-group">
+        <h3>Real Cost Scores</h3>
+        <a href="https://saasrealcost.com/">All Real Cost Scores</a>
+        <a href="https://saasrealcost.com/scoring-methodology.html">Scoring Methodology</a>
+        <a href="https://saasrealcost.com/pricing-change-log.html">Pricing Change Log</a>
+        <a href="https://saasrealcost.com/crm-cost-scenarios.html">CRM Cost Scenarios</a>
+      </div>
+
+      <div class="nav-group">
+        <h3>Comparisons</h3>
+        <a href="https://saasrealcost.com/crm.html">CRM Software</a>
+        <a href="https://saasrealcost.com/web-hosting.html">Web Hosting</a>
+        <a href="https://saasrealcost.com/email-marketing.html">Email Marketing</a>
+        <a href="https://saasrealcost.com/business-software.html">Business Software</a>
+      </div>
+
+      <div class="nav-group">
+        <h3>Tools</h3>
+        <a href="https://saasrealcost.com/live-pricing.html">Live Pricing Reporter</a>
+        <a href="https://saasrealcost.com/crm-cost-calculator.html">CRM Cost Calculator</a>
+        <a href="https://saasrealcost.com/advanced-crm-total-cost-calculator.html">Advanced CRM Cost</a>
+        <a href="https://saasrealcost.com/saas-spend-audit.html">SaaS Spend Audit</a>
+      </div>
+
+      <div class="nav-group">
+        <h3>Research</h3>
+        <a href="https://saasrealcost.com/about.html">About SaaSRealCost</a>
+        <a href="https://saasrealcost.com/how-we-research.html">How We Research</a>
+        <a href="https://saasrealcost.com/subscribe.html">Subscribe</a>
+      </div>
+
+    </div>
+
+  </nav>
+
+</header>
+
+
+<!-- =========================
+     HERO
+========================= -->
+
+<section class="hero">
+
+  <div class="hero-inner">
+
+    <div class="eyebrow">
+      Free SaaS Cost Tool
+    </div>
+
+    <h1>
+      Find SaaS costs that deserve a closer look
+    </h1>
+
+    <p>
+      Review your software subscriptions for unused seats,
+      low utilization, upcoming renewals and possible overlap —
+      using the information you already have.
+    </p>
+
+    <div class="hero-note">
+      <span>✓ No account required</span>
+      <span>✓ No integrations</span>
+      <span>✓ No price database required</span>
+      <span>✓ Your inputs stay on this page</span>
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- =========================
+     MAIN
+========================= -->
+
+<main>
+
+  <div class="container">
+
+    <div class="grid">
+
+
+      <!-- =========================
+           INPUT CARD
+      ========================= -->
+
+      <section class="card">
+
+        <div class="card-header">
+
+          <h2>
+            Add your SaaS subscriptions
+          </h2>
+
+          <p>
+            Enter the information you know. You do not need exact
+            usage data for every subscription.
+          </p>
+
+        </div>
+
+        <div class="card-body">
+
+          <div
+            class="subscription-list"
+            id="subscriptionList">
+          </div>
+
+          <button
+            class="add-button"
+            type="button"
+            id="addButton">
+            + Add another subscription
+          </button>
+
+          <button
+            class="primary-button"
+            type="button"
+            id="auditButton">
+            Run My SaaS Audit
+          </button>
+
+        </div>
+
+      </section>
+
+
+      <!-- =========================
+           RESULTS CARD
+      ========================= -->
+
+      <aside class="card results-card">
+
+        <div class="card-header">
+
+          <h2>
+            Your audit
+          </h2>
+
+          <p>
+            Results are calculated from your inputs.
+          </p>
+
+        </div>
+
+        <div
+          class="results-empty"
+          id="resultsEmpty">
+
+          <strong>
+            Your results will appear here.
+          </strong>
+
+          Add your subscriptions and click
+          <b>Run My SaaS Audit</b>.
+
+        </div>
+
+        <div
+          class="result-content"
+          id="resultContent">
+
+          <div class="metric-grid">
+
+            <div class="metric">
+              <div class="metric-label">
+                Monthly spend
+              </div>
+
+              <div
+                class="metric-value"
+                id="monthlySpend">
+                —
+              </div>
+
+              <div class="metric-sub">
+                Based on entered billing
+              </div>
+            </div>
+
+
+            <div class="metric">
+              <div class="metric-label">
+                Annual spend
+              </div>
+
+              <div
+                class="metric-value"
+                id="annualSpend">
+                —
+              </div>
+
+              <div class="metric-sub">
+                Annualized
+              </div>
+            </div>
+
+
+            <div class="metric">
+              <div class="metric-label">
+                Potential unused cost
+              </div>
+
+              <div
+                class="metric-value"
+                id="unusedCost">
+                —
+              </div>
+
+              <div class="metric-sub">
+                Based on inactive paid seats
+              </div>
+            </div>
+
+
+            <div class="metric">
+              <div class="metric-label">
+                Renewals soon
+              </div>
+
+              <div
+                class="metric-value"
+                id="renewalsSoon">
+                —
+              </div>
+
+              <div class="metric-sub">
+                Within 45 days
+              </div>
+            </div>
+
+          </div>
+
+
+          <!-- SCORE -->
+
+          <div class="score-wrap">
+
+            <div class="score-label">
+
+              <strong>
+                SaaS Utilization Score
+              </strong>
+
+              <span
+                class="score-number"
+                id="scoreNumber">
+                —
+              </span>
+
+            </div>
+
+            <div class="progress">
+
+              <div
+                class="progress-bar"
+                id="scoreBar">
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <!-- NOTICES -->
+
+          <div class="result-section">
+
+            <h3>
+              Signals to review
+            </h3>
+
+            <div id="notices"></div>
+
+          </div>
+
+
+          <!-- ACTIONS -->
+
+          <div class="result-section">
+
+            <h3>
+              Recommended actions
+            </h3>
+
+            <div id="actions"></div>
+
+          </div>
+
+
+          <!-- REVIEW -->
+
+          <div class="result-section">
+
+            <h3>
+              Subscriptions to review
+            </h3>
+
+            <div id="reviews"></div>
+
+          </div>
+
+
+          <!-- BREAKDOWN -->
+
+          <div class="result-section">
+
+            <h3>
+              Cost breakdown
+            </h3>
+
+            <div id="breakdown"></div>
+
+          </div>
+
+        </div>
+
+      </aside>
+
+    </div>
+
+
+    <!-- =========================
+         EXPLANATION
+    ========================= -->
+
+    <section class="card explanation">
+
+      <div class="card-body">
+
+        <h2>
+          What does this SaaS Spend Audit actually do?
+        </h2>
+
+        <p>
+          Many businesses pay for software that is no longer fully
+          used. A subscription may still be useful, but some seats
+          may be inactive, usage may be low, or a renewal may be
+          approaching before anyone reviews the subscription.
+        </p>
+
+        <p>
+          This tool gives you a structured way to identify those
+          situations using your own subscription information.
+        </p>
+
+
+        <h3>
+          What the audit looks for
+        </h3>
+
+        <ul>
+
+          <li>
+            <strong>Unused seats:</strong>
+            identifies paid seats that are not currently active.
+          </li>
+
+          <li>
+            <strong>Low utilization:</strong>
+            highlights subscriptions where only a small percentage
+            of paid users are active.
+          </li>
+
+          <li>
+            <strong>Renewals:</strong>
+            flags renewal dates that are within 45 days.
+          </li>
+
+          <li>
+            <strong>Possible overlap:</strong>
+            highlights software that may perform a similar job as
+            another subscription.
+          </li>
+
+          <li>
+            <strong>Low usage:</strong>
+            identifies subscriptions marked as low use or not used.
+          </li>
+
+          <li>
+            <strong>Optional software:</strong>
+            highlights subscriptions that you have classified as
+            less essential to the business.
+          </li>
+
+        </ul>
+
+
+        <h3>
+          What "potential unused cost" means
+        </h3>
+
+        <p>
+          The tool estimates the annual cost associated with
+          inactive paid seats based on the information you enter.
+          It does <strong>not</strong> claim that this amount is
+          guaranteed savings.
+        </p>
+
+
+        <h3>
+          Does the audit know whether a SaaS product is overpriced?
+        </h3>
+
+        <p>
+          No. And that is intentional.
+        </p>
+
+        <p>
+          SaaSRealCost should not tell you that a subscription is
+          objectively "too expensive" simply because the price looks
+          high. The tool instead focuses on measurable signals from
+          your own subscription and usage data.
+        </p>
+
+
+        <h3>
+          No automatic price updates required
+        </h3>
+
+        <p>
+          This audit does not depend on a constantly changing SaaS
+          pricing database. You enter the amount your company
+          currently pays, so the audit can remain useful without
+          requiring SaaSRealCost to maintain hundreds of changing
+          provider prices.
+        </p>
+
+
+        <div class="method-box">
+
+          <strong>Privacy & calculation note:</strong>
+          This page does not create an account, save your
+          subscriptions to a database, use local browser storage,
+          or require an integration with your SaaS providers.
+          Calculations are performed directly in your browser.
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </div>
+
+</main>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+  <div class="footer-inner">
+
+    <div class="footer-brand">
+      SaaS Real Cost
+    </div>
+
+    <div class="footer-text">
+      Compare the real cost before you commit.
+      Independent research into SaaS pricing,
+      software subscriptions, renewal costs and
+      hidden fees.
+    </div>
+
+    <div class="footer-links">
+
+      <a href="https://saasrealcost.com/">
+        Real Cost Scores
+      </a>
+
+      <a href="https://saasrealcost.com/live-pricing.html">
+        Live Pricing
+      </a>
+
+      <a href="https://saasrealcost.com/crm-cost-calculator.html">
+        CRM Cost Calculator
+      </a>
+
+      <a href="https://saasrealcost.com/about.html">
+        About
+      </a>
+
+      <a href="https://saasrealcost.com/subscribe.html">
+        Subscribe
+      </a>
+
+    </div>
+
+  </div>
+
+</footer>
+
+
+<script>
+
+/* =========================
+   MENU
+========================= */
+
+const menuButton = document.getElementById("menuButton");
+const siteNav = document.getElementById("siteNav");
+
+menuButton.addEventListener("click", function(){
+
+  const open = siteNav.classList.toggle("open");
+
+  menuButton.setAttribute(
+    "aria-expanded",
+    open ? "true" : "false"
+  );
+
+});
+
+
+/* =========================
+   HELPERS
+========================= */
+
+const list = document.getElementById("subscriptionList");
+
+let subscriptionCounter = 0;
+
+
+function money(value, currency){
+
+  if(!Number.isFinite(value)){
+    return "—";
+  }
+
+  try{
+
+    return new Intl.NumberFormat(
+      "en-US",
+      {
+        style:"currency",
+        currency:currency,
+        maximumFractionDigits:2
+      }
+    ).format(value);
+
+  }catch(e){
+
+    return currency + " " + value.toFixed(2);
+
+  }
+
+}
+
+
+function esc(value){
+
+  return String(value || "")
+    .replace(/&/g,"&amp;")
+    .replace(/</g,"&lt;")
+    .replace(/>/g,"&gt;")
+    .replace(/"/g,"&quot;")
+    .replace(/'/g,"&#039;");
+
+}
+
+
+/* =========================
+   ADD SUBSCRIPTION
+========================= */
+
+function addSubscription(){
+
+  subscriptionCounter++;
+
+  const id = subscriptionCounter;
+
+  const div = document.createElement("div");
+
+  div.className = "subscription";
+
+  div.dataset.id = id;
+
+  div.innerHTML = `
+
+    <div class="subscription-top">
+
+      <div class="subscription-title">
+        Subscription ${id}
+      </div>
+
+      <button
+        type="button"
+        class="remove-btn"
+        onclick="removeSubscription(this)">
+        Remove
+      </button>
+
+    </div>
+
+    <div class="subscription-fields">
+
+      <div class="field full">
+
+        <label>
+          Subscription name
+        </label>
+
+        <input
+          type="text"
+          class="sub-name"
+          placeholder="e.g. CRM, Slack, Adobe, HubSpot">
+
+      </div>
+
+
+      <div class="field">
+
+        <label>
+          Currency
+        </label>
+
+        <select class="sub-currency">
+
+          <option value="USD">USD</option>
+          <option value="EUR">EUR</option>
+          <option value="GBP">GBP</option>
+
+        </select>
+
+      </div>
+
+
+      <div class="field">
+
+        <label>
+          Billing
+        </label>
+
+        <select class="sub-billing">
+
+          <option value="monthly">
+            Monthly
+          </option>
+
+          <option value="annual">
+            Annual
+          </option>
+
+        </select>
+
+      </div>
+
+
+      <div class="field">
+
+        <label>
+          Cost
+        </label>
+
+        <input
+          type="number"
+          class="sub-cost"
+          min="0"
+          step="0.01"
+          placeholder="0.00">
+
+      </div>
+
+
+      <div class="field">
+
+        <label>
+          Paid users / seats
+        </label>
+
+        <input
+          type="number"
+          class="sub-paid"
+          min="0"
+          step="1"
+          placeholder="10">
+
+      </div>
+
+
+      <div class="field">
+
+        <label>
+          Active users / seats
+        </label>
+
+        <input
+          type="number"
+          class="sub-active"
+          min="0"
+          step="1"
+          placeholder="7">
+
+        <div class="help">
+          Approximate active users are fine.
+        </div>
+
+      </div>
+
+
+      <div class="field">
+
+        <label>
+          Usage level
+        </label>
+
+        <select class="sub-usage">
+
+          <option value="high">
+            High
+          </option>
+
+          <option value="medium" selected>
+            Medium
+          </option>
+
+          <option value="low">
+            Low
+          </option>
+
+          <option value="not-used">
+            Not used
+          </option>
+
+          <option value="not-sure">
+            Not sure
+          </option>
+
+        </select>
+
+      </div>
+
+
+      <div class="field">
+
+        <label>
+          Importance
+        </label>
+
+        <select class="sub-importance">
+
+          <option value="essential">
+            Essential
+          </option>
+
+          <option value="important" selected>
+            Important
+          </option>
+
+          <option value="useful">
+            Useful
+          </option>
+
+          <option value="optional">
+            Optional
+          </option>
+
+        </select>
+
+      </div>
+
+
+      <div class="field">
+
+        <label>
+          Renewal date
+        </label>
+
+        <input
+          type="date"
+          class="sub-renewal">
+
+        <div class="help">
+          Optional.
+        </div>
+
+      </div>
+
+
+      <div class="field">
+
+        <label>
+          Possible overlap
+        </label>
+
+        <select class="sub-overlap">
+
+          <option value="no">
+            No
+          </option>
+
+          <option value="maybe">
+            Maybe
+          </option>
+
+          <option value="yes">
+            Yes
+          </option>
+
+          <option value="not-sure">
+            Not sure
+          </option>
+
+        </select>
+
+      </div>
+
+    </div>
+
+  `;
+
+  list.appendChild(div);
+
+  renumber();
+
+}
+
+
+/* =========================
+   REMOVE
+========================= */
+
+function removeSubscription(button){
+
+  const row = button.closest(".subscription");
+
+  if(!row){
+    return;
+  }
+
+  row.remove();
+
+  renumber();
+
+}
+
+
+function renumber(){
+
+  const rows =
+    [...document.querySelectorAll(".subscription")];
+
+  rows.forEach((row,index)=>{
+
+    const title =
+      row.querySelector(".subscription-title");
+
+    if(title){
+      title.textContent =
+        "Subscription " + (index + 1);
+    }
+
+  });
+
+}
+
+
+/* =========================
+   READ INPUTS
+========================= */
+
+function items(){
+
+  const rows =
+    [...document.querySelectorAll(".subscription")];
+
+  return rows.map(row=>{
+
+    const name =
+      row.querySelector(".sub-name").value.trim()
+      || "Unnamed subscription";
+
+    const currency =
+      row.querySelector(".sub-currency").value;
+
+    const billing =
+      row.querySelector(".sub-billing").value;
+
+    const cost =
+      Math.max(
+        0,
+        Number(
+          row.querySelector(".sub-cost").value
+        ) || 0
+      );
+
+    const paid =
+      Math.max(
+        0,
+        Math.floor(
+          Number(
+            row.querySelector(".sub-paid").value
+          ) || 0
+        )
+      );
+
+    const active =
+      Math.max(
+        0,
+        Math.min(
+          paid,
+          Math.floor(
+            Number(
+              row.querySelector(".sub-active").value
+            ) || 0
+          )
+        )
+      );
+
+    const usage =
+      row.querySelector(".sub-usage").value;
+
+    const importance =
+      row.querySelector(".sub-importance").value;
+
+    const renewal =
+      row.querySelector(".sub-renewal").value;
+
+    const overlap =
+      row.querySelector(".sub-overlap").value;
+
+    return {
+      name,
+      currency,
+      billing,
+      cost,
+      paid,
+      active,
+      usage,
+      importance,
+      renewal,
+      overlap
+    };
+
+  }).filter(item=>item.cost > 0);
+
+}
+
+
+/* =========================
+   COST CALCULATIONS
+========================= */
+
+function annual(item){
+
+  return item.billing === "annual"
+    ? item.cost
+    : item.cost * 12;
+
+}
+
+
+function monthly(item){
+
+  return item.billing === "monthly"
+    ? item.cost
+    : item.cost / 12;
+
+}
+
+
+function utilization(item){
+
+  if(item.paid <= 0){
+    return null;
+  }
+
+  return item.active / item.paid;
+
+}
+
+
+function unused(item){
+
+  const util = utilization(item);
+
+  if(util === null){
+    return 0;
+  }
+
+  return annual(item) * (1 - util);
+
+}
+
+
+/* =========================
+   RENEWAL
+========================= */
+
+function daysTo(date){
+
+  if(!date){
+    return null;
+  }
+
+  const target =
+    new Date(date + "T00:00:00");
+
+  const now =
+    new Date();
+
+  const today =
+    new Date(
+      now.getFullYear(),
+      now.getMonth(),
+      now.getDate()
+    );
+
+  const diff =
+    target.getTime() -
+    today.getTime();
+
+  return Math.ceil(
+    diff / 86400000
+  );
+
+}
+
+
+/* =========================
+   REASONS
+========================= */
+
+function reasons(item){
+
+  const output = [];
+
+  const util =
+    utilization(item);
+
+  if(
+    util !== null &&
+    item.paid >= 2 &&
+    util < .70
+  ){
+
+    output.push(
+      "Only " +
+      Math.round(util * 100) +
+      "% of paid seats are active."
+    );
+
+  }
+
+  if(item.usage === "low"){
+
+    output.push(
+      "Usage is marked as low."
+    );
+
+  }
+
+  if(item.usage === "not-used"){
+
+    output.push(
+      "The subscription is marked as not used."
+    );
+
+  }
+
+  if(
+    item.overlap === "yes" ||
+    item.overlap === "maybe" ||
+    item.overlap === "not-sure"
+  ){
+
+    output.push(
+      "There may be overlap with another tool."
+    );
+
+  }
+
+  if(item.importance === "optional"){
+
+    output.push(
+      "The subscription is marked as optional."
+    );
+
+  }
+
+  const days =
+    daysTo(item.renewal);
+
+  if(
+    days !== null &&
+    days >= 0 &&
+    days <= 45
+  ){
+
+    output.push(
+      "Renewal is within 45 days."
+    );
+
+  }
+
+  return output;
+
+}
+
+
+/* =========================
+   SCORE
+========================= */
+
+function score(data){
+
+  if(!data.length){
+    return 0;
+  }
+
+  let total = 0;
+  let weight = 0;
+
+  data.forEach(item=>{
+
+    const annualCost =
+      annual(item);
+
+    const w =
+      Math.max(annualCost,1);
+
+    let s = 100;
+
+    const util =
+      utilization(item);
+
+    if(util !== null){
+
+      if(util < .25){
+        s -= 45;
+      }else if(util < .50){
+        s -= 30;
+      }else if(util < .70){
+        s -= 15;
+      }
+
+    }
+
+    if(item.usage === "low"){
+      s -= 12;
+    }
+
+    if(item.usage === "not-used"){
+      s -= 30;
+    }
+
+    if(
+      item.overlap === "yes"
+    ){
+      s -= 18;
+    }else if(
+      item.overlap === "maybe"
+    ){
+      s -= 8;
+    }
+
+    if(
+      item.importance === "optional"
+    ){
+      s -= 8;
+    }
+
+    s =
+      Math.max(
+        0,
+        Math.min(100,s)
+      );
+
+    total += s * w;
+    weight += w;
+
+  });
+
+  return Math.round(
+    total / weight
+  );
+
+}
+
+
+/* =========================
+   AUDIT
+========================= */
+
+function audit(){
+
+  const data = items();
+
+  if(!data.length){
+
+    alert(
+      "Please enter at least one subscription cost before running the audit."
+    );
+
+    return;
+
+  }
+
+  const currencies =
+    [...new Set(
+      data.map(item=>item.currency)
+    )];
+
+
+  /*
+    We intentionally do not convert currencies.
+    If more than one currency is used, totals are shown
+    separately instead of pretending exchange rates are current.
+  */
+
+  const grouped = {};
+
+  currencies.forEach(currency=>{
+    grouped[currency] = {
+      monthly:0,
+      annual:0,
+      unused:0
+    };
+  });
+
+
+  data.forEach(item=>{
+
+    grouped[item.currency].monthly +=
+      monthly(item);
+
+    grouped[item.currency].annual +=
+      annual(item);
+
+    grouped[item.currency].unused +=
+      unused(item);
+
+  });
+
+
+  const scoreValue =
+    score(data);
+
+  const renewals =
+    data.filter(item=>{
+
+      const days =
+        daysTo(item.renewal);
+
+      return (
+        days !== null &&
+        days >= 0 &&
+        days <= 45
+      );
+
+    }).length;
+
+
+  const totalPaid =
+    data.reduce(
+      (sum,item)=>sum + item.paid,
+      0
+    );
+
+  const totalActive =
+    data.reduce(
+      (sum,item)=>sum + item.active,
+      0
+    );
+
+
+  let overallUtilization = null;
+
+  if(totalPaid > 0){
+
+    overallUtilization =
+      totalActive / totalPaid;
+
+  }
+
+
+  document.getElementById(
+    "resultsEmpty"
+  ).style.display = "none";
+
+  document.getElementById(
+    "resultContent"
+  ).classList.add("active");
+
+
+  /* =========================
+     METRICS
+  ========================= */
+
+  if(currencies.length === 1){
+
+    const c =
+      currencies[0];
+
+    document.getElementById(
+      "monthlySpend"
+    ).textContent =
+      money(
+        grouped[c].monthly,
+        c
+      );
+
+    document.getElementById(
+      "annualSpend"
+    ).textContent =
+      money(
+        grouped[c].annual,
+        c
+      );
+
+    document.getElementById(
+      "unusedCost"
+    ).textContent =
+      money(
+        grouped[c].unused,
+        c
+      );
+
+  }else{
+
+    document.getElementById(
+      "monthlySpend"
+    ).textContent =
+      "Multiple";
+
+    document.getElementById(
+      "annualSpend"
+    ).textContent =
+      "Currencies";
+
+    document.getElementById(
+      "unusedCost"
+    ).textContent =
+      "Multiple";
+
+  }
+
+
+  document.getElementById(
+    "renewalsSoon"
+  ).textContent =
+    renewals;
+
+
+  document.getElementById(
+    "scoreNumber"
+  ).textContent =
+    scoreValue + "/100";
+
+
+  document.getElementById(
+    "scoreBar"
+  ).style.width =
+    scoreValue + "%";
+
+
+  renderNotices(
+    data,
+    overallUtilization,
+    renewals
+  );
+
+  renderActions(
+    data,
+    overallUtilization,
+    renewals
+  );
+
+  renderReviews(data);
+
+  renderBreakdown(
+    data,
+    currencies,
+    grouped
+  );
+
+
+  /*
+    Smooth scroll to results on mobile.
+  */
+
+  if(window.innerWidth < 851){
+
+    document
+      .querySelector(".results-card")
+      .scrollIntoView({
+        behavior:"smooth",
+        block:"start"
+      });
+
+  }
+
+}
+
+
+/* =========================
+   NOTICES
+========================= */
+
+function renderNotices(
+  data,
+  utilizationRate,
+  renewals
+){
+
+  const container =
+    document.getElementById("notices");
+
+  container.innerHTML = "";
+
+
+  const lowUsage =
+    data.filter(item=>
+      item.usage === "low" ||
+      item.usage === "not-used"
+    ).length;
+
+
+  const overlap =
+    data.filter(item=>
+      item.overlap === "yes" ||
+      item.overlap === "maybe"
+    ).length;
+
+
+  const unusedSeats =
+    data.reduce(
+      (sum,item)=>
+        sum + Math.max(
+          0,
+          item.paid - item.active
+        ),
+      0
+    );
+
+
+  if(unusedSeats > 0){
+
+    container.innerHTML += `
+
+      <div class="notice warning">
+
+        <strong>
+          ${unusedSeats}
+          paid seat${unusedSeats === 1 ? "" : "s"}
+          appear inactive.
+        </strong>
+
+        Review whether every paid seat is still required.
+
+      </div>
+
+    `;
+
+  }
+
+
+  if(lowUsage > 0){
+
+    container.innerHTML += `
+
+      <div class="notice warning">
+
+        <strong>
+          ${lowUsage}
+          subscription${lowUsage === 1 ? "" : "s"}
+          have low or no usage.
+        </strong>
+
+        Check whether they are still needed before the next renewal.
+
+      </div>
+
+    `;
+
+  }
+
+
+  if(overlap > 0){
+
+    container.innerHTML += `
+
+      <div class="notice warning">
+
+        <strong>
+          Possible software overlap detected.
+        </strong>
+
+        ${overlap}
+        subscription${overlap === 1 ? "" : "s"}
+        may overlap with another tool.
+
+      </div>
+
+    `;
+
+  }
+
+
+  if(renewals > 0){
+
+    container.innerHTML += `
+
+      <div class="notice alert">
+
+        <strong>
+          ${renewals}
+          renewal${renewals === 1 ? "" : "s"}
+          within 45 days.
+        </strong>
+
+        Review seats, plan level, add-ons and cancellation terms
+        before the renewal date.
+
+      </div>
+
+    `;
+
+  }
+
+
+  if(
+    unusedSeats === 0 &&
+    lowUsage === 0 &&
+    overlap === 0 &&
+    renewals === 0
+  ){
+
+    container.innerHTML = `
+
+      <div class="notice good">
+
+        <strong>
+          No major review signals were detected.
+        </strong>
+
+        Based on the information you entered, your subscriptions
+        currently show relatively healthy utilization.
+
+      </div>
+
+    `;
+
+  }
+
+}
+
+
+/* =========================
+   ACTIONS
+========================= */
+
+function renderActions(
+  data,
+  utilizationRate,
+  renewals
+){
+
+  const container =
+    document.getElementById("actions");
+
+  const actions = [];
+
+
+  const unusedSeats =
+    data.reduce(
+      (sum,item)=>
+        sum +
+        Math.max(
+          0,
+          item.paid - item.active
+        ),
+      0
+    );
+
+
+  if(unusedSeats > 0){
+
+    actions.push(
+      "Review inactive paid seats and remove or reassign seats that are no longer required."
+    );
+
+  }
+
+
+  if(
+    data.some(item=>
+      item.usage === "low" ||
+      item.usage === "not-used"
+    )
+  ){
+
+    actions.push(
+      "Review low-use subscriptions before their next billing or renewal date."
+    );
+
+  }
+
+
+  if(
+    data.some(item=>
+      item.overlap === "yes" ||
+      item.overlap === "maybe"
+    )
+  ){
+
+    actions.push(
+      "Compare overlapping tools and determine whether one subscription can replace another."
+    );
+
+  }
+
+
+  if(renewals > 0){
+
+    actions.push(
+      "Before renewal, verify active seats, plan level, add-ons, cancellation deadline and next renewal price."
+    );
+
+  }
+
+
+  if(!actions.length){
+
+    actions.push(
+      "Keep reviewing active seats and usage periodically, especially before annual renewals."
+    );
+
+  }
+
+
+  container.innerHTML =
+    actions
+      .slice(0,5)
+      .map(
+        (action,index)=>`
+
+          <div class="action">
+
+            <div class="action-number">
+              ${index + 1}
+            </div>
+
+            <div>
+              ${esc(action)}
+            </div>
+
+          </div>
+
+        `
+      )
+      .join("");
+
+}
+
+
+/* =========================
+   REVIEW LIST
+========================= */
+
+function renderReviews(data){
+
+  const container =
+    document.getElementById("reviews");
+
+  const reviewData =
+    data
+      .map(item=>({
+        item,
+        reasons:reasons(item)
+      }))
+      .filter(x=>x.reasons.length)
+      .sort(
+        (a,b)=>
+          b.reasons.length -
+          a.reasons.length
+      );
+
+
+  if(!reviewData.length){
+
+    container.innerHTML = `
+
+      <div class="notice good">
+
+        None of the subscriptions currently require
+        a specific review based on your inputs.
+
+      </div>
+
+    `;
+
+    return;
+
+  }
+
+
+  container.innerHTML =
+    reviewData
+      .slice(0,8)
+      .map(x=>`
+
+        <div class="review-item">
+
+          <div class="review-name">
+            ${esc(x.item.name)}
+          </div>
+
+          <div class="review-reason">
+
+            ${x.reasons
+              .map(esc)
+              .join(" ")}
+
+          </div>
+
+        </div>
+
+      `)
+      .join("");
+
+}
+
+
+/* =========================
+   BREAKDOWN
+========================= */
+
+function renderBreakdown(
+  data,
+  currencies,
+  grouped
+){
+
+  const container =
+    document.getElementById("breakdown");
+
+  let html = "";
+
+
+  currencies.forEach(currency=>{
+
+    if(currencies.length > 1){
+
+      html += `
+
+        <div style="
+          margin:8px 0 5px;
+          font-weight:800;
+          color:#0b1f33;
+          font-size:13px;
+        ">
+          ${currency}
+        </div>
+
+      `;
+
+    }
+
+
+    data
+      .filter(item=>
+        item.currency === currency
+      )
+      .forEach(item=>{
+
+        html += `
+
+          <div class="breakdown-row">
+
+            <div class="breakdown-name">
+              ${esc(item.name)}
+            </div>
+
+            <div class="breakdown-value">
+
+              ${money(
+                annual(item),
+                currency
+              )}
+
+              / year
+
+            </div>
+
+          </div>
+
+        `;
+
+      });
+
+
+    html += `
+
+      <div class="breakdown-row">
+
+        <div class="breakdown-name">
+          Annual total
+        </div>
+
+        <div class="breakdown-value">
+          ${money(
+            grouped[currency].annual,
+            currency
+          )}
+        </div>
+
+      </div>
+
+    `;
+
+  });
+
+
+  container.innerHTML = html;
+
+}
+
+
+/* =========================
+   INITIAL ROWS
+========================= */
+
+addSubscription();
+addSubscription();
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+document
+  .getElementById("addButton")
+  .addEventListener(
+    "click",
+    addSubscription
+  );
+
+
+document
+  .getElementById("auditButton")
+  .addEventListener(
+    "click",
+    audit
+  );
+
+</script>
+
+</body>
+</html>
