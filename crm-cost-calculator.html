@@ -3,8 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+
 <title>CRM Cost Calculator | Calculate Your Real CRM Cost | SaaSRealCost</title>
+
 <meta name="description" content="Calculate CRM subscription cost, implementation, migration, training, internal admin time, growth and 3-year total cost across major CRM providers.">
+
 <link rel="canonical" href="https://saasrealcost.com/crm-cost-calculator">
 <meta name="robots" content="index,follow">
 
@@ -603,7 +606,7 @@ annual price increases and ongoing administration.
 <div class="pillrow">
 <span class="pill">7 major CRMs</span>
 <span class="pill">1–3 year view</span>
-<span class="pill">Plan matching</span>
+<span class="pill">Automatic plan matching</span>
 <span class="pill">Vendor pricing sources</span>
 </div>
 
@@ -641,8 +644,9 @@ Build your CRM scenario
 
 <p class="lead">
 Enter your actual team and growth assumptions. The tool automatically
-selects the lowest-cost plan that satisfies the features you request,
-where the provider's published plan structure is clear enough to model.
+selects the lowest-cost published plan that satisfies the features
+you request, where the provider's pricing structure is sufficiently
+clear to model.
 </p>
 
 <div class="calculator">
@@ -650,16 +654,19 @@ where the provider's published plan structure is clear enough to model.
 <aside class="card controls">
 
 <div class="field">
+
 <label for="users">
 Current CRM users
 <span id="usersOut">5</span>
 </label>
+
 <input
 id="users"
 type="number"
 min="1"
 max="1000"
 value="5">
+
 </div>
 
 
@@ -678,8 +685,8 @@ max="10000000"
 value="2500">
 
 <div class="mini">
-Used for known provider limits. It does not invent a limit where
-the vendor has not published one.
+Used for known provider limits. The tool does not invent a limit
+where the vendor has not published one.
 </div>
 
 </div>
@@ -694,11 +701,11 @@ Billing
 <select id="billing">
 
 <option value="annual">
-Annual billing
+Annual
 </option>
 
 <option value="monthly">
-Monthly billing
+Monthly
 </option>
 
 </select>
@@ -709,7 +716,7 @@ Monthly billing
 <div class="field">
 
 <label for="automation">
-Automation need
+Automation requirement
 </label>
 
 <select id="automation">
@@ -719,11 +726,11 @@ Basic
 </option>
 
 <option value="1">
-Workflow automation
+Standard
 </option>
 
 <option value="2">
-Advanced automation
+Advanced
 </option>
 
 </select>
@@ -734,21 +741,21 @@ Advanced automation
 <div class="field">
 
 <label for="reporting">
-Reporting need
+Reporting requirement
 </label>
 
 <select id="reporting">
 
 <option value="0">
-Basic reporting
+Basic
 </option>
 
 <option value="1">
-Advanced reporting
+Standard
 </option>
 
 <option value="2">
-Advanced analytics / controls
+Advanced
 </option>
 
 </select>
@@ -759,7 +766,7 @@ Advanced analytics / controls
 <div class="field">
 
 <label for="ai">
-AI need
+AI requirement
 </label>
 
 <select id="ai">
@@ -769,11 +776,11 @@ Not required
 </option>
 
 <option value="1">
-AI assistance
+Useful
 </option>
 
 <option value="2">
-Advanced AI / AI workflows
+Important
 </option>
 
 </select>
@@ -789,16 +796,16 @@ Team growth
 
 <select id="growthMode">
 
-<option value="same">
-Keep team size
-</option>
-
 <option value="percent">
-Grow by percentage
+Percentage growth
 </option>
 
 <option value="custom">
-Set Year 2 and Year 3
+Custom Year 2 / Year 3
+</option>
+
+<option value="same">
+Keep team size unchanged
 </option>
 
 </select>
@@ -806,30 +813,30 @@ Set Year 2 and Year 3
 </div>
 
 
-<div
-id="percentBox"
-class="field"
-hidden>
+<div id="percentBox">
+
+<div class="field">
 
 <label for="growthPct">
-Annual team growth
+Annual user growth
 <span>%</span>
 </label>
 
 <input
 id="growthPct"
 type="number"
-min="0"
-max="200"
+min="-100"
+max="500"
 value="20">
 
 </div>
 
+</div>
 
-<div
-id="customBox"
-class="two"
-hidden>
+
+<div id="customBox" hidden>
+
+<div class="two">
 
 <div class="field">
 
@@ -841,7 +848,7 @@ Year 2 users
 id="users2"
 type="number"
 min="1"
-max="2000"
+max="1000"
 value="6">
 
 </div>
@@ -856,8 +863,10 @@ Year 3 users
 id="users3"
 type="number"
 min="1"
-max="3000"
+max="1000"
 value="8">
+
+</div>
 
 </div>
 
@@ -875,18 +884,22 @@ Annual price increase
 id="priceIncrease"
 type="number"
 min="0"
-max="50"
-step="0.5"
+max="100"
+step=".1"
 value="0">
+
+<div class="mini">
+Applied to CRM subscription cost from the second year onward.
+</div>
 
 </div>
 
 
-<hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
+<hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
 
 
-<h3 style="font-size:16px">
-One-time implementation
+<h3>
+One-time costs
 </h3>
 
 
@@ -896,29 +909,30 @@ One-time implementation
 
 <label for="implementation">
 Implementation
+<span>$</span>
 </label>
 
 <input
 id="implementation"
 type="number"
 min="0"
-step="50"
+step="1"
 value="0">
 
 </div>
 
-
 <div class="field">
 
 <label for="migration">
-Data migration
+Migration
+<span>$</span>
 </label>
 
 <input
 id="migration"
 type="number"
 min="0"
-step="50"
+step="1"
 value="0">
 
 </div>
@@ -932,46 +946,11 @@ value="0">
 
 <label for="integration">
 Integration setup
+<span>$</span>
 </label>
 
 <input
 id="integration"
-type="number"
-min="0"
-step="50"
-value="0">
-
-</div>
-
-
-<div class="field">
-
-<label for="training">
-Training
-</label>
-
-<input
-id="training"
-type="number"
-min="0"
-step="50"
-value="0">
-
-</div>
-
-</div>
-
-
-<div class="two">
-
-<div class="field">
-
-<label for="setupHours">
-Internal setup hours
-</label>
-
-<input
-id="setupHours"
 type="number"
 min="0"
 step="1"
@@ -979,18 +958,59 @@ value="0">
 
 </div>
 
+<div class="field">
+
+<label for="training">
+Training
+<span>$</span>
+</label>
+
+<input
+id="training"
+type="number"
+min="0"
+step="1"
+value="0">
+
+</div>
+
+</div>
+
+
+<h3>
+Internal labour
+</h3>
+
+
+<div class="two">
+
+<div class="field">
+
+<label for="setupHours">
+Initial setup hours
+</label>
+
+<input
+id="setupHours"
+type="number"
+min="0"
+step=".5"
+value="0">
+
+</div>
 
 <div class="field">
 
 <label for="hourValue">
-Internal hourly value
+Hourly value
+<span>$</span>
 </label>
 
 <input
 id="hourValue"
 type="number"
 min="0"
-step="5"
+step="1"
 value="50">
 
 </div>
@@ -1000,9 +1020,31 @@ value="50">
 
 <div class="field">
 
+<label for="adminHours">
+Ongoing admin hours / month
+</label>
+
+<input
+id="adminHours"
+type="number"
+min="0"
+step=".5"
+value="0">
+
+</div>
+
+
+<h3>
+Switching / overlap
+</h3>
+
+
+<div class="two">
+
+<div class="field">
+
 <label for="overlap">
-Old CRM overlap
-<span>months</span>
+Overlap months
 </label>
 
 <input
@@ -1015,11 +1057,11 @@ value="0">
 
 </div>
 
-
 <div class="field">
 
 <label for="oldCrm">
-Old CRM monthly cost
+Old CRM cost / month
+<span>$</span>
 </label>
 
 <input
@@ -1031,12 +1073,11 @@ value="0">
 
 </div>
 
+</div>
 
-<hr style="border:0;border-top:1px solid var(--line);margin:20px 0">
 
-
-<h3 style="font-size:16px">
-Ongoing extras
+<h3>
+Additional monthly costs
 </h3>
 
 
@@ -1045,49 +1086,34 @@ Ongoing extras
 <div class="field">
 
 <label for="addonUser">
-Add-ons / user / month
+Extra / user / month
+<span>$</span>
 </label>
 
 <input
 id="addonUser"
 type="number"
 min="0"
-step="1"
+step=".01"
 value="0">
 
 </div>
 
-
 <div class="field">
 
 <label for="addonFlat">
-Other monthly extras
+Extra / month
+<span>$</span>
 </label>
 
 <input
 id="addonFlat"
 type="number"
 min="0"
-step="1"
+step=".01"
 value="0">
 
 </div>
-
-</div>
-
-
-<div class="field">
-
-<label for="adminHours">
-Ongoing CRM admin hours / month
-</label>
-
-<input
-id="adminHours"
-type="number"
-min="0"
-step="1"
-value="0">
 
 </div>
 
@@ -1096,13 +1122,15 @@ value="0">
 
 <button
 class="btn"
-id="shareBtn">
+id="shareBtn"
+type="button">
 Share scenario
 </button>
 
 <button
 class="btn secondary"
-id="resetBtn">
+id="resetBtn"
+type="button">
 Reset
 </button>
 
@@ -1111,7 +1139,7 @@ Reset
 <div
 id="shareMsg"
 class="mini"
-style="margin-top:8px">
+style="margin-top:9px">
 </div>
 
 </aside>
@@ -1119,39 +1147,31 @@ style="margin-top:8px">
 
 <section>
 
-
-<div class="card" id="resultCard">
+<div class="card">
 
 <div class="result-head">
 
 <div>
 
-<span
-class="badge"
-id="fitBadge">
-Best fit
+<span class="badge">
+Recommended
 </span>
 
-<h2
-id="recName"
-style="margin:10px 0 2px">
+<h2 id="recName" style="margin:10px 0 4px">
 —
 </h2>
 
-<div
+<p
 id="recPlan"
 class="mini">
 —
-</div>
+</p>
 
 </div>
-
 
 <div style="text-align:right">
 
-<div
-class="big"
-id="total3">
+<div class="big" id="total3">
 $0
 </div>
 
@@ -1189,96 +1209,55 @@ $0
 </div>
 
 
-<div
-class="grid"
-style="margin-top:18px">
+<div class="metrics">
+
+<div class="metric">
+<b id="cashCost">$0</b>
+<span>Vendor cash cost</span>
+</div>
+
+<div class="metric">
+<b id="laborCost">$0</b>
+<span>Internal labour</span>
+</div>
+
+<div class="metric">
+<b id="subscriptionCost">$0</b>
+<span>Subscription only</span>
+</div>
+
+<div class="metric">
+<b id="totalSavings">$0</b>
+<span>Potential difference vs highest</span>
+</div>
+
+</div>
+
 
 <div
-class="card"
-style="box-shadow:none;background:#fbfdff">
+class="notice"
+id="providerNote">
+Enter your scenario to see the recommended CRM.
+</div>
+
+
+<div class="costbars" id="costBars"></div>
+
+</div>
+
+
+<div class="card" style="margin-top:18px">
 
 <h3>
-Vendor cash cost
-</h3>
-
-<div
-id="cashCost"
-class="big"
-style="font-size:30px">
-$0
-</div>
-
-<p>
-Subscriptions + modeled add-ons + implementation +
-migration + training + overlap.
-</p>
-
-</div>
-
-
-<div
-class="card"
-style="box-shadow:none;background:#fbfdff">
-
-<h3>
-Internal labour
-</h3>
-
-<div
-id="laborCost"
-class="big"
-style="font-size:30px">
-$0
-</div>
-
-<p>
-Setup time + ongoing CRM administration.
-</p>
-
-</div>
-
-</div>
-
-
-<div
-id="providerNote"
-class="notice">
-</div>
-
-
-<div
-class="costbars"
-id="costBars">
-</div>
-
-</div>
-
-
-<div
-class="card"
-style="margin-top:18px">
-
-<div class="result-head">
-
-<div>
-
-<h3>
-Best-fit ranking
+CRM comparison
 </h3>
 
 <p class="mini">
-Plans are selected against the feature requirements above.
-A provider is not ranked on price alone.
+Providers are ranked by the calculated 3-year economic cost after
+applying the selected requirements and growth assumptions.
 </p>
 
-</div>
-
-</div>
-
-
-<div
-class="table-wrap"
-style="margin-top:14px">
+<div class="table-wrap">
 
 <table>
 
@@ -1291,7 +1270,7 @@ style="margin-top:14px">
 <th>Subscription</th>
 <th>Year 1</th>
 <th>3-year cost</th>
-<th>Why it fits</th>
+<th>Fit</th>
 
 </tr>
 
@@ -1307,31 +1286,24 @@ style="margin-top:14px">
 </div>
 
 
-<div
-class="card"
-style="margin-top:18px"
-id="detailCard">
+<div class="card" style="margin-top:18px">
 
 <h3>
 Detailed cost breakdown
 </h3>
 
-<div
-class="table-wrap"
-style="margin-top:12px">
+<div class="table-wrap">
 
 <table>
 
 <thead>
 
 <tr>
-
-<th>Cost category</th>
+<th>Cost</th>
 <th>Year 1</th>
 <th>Year 2</th>
 <th>Year 3</th>
-<th>3-year</th>
-
+<th>3-year total</th>
 </tr>
 
 </thead>
@@ -1345,7 +1317,6 @@ style="margin-top:12px">
 
 </div>
 
-
 </section>
 
 </div>
@@ -1355,57 +1326,57 @@ style="margin-top:12px">
 </section>
 
 
-<section
-class="section"
-id="method">
+<section class="section">
 
 <div class="wrap">
 
 <h2>
-Why this is different from a simple CRM price comparison
+How the result is calculated
 </h2>
+
+<p class="lead">
+The purpose is not to show only the advertised subscription price.
+The model separates recurring vendor costs from the economic value
+of your internal time.
+</p>
 
 <div class="grid3">
 
 <div class="card">
 
 <h3>
-Plan fit first
+1. Subscription
 </h3>
 
 <p>
-The tool does not automatically compare the cheapest entry plan
-when your requirements clearly call for automation, advanced
-reporting or AI.
+The tool selects a published provider plan based on your team size,
+billing period and requested feature level.
 </p>
 
 </div>
 
-
 <div class="card">
 
 <h3>
-Real economic cost
+2. Real operating cost
 </h3>
 
 <p>
-Subscription price is only one part of ownership. You can model
-implementation, migration, training, internal time and administration
-separately.
+Implementation, migration, integration setup, training, additional
+monthly costs and old-system overlap can be included.
 </p>
 
 </div>
 
-
 <div class="card">
 
 <h3>
-Growth matters
+3. Internal time
 </h3>
 
 <p>
-A CRM that looks cheap with five users can become much more expensive
-when the team, add-ons or plan requirements increase.
+Initial setup time and ongoing administration are shown separately
+so internal labour is not hidden inside the vendor bill.
 </p>
 
 </div>
@@ -1426,174 +1397,81 @@ Provider pricing sources
 </h2>
 
 <p class="lead">
-The pricing engine uses published provider pricing where the plan
-and billing price can be identified. Where a monthly price is not
-verified, the monthly ranking excludes that provider instead of
-inventing a number.
+Pricing can change. Use the provider links below to verify the current
+plan, billing terms, limits and optional charges before purchasing.
 </p>
-
 
 <div class="source-list">
 
-
 <div class="source">
-
-<strong>Pipedrive</strong>
-
-<br>
-
-<span class="mini">
-Lite $14, Growth $39, Premium $59, Ultimate $79 per seat/month
-when billed annually.
-</span>
-
-<br>
-
+<strong>Pipedrive</strong><br>
 <a
 href="https://www.pipedrive.com/en/pricing"
 target="_blank"
 rel="noopener">
-Official pricing →
+Verify current pricing →
 </a>
-
 </div>
 
-
 <div class="source">
-
-<strong>Zoho CRM</strong>
-
-<br>
-
-<span class="mini">
-Standard $14, Professional $23, Enterprise $40, Ultimate $52 annual;
-monthly $20/$35/$50/$65.
-</span>
-
-<br>
-
+<strong>Zoho CRM</strong><br>
 <a
-href="https://www.zoho.com/crm/crm-editions.html"
+href="https://www.zoho.com/crm/zohocrm-pricing.html"
 target="_blank"
 rel="noopener">
-Official CRM pricing →
+Verify current pricing →
 </a>
-
 </div>
 
-
 <div class="source">
-
-<strong>Freshsales</strong>
-
-<br>
-
-<span class="mini">
-Growth $9, Pro $39, Enterprise $59 per user/month billed annually.
-</span>
-
-<br>
-
+<strong>Freshsales</strong><br>
 <a
-href="https://www.freshworks.com/crm/pricing-compare/"
+href="https://www.freshworks.com/freshsales-crm/pricing/"
 target="_blank"
 rel="noopener">
-Official pricing →
+Verify current pricing →
 </a>
-
 </div>
 
-
 <div class="source">
-
-<strong>monday CRM</strong>
-
-<br>
-
-<span class="mini">
-Basic $12, Standard $17, Pro $28 per seat/month billed annually;
-monthly $18/$25/$41.
-</span>
-
-<br>
-
+<strong>monday CRM</strong><br>
 <a
-href="https://monday.com/crm/pricing"
+href="https://monday.com/pricing"
 target="_blank"
 rel="noopener">
-Official pricing →
+Verify current pricing →
 </a>
-
 </div>
 
-
 <div class="source">
-
-<strong>HubSpot Sales Hub</strong>
-
-<br>
-
-<span class="mini">
-Starter standard price $20/seat/month; Professional $90 annual/$100
-monthly; Enterprise $150 annual. Professional onboarding $1,500.
-</span>
-
-<br>
-
+<strong>HubSpot Sales Hub</strong><br>
 <a
 href="https://www.hubspot.com/pricing/sales"
 target="_blank"
 rel="noopener">
-Official pricing →
+Verify current pricing →
 </a>
-
 </div>
-
 
 <div class="source">
-
-<strong>Close</strong>
-
-<br>
-
-<span class="mini">
-Solo $9, Essentials $35, Growth $99, Scale $139 annual;
-monthly $19/$49/$109/$149. Calling/SMS are usage-based.
-</span>
-
-<br>
-
+<strong>Close</strong><br>
 <a
-href="https://close.com/pricing"
+href="https://close.com/pricing/"
 target="_blank"
 rel="noopener">
-Official pricing →
+Verify current pricing →
 </a>
-
 </div>
-
 
 <div class="source">
-
-<strong>Insightly</strong>
-
-<br>
-
-<span class="mini">
-Plus $29, Professional $49, Enterprise $99 per user/month billed annually.
-</span>
-
-<br>
-
+<strong>Insightly</strong><br>
 <a
-href="https://www.insightly.com/pricing-plans/?plan=crm"
+href="https://www.insightly.com/pricing/"
 target="_blank"
 rel="noopener">
-Official pricing →
+Verify current pricing →
 </a>
-
 </div>
-
 
 </div>
 
@@ -1614,13 +1492,12 @@ CRM cost questions
 <details>
 
 <summary>
-Does the result include implementation?
+Does the tool include implementation costs?
 </summary>
 
 <p>
-Yes. You can add implementation, migration, integration setup and
-training as separate one-time costs. This prevents those costs from
-being hidden inside a single generic percentage.
+Yes. You can enter implementation, migration, integration setup
+and training as separate one-time costs.
 </p>
 
 </details>
@@ -1633,9 +1510,8 @@ Does it include internal employee time?
 </summary>
 
 <p>
-Yes. Enter setup hours and ongoing CRM administration hours together
-with an hourly value. The tool reports internal labour separately
-from vendor cash costs.
+Yes. Initial setup hours and ongoing administration can be assigned
+an hourly economic value and are shown separately from vendor cash costs.
 </p>
 
 </details>
@@ -1644,14 +1520,13 @@ from vendor cash costs.
 <details>
 
 <summary>
-Why are some providers missing from the monthly ranking?
+Why can the cheapest CRM change when I change my requirements?
 </summary>
 
 <p>
-Because SaaSRealCost does not fill gaps with guesses. If an official
-monthly price has not been verified in the pricing data, that provider
-can still appear in the annual comparison but is excluded from a
-monthly-price ranking.
+Because the cheapest entry-level plan is not necessarily the cheapest
+plan that satisfies your automation, reporting, AI, team-size and
+known record-limit requirements.
 </p>
 
 </details>
@@ -1660,12 +1535,13 @@ monthly-price ranking.
 <details>
 
 <summary>
-Does a low subscription price always mean a low real cost?
+Why are some providers missing from the monthly comparison?
 </summary>
 
 <p>
-No. A lower subscription can be outweighed by required upgrades,
-implementation, migration, administration, usage fees or rapid team growth.
+SaaSRealCost does not invent unverified monthly prices. A provider can
+therefore be excluded from a specific monthly scenario when a current
+monthly price is not sufficiently verified.
 </p>
 
 </details>
@@ -1674,16 +1550,77 @@ implementation, migration, administration, usage fees or rapid team growth.
 <details>
 
 <summary>
-Can I use the result for a buying decision?
+Does the tool include every possible CRM fee?
 </summary>
 
 <p>
-Use it as a planning model, not as a quotation. Provider pricing,
-taxes, promotions, minimums, usage charges and product packaging can
-change. Verify the provider's current terms before purchasing.
+No. CRM pricing can include usage charges, optional add-ons,
+communications, AI usage, onboarding and other provider-specific
+charges. Where these cannot be reliably modeled, you can enter them
+as additional monthly costs.
 </p>
 
 </details>
+
+
+<details>
+
+<summary>
+Why is internal labour shown separately?
+</summary>
+
+<p>
+Internal labour is an economic cost rather than a vendor invoice.
+Separating it prevents the CRM subscription bill from being confused
+with the total cost to the business.
+</p>
+
+</details>
+
+</div>
+
+</section>
+
+
+<section class="section">
+
+<div class="wrap">
+
+<div class="card">
+
+<h2>
+Want the deeper CRM cost analysis?
+</h2>
+
+<p>
+Use the SaaSRealCost CRM research pages to examine individual
+providers, real-cost scores and the factors that can change the
+long-term cost of a CRM.
+</p>
+
+<div class="btns">
+
+<a
+class="btn"
+href="/real-cost-scores">
+View Real Cost Scores
+</a>
+
+<a
+class="btn secondary"
+href="/pipedrive-real-cost">
+Pipedrive Real Cost
+</a>
+
+<a
+class="btn secondary"
+href="/zoho-crm-real-cost">
+Zoho CRM Real Cost
+</a>
+
+</div>
+
+</div>
 
 </div>
 
@@ -1696,12 +1633,20 @@ change. Verify the provider's current terms before purchasing.
 
 <div class="wrap">
 
-<strong>SaaSRealCost</strong>
-— independent SaaS cost research.
+<p>
+<strong>SaaSRealCost</strong> researches software pricing,
+growth costs, hidden extras and long-term SaaS expenses.
+</p>
 
-Prices and plans can change. Verify current provider pricing before
-purchasing. Calculations are estimates based on the inputs you provide
-and the pricing data represented in this tool.
+<p>
+Prices and plans can change. Verify current pricing, plan limits,
+billing terms and optional charges with the provider before purchasing.
+</p>
+
+<p>
+This tool is for informational purposes and does not constitute
+financial, legal or procurement advice.
+</p>
 
 </div>
 
@@ -1709,51 +1654,92 @@ and the pricing data represented in this tool.
 
 
 <script>
+"use strict";
 
-const providers={
 
-Pipedrive:{
-url:'https://www.pipedrive.com/en/pricing',
+const $ = id => document.getElementById(id);
+
+
+function num(id){
+
+const value =
+parseFloat($(id).value);
+
+return Number.isFinite(value)
+? value
+: 0;
+
+}
+
+
+function money(value){
+
+if(!Number.isFinite(value))
+return "—";
+
+return new Intl.NumberFormat(
+"en-US",
+{
+style:"currency",
+currency:"USD",
+maximumFractionDigits:0
+}
+).format(value);
+
+}
+
+
+/*
+Provider data.
+
+Only pricing that is sufficiently verified is included.
+null means the price is intentionally not modeled for that billing mode.
+*/
+
+const providers = {
+
+"Pipedrive":{
+
+url:"https://www.pipedrive.com/en/pricing",
+
+minSeats:1,
+
 plans:[
 
 {
-name:'Lite',
+name:"Lite",
 annual:14,
 monthly:null,
-level:0,
 auto:0,
 report:0,
-ai:1,
+ai:0,
 contacts:null
 },
 
 {
-name:'Growth',
+name:"Growth",
 annual:39,
 monthly:null,
-level:1,
-auto:2,
+auto:1,
 report:1,
+ai:0,
+contacts:null
+},
+
+{
+name:"Premium",
+annual:59,
+monthly:null,
+auto:2,
+report:2,
 ai:1,
 contacts:null
 },
 
 {
-name:'Premium',
-annual:59,
-monthly:null,
-level:2,
-auto:2,
-report:2,
-ai:2,
-contacts:null
-},
-
-{
-name:'Ultimate',
+name:"Ultimate",
 annual:79,
 monthly:null,
-level:3,
 auto:2,
 report:2,
 ai:2,
@@ -1761,96 +1747,52 @@ contacts:null
 }
 
 ]
+
 },
 
 
-'Zoho CRM':{
+"Zoho CRM":{
 
-url:'https://www.zoho.com/crm/crm-editions.html',
+url:"https://www.zoho.com/crm/zohocrm-pricing.html",
+
+minSeats:1,
 
 plans:[
 
 {
-name:'Standard',
+name:"Standard",
 annual:14,
 monthly:20,
-level:0,
 auto:0,
-report:1,
-ai:0,
-contacts:null
-},
-
-{
-name:'Professional',
-annual:23,
-monthly:35,
-level:1,
-auto:1,
-report:1,
-ai:1,
-contacts:null
-},
-
-{
-name:'Enterprise',
-annual:40,
-monthly:50,
-level:2,
-auto:2,
-report:2,
-ai:2,
-contacts:null
-},
-
-{
-name:'Ultimate',
-annual:52,
-monthly:65,
-level:3,
-auto:2,
-report:2,
-ai:2,
-contacts:null
-}
-
-]
-},
-
-
-Freshsales:{
-
-url:'https://www.freshworks.com/crm/pricing-compare/',
-
-plans:[
-
-{
-name:'Growth',
-annual:9,
-monthly:null,
-level:0,
-auto:1,
 report:0,
 ai:0,
 contacts:null
 },
 
 {
-name:'Pro',
-annual:39,
-monthly:null,
-level:1,
-auto:2,
+name:"Professional",
+annual:23,
+monthly:35,
+auto:1,
 report:1,
+ai:0,
+contacts:null
+},
+
+{
+name:"Enterprise",
+annual:40,
+monthly:50,
+auto:2,
+report:2,
 ai:1,
 contacts:null
 },
 
 {
-name:'Enterprise',
-annual:59,
-monthly:null,
-level:2,
+name:"Ultimate",
+annual:52,
+monthly:65,
 auto:2,
 report:2,
 ai:2,
@@ -1858,21 +1800,65 @@ contacts:null
 }
 
 ]
+
 },
 
 
-'monday CRM':{
+"Freshsales":{
 
-url:'https://monday.com/crm/pricing',
+url:"https://www.freshworks.com/freshsales-crm/pricing/",
+
+minSeats:1,
+
+plans:[
+
+{
+name:"Growth",
+annual:9,
+monthly:null,
+auto:0,
+report:0,
+ai:0,
+contacts:null
+},
+
+{
+name:"Pro",
+annual:39,
+monthly:null,
+auto:1,
+report:1,
+ai:1,
+contacts:null
+},
+
+{
+name:"Enterprise",
+annual:59,
+monthly:null,
+auto:2,
+report:2,
+ai:2,
+contacts:null
+}
+
+]
+
+},
+
+
+"monday CRM":{
+
+url:"https://monday.com/pricing",
+
 minSeats:3,
 
 plans:[
 
 {
-name:'Basic',
+name:"Basic",
 annual:12,
 monthly:18,
-level:0,
 auto:0,
 report:0,
 ai:0,
@@ -1880,66 +1866,64 @@ contacts:1000
 },
 
 {
-name:'Standard',
+name:"Standard",
 annual:17,
 monthly:25,
-level:1,
 auto:1,
 report:1,
-ai:1,
+ai:0,
 contacts:null
 },
 
 {
-name:'Pro',
+name:"Pro",
 annual:28,
 monthly:41,
-level:2,
 auto:2,
 report:2,
-ai:2,
+ai:1,
 contacts:null
 }
 
 ]
+
 },
 
 
-'HubSpot Sales Hub':{
+"HubSpot Sales Hub":{
 
-url:'https://www.hubspot.com/pricing/sales',
+url:"https://www.hubspot.com/pricing/sales",
+
+minSeats:1,
 
 plans:[
 
 {
-name:'Starter',
+name:"Starter",
 annual:20,
 monthly:20,
-level:0,
 auto:0,
 report:0,
-ai:1,
+ai:0,
 contacts:null,
-maxUsers:null
+onboarding:0
 },
 
 {
-name:'Professional',
+name:"Professional",
 annual:90,
 monthly:100,
-level:1,
-auto:2,
+auto:1,
 report:2,
-ai:2,
+ai:1,
 contacts:null,
 onboarding:1500
 },
 
 {
-name:'Enterprise',
+name:"Enterprise",
 annual:150,
 monthly:null,
-level:2,
 auto:2,
 report:2,
 ai:2,
@@ -1948,97 +1932,96 @@ onboarding:3500
 }
 
 ]
+
 },
 
 
-Close:{
+"Close":{
 
-url:'https://close.com/pricing',
+url:"https://close.com/pricing/",
+
+minSeats:1,
 
 plans:[
 
 {
-name:'Solo',
+name:"Solo",
 annual:9,
 monthly:19,
-level:0,
 auto:0,
 report:0,
-ai:1,
+ai:0,
 contacts:10000,
 maxUsers:1
 },
 
 {
-name:'Essentials',
+name:"Essentials",
 annual:35,
 monthly:49,
-level:0,
-auto:0,
-report:1,
-ai:1,
-contacts:null
-},
-
-{
-name:'Growth',
-annual:99,
-monthly:109,
-level:1,
-auto:2,
-report:2,
-ai:2,
-contacts:null
-},
-
-{
-name:'Scale',
-annual:139,
-monthly:149,
-level:2,
-auto:2,
-report:2,
-ai:2,
-contacts:null
-}
-
-]
-},
-
-
-Insightly:{
-
-url:'https://www.insightly.com/pricing-plans/?plan=crm',
-
-plans:[
-
-{
-name:'Plus',
-annual:29,
-monthly:null,
-level:0,
-auto:0,
+auto:1,
 report:1,
 ai:0,
 contacts:null
 },
 
 {
-name:'Professional',
-annual:49,
-monthly:null,
-level:1,
+name:"Growth",
+annual:99,
+monthly:109,
 auto:2,
-report:1,
+report:2,
 ai:1,
 contacts:null
 },
 
 {
-name:'Enterprise',
+name:"Scale",
+annual:139,
+monthly:149,
+auto:2,
+report:2,
+ai:2,
+contacts:null
+}
+
+]
+
+},
+
+
+"Insightly":{
+
+url:"https://www.insightly.com/pricing/",
+
+minSeats:1,
+
+plans:[
+
+{
+name:"Plus",
+annual:29,
+monthly:null,
+auto:0,
+report:0,
+ai:0,
+contacts:null
+},
+
+{
+name:"Professional",
+annual:49,
+monthly:null,
+auto:1,
+report:1,
+ai:0,
+contacts:null
+},
+
+{
+name:"Enterprise",
 annual:99,
 monthly:null,
-level:2,
 auto:2,
 report:2,
 ai:2,
@@ -2052,117 +2035,160 @@ contacts:null
 };
 
 
-const $=id=>document.getElementById(id);
-
-
-const money=n=>
-new Intl.NumberFormat(
-'en-US',
-{
-style:'currency',
-currency:'USD',
-maximumFractionDigits:0
-}
-).format(Math.max(0,n||0));
-
-
-const num=id=>
-Math.max(0,Number($(id).value)||0);
-
-
-const users=id=>
-Math.max(
-1,
-Math.floor(Number($(id).value)||1)
-);
-
-
 function getInputs(){
 
-const u=users('users');
-
-let u2=u;
-let u3=u;
-
-const mode=$('growthMode').value;
-
-if(mode==='percent'){
-
-const p=num('growthPct')/100;
-
-u2=Math.max(
+const users =
+Math.max(
 1,
-Math.round(u*(1+p))
+Math.round(num("users"))
 );
 
-u3=Math.max(
+let u2 = users;
+let u3 = users;
+
+const growthMode =
+$("growthMode").value;
+
+if(growthMode==="percent"){
+
+const pct =
+num("growthPct")/100;
+
+u2 =
+Math.max(
 1,
-Math.round(u2*(1+p))
+Math.round(users*(1+pct))
+);
+
+u3 =
+Math.max(
+1,
+Math.round(u2*(1+pct))
 );
 
 }
 
-if(mode==='custom'){
+else if(growthMode==="custom"){
 
-u2=Math.max(
+u2 =
+Math.max(
 1,
-Math.floor(num('users2'))
+Math.round(num("users2"))
 );
 
-u3=Math.max(
+u3 =
+Math.max(
 1,
-Math.floor(num('users3'))
+Math.round(num("users3"))
 );
 
 }
 
 return{
 
-u,
+u:users,
 u2,
 u3,
 
-contacts:num('contacts'),
-
-billing:$('billing').value,
-
-automation:Number(
-$('automation').value
+contacts:
+Math.max(
+0,
+num("contacts")
 ),
 
-reporting:Number(
-$('reporting').value
-),
+billing:
+$("billing").value,
 
-ai:Number(
-$('ai').value
-),
+automation:
+Number($("automation").value),
+
+reporting:
+Number($("reporting").value),
+
+ai:
+Number($("ai").value),
 
 priceIncrease:
-num('priceIncrease')/100,
+Math.max(
+0,
+num("priceIncrease")/100
+),
 
-implementation:num('implementation'),
-migration:num('migration'),
-integration:num('integration'),
-training:num('training'),
+implementation:
+Math.max(
+0,
+num("implementation")
+),
 
-setupHours:num('setupHours'),
-hourValue:num('hourValue'),
+migration:
+Math.max(
+0,
+num("migration")
+),
 
-overlap:num('overlap'),
-oldCrm:num('oldCrm'),
+integration:
+Math.max(
+0,
+num("integration")
+),
 
-addonUser:num('addonUser'),
-addonFlat:num('addonFlat'),
+training:
+Math.max(
+0,
+num("training")
+),
 
-adminHours:num('adminHours')
+setupHours:
+Math.max(
+0,
+num("setupHours")
+),
+
+hourValue:
+Math.max(
+0,
+num("hourValue")
+),
+
+overlap:
+Math.max(
+0,
+num("overlap")
+),
+
+oldCrm:
+Math.max(
+0,
+num("oldCrm")
+),
+
+addonUser:
+Math.max(
+0,
+num("addonUser")
+),
+
+addonFlat:
+Math.max(
+0,
+num("addonFlat")
+),
+
+adminHours:
+Math.max(
+0,
+num("adminHours")
+)
 
 };
 
 }
 
 
-function requiredPlan(p,i){
+function requiredPlan(
+p,
+i
+){
 
 return(
 p.auto>=i.automation &&
@@ -2183,9 +2209,11 @@ yearUsers
 if(
 p.maxUsers &&
 yearUsers>p.maxUsers
-)return false;
+){
+return false;
+}
 
-const seats=
+const seats =
 Math.max(
 yearUsers,
 provider.minSeats||1
@@ -2194,12 +2222,23 @@ provider.minSeats||1
 if(
 p.contacts!==null &&
 i.contacts>p.contacts
-)return false;
+){
+return false;
+}
 
 if(
-i.billing==='monthly' &&
+i.billing==="monthly" &&
 p.monthly===null
-)return false;
+){
+return false;
+}
+
+if(
+i.billing==="annual" &&
+p.annual===null
+){
+return false;
+}
 
 return seats>=1;
 
@@ -2213,25 +2252,10 @@ yearUsers
 ){
 
 return provider.plans.find(
-p=>
+p =>
 requiredPlan(p,i) &&
 fits(provider,p,i,yearUsers)
-)||null;
-
-}
-
-
-function planForYear(
-provider,
-i,
-yearUsers
-){
-
-return selectPlan(
-provider,
-i,
-yearUsers
-);
+) || null;
 
 }
 
@@ -2243,8 +2267,8 @@ yearUsers,
 yearIndex
 ){
 
-const p=
-planForYear(
+const p =
+selectPlan(
 provider,
 i,
 yearUsers
@@ -2260,16 +2284,16 @@ seats:yearUsers
 
 }
 
-const seats=
+const seats =
 Math.max(
 yearUsers,
 provider.minSeats||1
 );
 
-const rate=
-i.billing==='annual'
-?p.annual
-:p.monthly;
+const rate =
+i.billing==="annual"
+? p.annual
+: p.monthly;
 
 if(rate===null){
 
@@ -2281,7 +2305,7 @@ seats
 
 }
 
-const increase=
+const increase =
 Math.pow(
 1+i.priceIncrease,
 yearIndex-1
@@ -2309,23 +2333,23 @@ name,
 i
 ){
 
-const provider=
+const provider =
 providers[name];
 
-const ys=[
+const users = [
 i.u,
 i.u2,
 i.u3
 ];
 
-const subs=
-ys.map(
-(u,idx)=>
+const subs =
+users.map(
+(u,index)=>
 subscriptionFor(
 provider,
 i,
 u,
-idx+1
+index+1
 )
 );
 
@@ -2333,59 +2357,102 @@ if(
 subs.some(
 x=>!Number.isFinite(x.cost)
 )
-)return null;
+){
+return null;
+}
 
 
-const recurringAddons=
-ys.map(
-u=>
-(i.addonUser*u+
-i.addonFlat)*12
+/*
+Recurring extras are calculated once per year.
+
+They are vendor cash costs.
+They are NOT internal labour.
+*/
+
+const recurringAddons =
+users.map(
+u =>
+(
+i.addonUser*u+
+i.addonFlat
+)*12
 );
 
 
-const oneTime=
+/*
+Provider-specific one-time onboarding.
+
+Only known HubSpot onboarding is modeled automatically.
+*/
+
+const providerOnboarding =
 (
+name==="HubSpot Sales Hub" &&
+subs[0].plan &&
+subs[0].plan.onboarding
+)
+?
+subs[0].plan.onboarding
+:
+0;
+
+
+/*
+One-time vendor cash costs.
+
+Internal setup labour is deliberately NOT included here.
+*/
+
+const vendorOneTime =
 i.implementation+
 i.migration+
 i.integration+
 i.training+
-i.setupHours*i.hourValue
-)
-+
-(
-name==='HubSpot Sales Hub' &&
-subs[0].plan?.onboarding
-?
-subs[0].plan.onboarding
-:
-0
-);
+providerOnboarding;
 
 
-const overlap=
+/*
+Old CRM overlap is a vendor cash cost / existing subscription cost.
+*/
+
+const overlap =
 i.oldCrm*
 i.overlap;
 
 
-const admin=
-ys.map(
-()=>i.adminHours*
+/*
+Internal labour.
+
+Setup labour happens once.
+Ongoing administration happens each year.
+*/
+
+const setupLabour =
+i.setupHours*
+i.hourValue;
+
+const adminLabour =
+users.map(
+() =>
+i.adminHours*
 i.hourValue*
 12
 );
 
 
-const years=
+/*
+Vendor cash costs by year.
+*/
+
+const cashYears =
 subs.map(
-(s,idx)=>
+(s,index)=>
 s.cost+
-recurringAddons[idx]+
-admin[idx]+
+recurringAddons[index]+
 (
-idx===0
+index===0
 ?
-oneTime+
+vendorOneTime+
 overlap
 :
 0
@@ -2393,39 +2460,61 @@ overlap
 );
 
 
-const cashYears=
-subs.map(
-(s,idx)=>
-s.cost+
-recurringAddons[idx]+
-(
-idx===0
-?
-oneTime+
-overlap
-:
-0
-)
-);
+/*
+Internal labour by year.
 
+This is kept completely separate from vendor cash costs.
+*/
 
-const laborYears=
-admin.map(
-(x,idx)=>
+const laborYears =
+adminLabour.map(
+(x,index)=>
 x+
 (
-idx===0
+index===0
 ?
-i.setupHours*
-i.hourValue
+setupLabour
 :
 0
 )
 );
 
 
-const total=
+/*
+Total economic cost by year.
+*/
+
+const years =
+cashYears.map(
+(cash,index)=>
+cash+
+laborYears[index]
+);
+
+
+const total =
 years.reduce(
+(a,b)=>a+b,
+0
+);
+
+
+const subscription =
+subs.reduce(
+(a,b)=>a+b.cost,
+0
+);
+
+
+const cash =
+cashYears.reduce(
+(a,b)=>a+b,
+0
+);
+
+
+const labor =
+laborYears.reduce(
 (a,b)=>a+b,
 0
 );
@@ -2435,32 +2524,23 @@ return{
 
 name,
 provider,
+
 plans:subs,
+
 years,
 cashYears,
 laborYears,
+
 total,
 
-subscription:
-subs.reduce(
-(a,b)=>a+b.cost,
-0
-),
+subscription,
 
-cash:
-cashYears.reduce(
-(a,b)=>a+b,
-0
-),
+cash,
 
-labor:
-laborYears.reduce(
-(a,b)=>a+b,
-0
-),
+labor,
 
 fit:
-subs[0].plan?.name||'—'
+subs[0].plan?.name || "—"
 
 };
 
@@ -2468,180 +2548,257 @@ subs[0].plan?.name||'—'
 
 
 function reasonFor(
-p,
+plan,
 i
 ){
 
 const reasons=[];
 
 if(i.automation>0)
-reasons.push('automation');
+reasons.push("automation");
 
 if(i.reporting>0)
-reasons.push('reporting');
+reasons.push("reporting");
 
 if(i.ai>0)
-reasons.push('AI');
+reasons.push("AI");
 
 if(
 i.contacts>1000 &&
-p.contacts!==null
+plan.contacts!==null
 )
-reasons.push('record limit');
+reasons.push("record limit");
 
 return reasons.length
-?reasons.join(', ')
-:'core CRM needs';
+?
+reasons.join(", ")
+:
+"core CRM needs";
 
 }
 
 
 function render(){
 
-const i=getInputs();
+const i =
+getInputs();
 
-$('usersOut').textContent=i.u;
+$("usersOut").textContent =
+i.u;
 
 
-const results=
+const results =
 Object.keys(providers)
 .map(
-n=>evaluate(n,i)
+name =>
+evaluate(name,i)
 )
 .filter(Boolean)
 .sort(
-(a,b)=>a.total-b.total
+(a,b)=>
+a.total-b.total
 );
 
 
-const best=results[0];
+if(!results.length){
 
+$("heroCost").textContent="$0";
 
-if(!best){
+$("recName").textContent=
+"No matching plan";
 
-$('recName').textContent=
-'No matching plan';
+$("recPlan").textContent=
+"Try a lower feature requirement or another billing period.";
 
-$('recPlan').textContent=
-'Try a lower feature requirement or another billing period.';
+$("total3").textContent="$0";
+$("year1").textContent="$0";
+$("year2").textContent="$0";
+$("year3").textContent="$0";
+$("effective").textContent="$0";
+$("cashCost").textContent="$0";
+$("laborCost").textContent="$0";
+$("subscriptionCost").textContent="$0";
+$("totalSavings").textContent="$0";
+
+$("ranking").innerHTML="";
+
+$("breakdown").innerHTML="";
+
+$("costBars").innerHTML="";
 
 return;
 
 }
 
 
-$('heroCost').textContent=
+const best =
+results[0];
+
+
+$("heroCost").textContent =
 money(best.total);
 
 
-$('recName').textContent=
+$("recName").textContent =
 best.name;
 
 
-$('recPlan').textContent=
+$("recPlan").textContent =
 best.plans
 .map(
-(s,idx)=>
-`Year ${idx+1}: ${s.plan.name} · ${s.seats} seats · ${money(s.cost/12)}/month`
+(s,index)=>
+`Year ${index+1}: ${s.plan.name} · ${s.seats} seats · ${money(s.cost/12)}/month`
 )
-.join(' | ');
+.join(" | ");
 
 
-$('total3').textContent=
+$("total3").textContent =
 money(best.total);
 
-$('year1').textContent=
+$("year1").textContent =
 money(best.years[0]);
 
-$('year2').textContent=
+$("year2").textContent =
 money(best.years[1]);
 
-$('year3').textContent=
+$("year3").textContent =
 money(best.years[2]);
 
-$('effective').textContent=
+$("effective").textContent =
 money(best.total/36);
 
-$('cashCost').textContent=
+$("cashCost").textContent =
 money(best.cash);
 
-$('laborCost').textContent=
+$("laborCost").textContent =
 money(best.labor);
 
+$("subscriptionCost").textContent =
+money(best.subscription);
 
-$('providerNote').innerHTML=
+
+/*
+Difference between the highest and lowest modeled result.
+*/
+
+const highest =
+Math.max(
+...results.map(
+r=>r.total
+)
+);
+
+const savings =
+Math.max(
+0,
+highest-best.total
+);
+
+$("totalSavings").textContent =
+money(savings);
+
+
+$("providerNote").innerHTML =
+
 `<strong>Why ${best.name} is selected:</strong>
 the engine looks for the lowest-cost published plan that satisfies
 your requested feature level and known seat/record constraints.
-${best.name} may still have usage-based charges or optional add-ons
-that are not automatically estimated unless you enter them above.
+Provider-specific usage charges or optional add-ons that cannot be
+reliably estimated are not invented. You can include them using the
+additional monthly cost fields.
 <a href="${best.provider.url}" target="_blank" rel="noopener">
 Verify current provider pricing →
 </a>`;
 
 
-const cats=[
+/*
+Clean cost categories.
+
+Important:
+Internal labour is calculated ONLY from setup labour + admin labour.
+It is never included inside vendor cash costs.
+*/
+
+const vendorOther =
+best.cash-
+best.subscription;
+
+const categories = [
 
 [
-'Subscription',
+"CRM subscription",
 best.subscription
 ],
 
 [
-'Implementation / migration',
-best.cash-best.subscription
+"Other vendor costs",
+vendorOther
 ],
 
 [
-'Internal labour',
+"Internal labour",
 best.labor
-],
-
-[
-'Total',
-best.total
 ]
 
 ];
 
 
-const max=
+const max =
 Math.max(
-...cats.map(x=>x[1]),
+...categories.map(
+x=>x[1]
+),
 1
 );
 
 
-$('costBars').innerHTML=
-cats
-.slice(0,3)
+$("costBars").innerHTML =
+
+categories
 .map(
-x=>
+x =>
+
 `<div class="bar">
+
 <span>${x[0]}</span>
+
 <div class="bar-track">
+
 <div
 class="bar-fill"
 style="width:${Math.min(100,x[1]/max*100)}%">
 </div>
+
 </div>
-<strong>${money(x[1])}</strong>
+
+<strong>
+${money(x[1])}
+</strong>
+
 </div>`
+
 )
-.join('');
+.join("");
 
 
-$('ranking').innerHTML=
+$("ranking").innerHTML =
+
 results
 .map(
-(r,idx)=>
+(r,index)=>
+
 `<tr>
+
 <td>
-<strong>${idx+1}. ${r.name}</strong>
+<strong>${index+1}. ${r.name}</strong>
 </td>
 
 <td>
-${r.plans.map(x=>x.plan.name).join(' → ')}
+${r.plans
+.map(
+x=>x.plan.name
+)
+.join(" → ")}
 </td>
 
 <td>
@@ -2652,128 +2809,187 @@ ${money(r.subscription)}
 ${money(r.years[0])}
 </td>
 
-<td class="${idx===0?'winner':''}">
+<td class="${index===0?'winner':''}">
 ${money(r.total)}
 </td>
 
 <td class="fit">
-${reasonFor(r.plans[0].plan,i)}
+${reasonFor(
+r.plans[0].plan,
+i
+)}
 </td>
 
 </tr>`
+
 )
-.join('');
+.join("");
 
 
-$('breakdown').innerHTML=
+const year1Addon =
+recurringAddonValue(
+i.addonUser,
+i.addonFlat,
+i.u
+);
+
+const year2Addon =
+recurringAddonValue(
+i.addonUser,
+i.addonFlat,
+i.u2
+);
+
+const year3Addon =
+recurringAddonValue(
+i.addonUser,
+i.addonFlat,
+i.u3
+);
+
+
+$("breakdown").innerHTML =
 
 `<tr>
 
-<td>CRM subscription</td>
+<td>
+CRM subscription
+</td>
 
-<td>${money(best.plans[0].cost)}</td>
+<td>
+${money(best.plans[0].cost)}
+</td>
 
-<td>${money(best.plans[1].cost)}</td>
+<td>
+${money(best.plans[1].cost)}
+</td>
 
-<td>${money(best.plans[2].cost)}</td>
+<td>
+${money(best.plans[2].cost)}
+</td>
 
-<td>${money(best.subscription)}</td>
+<td>
+${money(best.subscription)}
+</td>
 
 </tr>
 
+
 <tr>
 
-<td>Add-ons / monthly extras</td>
+<td>
+Additional monthly costs
+</td>
 
-<td>${money((i.addonUser*i.u+i.addonFlat)*12)}</td>
+<td>
+${money(year1Addon)}
+</td>
 
-<td>${money((i.addonUser*i.u2+i.addonFlat)*12)}</td>
+<td>
+${money(year2Addon)}
+</td>
 
-<td>${money((i.addonUser*i.u3+i.addonFlat)*12)}</td>
+<td>
+${money(year3Addon)}
+</td>
 
 <td>
 ${money(
-best.cash-
-best.subscription-
-(
-i.implementation+
-i.migration+
-i.integration+
-i.training+
-i.setupHours*i.hourValue+
-i.oldCrm*i.overlap
-)
+year1Addon+
+year2Addon+
+year3Addon
 )}
 </td>
 
 </tr>
 
+
 <tr>
 
 <td>
-Implementation + migration + training + overlap
+Implementation + migration + integration + training + overlap
 </td>
 
 <td>
 ${money(
-i.implementation+
-i.migration+
-i.integration+
-i.training+
+vendorOneTimeForDisplay(i,best)+
 i.oldCrm*i.overlap
 )}
 </td>
 
-<td>$0</td>
+<td>
+$0
+</td>
 
-<td>$0</td>
+<td>
+$0
+</td>
 
 <td>
 ${money(
-i.implementation+
-i.migration+
-i.integration+
-i.training+
+vendorOneTimeForDisplay(i,best)+
 i.oldCrm*i.overlap
 )}
 </td>
 
 </tr>
 
+
 <tr>
 
-<td>Internal labour</td>
+<td>
+Internal labour
+</td>
 
-<td>${money(best.laborYears[0])}</td>
+<td>
+${money(best.laborYears[0])}
+</td>
 
-<td>${money(best.laborYears[1])}</td>
+<td>
+${money(best.laborYears[1])}
+</td>
 
-<td>${money(best.laborYears[2])}</td>
+<td>
+${money(best.laborYears[2])}
+</td>
 
-<td>${money(best.labor)}</td>
+<td>
+${money(best.labor)}
+</td>
 
 </tr>
 
+
 <tr>
 
 <td>
-<strong>Total economic cost</strong>
+<strong>
+Total economic cost
+</strong>
 </td>
 
 <td>
-<strong>${money(best.years[0])}</strong>
+<strong>
+${money(best.years[0])}
+</strong>
 </td>
 
 <td>
-<strong>${money(best.years[1])}</strong>
+<strong>
+${money(best.years[1])}
+</strong>
 </td>
 
 <td>
-<strong>${money(best.years[2])}</strong>
+<strong>
+${money(best.years[2])}
+</strong>
 </td>
 
 <td>
-<strong>${money(best.total)}</strong>
+<strong>
+${money(best.total)}
+</strong>
 </td>
 
 </tr>`;
@@ -2781,41 +2997,85 @@ i.oldCrm*i.overlap
 }
 
 
+function recurringAddonValue(
+perUser,
+flat,
+users
+){
+
+return(
+perUser*users+
+flat
+)*12;
+
+}
+
+
+function vendorOneTimeForDisplay(
+i,
+best
+){
+
+let onboarding=0;
+
+if(
+best.name==="HubSpot Sales Hub" &&
+best.plans[0].plan &&
+best.plans[0].plan.onboarding
+){
+
+onboarding =
+best.plans[0].plan.onboarding;
+
+}
+
+return(
+i.implementation+
+i.migration+
+i.integration+
+i.training+
+onboarding
+);
+
+}
+
+
 function bind(){
 
 document
-.querySelectorAll('input,select')
+.querySelectorAll(
+"input,select"
+)
 .forEach(
-el=>{
+el => {
 
 el.addEventListener(
-'input',
+"input",
 render
 );
 
 el.addEventListener(
-'change',
+"change",
 ()=>{
 
 if(
-el.id==='growthMode'
+el.id==="growthMode"
 ){
 
-const m=
+const mode =
 el.value;
 
-$('percentBox').hidden=
-m!=='percent';
+$("percentBox").hidden =
+mode!=="percent";
 
-$('customBox').hidden=
-m!=='custom';
+$("customBox").hidden =
+mode!=="custom";
 
 }
 
 render();
 
 }
-
 );
 
 }
@@ -2826,125 +3086,136 @@ render();
 
 function state(){
 
-const fields=[
+const fields = [
 
-'users',
-'contacts',
-'billing',
-'automation',
-'reporting',
-'ai',
-'growthMode',
-'growthPct',
-'users2',
-'users3',
-'priceIncrease',
-'implementation',
-'migration',
-'integration',
-'training',
-'setupHours',
-'hourValue',
-'overlap',
-'oldCrm',
-'addonUser',
-'addonFlat',
-'adminHours'
+"users",
+"contacts",
+"billing",
+"automation",
+"reporting",
+"ai",
+"growthMode",
+"growthPct",
+"users2",
+"users3",
+"priceIncrease",
+"implementation",
+"migration",
+"integration",
+"training",
+"setupHours",
+"hourValue",
+"overlap",
+"oldCrm",
+"addonUser",
+"addonFlat",
+"adminHours"
 
 ];
 
+
 return fields
 .map(
-k=>
-encodeURIComponent(k)+
-'='+
-encodeURIComponent($(k).value)
+key =>
+encodeURIComponent(key)+
+"="+
+encodeURIComponent(
+$(key).value
 )
-.join('&');
+)
+.join("&");
 
 }
 
 
 function loadState(){
 
-const q=
+const query =
 new URLSearchParams(
 location.search
 );
 
-[
 
-'users',
-'contacts',
-'billing',
-'automation',
-'reporting',
-'ai',
-'growthMode',
-'growthPct',
-'users2',
-'users3',
-'priceIncrease',
-'implementation',
-'migration',
-'integration',
-'training',
-'setupHours',
-'hourValue',
-'overlap',
-'oldCrm',
-'addonUser',
-'addonFlat',
-'adminHours'
+const fields = [
 
-]
-.forEach(
-k=>{
+"users",
+"contacts",
+"billing",
+"automation",
+"reporting",
+"ai",
+"growthMode",
+"growthPct",
+"users2",
+"users3",
+"priceIncrease",
+"implementation",
+"migration",
+"integration",
+"training",
+"setupHours",
+"hourValue",
+"overlap",
+"oldCrm",
+"addonUser",
+"addonFlat",
+"adminHours"
+
+];
+
+
+fields.forEach(
+key => {
 
 if(
-q.has(k) &&
-$(k)
-)
-$(k).value=q.get(k);
+query.has(key) &&
+$(key)
+){
+
+$(key).value =
+query.get(key);
+
+}
 
 }
 );
 
 
-const m=
-$('growthMode').value;
+const mode =
+$("growthMode").value;
 
-$('percentBox').hidden=
-m!=='percent';
+$("percentBox").hidden =
+mode!=="percent";
 
-$('customBox').hidden=
-m!=='custom';
+$("customBox").hidden =
+mode!=="custom";
 
 }
 
 
-$('shareBtn')
+$("shareBtn")
 .addEventListener(
-'click',
+"click",
 async()=>{
 
-const url=
+const url =
 location.origin+
 location.pathname+
-'?'+
+"?"+
 state();
+
 
 try{
 
 await navigator.clipboard.writeText(url);
 
-$('shareMsg').textContent=
-'Share link copied. Opening it restores these settings.';
+$("shareMsg").textContent =
+"Share link copied. Opening it restores these settings.";
 
-}catch(e){
+}catch(error){
 
 prompt(
-'Copy this share link:',
+"Copy this share link:",
 url
 );
 
@@ -2954,14 +3225,14 @@ url
 );
 
 
-$('resetBtn')
+$("resetBtn")
 .addEventListener(
-'click',
+"click",
 ()=>{
 
 history.replaceState(
 {},
-'',
+"",
 location.pathname
 );
 
@@ -2971,21 +3242,52 @@ location.reload();
 );
 
 
-$('menuBtn')
+$("menuBtn")
 .addEventListener(
-'click',
+"click",
 ()=>{
 
-const p=
-$('mobileMenu');
+const panel =
+$("mobileMenu");
 
-const open=
-p.classList.toggle('open');
+const open =
+panel.classList.toggle(
+"open"
+);
 
-$('menuBtn')
+$("menuBtn")
 .setAttribute(
-'aria-expanded',
-open?'true':'false'
+"aria-expanded",
+open
+?
+"true"
+:
+"false"
+);
+
+}
+);
+
+
+$("mobileMenu")
+.querySelectorAll("a")
+.forEach(
+link => {
+
+link.addEventListener(
+"click",
+()=>{
+
+$("mobileMenu")
+.classList.remove("open");
+
+$("menuBtn")
+.setAttribute(
+"aria-expanded",
+"false"
+);
+
+}
 );
 
 }
@@ -3045,6 +3347,15 @@ render();
 "acceptedAnswer":{
 "@type":"Answer",
 "text":"SaaSRealCost does not invent unverified monthly prices, so providers without verified monthly pricing are excluded from that view."
+}
+},
+
+{
+"@type":"Question",
+"name":"Why is internal labour shown separately?",
+"acceptedAnswer":{
+"@type":"Answer",
+"text":"Internal labour is an economic cost rather than a vendor invoice. Separating it prevents the CRM subscription bill from being confused with the total cost to the business."
 }
 }
 
