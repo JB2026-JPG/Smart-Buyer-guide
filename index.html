@@ -70,7 +70,6 @@ button{
   margin:auto;
 }
 
-
 /* HEADER AND EXPANDABLE MENU */
 
 header{
@@ -121,7 +120,6 @@ a:focus-visible{
   outline-offset:3px;
 }
 
-
 /* EXISTING MENU — UNCHANGED */
 
 .menu-panel{
@@ -168,7 +166,6 @@ a:focus-visible{
 .menu-group a:hover{
   color:var(--blue);
 }
-
 
 /* LIVE PRICING */
 
@@ -244,7 +241,6 @@ a:focus-visible{
   color:var(--muted);
   font-size:.82rem;
 }
-
 
 /* HERO */
 
@@ -326,7 +322,6 @@ a:focus-visible{
   text-decoration:none;
 }
 
-
 /* ACTION BLOCKS */
 
 .action-section{
@@ -336,7 +331,7 @@ a:focus-visible{
 
 .action-grid{
   display:grid;
-  grid-template-columns:repeat(3,1fr);
+  grid-template-columns:repeat(4,1fr);
   gap:18px;
 }
 
@@ -379,7 +374,6 @@ a:focus-visible{
   font-weight:800;
   font-size:.88rem;
 }
-
 
 /* COMPARE SOFTWARE COSTS */
 
@@ -443,7 +437,6 @@ a:focus-visible{
   margin-left:14px;
 }
 
-
 /* PROVIDERS */
 
 .provider-section{
@@ -484,7 +477,6 @@ a:focus-visible{
   margin-top:7px;
 }
 
-
 /* WHY SAASREALCOST */
 
 .why-section{
@@ -510,7 +502,6 @@ a:focus-visible{
   font-size:.96rem;
 }
 
-
 /* DISCLOSURE */
 
 .disclosure{
@@ -528,7 +519,6 @@ a:focus-visible{
 .disclosure strong{
   color:var(--text);
 }
-
 
 /* FOOTER */
 
@@ -571,7 +561,6 @@ footer p{
   font-size:.84rem;
 }
 
-
 /* RESPONSIVE */
 
 @media(max-width:950px){
@@ -581,6 +570,10 @@ footer p{
   }
 
   .provider-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
+
+  .action-grid{
     grid-template-columns:repeat(2,1fr);
   }
 
@@ -652,7 +645,6 @@ footer p{
 </style>
 </head>
 
-
 <body>
 
 <header>
@@ -672,7 +664,6 @@ footer p{
     </button>
 
   </div>
-
 
   <!-- EXISTING MENU — UNCHANGED -->
 
@@ -702,7 +693,6 @@ footer p{
 
       </div>
 
-
       <div class="menu-group">
 
         <h3>Comparisons & Categories</h3>
@@ -724,7 +714,6 @@ footer p{
         </a>
 
       </div>
-
 
       <div class="menu-group">
 
@@ -751,7 +740,6 @@ footer p{
         </a>
 
       </div>
-
 
       <div class="menu-group">
 
@@ -787,7 +775,6 @@ footer p{
 
       </div>
 
-
       <div class="menu-group">
 
         <h3>Cancellation & Renewal</h3>
@@ -822,7 +809,6 @@ footer p{
 
       </div>
 
-
       <div class="menu-group">
 
         <h3>Tools & Calculators</h3>
@@ -841,7 +827,6 @@ footer p{
 
       </div>
 
-
       <div class="menu-group">
 
         <h3>Latest Insights</h3>
@@ -855,7 +840,6 @@ footer p{
         </a>
 
       </div>
-
 
       <div class="menu-group">
 
@@ -881,9 +865,7 @@ footer p{
 
 </header>
 
-
 <main>
-
 
 <!-- MAIN INTRODUCTION — NOW FIRST -->
 
@@ -910,7 +892,6 @@ footer p{
       that can matter as your business grows.
     </p>
 
-
     <div class="hero-buttons">
 
       <a class="btn btn-primary"
@@ -928,7 +909,6 @@ footer p{
   </div>
 
 </section>
-
 
 <!-- LIVE PRICING REPORTER — NOW SECOND -->
 
@@ -962,12 +942,10 @@ footer p{
 
     </div>
 
-
     <a class="live-report-link"
        href="/real-cost-report">
       View Live SaaS Pricing & Cost Comparison →
     </a>
-
 
     <p class="live-report-note">
       Pricing information is continuously reviewed. Always verify final
@@ -978,8 +956,7 @@ footer p{
 
 </section>
 
-
-<!-- THREE ACTIONS -->
+<!-- FOUR ACTIONS -->
 
 <section class="action-section">
 
@@ -1009,7 +986,6 @@ footer p{
 
       </a>
 
-
       <a class="action-card"
          href="/crm-cost-calculator">
 
@@ -1030,13 +1006,7 @@ footer p{
           Calculate CRM cost →
         </span>
 
-        <a class="action-link"
-           href="/saas-spend-audit.html">
-          SaaS Spend Audit →
-        </a>
-
       </a>
-
 
       <a class="action-card"
          href="/guide-business-software.html">
@@ -1060,12 +1030,33 @@ footer p{
 
       </a>
 
+      <a class="action-card"
+         href="/saas-spend-audit.html">
+
+        <div class="action-icon">
+          🧾
+        </div>
+
+        <h3>
+          SaaS Spend Audit
+        </h3>
+
+        <p>
+          Review your subscriptions, unused seats, usage levels and
+          upcoming renewals to find costs that deserve a closer look.
+        </p>
+
+        <span class="action-link">
+          Audit your SaaS spend →
+        </span>
+
+      </a>
+
     </div>
 
   </div>
 
 </section>
-
 
 <!-- COMPARE SOFTWARE COSTS -->
 
@@ -1085,9 +1076,7 @@ footer p{
 
     </div>
 
-
     <div class="compare-grid">
-
 
       <!-- CRM -->
 
@@ -1120,7 +1109,6 @@ footer p{
 
       </article>
 
-
       <!-- WEB HOSTING -->
 
       <article class="compare-card">
@@ -1139,7 +1127,6 @@ footer p{
         </a>
 
       </article>
-
 
       <!-- EMAIL MARKETING -->
 
@@ -1164,13 +1151,11 @@ footer p{
 
       </article>
 
-
     </div>
 
   </div>
 
 </section>
-
 
 <!-- SELECTED PROVIDERS -->
 
@@ -1191,9 +1176,7 @@ footer p{
 
     </div>
 
-
     <div class="provider-grid">
-
 
       <!-- BLUEHOST -->
 
@@ -1223,7 +1206,6 @@ footer p{
 
       </article>
 
-
       <!-- BLUEHOST AI -->
 
       <article class="provider-card">
@@ -1247,7 +1229,6 @@ footer p{
         </a>
 
       </article>
-
 
       <!-- KIT -->
 
@@ -1277,7 +1258,6 @@ footer p{
 
       </article>
 
-
       <!-- ZOHO CRM -->
 
       <article class="provider-card">
@@ -1306,13 +1286,11 @@ footer p{
 
       </article>
 
-
     </div>
 
   </div>
 
 </section>
-
 
 <!-- WHY SAASREALCOST -->
 
@@ -1339,7 +1317,6 @@ footer p{
   </div>
 
 </section>
-
 
 <!-- DISCLOSURE -->
 
@@ -1369,7 +1346,6 @@ footer p{
 
 </main>
 
-
 <!-- FOOTER -->
 
 <footer>
@@ -1392,7 +1368,6 @@ footer p{
       </p>
 
     </div>
-
 
     <div class="footer-links">
 
@@ -1430,7 +1405,6 @@ footer p{
 
 </footer>
 
-
 <!-- EXISTING MENU SCRIPT — UNCHANGED -->
 
 <script>
@@ -1440,7 +1414,6 @@ footer p{
   const menu = document.getElementById("mainMenu");
 
   if(!button || !menu) return;
-
 
   function closeMenu(){
 
@@ -1452,7 +1425,6 @@ footer p{
     );
 
   }
-
 
   button.addEventListener(
     "click",
@@ -1469,7 +1441,6 @@ footer p{
     }
   );
 
-
   menu.addEventListener(
     "click",
     function(event){
@@ -1482,7 +1453,6 @@ footer p{
 
     }
   );
-
 
   document.addEventListener(
     "click",
@@ -1499,7 +1469,6 @@ footer p{
 
     }
   );
-
 
   document.addEventListener(
     "keydown",
@@ -1518,7 +1487,6 @@ footer p{
 
 })();
 </script>
-
 
 </body>
 </html>
