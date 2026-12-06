@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 
@@ -7,8 +7,7 @@
 
 <title>Email Marketing Cost: 1K, 5K, 10K, 25K & 50K Subscribers | SaaSRealCost</title>
 
-<meta name="description"
-content="How much does email marketing cost for 1,000, 5,000, 10,000, 25,000 or 50,000 subscribers? Compare Kit, Mailchimp, MailerLite and Brevo, including free plans, paid plans, sending limits, growth costs and real long-term cost.">
+<meta name="description" content="Compare email marketing costs at 1K, 5K, 10K, 25K and 50K subscribers: Kit, Mailchimp, MailerLite and Brevo, with free plans, growth costs and real long-term cost.">
 
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://saasrealcost.com/email-marketing-cost">
@@ -28,714 +27,153 @@ gtag('config', 'G-89RYYZGH1F');
 </script>
 
 <style>
-
-:root{
-  --blue:#1769e0;
-  --blue-dark:#0d47a1;
-  --blue-light:#eaf3ff;
-  --green:#19a974;
-  --green-light:#e9fbf3;
-  --orange:#f59e0b;
-  --red:#dc3545;
-  --dark:#172033;
-  --muted:#667085;
-  --border:#dfe6ef;
-  --bg:#f6f9fc;
-  --white:#fff;
-  --shadow:0 12px 35px rgba(17,35,62,.08);
-  --radius:18px;
-}
-
-*{
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
-body{
-  margin:0;
-  font-family:Inter,Arial,Helvetica,sans-serif;
-  color:var(--dark);
-  background:var(--bg);
-  line-height:1.65;
-}
-
-a{
-  color:var(--blue);
-  text-decoration:none;
-}
-
-a:hover{
-  text-decoration:underline;
-}
-
-.container{
-  width:min(1180px,92%);
-  margin:auto;
-}
-
-/* =========================
-   HEADER
-========================= */
-
-.site-header{
-  position:sticky;
-  top:0;
-  z-index:1000;
-  background:rgba(255,255,255,.97);
-  backdrop-filter:blur(12px);
-  border-bottom:1px solid var(--border);
-}
-
-.header-inner{
-  min-height:72px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-}
-
-.logo{
-  color:var(--dark);
-  font-size:22px;
-  font-weight:900;
-  letter-spacing:-.7px;
-}
-
-.logo span{
-  color:var(--blue);
-}
-
-.menu-button{
-  border:1px solid var(--border);
-  background:#fff;
-  border-radius:12px;
-  padding:10px 15px;
-  font-size:15px;
-  font-weight:800;
-  cursor:pointer;
-}
-
-.menu-button:hover{
-  background:var(--blue-light);
-}
-
-.menu-panel{
-  position:absolute;
-  top:72px;
-  left:0;
-  right:0;
-  display:none;
-  background:#fff;
-  border-bottom:1px solid var(--border);
-  box-shadow:0 18px 35px rgba(17,35,62,.12);
-
-  /* Prevent mobile menu clipping */
-  max-height:calc(100vh - 72px);
-  overflow-y:auto;
-  -webkit-overflow-scrolling:touch;
-}
-
-.menu-panel.open{
-  display:block;
-}
-
-.menu-inner{
-  width:min(1180px,92%);
-  margin:auto;
-  padding:22px 0 30px;
-}
-
-.menu-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;
-}
-
-.menu-column{
-  padding:8px;
-}
-
-.menu-column h4{
-  margin:0 0 10px;
-  font-size:13px;
-  text-transform:uppercase;
-  letter-spacing:.08em;
-  color:var(--muted);
-}
-
-.menu-column a{
-  display:block;
-  padding:8px 0;
-  font-weight:700;
-  color:var(--dark);
-}
-
-.menu-column a:hover{
-  color:var(--blue);
-  text-decoration:none;
-}
-
-/* =========================
-   HERO
-========================= */
-
-.hero{
-  padding:78px 0 70px;
-  background:
-    radial-gradient(circle at 85% 15%,rgba(23,105,224,.13),transparent 30%),
-    linear-gradient(135deg,#fff,#f0f7ff);
-  border-bottom:1px solid var(--border);
-}
-
-.eyebrow{
-  display:inline-block;
-  background:var(--blue-light);
-  color:var(--blue-dark);
-  padding:7px 12px;
-  border-radius:999px;
-  font-size:13px;
-  font-weight:900;
-  margin-bottom:18px;
-}
-
-.hero h1{
-  max-width:950px;
-  margin:0 0 22px;
-  font-size:clamp(38px,6vw,65px);
-  line-height:1.04;
-  letter-spacing:-2.7px;
-}
-
-.hero h1 span{
-  color:var(--blue);
-}
-
-.hero p{
-  max-width:860px;
-  margin:0 0 28px;
-  color:var(--muted);
-  font-size:19px;
-}
-
-.actions{
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-}
-
-.btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  min-height:48px;
-  padding:12px 20px;
-  border-radius:12px;
-  font-weight:900;
-  border:1px solid transparent;
-}
-
-.btn-primary{
-  color:#fff;
-  background:var(--blue);
-}
-
-.btn-primary:hover{
-  color:#fff;
-  background:var(--blue-dark);
-  text-decoration:none;
-}
-
-.btn-secondary{
-  background:#fff;
-  color:var(--dark);
-  border-color:var(--border);
-}
-
-.btn-secondary:hover{
-  background:var(--blue-light);
-  text-decoration:none;
-}
-
-/* =========================
-   QUICK ANSWER
-========================= */
-
-.quick{
-  margin-top:-35px;
-  position:relative;
-  z-index:2;
-}
-
-.quick-card{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:var(--radius);
-  box-shadow:var(--shadow);
-  padding:28px;
-}
-
-.quick-grid{
-  display:grid;
-  grid-template-columns:repeat(4,1fr);
-  gap:16px;
-}
-
-.quick-item{
-  padding:18px;
-  border-radius:14px;
-  background:var(--bg);
-}
-
-.quick-item strong{
-  display:block;
-  font-size:18px;
-  margin-bottom:5px;
-}
-
-.quick-item span{
-  color:var(--muted);
-  font-size:14px;
-}
-
-/* =========================
-   GENERAL SECTIONS
-========================= */
-
-section{
-  padding:68px 0;
-}
-
-.section-title{
-  max-width:820px;
-  margin-bottom:32px;
-}
-
-.section-title h2{
-  margin:0 0 12px;
-  font-size:clamp(29px,4vw,43px);
-  line-height:1.12;
-  letter-spacing:-1.4px;
-}
-
-.section-title p{
-  margin:0;
-  color:var(--muted);
-  font-size:17px;
-}
-
-/* =========================
-   TABLE
-========================= */
-
-.table-wrap{
-  overflow-x:auto;
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:var(--radius);
-  box-shadow:var(--shadow);
-}
-
-.cost-table{
-  width:100%;
-  min-width:1120px;
-  border-collapse:collapse;
-}
-
-.cost-table th,
-.cost-table td{
-  padding:17px 15px;
-  text-align:left;
-  vertical-align:top;
-  border-bottom:1px solid var(--border);
-}
-
-.cost-table th{
-  background:#edf5ff;
-  color:var(--blue-dark);
-  font-size:13px;
-}
-
-.cost-table tr:last-child td{
-  border-bottom:none;
-}
-
-.cost-table strong{
-  font-size:17px;
-}
-
-.price{
-  display:block;
-  font-weight:900;
-  font-size:18px;
-}
-
-.small{
-  display:block;
-  margin-top:4px;
-  color:var(--muted);
-  font-size:12px;
-}
-
-.good{
-  color:#08754d;
-  font-weight:900;
-}
-
-.note{
-  color:#8a6100;
-  font-weight:800;
-}
-
-.verified{
-  display:inline-block;
-  margin-top:7px;
-  padding:4px 8px;
-  background:var(--green-light);
-  color:#08754d;
-  border-radius:999px;
-  font-size:11px;
-  font-weight:900;
-}
-
-/* =========================
-   CARDS
-========================= */
-
-.cards{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:22px;
-}
-
-.card{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:var(--radius);
-  box-shadow:var(--shadow);
-  padding:27px;
-}
-
-.card h3{
-  margin:0 0 10px;
-  font-size:23px;
-  letter-spacing:-.4px;
-}
-
-.card p{
-  color:var(--muted);
-}
-
-.card ul{
-  padding-left:20px;
-}
-
-.card li{
-  margin-bottom:8px;
-}
-
-.tag{
-  display:inline-block;
-  margin-bottom:10px;
-  padding:5px 9px;
-  background:var(--blue-light);
-  color:var(--blue-dark);
-  border-radius:999px;
-  font-size:11px;
-  font-weight:900;
-}
-
-/* =========================
-   ANSWER BOX
-========================= */
-
-.answer-box{
-  background:#fff;
-  border-left:5px solid var(--blue);
-  border-radius:0 16px 16px 0;
-  padding:25px 27px;
-  box-shadow:var(--shadow);
-}
-
-.answer-box h3{
-  margin:0 0 8px;
-}
-
-.answer-box p{
-  margin:0;
-  color:var(--muted);
-}
-
-/* =========================
-   PROVIDER HERO
-========================= */
-
-.provider-box{
-  background:linear-gradient(135deg,#0d47a1,#1769e0);
-  color:#fff;
-  border-radius:24px;
-  padding:38px;
-  box-shadow:0 18px 45px rgba(13,71,161,.2);
-}
-
-.provider-box h2{
-  margin:0 0 12px;
-  font-size:34px;
-  line-height:1.15;
-}
-
-.provider-box p{
-  color:rgba(255,255,255,.9);
-}
-
-.provider-box .btn{
-  background:#fff;
-  color:var(--blue-dark);
-}
-
-/* =========================
-   SCENARIO
-========================= */
-
-.scenario{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:18px;
-  box-shadow:var(--shadow);
-  padding:26px;
-  margin-bottom:18px;
-}
-
-.scenario h3{
-  margin:0 0 10px;
-}
-
-.scenario p{
-  margin:7px 0;
-  color:var(--muted);
-}
-
-/* =========================
-   COMPARISON MATRIX
-========================= */
-
-.matrix{
-  width:100%;
-  border-collapse:collapse;
-  background:#fff;
-  border:1px solid var(--border);
-  box-shadow:var(--shadow);
-  border-radius:18px;
-  overflow:hidden;
-}
-
-.matrix th,
-.matrix td{
-  padding:15px;
-  border-bottom:1px solid var(--border);
-  text-align:left;
-  vertical-align:top;
-}
-
-.matrix th{
-  background:#edf5ff;
-  color:var(--blue-dark);
-}
-
-.matrix tr:last-child td{
-  border-bottom:none;
-}
-
-/* =========================
-   FORMULA
-========================= */
-
-.formula{
-  background:#101828;
-  color:#fff;
-  border-radius:18px;
-  padding:25px;
-  overflow:auto;
-}
-
-.formula code{
-  font-size:16px;
-}
-
-/* =========================
-   FAQ
-========================= */
-
-.faq details{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:14px;
-  margin-bottom:12px;
-  padding:0 18px;
-}
-
-.faq summary{
-  padding:18px 4px;
-  cursor:pointer;
-  font-weight:900;
-}
-
-.faq details p{
-  padding:0 4px 18px;
-  margin:0;
-  color:var(--muted);
-}
-
-/* =========================
-   FINAL CTA
-========================= */
-
-.cta{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:22px;
-  padding:40px;
-  text-align:center;
-  box-shadow:var(--shadow);
-}
-
-.cta h2{
-  margin:0 0 12px;
-  font-size:34px;
-}
-
-.cta p{
-  max-width:760px;
-  margin:0 auto 25px;
-  color:var(--muted);
-}
-
-/* =========================
-   FOOTER
-========================= */
-
-footer{
-  background:#101828;
-  color:#cbd5e1;
-  padding:45px 0;
-}
-
-.footer-grid{
-  display:grid;
-  grid-template-columns:2fr 1fr 1fr;
-  gap:30px;
-}
-
-footer h4{
-  color:#fff;
-  margin-top:0;
-}
-
-footer a{
-  display:block;
-  margin:7px 0;
-  color:#cbd5e1;
-}
-
-.footer-note{
-  margin-top:30px;
-  padding-top:20px;
-  border-top:1px solid rgba(255,255,255,.12);
-  font-size:13px;
-  color:#98a2b3;
-}
-
-/* =========================
-   RESPONSIVE
-========================= */
-
+:root{--blue:#1769e0;--blue-dark:#0d47a1;--blue-light:#eaf3ff;--green:#19a974;--green-light:#e9fbf3;--orange:#f59e0b;--red:#dc3545;--dark:#172033;--muted:#667085;--border:#dfe6ef;--bg:#f6f9fc;--white:#fff;--shadow:0 12px 35px rgba(17,35,62,.08);--radius:18px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;color:var(--dark);background:var(--bg);line-height:1.65}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:min(1180px,92%);margin:auto}
+
+/* HEADER */
+.site-header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--border)}
+.header-inner{min-height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{color:var(--dark);font-size:22px;font-weight:900;letter-spacing:-.7px}
+.logo span{color:var(--blue)}
+.menu-button{border:1px solid var(--border);background:#fff;border-radius:12px;padding:10px 15px;font-size:15px;font-weight:800;cursor:pointer}
+.menu-button:hover{background:var(--blue-light)}
+.menu-panel{position:absolute;top:72px;left:0;right:0;display:none;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 18px 35px rgba(17,35,62,.12);max-height:calc(100vh - 72px);overflow-y:auto;-webkit-overflow-scrolling:touch}
+.menu-panel.open{display:block}
+.menu-inner{width:min(1180px,92%);margin:auto;padding:22px 0 30px}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.menu-column{padding:8px}
+.menu-column h4{margin:0 0 10px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.menu-column a{display:block;padding:8px 0;font-weight:700;color:var(--dark)}
+.menu-column a:hover{color:var(--blue);text-decoration:none}
+
+/* HERO */
+.hero{padding:78px 0 70px;background:radial-gradient(circle at 85% 15%,rgba(23,105,224,.13),transparent 30%),linear-gradient(135deg,#fff,#f0f7ff);border-bottom:1px solid var(--border)}
+.eyebrow{display:inline-block;background:var(--blue-light);color:var(--blue-dark);padding:7px 12px;border-radius:999px;font-size:13px;font-weight:900;margin-bottom:18px}
+.hero h1{max-width:950px;margin:0 0 22px;font-size:clamp(38px,6vw,65px);line-height:1.04;letter-spacing:-2.7px}
+.hero h1 span{color:var(--blue)}
+.hero p{max-width:860px;margin:0 0 28px;color:var(--muted);font-size:19px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 20px;border-radius:12px;font-weight:900;border:1px solid transparent}
+.btn-primary{color:#fff;background:var(--blue)}
+.btn-primary:hover{color:#fff;background:var(--blue-dark);text-decoration:none}
+.btn-secondary{background:#fff;color:var(--dark);border-color:var(--border)}
+.btn-secondary:hover{background:var(--blue-light);text-decoration:none}
+
+/* QUICK ANSWER */
+.quick{margin-top:-35px;position:relative;z-index:2}
+.quick-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:28px}
+.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.quick-item{padding:18px;border-radius:14px;background:var(--bg)}
+.quick-item strong{display:block;font-size:18px;margin-bottom:5px}
+.quick-item span{color:var(--muted);font-size:14px}
+
+/* GENERAL SECTIONS */
+section{padding:68px 0}
+.section-title{max-width:820px;margin-bottom:32px}
+.section-title h2{margin:0 0 12px;font-size:clamp(29px,4vw,43px);line-height:1.12;letter-spacing:-1.4px}
+.section-title p{margin:0;color:var(--muted);font-size:17px}
+
+/* TABLE */
+.table-wrap{overflow-x:auto;background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow)}
+.cost-table{width:100%;min-width:1120px;border-collapse:collapse}
+.cost-table th,.cost-table td{padding:17px 15px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border)}
+.cost-table th{background:#edf5ff;color:var(--blue-dark);font-size:13px}
+.cost-table tr:last-child td{border-bottom:none}
+.cost-table strong{font-size:17px}
+.price{display:block;font-weight:900;font-size:18px}
+.small{display:block;margin-top:4px;color:var(--muted);font-size:12px}
+.good{color:#08754d;font-weight:900}
+.note{color:#8a6100;font-weight:800}
+.verified{display:inline-block;margin-top:7px;padding:4px 8px;background:var(--green-light);color:#08754d;border-radius:999px;font-size:11px;font-weight:900}
+
+/* CARDS */
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:27px}
+.card h3{margin:0 0 10px;font-size:23px;letter-spacing:-.4px}
+.card p{color:var(--muted)}
+.card ul{padding-left:20px}
+.card li{margin-bottom:8px}
+.tag{display:inline-block;margin-bottom:10px;padding:5px 9px;background:var(--blue-light);color:var(--blue-dark);border-radius:999px;font-size:11px;font-weight:900}
+
+/* ANSWER BOX */
+.answer-box{background:#fff;border-left:5px solid var(--blue);border-radius:0 16px 16px 0;padding:25px 27px;box-shadow:var(--shadow)}
+.answer-box h3{margin:0 0 8px}
+.answer-box p{margin:0;color:var(--muted)}
+.answer-box p+p{margin-top:14px}
+
+/* PROVIDER HERO */
+.provider-box{background:linear-gradient(135deg,#0d47a1,#1769e0);color:#fff;border-radius:24px;padding:38px;box-shadow:0 18px 45px rgba(13,71,161,.2)}
+.provider-box h2{margin:0 0 12px;font-size:34px;line-height:1.15}
+.provider-box p{color:rgba(255,255,255,.9)}
+.provider-box .btn{background:#fff;color:var(--blue-dark)}
+
+/* SCENARIO */
+.scenario{background:#fff;border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);padding:26px;margin-bottom:18px}
+.scenario h3{margin:0 0 10px}
+.scenario p{margin:7px 0;color:var(--muted)}
+
+/* COMPARISON MATRIX */
+.matrix{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--border);box-shadow:var(--shadow);border-radius:18px;overflow:hidden}
+.matrix th,.matrix td{padding:15px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
+.matrix th{background:#edf5ff;color:var(--blue-dark)}
+.matrix tr:last-child td{border-bottom:none}
+
+/* FORMULA */
+.formula{background:#101828;color:#fff;border-radius:18px;padding:25px;overflow:auto}
+.formula code{font-size:16px}
+
+/* FAQ */
+.faq details{background:#fff;border:1px solid var(--border);border-radius:14px;margin-bottom:12px;padding:0 18px}
+.faq summary{padding:18px 4px;cursor:pointer;font-weight:900}
+.faq details p{padding:0 4px 18px;margin:0;color:var(--muted)}
+
+/* FINAL CTA */
+.cta{background:#fff;border:1px solid var(--border);border-radius:22px;padding:40px;text-align:center;box-shadow:var(--shadow)}
+.cta h2{margin:0 0 12px;font-size:34px}
+.cta p{max-width:760px;margin:0 auto 25px;color:var(--muted)}
+
+/* FOOTER */
+footer{background:#101828;color:#cbd5e1;padding:45px 0}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;margin-top:0}
+footer a{display:block;margin:7px 0;color:#cbd5e1}
+.footer-note{margin-top:30px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);font-size:13px;color:#98a2b3}
+
+/* RESPONSIVE */
 @media(max-width:900px){
-
-  .menu-grid{
-    grid-template-columns:1fr;
-  }
-
-  .quick-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .cards{
-    grid-template-columns:1fr;
-  }
-
-  .footer-grid{
-    grid-template-columns:1fr;
-  }
-
+.menu-grid{grid-template-columns:1fr}
+.quick-grid{grid-template-columns:repeat(2,1fr)}
+.cards{grid-template-columns:1fr}
+.footer-grid{grid-template-columns:1fr}
 }
-
 @media(max-width:600px){
-
-  .header-inner{
-    min-height:64px;
-  }
-
-  .menu-panel{
-    top:64px;
-    max-height:calc(100vh - 64px);
-  }
-
-  .hero{
-    padding:55px 0 50px;
-  }
-
-  .hero h1{
-    letter-spacing:-1.8px;
-  }
-
-  .hero p{
-    font-size:17px;
-  }
-
-  .actions{
-    flex-direction:column;
-  }
-
-  .btn{
-    width:100%;
-  }
-
-  .quick-grid{
-    grid-template-columns:1fr;
-  }
-
-  .quick-card,
-  .card,
-  .provider-box,
-  .cta{
-    padding:22px;
-  }
-
+.header-inner{min-height:64px}
+.menu-panel{top:64px;max-height:calc(100vh - 64px)}
+.hero{padding:55px 0 50px}
+.hero h1{letter-spacing:-1.8px}
+.hero p{font-size:17px}
+.actions{flex-direction:column}
+.btn{width:100%}
+.quick-grid{grid-template-columns:1fr}
+.quick-card,.card,.provider-box,.cta{padding:22px}
 }
-
 </style>
 
-
-<!-- =========================
-     STRUCTURED DATA
-========================= -->
-
+<!-- STRUCTURED DATA -->
 <script type="application/ld+json">
 {
   "@context":"https://schema.org",
   "@type":"Article",
   "headline":"Email Marketing Cost: 1K, 5K, 10K, 25K & 50K Subscribers",
   "description":"Compare the real cost of email marketing at different subscriber counts, including Kit, Mailchimp, MailerLite and Brevo.",
-  "mainEntityOfPage":{
-    "@type":"WebPage",
-    "@id":"https://saasrealcost.com/email-marketing-cost"
-  },
-  "publisher":{
-    "@type":"Organization",
-    "name":"SaaSRealCost",
-    "url":"https://saasrealcost.com"
-  }
+  "mainEntityOfPage":{"@type":"WebPage","@id":"https://saasrealcost.com/email-marketing-cost"},
+  "author":{"@type":"Organization","name":"SaaSRealCost","url":"https://saasrealcost.com/about"},
+  "publisher":{"@type":"Organization","name":"SaaSRealCost","url":"https://saasrealcost.com"}
 }
 </script>
 
@@ -744,2754 +182,935 @@ footer a{
   "@context":"https://schema.org",
   "@type":"FAQPage",
   "mainEntity":[
-    {
-      "@type":"Question",
-      "name":"How much does email marketing cost?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Email marketing can cost from $0 to hundreds of dollars per month depending on subscriber count, sending volume, plan features and provider."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"How much does email marketing cost for 1,000 subscribers?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"The answer depends on the platform. Kit has a free plan up to 10,000 subscribers. Other providers use subscriber tiers or sending-volume based pricing."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"How much does email marketing cost for 5,000 subscribers?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"At 5,000 subscribers, the price depends on the provider and the plan features and sending volume required. Kit requires a paid Creator plan for this audience if advanced paid-plan features are required, while other platforms use their own subscriber or sending tiers."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"How much does email marketing cost for 10,000 subscribers?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Kit currently allows up to 10,000 subscribers on its free Newsletter plan. Mailchimp, MailerLite and Brevo require comparison of their relevant paid tiers and sending limits."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"How much does email marketing cost for 50,000 subscribers?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"At 50,000 subscribers, costs vary substantially by provider. Mailchimp publishes a Standard tier reaching $385 per month for 50,000 contacts. Kit uses subscriber tiers, MailerLite uses subscriber and sending limits, and Brevo uses sending and contact tiers."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"What is the cheapest email marketing platform?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"There is no single cheapest platform for every use case. Kit is particularly strong for creators because its free Newsletter plan supports up to 10,000 subscribers. Brevo can be attractive when sending volume is relatively low compared with the size of the contact database."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"Is Kit free for 10,000 subscribers?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Yes. Kit currently offers a free Newsletter plan for up to 10,000 subscribers."
-      }
-    },
-    {
-      "@type":"Question",
-      "name":"What happens when an email list grows?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Your provider may move you into a higher subscriber tier, change your sending allowance, or require a higher plan. Kit automatically moves paid accounts to the next subscriber tier when the limit is exceeded."
-      }
-    }
+    {"@type":"Question","name":"How much does email marketing cost?","acceptedAnswer":{"@type":"Answer","text":"Email marketing can cost from $0 to hundreds of dollars per month depending on subscriber count, sending volume, plan features and provider."}},
+    {"@type":"Question","name":"How much does email marketing cost for 1,000 subscribers?","acceptedAnswer":{"@type":"Answer","text":"The answer depends on the platform. Kit has a free plan up to 10,000 subscribers. Other providers use subscriber tiers or sending-volume based pricing."}},
+    {"@type":"Question","name":"How much does email marketing cost for 5,000 subscribers?","acceptedAnswer":{"@type":"Answer","text":"At 5,000 subscribers, the price depends on the provider and the plan features and sending volume required. Kit requires a paid Creator plan for this audience if advanced paid-plan features are required, while other platforms use their own subscriber or sending tiers."}},
+    {"@type":"Question","name":"How much does email marketing cost for 10,000 subscribers?","acceptedAnswer":{"@type":"Answer","text":"Kit currently allows up to 10,000 subscribers on its free Newsletter plan. Mailchimp, MailerLite and Brevo require comparison of their relevant paid tiers and sending limits."}},
+    {"@type":"Question","name":"How much does email marketing cost for 50,000 subscribers?","acceptedAnswer":{"@type":"Answer","text":"At 50,000 subscribers, costs vary substantially by provider. Mailchimp publishes a Standard tier reaching $385 per month for 50,000 contacts. Kit uses subscriber tiers, MailerLite uses subscriber and sending limits, and Brevo uses sending and contact tiers."}},
+    {"@type":"Question","name":"What is the cheapest email marketing platform?","acceptedAnswer":{"@type":"Answer","text":"There is no single cheapest platform for every use case. Kit is particularly strong for creators because its free Newsletter plan supports up to 10,000 subscribers. Brevo can be attractive when sending volume is relatively low compared with the size of the contact database."}},
+    {"@type":"Question","name":"Is Kit free for 10,000 subscribers?","acceptedAnswer":{"@type":"Answer","text":"Yes. Kit currently offers a free Newsletter plan for up to 10,000 subscribers."}},
+    {"@type":"Question","name":"What happens when an email list grows?","acceptedAnswer":{"@type":"Answer","text":"Your provider may move you into a higher subscriber tier, change your sending allowance, or require a higher plan. Kit automatically moves paid accounts to the next subscriber tier when the limit is exceeded."}}
   ]
 }
 </script>
 
 </head>
 
-
 <body>
 
-
-<!-- =========================
-     HEADER
-========================= -->
-
+<!-- HEADER -->
 <header class="site-header">
-
   <div class="container header-inner">
-
-    <a class="logo" href="https://saasrealcost.com">
-      SaaS<span>RealCost</span>
-    </a>
-
-    <button
-      class="menu-button"
-      id="menuButton"
-      type="button"
-      aria-expanded="false"
-      aria-controls="menuPanel">
-      ☰ Menu
-    </button>
-
+    <a class="logo" href="https://saasrealcost.com">SaaS<span>RealCost</span></a>
+    <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="menuPanel">☰ Menu</button>
   </div>
 
-
   <div class="menu-panel" id="menuPanel">
-
     <div class="menu-inner">
-
       <div class="menu-grid">
 
         <div class="menu-column">
-
           <h4>Comparisons & Categories</h4>
-
-          <a href="https://saasrealcost.com/guide-crm">
-            CRM Software
-          </a>
-
-          <a href="https://saasrealcost.com/email-marketing-cost">
-            Email Marketing
-          </a>
-
-          <a href="https://saasrealcost.com/guide-hosting">
-            Web Hosting
-          </a>
-
-          <a href="https://saasrealcost.com/guide-business-software">
-            Business Software
-          </a>
-
+          <a href="https://saasrealcost.com/guide-crm">CRM Software</a>
+          <a href="https://saasrealcost.com/email-marketing-cost">Email Marketing</a>
+          <a href="https://saasrealcost.com/guide-hosting">Web Hosting</a>
+          <a href="https://saasrealcost.com/guide-business-software">Business Software</a>
         </div>
 
-
         <div class="menu-column">
-
           <h4>Buyer Guides</h4>
-
-          <a href="https://saasrealcost.com/guide-crm">
-            CRM Buying Guide
-          </a>
-
-          <a href="https://saasrealcost.com/guide-email-marketing">
-            Email Marketing Guide
-          </a>
-
-          <a href="https://saasrealcost.com/guide-hosting">
-            Hosting Guide
-          </a>
-
-          <a href="https://saasrealcost.com/real-cost-scores">
-            Real Cost Scores
-          </a>
-
+          <a href="https://saasrealcost.com/guide-crm">CRM Buying Guide</a>
+          <a href="https://saasrealcost.com/guide-email-marketing">Email Marketing Guide</a>
+          <a href="https://saasrealcost.com/guide-hosting">Hosting Guide</a>
+          <a href="https://saasrealcost.com/real-cost-scores">Real Cost Scores</a>
         </div>
 
-
         <div class="menu-column">
-
           <h4>Provider Research</h4>
-
-          <a href="https://saasrealcost.com/kit-real-cost">
-            Kit Real Cost
-          </a>
-
-          <a href="https://saasrealcost.com/bluehost-real-cost">
-            Bluehost Real Cost
-          </a>
-
-          <a href="https://saasrealcost.com/pipedrive-real-cost">
-            Pipedrive Real Cost
-          </a>
-
-          <a href="https://saasrealcost.com/zoho-crm-real-cost">
-            Zoho CRM Real Cost
-          </a>
-
-          <a href="https://saasrealcost.com/about">
-            About SaaSRealCost
-          </a>
-
+          <a href="https://saasrealcost.com/kit-real-cost">Kit Real Cost</a>
+          <a href="https://saasrealcost.com/bluehost-real-cost">Bluehost Real Cost</a>
+          <a href="https://saasrealcost.com/pipedrive-real-cost">Pipedrive Real Cost</a>
+          <a href="https://saasrealcost.com/zoho-crm-real-cost">Zoho CRM Real Cost</a>
+          <a href="https://saasrealcost.com/about">About SaaSRealCost</a>
         </div>
 
       </div>
-
     </div>
-
   </div>
-
 </header>
-
 
 <main>
 
-
-<!-- =========================
-     HERO
-========================= -->
-
+<!-- HERO -->
 <section class="hero">
-
   <div class="container">
-
-    <div class="eyebrow">
-      EMAIL MARKETING COST GUIDE
-    </div>
-
-    <h1>
-      How Much Does
-      <span>Email Marketing</span>
-      Cost?
-    </h1>
-
-    <p>
-      Compare the real cost of email marketing at
-      <strong>1,000, 5,000, 10,000, 25,000 and 50,000 subscribers</strong>.
-      See what changes as your list grows, which providers are cheapest
-      for different situations, and what you can actually expect to pay.
-    </p>
-
+    <div class="eyebrow">EMAIL MARKETING COST GUIDE</div>
+    <h1>How Much Does <span>Email Marketing</span> Cost?</h1>
+    <p>Compare the real cost of email marketing at <strong>1,000, 5,000, 10,000, 25,000 and 50,000 subscribers</strong>. See what changes as your list grows, which providers are cheapest for different situations, and what you can actually expect to pay.</p>
     <div class="actions">
-
-      <a class="btn btn-primary" href="#cost-by-size">
-        See Costs by List Size
-      </a>
-
-      <a class="btn btn-secondary" href="#which-provider">
-        Which Platform Should You Choose?
-      </a>
-
+      <a class="btn btn-primary" href="#cost-by-size">See Costs by List Size</a>
+      <a class="btn btn-secondary" href="#which-provider">Which Platform Should You Choose?</a>
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     QUICK ANSWER
-========================= -->
-
+<!-- QUICK ANSWER -->
 <section class="quick">
-
   <div class="container">
-
     <div class="quick-card">
-
       <div class="quick-grid">
-
-        <div class="quick-item">
-
-          <strong>Up to 1,000</strong>
-
-          <span>
-            Free plans are available, but features and sending limits
-            differ significantly.
-          </span>
-
-        </div>
-
-
-        <div class="quick-item">
-
-          <strong>5,000</strong>
-
-          <span>
-            Paid tiers become more important and the provider's billing
-            model starts to matter.
-          </span>
-
-        </div>
-
-
-        <div class="quick-item">
-
-          <strong>10,000</strong>
-
-          <span>
-            Kit's free Newsletter plan still supports up to 10,000
-            subscribers.
-          </span>
-
-        </div>
-
-
-        <div class="quick-item">
-
-          <strong>50,000</strong>
-
-          <span>
-            Pricing differences become substantial and sending volume
-            can materially affect the result.
-          </span>
-
-        </div>
-
+        <div class="quick-item"><strong>Up to 1,000</strong><span>Free plans are available, but features and sending limits differ significantly.</span></div>
+        <div class="quick-item"><strong>5,000</strong><span>Paid tiers become more important and the provider's billing model starts to matter.</span></div>
+        <div class="quick-item"><strong>10,000</strong><span>Kit's free Newsletter plan still supports up to 10,000 subscribers.</span></div>
+        <div class="quick-item"><strong>50,000</strong><span>Pricing differences become substantial and sending volume can materially affect the result.</span></div>
       </div>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     DIRECT ANSWER
-========================= -->
-
+<!-- DIRECT ANSWER -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        The Short Answer
-      </h2>
-
-      <p>
-        Email marketing does not have one universal price. The real cost
-        depends on how many people are on your list, how often you send,
-        and which features you need.
-      </p>
-
+      <h2>The Short Answer</h2>
+      <p>Email marketing does not have one universal price. The real cost depends on how many people are on your list, how often you send, and which features you need.</p>
     </div>
-
 
     <div class="answer-box">
+      <h3>If cost is your main priority:</h3>
 
-      <h3>
-        If cost is your main priority:
-      </h3>
+      <p><strong>Kit</strong> is exceptionally attractive for creators and newsletter publishers because its free Newsletter plan supports up to 10,000 subscribers. If you need advanced automation and paid-plan features, the Creator plan starts at $39/month at the 1,000-subscriber level. Kit also states that its plans have no sending limit. <a href="https://kit.com/pricing" target="_blank" rel="nofollow noopener">Source: Kit pricing</a></p>
 
-      <p>
-        <strong>Kit</strong> is exceptionally attractive for creators and
-        newsletter publishers because its free Newsletter plan supports
-        up to 10,000 subscribers. If you need advanced automation and
-        paid-plan features, the Creator plan starts at $39/month at the
-        1,000-subscriber level. Kit also states that its plans have no
-        sending limit. [oai_citation:1‡Kit](https://kit.com/pricing?currency=USD)
-      </p>
+      <p><strong>MailerLite</strong> is particularly interesting for solopreneurs and small teams because its paid Comfort plan starts at $12/month and pricing scales with active subscribers and sending usage. <a href="https://www.mailerlite.com/pricing" target="_blank" rel="nofollow noopener">Source: MailerLite pricing</a></p>
 
-      <p>
-        <strong>MailerLite</strong> is particularly interesting for
-        solopreneurs and small teams because its paid Comfort plan starts
-        at $12/month and pricing scales with active subscribers and
-        sending usage. [oai_citation:2‡MailerLite](https://www.mailerlite.com/pricing)
-      </p>
+      <p><strong>Brevo</strong> is different: its pricing tiers combine monthly email volume with contact capacity. That makes it particularly relevant when you have a large contact database but do not send extremely frequently. <a href="https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans" target="_blank" rel="nofollow noopener">Source: Brevo pricing plans</a></p>
 
-      <p>
-        <strong>Brevo</strong> is different: its pricing tiers combine
-        monthly email volume with contact capacity. That makes it
-        particularly relevant when you have a large contact database but
-        do not send extremely frequently. [oai_citation:3‡Brevo Help](https://help.brevo.com/hc/en-us/articles/208589409-About-Brevo-s-pricing-plans)
-      </p>
-
-      <p>
-        <strong>Mailchimp</strong> is a broad marketing platform, but its
-        price increases with contact count and plan level. Its current
-        Standard structure includes a 50,000-contact tier at $385/month,
-        before applicable taxes and subject to its plan terms. [oai_citation:4‡Mailchimp](https://mailchimp.com/pricing/marketing/compare-plans/?utm_source=chatgpt.com)
-      </p>
-
+      <p><strong>Mailchimp</strong> is a broad marketing platform, but its price increases with contact count and plan level. Its current Standard structure includes a 50,000-contact tier at $385/month, before applicable taxes and subject to its plan terms. <a href="https://mailchimp.com/pricing/marketing/compare-plans/" target="_blank" rel="nofollow noopener">Source: Mailchimp plans</a></p>
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     MAIN COST TABLE
-========================= -->
-
+<!-- MAIN COST TABLE -->
 <section id="cost-by-size">
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        Email Marketing Cost by Subscriber Count
-      </h2>
-
-      <p>
-        This is the core comparison. We do not force providers into the
-        same pricing model when they do not use the same model.
-      </p>
-
+      <h2>Email Marketing Cost by Subscriber Count</h2>
+      <p>This is the core comparison. We do not force providers into the same pricing model when they do not use the same model.</p>
     </div>
 
-
     <div class="table-wrap">
-
       <table class="cost-table">
-
         <thead>
-
-          <tr>
-
-            <th>Subscribers</th>
-            <th>Kit</th>
-            <th>Mailchimp</th>
-            <th>MailerLite</th>
-            <th>Brevo</th>
-            <th>What changes?</th>
-
-          </tr>
-
+          <tr><th>Subscribers</th><th>Kit</th><th>Mailchimp</th><th>MailerLite</th><th>Brevo</th><th>What changes?</th></tr>
         </thead>
-
-
         <tbody>
 
           <!-- 1K -->
-
           <tr>
-
-            <td>
-              <strong>1,000</strong>
-            </td>
-
-            <td>
-
-              <span class="price">$0</span>
-
-              <span class="small">
-                Free Newsletter plan
-              </span>
-
-              <span class="verified">
-                Up to 10K
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                Paid plan varies
-              </span>
-
-              <span class="small">
-                Contact count + plan
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                Paid tier
-              </span>
-
-              <span class="small">
-                Active subscribers + sending
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                $9+ Starter
-              </span>
-
-              <span class="small">
-                Exact tier depends on sends and contacts
-              </span>
-
-            </td>
-
-            <td>
-
-              Kit has the strongest simple free offer for creators.
-              Other platforms require closer plan comparison.
-
-            </td>
-
+            <td><strong>1,000</strong></td>
+            <td><span class="price">$0</span><span class="small">Free Newsletter plan</span><span class="verified">Up to 10K</span></td>
+            <td><span class="price">Paid plan varies</span><span class="small">Contact count + plan</span></td>
+            <td><span class="price">Paid tier</span><span class="small">Active subscribers + sending</span></td>
+            <td><span class="price">$9+ Starter</span><span class="small">Exact tier depends on sends and contacts</span></td>
+            <td>Kit has the strongest simple free offer for creators. Other platforms require closer plan comparison.</td>
           </tr>
-
 
           <!-- 5K -->
-
           <tr>
-
-            <td>
-              <strong>5,000</strong>
-            </td>
-
-            <td>
-
-              <span class="price">
-                Paid Creator
-              </span>
-
-              <span class="small">
-                Creator tier required for paid features
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                Paid
-              </span>
-
-              <span class="small">
-                Contact count + selected plan
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                Paid Comfort / Power
-              </span>
-
-              <span class="small">
-                Subscriber + sending tier
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                Sending tier
-              </span>
-
-              <span class="small">
-                Contact capacity + monthly sends
-              </span>
-
-            </td>
-
-            <td>
-
-              At 5K, the cheapest-looking starting price no longer
-              tells the whole story.
-
-            </td>
-
+            <td><strong>5,000</strong></td>
+            <td><span class="price">Paid Creator</span><span class="small">Creator tier required for paid features</span></td>
+            <td><span class="price">Paid</span><span class="small">Contact count + selected plan</span></td>
+            <td><span class="price">Paid Comfort / Power</span><span class="small">Subscriber + sending tier</span></td>
+            <td><span class="price">Sending tier</span><span class="small">Contact capacity + monthly sends</span></td>
+            <td>At 5K, the cheapest-looking starting price no longer tells the whole story.</td>
           </tr>
-
 
           <!-- 10K -->
-
           <tr>
-
-            <td>
-              <strong>10,000</strong>
-            </td>
-
-            <td>
-
-              <span class="price">$0</span>
-
-              <span class="small">
-                Free Newsletter plan
-              </span>
-
-              <span class="verified">
-                Up to 10K
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                Paid
-              </span>
-
-              <span class="small">
-                Contact-based pricing
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                Paid
-              </span>
-
-              <span class="small">
-                Subscriber + sending tier
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                Paid tier
-              </span>
-
-              <span class="small">
-                Sending volume determines tier
-              </span>
-
-            </td>
-
-            <td>
-
-              This is a major comparison point because Kit can still
-              be free if you only need the Newsletter plan.
-
-            </td>
-
+            <td><strong>10,000</strong></td>
+            <td><span class="price">$0</span><span class="small">Free Newsletter plan</span><span class="verified">Up to 10K</span></td>
+            <td><span class="price">Paid</span><span class="small">Contact-based pricing</span></td>
+            <td><span class="price">Paid</span><span class="small">Subscriber + sending tier</span></td>
+            <td><span class="price">Paid tier</span><span class="small">Sending volume determines tier</span></td>
+            <td>This is a major comparison point because Kit can still be free if you only need the Newsletter plan.</td>
           </tr>
-
 
           <!-- 25K -->
-
           <tr>
-
-            <td>
-              <strong>25,000</strong>
-            </td>
-
-            <td>
-
-              <span class="price">
-                Paid Creator
-              </span>
-
-              <span class="small">
-                Subscriber tier determines price
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                Paid Standard / other
-              </span>
-
-              <span class="small">
-                Exact price depends on plan
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                Paid tier
-              </span>
-
-              <span class="small">
-                Active subscribers + sending
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                Sending-based
-              </span>
-
-              <span class="small">
-                Contact capacity + monthly sends
-              </span>
-
-            </td>
-
-            <td>
-
-              At 25K, growth costs matter more than the initial
-              advertised starting price.
-
-            </td>
-
+            <td><strong>25,000</strong></td>
+            <td><span class="price">Paid Creator</span><span class="small">Subscriber tier determines price</span></td>
+            <td><span class="price">Paid Standard / other</span><span class="small">Exact price depends on plan</span></td>
+            <td><span class="price">Paid tier</span><span class="small">Active subscribers + sending</span></td>
+            <td><span class="price">Sending-based</span><span class="small">Contact capacity + monthly sends</span></td>
+            <td>At 25K, growth costs matter more than the initial advertised starting price.</td>
           </tr>
 
-
           <!-- 50K -->
-
           <tr>
-
-            <td>
-              <strong>50,000</strong>
-            </td>
-
-            <td>
-
-              <span class="price">
-                Paid Creator
-              </span>
-
-              <span class="small">
-                Subscriber tier
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                $385/mo
-              </span>
-
-              <span class="small">
-                Standard 50K-contact tier
-              </span>
-
-              <span class="verified">
-                Provider pricing
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                $319/mo*
-              </span>
-
-              <span class="small">
-                Comfort pricing shown for 50K
-              </span>
-
-              <span class="verified">
-                Provider pricing
-              </span>
-
-            </td>
-
-            <td>
-
-              <span class="price">
-                Send-volume tier
-              </span>
-
-              <span class="small">
-                No honest subscriber-only price
-              </span>
-
-            </td>
-
-            <td>
-
-              At 50K, sending volume and plan features can change
-              the ranking dramatically.
-
-            </td>
-
+            <td><strong>50,000</strong></td>
+            <td><span class="price">Paid Creator</span><span class="small">Subscriber tier</span></td>
+            <td><span class="price">$385/mo</span><span class="small">Standard 50K-contact tier</span><span class="verified">Provider pricing</span></td>
+            <td><span class="price">$319/mo*</span><span class="small">Comfort pricing shown for 50K</span><span class="verified">Provider pricing</span></td>
+            <td><span class="price">Send-volume tier</span><span class="small">No honest subscriber-only price</span></td>
+            <td>At 50K, sending volume and plan features can change the ranking dramatically.</td>
           </tr>
 
         </tbody>
-
       </table>
-
     </div>
 
-
-    <p style="font-size:13px;color:#667085;margin-top:14px;">
-      Prices shown in USD where the provider publishes USD pricing.
-      Taxes, billing frequency, promotions and account-specific terms
-      can change the final amount. MailerLite's displayed 50K Comfort
-      price is based on its published pricing structure. Exact Brevo
-      cost depends on the selected sending/contact tier.
-    </p>
-
+    <p style="font-size:13px;color:#667085;margin-top:14px;">Prices shown in USD where the provider publishes USD pricing. Taxes, billing frequency, promotions and account-specific terms can change the final amount. MailerLite's displayed 50K Comfort price is based on its published pricing structure. Exact Brevo cost depends on the selected sending/contact tier.</p>
   </div>
-
 </section>
 
-
-<!-- =========================
-     1K
-========================= -->
-
-<section>
-
+<!-- WORKED EXAMPLES -->
+<section id="examples">
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        How Much Does Email Marketing Cost for 1,000 Subscribers?
-      </h2>
-
-      <p>
-        At 1,000 subscribers, free plans are still a realistic option.
-      </p>
-
+      <h2>Email Marketing Cost: Three Worked Examples</h2>
+      <p>These examples use the prices shown on this page. Taxes and promotions are not included, and provider pricing can change, so verify the final amount before purchasing.</p>
     </div>
 
+    <div class="scenario">
+      <h3>Example 1: 1,000 subscribers, Kit free vs Kit Creator</h3>
+      <p>Kit's Creator plan starts at $39/month at the 1,000-subscriber level, which is $39 × 12 = <strong>$468 per year</strong>. If the free Newsletter plan covers everything you need, you pay $0. The free plan then saves <strong>$468 per year</strong>, or <strong>$1,404 over 3 years</strong>.</p>
+    </div>
+
+    <div class="scenario">
+      <h3>Example 2: 50,000 subscribers over 3 years</h3>
+      <p>Mailchimp Standard at $385/month costs $4,620 per year and <strong>$13,860 over 3 years</strong>. MailerLite Comfort at $319/month costs $3,828 per year and <strong>$11,484 over 3 years</strong>.</p>
+      <p>The difference is <strong>$792 per year</strong>, or <strong>$2,376 over 3 years</strong>, before taxes and before checking which plan features you actually need.</p>
+    </div>
+
+    <div class="scenario">
+      <h3>Example 3: what growth does to a Kit Creator bill</h3>
+      <p>At up to 1,000 subscribers, Kit Creator is $39/month ($468 per year). At up to 3,000 subscribers it is $59/month ($708 per year). Growing from 1,000 to 3,000 subscribers adds <strong>$20 per month, or $240 per year</strong>, even if you add no new features. See the <a href="https://saasrealcost.com/guide-email-marketing">Email Marketing Guide</a> for more growth examples.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 1K -->
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>How Much Does Email Marketing Cost for 1,000 Subscribers?</h2>
+      <p>At 1,000 subscribers, free plans are still a realistic option.</p>
+    </div>
 
     <div class="cards">
-
       <article class="card">
-
         <span class="tag">BEST FREE OPTION FOR CREATORS</span>
-
         <h3>Kit — $0</h3>
-
-        <p>
-          Kit's free Newsletter plan supports up to 10,000 subscribers.
-          That means someone with 1,000 subscribers can operate at
-          $0/month if the free plan contains everything they need.
-        </p>
-
+        <p>Kit's free Newsletter plan supports up to 10,000 subscribers. That means someone with 1,000 subscribers can operate at $0/month if the free plan contains everything they need.</p>
       </article>
 
-
       <article class="card">
-
         <span class="tag">SMALL BUSINESS</span>
-
         <h3>MailerLite</h3>
-
-        <p>
-          MailerLite's Free plan supports up to 250 subscribers, so
-          1,000 subscribers requires a paid tier. Its Comfort plan starts
-          at $12/month, with pricing increasing as usage grows.
-        </p>
-
+        <p>MailerLite's Free plan supports up to 250 subscribers, so 1,000 subscribers requires a paid tier. Its Comfort plan starts at $12/month, with pricing increasing as usage grows.</p>
       </article>
 
-
       <article class="card">
-
         <span class="tag">SEND VOLUME</span>
-
         <h3>Brevo</h3>
-
-        <p>
-          Brevo can be free if your sending remains within its free
-          allowance. The Free plan allows up to 300 emails per day and
-          up to 100,000 stored contacts.
-        </p>
-
+        <p>Brevo can be free if your sending remains within its free allowance. The Free plan allows up to 300 emails per day and up to 100,000 stored contacts.</p>
       </article>
 
-
       <article class="card">
-
         <span class="tag">CONTACT-BASED</span>
-
         <h3>Mailchimp</h3>
-
-        <p>
-          Mailchimp pricing depends on the contact count and plan selected.
-          At 1,000 contacts you should compare the exact plan you need,
-          rather than using Mailchimp's lowest advertised starting price.
-        </p>
-
+        <p>Mailchimp pricing depends on the contact count and plan selected. At 1,000 contacts you should compare the exact plan you need, rather than using Mailchimp's lowest advertised starting price.</p>
       </article>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     5K
-========================= -->
-
+<!-- 5K -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        How Much Does Email Marketing Cost for 5,000 Subscribers?
-      </h2>
-
-      <p>
-        At 5,000 subscribers, the difference between the billing models
-        becomes much more important.
-      </p>
-
+      <h2>How Much Does Email Marketing Cost for 5,000 Subscribers?</h2>
+      <p>At 5,000 subscribers, the difference between the billing models becomes much more important.</p>
     </div>
 
-
     <div class="scenario">
-
       <h3>Kit</h3>
-
-      <p>
-        Kit's free plan no longer becomes the deciding factor if you need
-        paid Creator features. The Creator plan is designed for growing
-        creators and begins at $39/month at the 1,000-subscriber level.
-        The actual paid tier rises with subscriber count.
-      </p>
-
+      <p>Kit's free plan no longer becomes the deciding factor if you need paid Creator features. The Creator plan is designed for growing creators and begins at $39/month at the 1,000-subscriber level. The actual paid tier rises with subscriber count.</p>
     </div>
 
-
     <div class="scenario">
-
       <h3>MailerLite</h3>
-
-      <p>
-        MailerLite uses active subscribers and sending usage. Its Comfort
-        plan is designed for solopreneurs and small teams, while Power
-        provides unlimited monthly emails and broader capacity.
-      </p>
-
+      <p>MailerLite uses active subscribers and sending usage. Its Comfort plan is designed for solopreneurs and small teams, while Power provides unlimited monthly emails and broader capacity.</p>
     </div>
 
-
     <div class="scenario">
-
       <h3>Brevo</h3>
-
-      <p>
-        Brevo is not best compared simply by saying “5,000 subscribers.”
-        You must also know how many emails you send. Its tiers combine
-        monthly sending volume with contact capacity.
-      </p>
-
+      <p>Brevo is not best compared simply by saying “5,000 subscribers.” You must also know how many emails you send. Its tiers combine monthly sending volume with contact capacity.</p>
     </div>
-
 
     <div class="scenario">
-
       <h3>Mailchimp</h3>
-
-      <p>
-        Mailchimp uses contact count and plan level. The Standard plan
-        also has a monthly sending limit based on the maximum contact
-        count, so list size and sending volume both matter.
-      </p>
-
+      <p>Mailchimp uses contact count and plan level. The Standard plan also has a monthly sending limit based on the maximum contact count, so list size and sending volume both matter.</p>
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     10K
-========================= -->
-
+<!-- 10K -->
 <section>
-
   <div class="container">
-
     <div class="provider-box">
-
-      <h2>
-        What Does Email Marketing Cost for 10,000 Subscribers?
-      </h2>
-
-      <p>
-        This is one of the most important email marketing pricing
-        questions because different platforms reach very different
-        conclusions at this list size.
-      </p>
-
-      <p>
-        <strong>Kit:</strong> $0 is possible because Kit's free Newsletter
-        plan supports up to 10,000 subscribers. You only need to move to
-        Creator if you require the paid features.
-      </p>
-
-      <p>
-        <strong>MailerLite:</strong> you are in a paid subscriber tier.
-        The final cost depends on the plan and sending volume.
-      </p>
-
-      <p>
-        <strong>Mailchimp:</strong> you need a paid contact tier and the
-        chosen plan determines the sending allowance and features.
-      </p>
-
-      <p>
-        <strong>Brevo:</strong> the important variable is how many emails
-        you send each month. Brevo's tiers combine contact capacity with
-        monthly email volume.
-      </p>
-
+      <h2>What Does Email Marketing Cost for 10,000 Subscribers?</h2>
+      <p>This is one of the most important email marketing pricing questions because different platforms reach very different conclusions at this list size.</p>
+      <p><strong>Kit:</strong> $0 is possible because Kit's free Newsletter plan supports up to 10,000 subscribers. You only need to move to Creator if you require the paid features.</p>
+      <p><strong>MailerLite:</strong> you are in a paid subscriber tier. The final cost depends on the plan and sending volume.</p>
+      <p><strong>Mailchimp:</strong> you need a paid contact tier and the chosen plan determines the sending allowance and features.</p>
+      <p><strong>Brevo:</strong> the important variable is how many emails you send each month. Brevo's tiers combine contact capacity with monthly email volume.</p>
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     25K
-========================= -->
-
+<!-- 25K -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        What Does Email Marketing Cost for 25,000 Subscribers?
-      </h2>
-
-      <p>
-        At 25K, the question changes from “What is the cheapest starting
-        plan?” to “Which pricing model remains affordable as my business
-        grows?”
-      </p>
-
+      <h2>What Does Email Marketing Cost for 25,000 Subscribers?</h2>
+      <p>At 25K, the question changes from “What is the cheapest starting plan?” to “Which pricing model remains affordable as my business grows?”</p>
     </div>
 
-
     <div class="cards">
-
       <article class="card">
-
         <h3>Kit</h3>
-
-        <p>
-          Kit's free plan no longer applies because the free limit is
-          10,000 subscribers. A 25K audience therefore requires a paid
-          plan.
-        </p>
-
-        <p>
-          The advantage is that Kit does not charge separately based on
-          how many emails you send. Its billing is based on active
-          subscribers.
-        </p>
-
+        <p>Kit's free plan no longer applies because the free limit is 10,000 subscribers. A 25K audience therefore requires a paid plan.</p>
+        <p>The advantage is that Kit does not charge separately based on how many emails you send. Its billing is based on active subscribers.</p>
       </article>
 
-
       <article class="card">
-
         <h3>Mailchimp</h3>
-
-        <p>
-          Mailchimp's cost increases with contact count. The exact plan
-          matters because Standard, Essentials and Premium have different
-          features and sending allowances.
-        </p>
-
+        <p>Mailchimp's cost increases with contact count. The exact plan matters because Standard, Essentials and Premium have different features and sending allowances.</p>
       </article>
 
-
       <article class="card">
-
         <h3>MailerLite</h3>
-
-        <p>
-          MailerLite's pricing scales with active subscribers and sending
-          usage. This makes the expected number of monthly campaigns
-          important when comparing the real cost.
-        </p>
-
+        <p>MailerLite's pricing scales with active subscribers and sending usage. This makes the expected number of monthly campaigns important when comparing the real cost.</p>
       </article>
-
 
       <article class="card">
-
         <h3>Brevo</h3>
-
-        <p>
-          Brevo can be attractive at larger contact counts when the actual
-          sending volume is relatively low. If you send frequently,
-          your required monthly email tier can increase.
-        </p>
-
+        <p>Brevo can be attractive at larger contact counts when the actual sending volume is relatively low. If you send frequently, your required monthly email tier can increase.</p>
       </article>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     50K
-========================= -->
-
+<!-- 50K -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        What Does Email Marketing Cost for 50,000 Subscribers?
-      </h2>
-
-      <p>
-        At 50,000 subscribers, the differences become large enough that
-        choosing the wrong pricing model can cost thousands of dollars
-        per year.
-      </p>
-
+      <h2>What Does Email Marketing Cost for 50,000 Subscribers?</h2>
+      <p>At 50,000 subscribers, the differences become large enough that choosing the wrong pricing model can cost thousands of dollars per year.</p>
     </div>
 
-
     <div class="cards">
-
       <article class="card">
-
         <span class="tag">MAILCHIMP</span>
-
         <h3>$385/month on Standard</h3>
-
-        <p>
-          Mailchimp currently publishes a Standard tier reaching
-          50,000 contacts at $385/month. That is approximately
-          <strong>$4,620 per year</strong> before applicable taxes,
-          assuming the price remains unchanged throughout the year.
-        </p>
-
-        <p>
-          The Standard plan also has a monthly sending limit tied to
-          the maximum contact count.
-        </p>
-
+        <p>Mailchimp currently publishes a Standard tier reaching 50,000 contacts at $385/month. That is approximately <strong>$4,620 per year</strong> before applicable taxes, assuming the price remains unchanged throughout the year.</p>
+        <p>The Standard plan also has a monthly sending limit tied to the maximum contact count.</p>
       </article>
 
-
       <article class="card">
-
         <span class="tag">MAILERLITE</span>
-
         <h3>$319/month on Comfort*</h3>
-
-        <p>
-          MailerLite's published pricing shows a Comfort price of
-          $319/month at 50,000 subscribers.
-        </p>
-
-        <p>
-          That is approximately <strong>$3,828 per year</strong> before
-          applicable taxes, assuming the same monthly price throughout
-          the year.
-        </p>
-
+        <p>MailerLite's published pricing shows a Comfort price of $319/month at 50,000 subscribers.</p>
+        <p>That is approximately <strong>$3,828 per year</strong> before applicable taxes, assuming the same monthly price throughout the year.</p>
       </article>
 
-
       <article class="card">
-
         <span class="tag">KIT</span>
-
         <h3>Paid subscriber tier</h3>
-
-        <p>
-          Kit does not make the 50K comparison dependent on how many
-          emails you send. Paid plans are based on subscriber tiers,
-          while Kit states that there are no sending limits.
-        </p>
-
-        <p>
-          This makes Kit especially interesting for publishers who send
-          frequently to a large audience.
-        </p>
-
+        <p>Kit does not make the 50K comparison dependent on how many emails you send. Paid plans are based on subscriber tiers, while Kit states that there are no sending limits.</p>
+        <p>This makes Kit especially interesting for publishers who send frequently to a large audience.</p>
       </article>
 
-
       <article class="card">
-
         <span class="tag">BREVO</span>
-
         <h3>Sending-volume pricing</h3>
-
-        <p>
-          Brevo should not be assigned a fake “50K subscriber price.”
-          Its tiers combine monthly email volume and contact capacity.
-        </p>
-
-        <p>
-          A business with 50K contacts sending a small number of
-          campaigns can therefore have a very different cost from one
-          sending multiple campaigns every week.
-        </p>
-
+        <p>Brevo should not be assigned a fake “50K subscriber price.” Its tiers combine monthly email volume and contact capacity.</p>
+        <p>A business with 50K contacts sending a small number of campaigns can therefore have a very different cost from one sending multiple campaigns every week.</p>
       </article>
-
     </div>
 
-
-    <p style="font-size:13px;color:#667085;margin-top:15px;">
-      * MailerLite pricing can vary according to billing frequency,
-      promotions, usage and the selected plan. Verify the final amount
-      before purchasing.
-    </p>
-
+    <p style="font-size:13px;color:#667085;margin-top:15px;">* MailerLite pricing can vary according to billing frequency, promotions, usage and the selected plan. Verify the final amount before purchasing.</p>
   </div>
-
 </section>
 
-
-<!-- =========================
-     FREE VS PAID
-========================= -->
-
+<!-- FREE VS PAID -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        Free vs Paid Email Marketing
-      </h2>
-
-      <p>
-        A free plan can be an excellent choice, but only when its limits
-        match the way you actually use email.
-      </p>
-
+      <h2>Free vs Paid Email Marketing</h2>
+      <p>A free plan can be an excellent choice, but only when its limits match the way you actually use email.</p>
     </div>
-
 
     <table class="matrix">
-
       <thead>
-
-        <tr>
-          <th>Platform</th>
-          <th>Free option</th>
-          <th>Main limitation</th>
-          <th>Best reason to upgrade</th>
-        </tr>
-
+        <tr><th>Platform</th><th>Free option</th><th>Main limitation</th><th>Best reason to upgrade</th></tr>
       </thead>
-
       <tbody>
-
-        <tr>
-
-          <td><strong>Kit</strong></td>
-
-          <td>Up to 10,000 subscribers</td>
-
-          <td>Advanced Creator features are not included</td>
-
-          <td>Automations, sequences and advanced creator features</td>
-
-        </tr>
-
-
-        <tr>
-
-          <td><strong>Mailchimp</strong></td>
-
-          <td>Free option available</td>
-
-          <td>Contact and sending limits</td>
-
-          <td>More contacts, sending and advanced marketing features</td>
-
-        </tr>
-
-
-        <tr>
-
-          <td><strong>MailerLite</strong></td>
-
-          <td>Up to 250 subscribers</td>
-
-          <td>2,500 monthly emails</td>
-
-          <td>More subscribers, sending and features</td>
-
-        </tr>
-
-
-        <tr>
-
-          <td><strong>Brevo</strong></td>
-
-          <td>Free forever</td>
-
-          <td>300 emails per day</td>
-
-          <td>Higher sending volume and advanced features</td>
-
-        </tr>
-
+        <tr><td><strong>Kit</strong></td><td>Up to 10,000 subscribers</td><td>Advanced Creator features are not included</td><td>Automations, sequences and advanced creator features</td></tr>
+        <tr><td><strong>Mailchimp</strong></td><td>Free option available</td><td>Contact and sending limits</td><td>More contacts, sending and advanced marketing features</td></tr>
+        <tr><td><strong>MailerLite</strong></td><td>Up to 250 subscribers</td><td>2,500 monthly emails</td><td>More subscribers, sending and features</td></tr>
+        <tr><td><strong>Brevo</strong></td><td>Free forever</td><td>300 emails per day</td><td>Higher sending volume and advanced features</td></tr>
       </tbody>
-
     </table>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     PROVIDER COMPARISON
-========================= -->
-
+<!-- PROVIDER COMPARISON -->
 <section id="which-provider">
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        Kit vs Mailchimp vs MailerLite vs Brevo
-      </h2>
-
-      <p>
-        The right platform depends on what you are trying to accomplish,
-        not just on the lowest monthly number.
-      </p>
-
+      <h2>Kit vs Mailchimp vs MailerLite vs Brevo</h2>
+      <p>The right platform depends on what you are trying to accomplish, not just on the lowest monthly number.</p>
     </div>
-
 
     <table class="matrix">
-
       <thead>
-
-        <tr>
-
-          <th>Need</th>
-          <th>Best fit</th>
-          <th>Why</th>
-
-        </tr>
-
+        <tr><th>Need</th><th>Best fit</th><th>Why</th></tr>
       </thead>
-
-
       <tbody>
-
-        <tr>
-
-          <td>
-            Creator / newsletter
-          </td>
-
-          <td>
-            <strong>Kit</strong>
-          </td>
-
-          <td>
-            Free up to 10K subscribers and designed specifically around
-            creator audiences.
-          </td>
-
-        </tr>
-
-
-        <tr>
-
-          <td>
-            Beginner
-          </td>
-
-          <td>
-            <strong>Kit or MailerLite</strong>
-          </td>
-
-          <td>
-            Both offer approachable entry points. Kit is especially
-            attractive if the audience is expected to grow significantly.
-          </td>
-
-        </tr>
-
-
-        <tr>
-
-          <td>
-            Small business
-          </td>
-
-          <td>
-            <strong>MailerLite</strong>
-          </td>
-
-          <td>
-            Strong combination of email, forms, automation and
-            website/landing-page functionality.
-          </td>
-
-        </tr>
-
-
-        <tr>
-
-          <td>
-            Large list, relatively low sending
-          </td>
-
-          <td>
-            <strong>Brevo</strong>
-          </td>
-
-          <td>
-            Contact storage and sending tiers can make Brevo attractive
-            when the list is large but sending is moderate.
-          </td>
-
-        </tr>
-
-
-        <tr>
-
-          <td>
-            Large newsletter with frequent sending
-          </td>
-
-          <td>
-            <strong>Kit</strong>
-          </td>
-
-          <td>
-            Kit states that its plans have no sending limits.
-          </td>
-
-        </tr>
-
-
-        <tr>
-
-          <td>
-            Broad marketing platform
-          </td>
-
-          <td>
-            <strong>Mailchimp</strong>
-          </td>
-
-          <td>
-            Large feature set and broad integrations, although the cost
-            increases as contact count grows.
-          </td>
-
-        </tr>
-
+        <tr><td>Creator / newsletter</td><td><strong>Kit</strong></td><td>Free up to 10K subscribers and designed specifically around creator audiences.</td></tr>
+        <tr><td>Beginner</td><td><strong>Kit or MailerLite</strong></td><td>Both offer approachable entry points. Kit is especially attractive if the audience is expected to grow significantly.</td></tr>
+        <tr><td>Small business</td><td><strong>MailerLite</strong></td><td>Strong combination of email, forms, automation and website/landing-page functionality.</td></tr>
+        <tr><td>Large list, relatively low sending</td><td><strong>Brevo</strong></td><td>Contact storage and sending tiers can make Brevo attractive when the list is large but sending is moderate.</td></tr>
+        <tr><td>Large newsletter with frequent sending</td><td><strong>Kit</strong></td><td>Kit states that its plans have no sending limits.</td></tr>
+        <tr><td>Broad marketing platform</td><td><strong>Mailchimp</strong></td><td>Large feature set and broad integrations, although the cost increases as contact count grows.</td></tr>
       </tbody>
-
     </table>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     HEAD-TO-HEAD
-========================= -->
-
+<!-- HEAD-TO-HEAD -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        Head-to-Head Comparisons
-      </h2>
-
+      <h2>Head-to-Head Comparisons</h2>
     </div>
-
 
     <div class="cards">
-
       <article class="card">
-
-        <h3>
-          Kit vs Mailchimp
-        </h3>
-
-        <p>
-          Choose <strong>Kit</strong> when your primary goal is building
-          a creator or newsletter audience and keeping subscriber growth
-          affordable.
-        </p>
-
-        <p>
-          Choose <strong>Mailchimp</strong> when you need its broader
-          marketing ecosystem and are comfortable with contact-based
-          pricing.
-        </p>
-
+        <h3>Kit vs Mailchimp</h3>
+        <p>Choose <strong>Kit</strong> when your primary goal is building a creator or newsletter audience and keeping subscriber growth affordable.</p>
+        <p>Choose <strong>Mailchimp</strong> when you need its broader marketing ecosystem and are comfortable with contact-based pricing.</p>
+        <p><a href="https://saasrealcost.com/kit-vs-mailchimp-real-cost">Read the full Kit vs Mailchimp real cost comparison →</a></p>
       </article>
 
-
       <article class="card">
-
-        <h3>
-          Kit vs MailerLite
-        </h3>
-
-        <p>
-          Choose <strong>Kit</strong> when creator publishing, newsletters
-          and audience monetization are central.
-        </p>
-
-        <p>
-          Choose <strong>MailerLite</strong> when you want a broader
-          small-business marketing toolkit with websites, landing pages,
-          forms and automation.
-        </p>
-
+        <h3>Kit vs MailerLite</h3>
+        <p>Choose <strong>Kit</strong> when creator publishing, newsletters and audience monetization are central.</p>
+        <p>Choose <strong>MailerLite</strong> when you want a broader small-business marketing toolkit with websites, landing pages, forms and automation.</p>
       </article>
 
-
       <article class="card">
-
-        <h3>
-          Mailchimp vs MailerLite
-        </h3>
-
-        <p>
-          MailerLite is often the more cost-conscious choice for small
-          teams, while Mailchimp offers a larger established marketing
-          ecosystem.
-        </p>
-
-        <p>
-          At larger lists, compare the actual annual cost rather than
-          the starting prices.
-        </p>
-
+        <h3>Mailchimp vs MailerLite</h3>
+        <p>MailerLite is often the more cost-conscious choice for small teams, while Mailchimp offers a larger established marketing ecosystem.</p>
+        <p>At larger lists, compare the actual annual cost rather than the starting prices.</p>
       </article>
 
-
       <article class="card">
-
-        <h3>
-          Brevo vs MailerLite
-        </h3>
-
-        <p>
-          Choose <strong>Brevo</strong> when sending volume is the key
-          variable and you may have a large contact database.
-        </p>
-
-        <p>
-          Choose <strong>MailerLite</strong> when you prefer subscriber
-          tiers and a broader small-business email marketing toolkit.
-        </p>
-
+        <h3>Brevo vs MailerLite</h3>
+        <p>Choose <strong>Brevo</strong> when sending volume is the key variable and you may have a large contact database.</p>
+        <p>Choose <strong>MailerLite</strong> when you prefer subscriber tiers and a broader small-business email marketing toolkit.</p>
       </article>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     MONTHLY VS ANNUAL
-========================= -->
-
+<!-- MONTHLY VS ANNUAL -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        Monthly vs Annual Email Marketing Cost
-      </h2>
-
-      <p>
-        The monthly number is not always the number that matters most.
-      </p>
-
+      <h2>Monthly vs Annual Email Marketing Cost</h2>
+      <p>The monthly number is not always the number that matters most.</p>
     </div>
 
-
     <div class="cards">
-
       <article class="card">
-
         <h3>Monthly billing</h3>
-
         <ul>
-
           <li>Lower commitment.</li>
-
           <li>Easier to change provider.</li>
-
           <li>Usually easier while testing.</li>
-
           <li>May have a higher effective monthly price.</li>
-
         </ul>
-
       </article>
 
-
       <article class="card">
-
         <h3>Annual billing</h3>
-
         <ul>
-
           <li>Often reduces the effective monthly cost.</li>
-
           <li>Requires more upfront commitment.</li>
-
           <li>Check renewal terms before committing.</li>
-
           <li>Useful when you already know the platform fits.</li>
-
         </ul>
-
       </article>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     GROWTH COST
-========================= -->
-
+<!-- GROWTH COST -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        What Happens When Your Email List Grows?
-      </h2>
-
-      <p>
-        This is where the real cost can change.
-      </p>
-
+      <h2>What Happens When Your Email List Grows?</h2>
+      <p>This is where the real cost can change.</p>
     </div>
 
-
     <div class="cards">
-
       <article class="card">
-
         <h3>Kit</h3>
-
-        <p>
-          Kit automatically moves paid accounts to the next subscriber
-          tier when the account exceeds its limit. Kit's billing is based
-          on active subscribers rather than emails sent.
-        </p>
-
+        <p>Kit automatically moves paid accounts to the next subscriber tier when the account exceeds its limit. Kit's billing is based on active subscribers rather than emails sent.</p>
       </article>
 
-
       <article class="card">
-
         <h3>Mailchimp</h3>
-
-        <p>
-          More contacts generally means a higher pricing tier. Mailchimp
-          also applies sending limits according to plan.
-        </p>
-
+        <p>More contacts generally means a higher pricing tier. Mailchimp also applies sending limits according to plan.</p>
       </article>
 
-
       <article class="card">
-
         <h3>MailerLite</h3>
-
-        <p>
-          Pricing scales with active subscribers and sending usage.
-          Cleaning inactive subscribers can therefore matter.
-        </p>
-
+        <p>Pricing scales with active subscribers and sending usage. Cleaning inactive subscribers can therefore matter.</p>
       </article>
-
 
       <article class="card">
-
         <h3>Brevo</h3>
-
-        <p>
-          Growth can affect both contact capacity and the monthly sending
-          tier you need.
-        </p>
-
+        <p>Growth can affect both contact capacity and the monthly sending tier you need.</p>
       </article>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     HIDDEN COSTS
-========================= -->
-
+<!-- HIDDEN COSTS -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        Hidden Email Marketing Costs
-      </h2>
-
+      <h2>Hidden Email Marketing Costs</h2>
     </div>
-
 
     <div class="cards">
-
       <article class="card">
-
         <h3>Subscriber upgrades</h3>
-
-        <p>
-          Crossing a subscriber threshold can move the entire account
-          into a higher tier.
-        </p>
-
+        <p>Crossing a subscriber threshold can move the entire account into a higher tier.</p>
       </article>
 
-
       <article class="card">
-
         <h3>Sending limits</h3>
-
-        <p>
-          A plan can look inexpensive until your actual monthly sending
-          volume requires a higher tier.
-        </p>
-
+        <p>A plan can look inexpensive until your actual monthly sending volume requires a higher tier.</p>
       </article>
 
-
       <article class="card">
-
         <h3>Advanced features</h3>
-
-        <p>
-          Automations, advanced reporting, segmentation, A/B testing
-          and other features can require a higher plan.
-        </p>
-
+        <p>Automations, advanced reporting, segmentation, A/B testing and other features can require a higher plan.</p>
       </article>
 
-
       <article class="card">
-
         <h3>Taxes</h3>
-
-        <p>
-          Displayed USD prices can exclude VAT or other applicable taxes.
-          Your final checkout amount can therefore be higher.
-        </p>
-
+        <p>Displayed USD prices can exclude VAT or other applicable taxes. Your final checkout amount can therefore be higher.</p>
       </article>
 
-
       <article class="card">
-
         <h3>Add-ons</h3>
-
-        <p>
-          SMS, additional seats, extra sending credits, dedicated IPs
-          and other optional services can increase the total cost.
-        </p>
-
+        <p>SMS, additional seats, extra sending credits, dedicated IPs and other optional services can increase the total cost.</p>
       </article>
-
 
       <article class="card">
-
         <h3>Inactive subscribers</h3>
-
-        <p>
-          If inactive contacts still count toward billing, keeping a
-          large unengaged database can increase software cost.
-        </p>
-
+        <p>If inactive contacts still count toward billing, keeping a large unengaged database can increase software cost.</p>
       </article>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     HOW TO CALCULATE
-========================= -->
-
+<!-- HOW TO CALCULATE -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        How to Calculate Your Own Email Marketing Cost
-      </h2>
-
-      <p>
-        You can verify the answer yourself using four simple numbers.
-      </p>
-
+      <h2>How to Calculate Your Own Email Marketing Cost</h2>
+      <p>You can verify the answer yourself using four simple numbers.</p>
     </div>
-
 
     <div class="formula">
-
-      <code>
-        Annual cost =
-        monthly plan price × 12
-        + required add-ons
-        + additional sending costs
-        + applicable taxes
-      </code>
-
+      <code>Annual cost = monthly plan price × 12 + required add-ons + additional sending costs + applicable taxes</code>
     </div>
-
 
     <div style="height:20px;"></div>
 
-
     <div class="cards">
-
       <article class="card">
-
         <h3>1. Count your subscribers</h3>
-
-        <p>
-          Use the number that the provider actually counts for billing.
-        </p>
-
+        <p>Use the number that the provider actually counts for billing.</p>
       </article>
 
-
       <article class="card">
-
         <h3>2. Estimate monthly sends</h3>
-
-        <p>
-          For example, sending four newsletters to 10,000 people means
-          approximately 40,000 campaign sends before considering
-          automations or other messages.
-        </p>
-
+        <p>For example, sending four newsletters to 10,000 people means approximately 40,000 campaign sends before considering automations or other messages.</p>
       </article>
 
-
       <article class="card">
-
         <h3>3. Select the required plan</h3>
-
-        <p>
-          Do not choose the cheapest plan if it lacks a feature you
-          actually need.
-        </p>
-
+        <p>Do not choose the cheapest plan if it lacks a feature you actually need.</p>
       </article>
-
 
       <article class="card">
-
         <h3>4. Calculate the next growth level</h3>
-
-        <p>
-          If you have 9,500 subscribers, do not only calculate today's
-          cost. Calculate what happens at 10,000 and beyond.
-        </p>
-
+        <p>If you have 9,500 subscribers, do not only calculate today's cost. Calculate what happens at 10,000 and beyond.</p>
       </article>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     BEST FOR BEGINNERS
-========================= -->
-
+<!-- BEST FOR BEGINNERS -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        What Is the Best Email Marketing Platform for Beginners?
-      </h2>
-
-      <p>
-        The best beginner choice depends on what you are building.
-      </p>
-
+      <h2>What Is the Best Email Marketing Platform for Beginners?</h2>
+      <p>The best beginner choice depends on what you are building.</p>
     </div>
-
 
     <div class="cards">
-
       <article class="card">
-
         <span class="tag">BEST FOR CREATORS</span>
-
         <h3>Kit</h3>
-
-        <p>
-          Choose Kit if your main goal is building a newsletter,
-          creator audience or subscriber-based business.
-        </p>
-
+        <p>Choose Kit if your main goal is building a newsletter, creator audience or subscriber-based business.</p>
       </article>
 
-
       <article class="card">
-
         <span class="tag">BEST FOR SMALL BUSINESS</span>
-
         <h3>MailerLite</h3>
-
-        <p>
-          Choose MailerLite if you want email campaigns combined with
-          forms, landing pages, websites and automation.
-        </p>
-
+        <p>Choose MailerLite if you want email campaigns combined with forms, landing pages, websites and automation.</p>
       </article>
 
-
       <article class="card">
-
         <span class="tag">BEST FOR LARGE LIST / LOWER FREQUENCY</span>
-
         <h3>Brevo</h3>
-
-        <p>
-          Choose Brevo when contact count is high but your actual
-          monthly sending volume is relatively moderate.
-        </p>
-
+        <p>Choose Brevo when contact count is high but your actual monthly sending volume is relatively moderate.</p>
       </article>
-
 
       <article class="card">
-
         <span class="tag">BEST FOR BROADER MARKETING</span>
-
         <h3>Mailchimp</h3>
-
-        <p>
-          Choose Mailchimp when its broader marketing ecosystem and
-          integrations are more important than minimizing subscription
-          cost.
-        </p>
-
+        <p>Choose Mailchimp when its broader marketing ecosystem and integrations are more important than minimizing subscription cost.</p>
       </article>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     REAL COST
-========================= -->
-
+<!-- REAL COST -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        What Is the Real Cost of Email Marketing?
-      </h2>
-
-      <p>
-        The real cost is what you pay to operate the system you actually
-        need, not the lowest number shown in an advertisement.
-      </p>
-
+      <h2>What Is the Real Cost of Email Marketing?</h2>
+      <p>The real cost is what you pay to operate the system you actually need, not the lowest number shown in an advertisement.</p>
     </div>
-
 
     <div class="answer-box">
-
-      <h3>
-        SaaSRealCost definition
-      </h3>
-
-      <p>
-        <strong>Real cost = subscription + growth + sending requirements
-        + required features + add-ons + taxes + long-term commitment.</strong>
-      </p>
-
-      <p>
-        That is why a platform with a lower starting price can still
-        become more expensive when your list grows.
-      </p>
-
+      <h3>SaaSRealCost definition</h3>
+      <p><strong>Real cost = subscription + growth + sending requirements + required features + add-ons + taxes + long-term commitment.</strong></p>
+      <p>That is why a platform with a lower starting price can still become more expensive when your list grows.</p>
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     FINAL RECOMMENDATIONS
-========================= -->
-
+<!-- FINAL RECOMMENDATIONS -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        Which Email Marketing Platform Should You Choose?
-      </h2>
-
+      <h2>Which Email Marketing Platform Should You Choose?</h2>
     </div>
 
-
     <div class="cards">
-
       <article class="card">
-
         <h3>Choose Kit if...</h3>
-
         <ul>
-
           <li>You are a creator or newsletter publisher.</li>
-
           <li>You want up to 10K subscribers free.</li>
-
           <li>You send frequently.</li>
-
           <li>You want creator-focused tools.</li>
-
         </ul>
-
-        <a
-          class="btn btn-primary"
-          href="https://partners.kit.com/sf35s0p1xm0a"
-          target="_blank"
-          rel="nofollow sponsored noopener">
-          Try Kit
-        </a>
-
+        <a class="btn btn-primary" href="https://partners.kit.com/sf35s0p1xm0a" target="_blank" rel="nofollow sponsored noopener">Try Kit</a>
       </article>
 
-
       <article class="card">
-
         <h3>Choose MailerLite if...</h3>
-
         <ul>
-
           <li>You are a small business or solopreneur.</li>
-
           <li>You want email plus landing pages and forms.</li>
-
           <li>You want a broad feature set without enterprise complexity.</li>
-
           <li>Your subscriber growth is predictable.</li>
-
         </ul>
-
       </article>
 
-
       <article class="card">
-
         <h3>Choose Brevo if...</h3>
-
         <ul>
-
           <li>You have a large contact database.</li>
-
           <li>Your sending volume is relatively moderate.</li>
-
           <li>You want email and other communication channels.</li>
-
           <li>You prefer sending-based pricing.</li>
-
         </ul>
-
       </article>
-
 
       <article class="card">
-
         <h3>Choose Mailchimp if...</h3>
-
         <ul>
-
           <li>You value a broad established marketing ecosystem.</li>
-
           <li>You need its integrations and marketing features.</li>
-
           <li>You are prepared for contact-based pricing.</li>
-
           <li>You have calculated the cost at your actual list size.</li>
-
         </ul>
-
       </article>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     RELATED PAGES
-========================= -->
-
+<!-- RELATED PAGES -->
 <section>
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        Continue Your SaaS Cost Research
-      </h2>
-
+      <h2>Continue Your SaaS Cost Research</h2>
     </div>
-
 
     <div class="cards">
-
       <article class="card">
-
         <h3>Email Marketing Guide</h3>
-
-        <p>
-          Compare email marketing platforms, features and use cases.
-        </p>
-
-        <a href="https://saasrealcost.com/guide-email-marketing">
-          Read the Email Marketing Guide →
-        </a>
-
+        <p>Compare email marketing platforms, features and use cases.</p>
+        <a href="https://saasrealcost.com/guide-email-marketing">Read the Email Marketing Guide →</a>
       </article>
 
-
       <article class="card">
-
         <h3>Kit Real Cost</h3>
-
-        <p>
-          A deeper look at Kit pricing, growth and the cost of choosing
-          the platform long term.
-        </p>
-
-        <a href="https://saasrealcost.com/kit-real-cost">
-          Read Kit Real Cost →
-        </a>
-
+        <p>A deeper look at Kit pricing, growth and the cost of choosing the platform long term.</p>
+        <a href="https://saasrealcost.com/kit-real-cost">Read Kit Real Cost →</a>
       </article>
 
+      <article class="card">
+        <h3>Kit vs Mailchimp Real Cost</h3>
+        <p>A direct cost comparison of two popular email platforms as your list grows.</p>
+        <a href="https://saasrealcost.com/kit-vs-mailchimp-real-cost">Read Kit vs Mailchimp →</a>
+      </article>
 
       <article class="card">
+        <h3>Kit Cancellation and Hidden Fees</h3>
+        <p>What to check before you commit to Kit, and what leaving can cost.</p>
+        <a href="https://saasrealcost.com/kit-cancellation-hidden-fees">Read Kit Hidden Fees →</a>
+      </article>
 
+      <article class="card">
         <h3>CRM Cost by Team Size</h3>
-
-        <p>
-          See how SaaSRealCost compares software costs at 5, 10, 25
-          and 50 users.
-        </p>
-
-        <a href="https://saasrealcost.com/crm-cost-by-team-size">
-          CRM Cost by Team Size →
-        </a>
-
+        <p>See how SaaSRealCost compares software costs at 5, 10, 25 and 50 users.</p>
+        <a href="https://saasrealcost.com/crm-cost-by-team-size">CRM Cost by Team Size →</a>
       </article>
-
 
       <article class="card">
-
         <h3>Real Cost Scores</h3>
-
-        <p>
-          Compare providers using the SaaSRealCost methodology.
-        </p>
-
-        <a href="https://saasrealcost.com/real-cost-scores">
-          View Real Cost Scores →
-        </a>
-
+        <p>Compare providers using the SaaSRealCost methodology.</p>
+        <a href="https://saasrealcost.com/real-cost-scores">View Real Cost Scores →</a>
       </article>
-
     </div>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     FAQ
-========================= -->
-
+<!-- FAQ -->
 <section class="faq">
-
   <div class="container">
-
     <div class="section-title">
-
-      <h2>
-        Email Marketing Cost FAQ
-      </h2>
-
+      <h2>Email Marketing Cost FAQ</h2>
     </div>
 
-
     <details>
-
-      <summary>
-        How much does email marketing cost?
-      </summary>
-
-      <p>
-        It can cost $0 for a suitable free plan or hundreds of dollars
-        per month for larger lists and more advanced requirements.
-        Subscriber count, sending volume and features determine the
-        actual cost.
-      </p>
-
+      <summary>How much does email marketing cost?</summary>
+      <p>It can cost $0 for a suitable free plan or hundreds of dollars per month for larger lists and more advanced requirements. Subscriber count, sending volume and features determine the actual cost.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        How much does email marketing cost for 1,000 subscribers?
-      </summary>
-
-      <p>
-        Kit can cost $0 if you use its free Newsletter plan. MailerLite,
-        Brevo and Mailchimp have their own free or paid options with
-        different limits.
-      </p>
-
+      <summary>How much does email marketing cost for 1,000 subscribers?</summary>
+      <p>Kit can cost $0 if you use its free Newsletter plan. MailerLite, Brevo and Mailchimp have their own free or paid options with different limits.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        How much does email marketing cost for 5,000 subscribers?
-      </summary>
-
-      <p>
-        At 5,000 subscribers, most users should expect to compare paid
-        plans unless their particular provider's free allowance covers
-        their needs. The actual cost depends heavily on the plan and
-        monthly sending volume.
-      </p>
-
+      <summary>How much does email marketing cost for 5,000 subscribers?</summary>
+      <p>At 5,000 subscribers, most users should expect to compare paid plans unless their particular provider's free allowance covers their needs. The actual cost depends heavily on the plan and monthly sending volume.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        How much does email marketing cost for 10,000 subscribers?
-      </summary>
-
-      <p>
-        Kit can still cost $0 at 10,000 subscribers if you use its free
-        Newsletter plan. Other platforms generally require a paid tier
-        at this audience size.
-      </p>
-
+      <summary>How much does email marketing cost for 10,000 subscribers?</summary>
+      <p>Kit can still cost $0 at 10,000 subscribers if you use its free Newsletter plan. Other platforms generally require a paid tier at this audience size.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        How much does email marketing cost for 25,000 subscribers?
-      </summary>
-
-      <p>
-        At 25,000 subscribers, you should compare the actual paid tier,
-        sending allowance, required features and annual cost. There is
-        no honest single price that applies to all four providers.
-      </p>
-
+      <summary>How much does email marketing cost for 25,000 subscribers?</summary>
+      <p>At 25,000 subscribers, you should compare the actual paid tier, sending allowance, required features and annual cost. There is no honest single price that applies to all four providers.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        How much does email marketing cost for 50,000 subscribers?
-      </summary>
-
-      <p>
-        Mailchimp currently publishes a Standard 50,000-contact tier at
-        $385/month. MailerLite publishes $319/month for its 50K Comfort
-        tier. Kit uses subscriber-tier pricing, while Brevo depends on
-        monthly sending volume and contact capacity.
-      </p>
-
+      <summary>How much does email marketing cost for 50,000 subscribers?</summary>
+      <p>Mailchimp currently publishes a Standard 50,000-contact tier at $385/month. MailerLite publishes $319/month for its 50K Comfort tier. Kit uses subscriber-tier pricing, while Brevo depends on monthly sending volume and contact capacity.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        Is Kit free for 10,000 subscribers?
-      </summary>
-
-      <p>
-        Yes. Kit currently offers a free Newsletter plan for up to
-        10,000 subscribers.
-      </p>
-
+      <summary>Is Kit free for 10,000 subscribers?</summary>
+      <p>Yes. Kit currently offers a free Newsletter plan for up to 10,000 subscribers.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        Does Kit limit how many emails I can send?
-      </summary>
-
-      <p>
-        Kit currently states that there are no sending limits on its
-        plans.
-      </p>
-
+      <summary>Does Kit limit how many emails I can send?</summary>
+      <p>Kit currently states that there are no sending limits on its plans.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        Is MailerLite free?
-      </summary>
-
-      <p>
-        Yes. MailerLite has a free plan for up to 250 subscribers and
-        includes up to 2,500 monthly emails.
-      </p>
-
+      <summary>Is MailerLite free?</summary>
+      <p>Yes. MailerLite has a free plan for up to 250 subscribers and includes up to 2,500 monthly emails.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        Is Brevo free?
-      </summary>
-
-      <p>
-        Yes. Brevo's Free plan is free forever and currently includes
-        300 emails per day and storage for up to 100,000 contacts.
-      </p>
-
+      <summary>Is Brevo free?</summary>
+      <p>Yes. Brevo's Free plan is free forever and currently includes 300 emails per day and storage for up to 100,000 contacts.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        Is Mailchimp free?
-      </summary>
-
-      <p>
-        Mailchimp has a Free plan, but its contact and sending limits
-        are substantially more restrictive than some alternatives.
-      </p>
-
+      <summary>Is Mailchimp free?</summary>
+      <p>Mailchimp has a Free plan, but its contact and sending limits are substantially more restrictive than some alternatives.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        Which is cheaper, Kit or Mailchimp?
-      </summary>
-
-      <p>
-        For a creator who can use Kit's free Newsletter plan, Kit can be
-        dramatically cheaper because it supports up to 10,000 subscribers
-        for $0. Mailchimp becomes a paid contact-based service as your
-        audience grows.
-      </p>
-
+      <summary>Which is cheaper, Kit or Mailchimp?</summary>
+      <p>For a creator who can use Kit's free Newsletter plan, Kit can be dramatically cheaper because it supports up to 10,000 subscribers for $0. Mailchimp becomes a paid contact-based service as your audience grows.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        Which is cheaper, Kit or MailerLite?
-      </summary>
-
-      <p>
-        Kit has the stronger free offer for creators because its free
-        Newsletter plan reaches 10,000 subscribers. MailerLite's free
-        plan is limited to 250 subscribers, although MailerLite can be
-        attractive once you need broader small-business features.
-      </p>
-
+      <summary>Which is cheaper, Kit or MailerLite?</summary>
+      <p>Kit has the stronger free offer for creators because its free Newsletter plan reaches 10,000 subscribers. MailerLite's free plan is limited to 250 subscribers, although MailerLite can be attractive once you need broader small-business features.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        Which is cheaper, Mailchimp or MailerLite?
-      </summary>
-
-      <p>
-        There is no single answer for every list size and plan. MailerLite
-        is generally positioned as a cost-conscious small-business
-        alternative, while Mailchimp offers a broader marketing ecosystem.
-        Compare the actual plan required at your list size.
-      </p>
-
+      <summary>Which is cheaper, Mailchimp or MailerLite?</summary>
+      <p>There is no single answer for every list size and plan. MailerLite is generally positioned as a cost-conscious small-business alternative, while Mailchimp offers a broader marketing ecosystem. Compare the actual plan required at your list size.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        Which is cheaper, Brevo or MailerLite?
-      </summary>
-
-      <p>
-        It depends heavily on sending volume. Brevo can be attractive for
-        a large list with relatively low sending volume, while MailerLite
-        uses active subscribers and sending usage to determine cost.
-      </p>
-
+      <summary>Which is cheaper, Brevo or MailerLite?</summary>
+      <p>It depends heavily on sending volume. Brevo can be attractive for a large list with relatively low sending volume, while MailerLite uses active subscribers and sending usage to determine cost.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        What happens when my list grows?
-      </summary>
-
-      <p>
-        Your provider may move you into a higher pricing tier or require
-        a higher sending allowance. Kit automatically upgrades paid
-        subscriber tiers when you exceed the current limit.
-      </p>
-
+      <summary>What happens when my list grows?</summary>
+      <p>Your provider may move you into a higher pricing tier or require a higher sending allowance. Kit automatically upgrades paid subscriber tiers when you exceed the current limit.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        What is the cheapest email marketing platform?
-      </summary>
-
-      <p>
-        For creators, Kit is particularly difficult to beat because its
-        free Newsletter plan supports up to 10,000 subscribers. For
-        businesses with different sending patterns and feature needs,
-        MailerLite or Brevo may be more appropriate.
-      </p>
-
+      <summary>What is the cheapest email marketing platform?</summary>
+      <p>For creators, Kit is particularly difficult to beat because its free Newsletter plan supports up to 10,000 subscribers. For businesses with different sending patterns and feature needs, MailerLite or Brevo may be more appropriate.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        What is the best email marketing platform for beginners?
-      </summary>
-
-      <p>
-        Kit is a strong beginner choice for creators and newsletter
-        publishers. MailerLite is a strong beginner choice for small
-        businesses that also need forms, landing pages and broader
-        marketing tools.
-      </p>
-
+      <summary>What is the best email marketing platform for beginners?</summary>
+      <p>Kit is a strong beginner choice for creators and newsletter publishers. MailerLite is a strong beginner choice for small businesses that also need forms, landing pages and broader marketing tools.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        What is the best email marketing platform for small business?
-      </summary>
-
-      <p>
-        MailerLite is a strong fit for many small businesses because
-        email, forms, landing pages and automation are combined in one
-        platform. Brevo can be more attractive when sending volume is
-        the dominant consideration.
-      </p>
-
+      <summary>What is the best email marketing platform for small business?</summary>
+      <p>MailerLite is a strong fit for many small businesses because email, forms, landing pages and automation are combined in one platform. Brevo can be more attractive when sending volume is the dominant consideration.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        How do I calculate my annual email marketing cost?
-      </summary>
-
-      <p>
-        Multiply the actual monthly plan price by 12, then add required
-        add-ons, additional sending costs and applicable taxes. Also
-        calculate what happens at your next subscriber tier.
-      </p>
-
+      <summary>How do I calculate my annual email marketing cost?</summary>
+      <p>Multiply the actual monthly plan price by 12, then add required add-ons, additional sending costs and applicable taxes. Also calculate what happens at your next subscriber tier.</p>
     </details>
 
-
     <details>
-
-      <summary>
-        What is the real cost of email marketing?
-      </summary>
-
-      <p>
-        The real cost is the total amount required to operate the system
-        you need: subscription, subscriber growth, sending requirements,
-        features, add-ons and taxes. The advertised starting price is
-        only the beginning of that calculation.
-      </p>
-
+      <summary>What is the real cost of email marketing?</summary>
+      <p>The real cost is the total amount required to operate the system you need: subscription, subscriber growth, sending requirements, features, add-ons and taxes. The advertised starting price is only the beginning of that calculation.</p>
     </details>
-
   </div>
-
 </section>
 
-
-<!-- =========================
-     FINAL CTA
-========================= -->
-
+<!-- FINAL CTA -->
 <section>
-
   <div class="container">
-
     <div class="cta">
-
-      <h2>
-        Compare the Real Cost Before You Commit
-      </h2>
-
-      <p>
-        Your list size today is only one part of the decision.
-        The better question is what the platform will cost when your
-        audience reaches 5K, 10K, 25K or 50K subscribers.
-      </p>
+      <h2>Compare the Real Cost Before You Commit</h2>
+      <p>Your list size today is only one part of the decision. The better question is what the platform will cost when your audience reaches 5K, 10K, 25K or 50K subscribers.</p>
 
       <div class="actions" style="justify-content:center;">
-
-        <a
-          class="btn btn-primary"
-          href="https://saasrealcost.com/guide-email-marketing">
-          Read the Email Marketing Guide
-        </a>
-
-        <a
-          class="btn btn-secondary"
-          href="https://saasrealcost.com/kit-real-cost">
-          See Kit Real Cost
-        </a>
-
+        <a class="btn btn-primary" href="https://saasrealcost.com/guide-email-marketing">Read the Email Marketing Guide</a>
+        <a class="btn btn-secondary" href="https://saasrealcost.com/kit-real-cost">See Kit Real Cost</a>
       </div>
-
     </div>
-
   </div>
-
 </section>
-
 
 </main>
 
-
-<!-- =========================
-     FOOTER
-========================= -->
-
+<!-- FOOTER -->
 <footer>
-
   <div class="container">
-
     <div class="footer-grid">
 
       <div>
-
         <h4>SaaSRealCost</h4>
-
-        <p>
-          Compare the real cost of SaaS before you commit.
-          We look beyond starting prices to understand growth costs,
-          hidden extras, renewals and long-term value.
-        </p>
-
+        <p>Compare the real cost of SaaS before you commit. We look beyond starting prices to understand growth costs, hidden extras, renewals and long-term value.</p>
       </div>
 
-
       <div>
-
         <h4>Research</h4>
-
-        <a href="https://saasrealcost.com/real-cost-scores">
-          Real Cost Scores
-        </a>
-
-        <a href="https://saasrealcost.com/guide-crm">
-          CRM Guide
-        </a>
-
-        <a href="https://saasrealcost.com/guide-email-marketing">
-          Email Marketing Guide
-        </a>
-
-        <a href="https://saasrealcost.com/guide-hosting">
-          Hosting Guide
-        </a>
-
+        <a href="https://saasrealcost.com/real-cost-scores">Real Cost Scores</a>
+        <a href="https://saasrealcost.com/guide-crm">CRM Guide</a>
+        <a href="https://saasrealcost.com/guide-email-marketing">Email Marketing Guide</a>
+        <a href="https://saasrealcost.com/guide-hosting">Hosting Guide</a>
       </div>
-
 
       <div>
-
         <h4>Site</h4>
-
-        <a href="https://saasrealcost.com/about">
-          About
-        </a>
-
-        <a href="https://saasrealcost.com/affiliate-disclosure">
-          Affiliate Disclosure
-        </a>
-
-        <a href="https://saasrealcost.com/privacy">
-          Privacy
-        </a>
-
+        <a href="https://saasrealcost.com/about">About</a>
+        <a href="https://saasrealcost.com/affiliate-disclosure">Affiliate Disclosure</a>
+        <a href="https://saasrealcost.com/privacy">Privacy</a>
       </div>
 
     </div>
 
-
-    <div class="footer-note">
-
-      Provider pricing, plan limits and features can change.
-      SaaSRealCost uses published provider information for comparison.
-      Always verify the final price, applicable taxes, sending limits
-      and terms before purchasing.
-
-    </div>
-
+    <div class="footer-note">Provider pricing, plan limits and features can change. SaaSRealCost uses published provider information for comparison. Always verify the final price, applicable taxes, sending limits and terms before purchasing.</div>
   </div>
-
 </footer>
 
-
-<!-- =========================
-     MENU JAVASCRIPT
-========================= -->
-
+<!-- MENU JAVASCRIPT -->
 <script>
-
 (function(){
-
-  const button = document.getElementById("menuButton");
-  const panel = document.getElementById("menuPanel");
-
-  if(!button || !panel) return;
+  const button=document.getElementById("menuButton");
+  const panel=document.getElementById("menuPanel");
+  if(!button||!panel)return;
 
   button.addEventListener("click",function(){
-
-    const open = panel.classList.toggle("open");
-
-    button.setAttribute(
-      "aria-expanded",
-      open ? "true" : "false"
-    );
-
-    button.textContent = open ? "✕ Close" : "☰ Menu";
-
+    const open=panel.classList.toggle("open");
+    button.setAttribute("aria-expanded",open?"true":"false");
+    button.textContent=open?"✕ Close":"☰ Menu";
   });
-
 
   panel.querySelectorAll("a").forEach(function(link){
-
     link.addEventListener("click",function(){
-
       panel.classList.remove("open");
-
-      button.setAttribute(
-        "aria-expanded",
-        "false"
-      );
-
-      button.textContent = "☰ Menu";
-
+      button.setAttribute("aria-expanded","false");
+      button.textContent="☰ Menu";
     });
-
   });
-
 
   document.addEventListener("click",function(event){
-
-    if(
-      panel.classList.contains("open") &&
-      !panel.contains(event.target) &&
-      !button.contains(event.target)
-    ){
-
+    if(panel.classList.contains("open")&&!panel.contains(event.target)&&!button.contains(event.target)){
       panel.classList.remove("open");
-
-      button.setAttribute(
-        "aria-expanded",
-        "false"
-      );
-
-      button.textContent = "☰ Menu";
-
+      button.setAttribute("aria-expanded","false");
+      button.textContent="☰ Menu";
     }
-
   });
-
 })();
-
 </script>
 
 </body>
