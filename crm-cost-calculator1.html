@@ -1,24 +1,17 @@
 <!doctype html>
 <html lang="en">
 <head>
-
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-
 <title>CRM Cost Calculator: 1, 3 & 5-Year Real Cost | SaaSRealCost</title>
-
 <meta name="description" content="Calculate the real cost of CRM software by team size, billing method, plan, seat minimums, extras, tax, growth, plan upgrades and price increases. Compare Pipedrive, Zoho CRM, Freshsales, monday CRM and HubSpot.">
-
 <link rel="canonical" href="https://saasrealcost.com/crm-cost-calculator1">
-
 <meta property="og:type" content="website">
 <meta property="og:title" content="CRM Cost Calculator: 1, 3 & 5-Year Real Cost">
 <meta property="og:description" content="Calculate the real cost of CRM software as your team grows. Model billing, seat rules, plan upgrades, extras, taxes, implementation, switching costs and renewal increases.">
 <meta property="og:url" content="https://saasrealcost.com/crm-cost-calculator1">
 <meta property="og:site_name" content="SaaSRealCost">
-
 <meta name="theme-color" content="#2864d7">
-
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-89RYYZGH1F"></script>
 <script>
 window.dataLayer = window.dataLayer || [];
@@ -26,912 +19,178 @@ function gtag(){dataLayer.push(arguments);}
 gtag("js", new Date());
 gtag("config", "G-89RYYZGH1F");
 </script>
-
 <style>
-
-:root{
-  --blue:#2864d7;
-  --blue-dark:#1e4fae;
-  --navy:#172033;
-  --text:#263247;
-  --muted:#667085;
-  --green:#198754;
-  --green-dark:#146c43;
-  --bg:#f7f9fc;
-  --border:#e2e7ef;
-  --soft-blue:#eef4ff;
-  --soft-green:#eef9f3;
-  --soft-yellow:#fff8e8;
-  --soft-red:#fff1f1;
-  --red:#b42318;
-  --white:#fff;
-  --shadow:0 10px 32px rgba(16,37,77,.07);
-}
-
-*{
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
-body{
-  margin:0;
-  font-family:Inter,Arial,sans-serif;
-  background:var(--bg);
-  color:var(--text);
-  line-height:1.65;
-}
-
-body.menu-open{
-  overflow:hidden;
-}
-
-a{
-  color:var(--blue);
-  text-decoration:none;
-}
-
-a:hover{
-  text-decoration:underline;
-}
-
-button,
-input,
-select{
-  font:inherit;
-}
-
-header{
-  position:sticky;
-  top:0;
-  z-index:1000;
-  background:rgba(255,255,255,.97);
-  border-bottom:1px solid var(--border);
-  backdrop-filter:blur(10px);
-}
-
-nav{
-  max-width:1120px;
-  width:92%;
-  min-height:66px;
-  margin:auto;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-
-.brand{
-  font-weight:850;
-  color:var(--navy);
-  font-size:1.05rem;
-  white-space:nowrap;
-}
-
-.nav-right{
-  display:flex;
-  align-items:center;
-  gap:20px;
-}
-
-.navlinks{
-  display:flex;
-  gap:18px;
-  flex-wrap:wrap;
-  font-size:.94rem;
-}
-
-.navlinks a{
-  color:#344054;
-  font-weight:600;
-}
-
-.menu-button{
-  display:none;
-  border:1px solid var(--border);
-  background:#fff;
-  color:var(--navy);
-  border-radius:9px;
-  padding:8px 11px;
-  cursor:pointer;
-}
-
-.menu-panel{
-  display:none;
-}
-
-main{
-  max-width:1120px;
-  width:92%;
-  margin:auto;
-  padding:50px 0 80px;
-}
-
-.hero{
-  max-width:900px;
-}
-
-.eyebrow{
-  font-size:.78rem;
-  font-weight:850;
-  letter-spacing:.09em;
-  text-transform:uppercase;
-  color:var(--blue);
-}
-
-h1{
-  font-size:clamp(2.1rem,5vw,3.55rem);
-  line-height:1.06;
-  color:var(--navy);
-  margin:10px 0 18px;
-}
-
-h2{
-  font-size:1.65rem;
-  line-height:1.2;
-  color:var(--navy);
-  margin:52px 0 14px;
-}
-
-h3{
-  color:var(--navy);
-  line-height:1.25;
-  margin:0 0 8px;
-}
-
-p{
-  margin:0 0 16px;
-}
-
-.lede{
-  font-size:1.12rem;
-  color:#475467;
-  max-width:850px;
-}
-
-.hero-pills{
-  display:flex;
-  flex-wrap:wrap;
-  gap:8px;
-  margin-top:20px;
-}
-
-.pill{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:999px;
-  padding:6px 11px;
-  color:#475467;
-  font-size:.84rem;
-  font-weight:650;
-}
-
-.notice{
-  margin-top:24px;
-  background:var(--soft-blue);
-  border:1px solid #d5e3ff;
-  border-radius:14px;
-  padding:16px 18px;
-  color:#344054;
-}
-
-.tool-card{
-  margin-top:30px;
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:18px;
-  box-shadow:var(--shadow);
-  overflow:hidden;
-}
-
-.tool-head{
-  padding:24px 26px;
-  border-bottom:1px solid var(--border);
-  background:linear-gradient(180deg,#fff,#fbfcff);
-}
-
-.tool-head h2{
-  margin:0 0 6px;
-  font-size:1.35rem;
-}
-
-.tool-head p{
-  margin:0;
-  color:var(--muted);
-}
-
-.form-area{
-  padding:26px;
-}
-
-.section-label{
-  font-size:.76rem;
-  text-transform:uppercase;
-  letter-spacing:.08em;
-  font-weight:850;
-  color:var(--blue);
-  margin:4px 0 14px;
-}
-
-.form-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:17px;
-}
-
-.form-grid.three{
-  grid-template-columns:repeat(3,minmax(0,1fr));
-}
-
-.field label{
-  display:block;
-  color:var(--navy);
-  font-weight:750;
-  margin-bottom:6px;
-}
-
-.field small{
-  display:block;
-  color:var(--muted);
-  font-size:.81rem;
-  line-height:1.45;
-  margin-top:5px;
-}
-
-input,
-select{
-  width:100%;
-  min-height:45px;
-  padding:10px 12px;
-  border:1px solid #ccd4e0;
-  border-radius:9px;
-  background:#fff;
-  color:var(--text);
-}
-
-input:focus,
-select:focus{
-  outline:3px solid #dbe8ff;
-  border-color:var(--blue);
-}
-
-.input-prefix{
-  position:relative;
-}
-
-.input-prefix span{
-  position:absolute;
-  left:12px;
-  top:11px;
-  color:#667085;
-  pointer-events:none;
-}
-
-.input-prefix input{
-  padding-left:28px;
-}
-
-.advanced{
-  margin-top:22px;
-  border:1px solid var(--border);
-  border-radius:12px;
-  background:#fafbfc;
-}
-
-.advanced summary{
-  cursor:pointer;
-  padding:15px 17px;
-  font-weight:800;
-  color:var(--navy);
-}
-
-.advanced-content{
-  padding:0 17px 19px;
-}
-
-.helper{
-  margin-top:14px;
-  padding:12px 14px;
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:9px;
-  color:#475467;
-  font-size:.88rem;
-}
-
-.actions{
-  display:flex;
-  flex-wrap:wrap;
-  gap:9px;
-  margin-top:22px;
-}
-
-.btn{
-  border:0;
-  border-radius:9px;
-  padding:11px 15px;
-  font-weight:800;
-  cursor:pointer;
-}
-
-.btn-primary{
-  background:var(--green);
-  color:#fff;
-}
-
-.btn-primary:hover{
-  background:var(--green-dark);
-}
-
-.btn-blue{
-  background:var(--blue);
-  color:#fff;
-}
-
-.btn-blue:hover{
-  background:var(--blue-dark);
-}
-
-.btn-light{
-  background:#fff;
-  color:var(--navy);
-  border:1px solid var(--border);
-}
-
-.btn-light:hover{
-  background:#f8fafc;
-}
-
-.results{
-  padding:0 26px 26px;
-}
-
-.result-grid{
-  display:grid;
-  grid-template-columns:repeat(5,minmax(0,1fr));
-  gap:12px;
-}
-
-.result-card{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:13px;
-  padding:16px;
-}
-
-.result-card.primary{
-  background:var(--soft-green);
-  border-color:#cfe9dc;
-}
-
-.result-card .label{
-  color:#667085;
-  font-size:.78rem;
-  font-weight:750;
-}
-
-.result-card .value{
-  color:var(--navy);
-  font-size:1.48rem;
-  font-weight:850;
-  line-height:1.2;
-  margin-top:5px;
-}
-
-.result-card .sub{
-  color:#667085;
-  font-size:.78rem;
-  margin-top:5px;
-}
-
-.result-message{
-  margin-top:14px;
-  padding:14px 16px;
-  border-radius:11px;
-  background:var(--soft-blue);
-  border:1px solid #d5e3ff;
-}
-
-.result-message.good{
-  background:var(--soft-green);
-  border-color:#cfe9dc;
-}
-
-.result-message.warn{
-  background:var(--soft-yellow);
-  border-color:#f0dfb2;
-}
-
-.result-message.error{
-  background:var(--soft-red);
-  border-color:#f3c7c7;
-  color:#7a271a;
-}
-
-.result-message strong{
-  color:var(--navy);
-}
-
-.table-wrap{
-  width:100%;
-  overflow-x:auto;
-  -webkit-overflow-scrolling:touch;
-  margin:18px 0;
-  border:1px solid var(--border);
-  border-radius:12px;
-}
-
-table{
-  width:100%;
-  min-width:760px;
-  border-collapse:collapse;
-  background:#fff;
-}
-
-th,
-td{
-  padding:12px 13px;
-  border-bottom:1px solid var(--border);
-  text-align:right;
-  vertical-align:middle;
-}
-
-th{
-  background:#f2f5fa;
-  color:var(--navy);
-  font-size:.84rem;
-  white-space:nowrap;
-}
-
-th:first-child,
-td:first-child{
-  text-align:left;
-}
-
-tbody tr:last-child td{
-  border-bottom:0;
-}
-
-tbody tr:hover{
-  background:#fafcff;
-}
-
-.cheapest{
-  font-weight:850;
-  color:var(--green-dark);
-}
-
-.score{
-  display:inline-block;
-  background:#eef4ff;
-  border-radius:7px;
-  padding:3px 7px;
-  color:#1e4fae;
-  font-weight:800;
-  font-size:.8rem;
-}
-
-.status{
-  display:inline-block;
-  border-radius:999px;
-  padding:3px 8px;
-  font-size:.73rem;
-  font-weight:800;
-  background:#eef9f3;
-  color:#146c43;
-}
-
-.status.free{
-  background:#eef4ff;
-  color:#1e4fae;
-}
-
-.status.na{
-  background:#f2f4f7;
-  color:#667085;
-}
-
-.cards{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:16px;
-}
-
-.info-card{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:14px;
-  padding:20px;
-  box-shadow:0 5px 20px rgba(16,37,77,.035);
-}
-
-.info-card p:last-child{
-  margin-bottom:0;
-}
-
-.metric{
-  font-size:1.8rem;
-  font-weight:850;
-  color:var(--navy);
-}
-
-.metric.green{
-  color:var(--green-dark);
-}
-
-.metric.blue{
-  color:var(--blue-dark);
-}
-
-.bar{
-  height:9px;
-  background:#edf0f5;
-  border-radius:999px;
-  overflow:hidden;
-  margin:9px 0 4px;
-}
-
-.bar span{
-  display:block;
-  height:100%;
-  background:var(--blue);
-  border-radius:999px;
-}
-
-.saved{
-  margin-top:20px;
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:13px;
-  padding:17px;
-}
-
-.saved-item{
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:12px;
-  padding:10px 0;
-  border-bottom:1px solid var(--border);
-}
-
-.saved-item:last-child{
-  border-bottom:0;
-}
-
-.saved-name{
-  font-weight:750;
-  color:var(--navy);
-}
-
-.saved-actions{
-  display:flex;
-  gap:6px;
-}
-
-.small-btn{
-  border:1px solid var(--border);
-  background:#fff;
-  border-radius:7px;
-  padding:6px 9px;
-  cursor:pointer;
-  font-size:.78rem;
-  font-weight:700;
-}
-
-.callout{
-  margin:28px 0;
-  padding:20px;
-  background:var(--soft-blue);
-  border:1px solid #d5e3ff;
-  border-radius:14px;
-}
-
-.callout.green{
-  background:var(--soft-green);
-  border-color:#cfe9dc;
-}
-
-.callout.yellow{
-  background:var(--soft-yellow);
-  border-color:#f0dfb2;
-}
-
-.callout h3{
-  margin-bottom:5px;
-}
-
-details.faq{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:10px;
-  margin:9px 0;
-  padding:0 15px;
-}
-
-details.faq summary{
-  cursor:pointer;
-  padding:15px 0;
-  font-weight:800;
-  color:var(--navy);
-}
-
-details.faq p{
-  color:#475467;
-  padding-bottom:15px;
-  margin:0;
-}
-
-.source-note{
-  color:var(--muted);
-  font-size:.83rem;
-  margin-top:12px;
-}
-
-.disclaimer{
-  color:var(--muted);
-  font-size:.88rem;
-  margin-top:30px;
-}
-
-footer{
-  background:#fff;
-  border-top:1px solid var(--border);
-}
-
-.footer-inner{
-  max-width:1120px;
-  width:92%;
-  margin:auto;
-  padding:30px 0;
-  color:var(--muted);
-  font-size:.88rem;
-}
-
-.footer-links{
-  display:flex;
-  flex-wrap:wrap;
-  gap:15px;
-  margin-bottom:12px;
-}
-
-footer a{
-  color:#475467;
-}
-
-.hidden{
-  display:none !important;
-}
-
+:root{--blue:#2864d7;--blue-dark:#1e4fae;--navy:#172033;--text:#263247;--muted:#667085;--green:#198754;--green-dark:#146c43;--bg:#f7f9fc;--border:#e2e7ef;--soft-blue:#eef4ff;--soft-green:#eef9f3;--soft-yellow:#fff8e8;--soft-red:#fff1f1;--red:#b42318;--white:#fff;--shadow:0 10px 32px rgba(16,37,77,.07)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+body.menu-open{overflow:hidden}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+button,input,select{font:inherit}
+header{position:sticky;top:0;z-index:1000;background:rgba(255,255,255,.97);border-bottom:1px solid var(--border);backdrop-filter:blur(10px)}
+nav{max-width:1120px;width:92%;min-height:66px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:850;color:var(--navy);font-size:1.05rem;white-space:nowrap}
+.nav-right{display:flex;align-items:center;gap:20px}
+.navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:.94rem}
+.navlinks a{color:#344054;font-weight:600}
+.menu-button{display:none;border:1px solid var(--border);background:#fff;color:var(--navy);border-radius:9px;padding:8px 11px;cursor:pointer}
+.menu-panel{display:none}
+main{max-width:1120px;width:92%;margin:auto;padding:50px 0 80px}
+.hero{max-width:900px}
+.eyebrow{font-size:.78rem;font-weight:850;letter-spacing:.09em;text-transform:uppercase;color:var(--blue)}
+h1{font-size:clamp(2.1rem,5vw,3.55rem);line-height:1.06;color:var(--navy);margin:10px 0 18px}
+h2{font-size:1.65rem;line-height:1.2;color:var(--navy);margin:52px 0 14px}
+h3{color:var(--navy);line-height:1.25;margin:0 0 8px}
+p{margin:0 0 16px}
+.lede{font-size:1.12rem;color:#475467;max-width:850px}
+.hero-pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.pill{background:#fff;border:1px solid var(--border);border-radius:999px;padding:6px 11px;color:#475467;font-size:.84rem;font-weight:650}
+.notice{margin-top:24px;background:var(--soft-blue);border:1px solid #d5e3ff;border-radius:14px;padding:16px 18px;color:#344054}
+.tool-card{margin-top:30px;background:#fff;border:1px solid var(--border);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.tool-head{padding:24px 26px;border-bottom:1px solid var(--border);background:linear-gradient(180deg,#fff,#fbfcff)}
+.tool-head h2{margin:0 0 6px;font-size:1.35rem}
+.tool-head p{margin:0;color:var(--muted)}
+.form-area{padding:26px}
+.section-label{font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;font-weight:850;color:var(--blue);margin:4px 0 14px}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.form-grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.field label{display:block;color:var(--navy);font-weight:750;margin-bottom:6px}
+.field small{display:block;color:var(--muted);font-size:.81rem;line-height:1.45;margin-top:5px}
+input,select{width:100%;min-height:45px;padding:10px 12px;border:1px solid #ccd4e0;border-radius:9px;background:#fff;color:var(--text)}
+input:focus,select:focus{outline:3px solid #dbe8ff;border-color:var(--blue)}
+.input-prefix{position:relative}
+.input-prefix span{position:absolute;left:12px;top:11px;color:#667085;pointer-events:none}
+.input-prefix input{padding-left:28px}
+.advanced{margin-top:22px;border:1px solid var(--border);border-radius:12px;background:#fafbfc}
+.advanced summary{cursor:pointer;padding:15px 17px;font-weight:800;color:var(--navy)}
+.advanced-content{padding:0 17px 19px}
+.helper{margin-top:14px;padding:12px 14px;background:#fff;border:1px solid var(--border);border-radius:9px;color:#475467;font-size:.88rem}
+.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:22px}
+.btn{border:0;border-radius:9px;padding:11px 15px;font-weight:800;cursor:pointer}
+.btn-primary{background:var(--green);color:#fff}
+.btn-primary:hover{background:var(--green-dark)}
+.btn-blue{background:var(--blue);color:#fff}
+.btn-blue:hover{background:var(--blue-dark)}
+.btn-light{background:#fff;color:var(--navy);border:1px solid var(--border)}
+.btn-light:hover{background:#f8fafc}
+.results{padding:0 26px 26px}
+.result-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+.result-card{background:#fff;border:1px solid var(--border);border-radius:13px;padding:16px}
+.result-card.primary{background:var(--soft-green);border-color:#cfe9dc}
+.result-card .label{color:#667085;font-size:.78rem;font-weight:750}
+.result-card .value{color:var(--navy);font-size:1.48rem;font-weight:850;line-height:1.2;margin-top:5px}
+.result-card .sub{color:#667085;font-size:.78rem;margin-top:5px}
+.result-message{margin-top:14px;padding:14px 16px;border-radius:11px;background:var(--soft-blue);border:1px solid #d5e3ff}
+.result-message.good{background:var(--soft-green);border-color:#cfe9dc}
+.result-message.warn{background:var(--soft-yellow);border-color:#f0dfb2}
+.result-message.error{background:var(--soft-red);border-color:#f3c7c7;color:#7a271a}
+.result-message strong{color:var(--navy)}
+.table-wrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0;border:1px solid var(--border);border-radius:12px}
+table{width:100%;min-width:760px;border-collapse:collapse;background:#fff}
+th,td{padding:12px 13px;border-bottom:1px solid var(--border);text-align:right;vertical-align:middle}
+th{background:#f2f5fa;color:var(--navy);font-size:.84rem;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fafcff}
+.cheapest{font-weight:850;color:var(--green-dark)}
+.score{display:inline-block;background:#eef4ff;border-radius:7px;padding:3px 7px;color:#1e4fae;font-weight:800;font-size:.8rem}
+.status{display:inline-block;border-radius:999px;padding:3px 8px;font-size:.73rem;font-weight:800;background:#eef9f3;color:#146c43}
+.status.free{background:#eef4ff;color:#1e4fae}
+.status.na{background:#f2f4f7;color:#667085}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.info-card{background:#fff;border:1px solid var(--border);border-radius:14px;padding:20px;box-shadow:0 5px 20px rgba(16,37,77,.035)}
+.info-card p:last-child{margin-bottom:0}
+.metric{font-size:1.8rem;font-weight:850;color:var(--navy)}
+.metric.green{color:var(--green-dark)}
+.metric.blue{color:var(--blue-dark)}
+.bar{height:9px;background:#edf0f5;border-radius:999px;overflow:hidden;margin:9px 0 4px}
+.bar span{display:block;height:100%;background:var(--blue);border-radius:999px}
+.saved{margin-top:20px;background:#fff;border:1px solid var(--border);border-radius:13px;padding:17px}
+.saved-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--border)}
+.saved-item:last-child{border-bottom:0}
+.saved-name{font-weight:750;color:var(--navy)}
+.saved-actions{display:flex;gap:6px}
+.small-btn{border:1px solid var(--border);background:#fff;border-radius:7px;padding:6px 9px;cursor:pointer;font-size:.78rem;font-weight:700}
+.callout{margin:28px 0;padding:20px;background:var(--soft-blue);border:1px solid #d5e3ff;border-radius:14px}
+.callout.green{background:var(--soft-green);border-color:#cfe9dc}
+.callout.yellow{background:var(--soft-yellow);border-color:#f0dfb2}
+.callout h3{margin-bottom:5px}
+details.faq{background:#fff;border:1px solid var(--border);border-radius:10px;margin:9px 0;padding:0 15px}
+details.faq summary{cursor:pointer;padding:15px 0;font-weight:800;color:var(--navy)}
+details.faq p{color:#475467;padding-bottom:15px;margin:0}
+.source-note{color:var(--muted);font-size:.83rem;margin-top:12px}
+.disclaimer{color:var(--muted);font-size:.88rem;margin-top:30px}
+footer{background:#fff;border-top:1px solid var(--border)}
+.footer-inner{max-width:1120px;width:92%;margin:auto;padding:30px 0;color:var(--muted);font-size:.88rem}
+.footer-links{display:flex;flex-wrap:wrap;gap:15px;margin-bottom:12px}
+footer a{color:#475467}
+.hidden{display:none !important}
 @media(max-width:980px){
-
-  .result-grid{
-    grid-template-columns:repeat(3,minmax(0,1fr));
-  }
-
-  .cards{
-    grid-template-columns:1fr 1fr;
-  }
-
-  .form-grid.three{
-    grid-template-columns:1fr 1fr;
-  }
-
+.result-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.cards{grid-template-columns:1fr 1fr}
+.form-grid.three{grid-template-columns:1fr 1fr}
 }
-
 @media(max-width:720px){
-
-  nav{
-    min-height:64px;
-  }
-
-  .nav-right{
-    display:none;
-  }
-
-  .menu-button{
-    display:block;
-  }
-
-  .menu-panel{
-    position:absolute;
-    top:64px;
-    left:0;
-    right:0;
-    background:#fff;
-    border-bottom:1px solid var(--border);
-    box-shadow:0 12px 25px rgba(16,37,77,.08);
-    max-height:calc(100vh - 64px);
-    overflow-y:auto;
-    -webkit-overflow-scrolling:touch;
-    padding:12px 4%;
-  }
-
-  .menu-panel.open{
-    display:block;
-  }
-
-  .menu-panel a{
-    display:block;
-    padding:13px 4px;
-    border-bottom:1px solid #eef0f4;
-    font-weight:700;
-    color:var(--navy);
-  }
-
-  main{
-    padding-top:36px;
-  }
-
-  .form-grid,
-  .form-grid.three{
-    grid-template-columns:1fr;
-  }
-
-  .result-grid{
-    grid-template-columns:1fr 1fr;
-  }
-
-  .cards{
-    grid-template-columns:1fr;
-  }
-
-  .tool-head,
-  .form-area,
-  .results{
-    padding-left:18px;
-    padding-right:18px;
-  }
-
+nav{min-height:64px}
+.nav-right{display:none}
+.menu-button{display:block}
+.menu-panel{position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 12px 25px rgba(16,37,77,.08);max-height:calc(100vh - 64px);overflow-y:auto;-webkit-overflow-scrolling:touch;padding:12px 4%}
+.menu-panel.open{display:block}
+.menu-panel a{display:block;padding:13px 4px;border-bottom:1px solid #eef0f4;font-weight:700;color:var(--navy)}
+main{padding-top:36px}
+.form-grid,.form-grid.three{grid-template-columns:1fr}
+.result-grid{grid-template-columns:1fr 1fr}
+.cards{grid-template-columns:1fr}
+.tool-head,.form-area,.results{padding-left:18px;padding-right:18px}
 }
-
 @media(max-width:440px){
-
-  .result-grid{
-    grid-template-columns:1fr;
-  }
-
-  h1{
-    font-size:2.1rem;
-  }
-
-  .actions .btn{
-    width:100%;
-  }
-
+.result-grid{grid-template-columns:1fr}
+h1{font-size:2.1rem}
+.actions .btn{width:100%}
 }
-
 @media print{
-
-  header,
-  .actions,
-  .menu-button,
-  footer,
-  .hero-pills{
-    display:none !important;
-  }
-
-  body{
-    background:#fff;
-  }
-
-  main{
-    width:100%;
-    max-width:none;
-    padding:0;
-  }
-
-  .tool-card,
-  .info-card,
-  .result-card{
-    box-shadow:none;
-  }
-
+header,.actions,.menu-button,footer,.hero-pills{display:none !important}
+body{background:#fff}
+main{width:100%;max-width:none;padding:0}
+.tool-card,.info-card,.result-card{box-shadow:none}
 }
-
 </style>
 </head>
-
 <body>
-
 <header>
-
 <nav>
-
-<a class="brand" href="https://saasrealcost.com/">
-SaaSRealCost
-</a>
-
+<a class="brand" href="https://saasrealcost.com/">SaaSRealCost</a>
 <div class="nav-right">
-
 <div class="navlinks">
-
-<a href="https://saasrealcost.com/real-cost-scores">
-Real Cost Scores
-</a>
-
-<a href="https://saasrealcost.com/crm-real-cost-scenarios">
-CRM Scenarios
-</a>
-
-<a href="https://saasrealcost.com/guide-crm">
-CRM Guide
-</a>
-
-<a href="https://saasrealcost.com/about">
-About
-</a>
-
+<a href="https://saasrealcost.com/real-cost-scores">Real Cost Scores</a>
+<a href="https://saasrealcost.com/crm-real-cost-scenarios">CRM Scenarios</a>
+<a href="https://saasrealcost.com/guide-crm">CRM Guide</a>
+<a href="https://saasrealcost.com/crm-cost-calculator">CRM Comparison</a>
+<a href="https://saasrealcost.com/about">About</a>
 </div>
-
-<button
-class="menu-button"
-id="menuButton"
-aria-label="Open menu"
-aria-expanded="false"
-type="button"
->
-☰
-</button>
-
 </div>
-
+<button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false" type="button">☰</button>
 </nav>
-
-<div
-class="menu-panel"
-id="menuPanel"
->
-
-<a href="https://saasrealcost.com/real-cost-scores">
-Real Cost Scores
-</a>
-
-<a href="https://saasrealcost.com/crm-real-cost-scenarios">
-CRM Real Cost Scenarios
-</a>
-
-<a href="https://saasrealcost.com/guide-crm">
-CRM Buying Guide
-</a>
-
-<a href="https://saasrealcost.com/real-cost-report">
-Live Pricing Reporter
-</a>
-
-<a href="https://saasrealcost.com/real-cost-methodology-v2">
-Methodology
-</a>
-
-<a href="https://saasrealcost.com/about">
-About
-</a>
-
+<div class="menu-panel" id="menuPanel">
+<a href="https://saasrealcost.com/real-cost-scores">Real Cost Scores</a>
+<a href="https://saasrealcost.com/crm-real-cost-scenarios">CRM Real Cost Scenarios</a>
+<a href="https://saasrealcost.com/guide-crm">CRM Buying Guide</a>
+<a href="https://saasrealcost.com/crm-cost-calculator">CRM Comparison Calculator</a>
+<a href="https://saasrealcost.com/crm-cost-by-team-size">CRM Cost by Team Size</a>
+<a href="https://saasrealcost.com/real-cost-report">Live Pricing Reporter</a>
+<a href="https://saasrealcost.com/real-cost-methodology-v2">Methodology</a>
+<a href="https://saasrealcost.com/about">About</a>
 </div>
-
 </header>
-
 
 <main>
 
 <section class="hero">
-
-<div class="eyebrow">
-Free CRM cost tool
-</div>
-
-<h1>
-What will your CRM really cost?
-</h1>
-
-<p class="lede">
-Calculate the real cost of CRM software for your actual team size — not just the advertised starting price. Compare monthly and annual billing, seat rules, plan upgrades, extras, taxes, growth, implementation and renewal increases over 1, 3 or 5 years.
-</p>
-
+<div class="eyebrow">CRM growth &amp; upgrade calculator</div>
+<h1>How will your CRM cost grow over 1, 3 and 5 years?</h1>
+<p class="lede">Pick a CRM and plan, then model what happens as your team grows. Add seat minimums, annual price increases, a future plan upgrade, extras, taxes, implementation and switching costs to see the real total over 1, 3 or 5 years — not just the advertised starting price.</p>
 <div class="hero-pills">
-
 <span class="pill">5 CRM providers</span>
 <span class="pill">1–250 users</span>
 <span class="pill">1 / 3 / 5 years</span>
@@ -939,4993 +198,1113 @@ Calculate the real cost of CRM software for your actual team size — not just t
 <span class="pill">Plan upgrades</span>
 <span class="pill">Growth scenarios</span>
 <span class="pill">No sign-up</span>
-
 </div>
-
-<div class="notice">
-
-<strong>How this tool is different:</strong>
-It separates the subscription price from the costs that can change the real bill — seat minimums, seat bundles, add-ons, setup, taxes, team growth, plan upgrades, renewal increases and switching costs. Your calculations stay in your browser unless you choose to save or share a scenario.
-
-</div>
-
+<div class="notice"><strong>How this tool is different:</strong> It separates the subscription price from the costs that can change the real bill — seat minimums, seat bundles, add-ons, setup, taxes, team growth, plan upgrades, renewal increases and switching costs. Your calculations stay in your browser unless you choose to save or share a scenario.</div>
+<p style="margin-top:16px">Not sure which CRM to choose yet? <a href="https://saasrealcost.com/crm-cost-calculator">Compare CRMs by your requirements</a> or see <a href="https://saasrealcost.com/crm-cost-by-team-size">CRM costs by team size</a>.</p>
 </section>
 
-
 <section class="tool-card" id="calculator">
-
 <div class="tool-head">
-
-<h2>
-Build your CRM cost scenario
-</h2>
-
-<p>
-Start with a provider preset or enter the prices from your quote. Every calculation is based on the inputs shown on this page.
-</p>
-
+<h2>Build your CRM cost scenario</h2>
+<p>Start with a provider preset or enter the prices from your quote. Every calculation is based on the inputs shown on this page.</p>
 </div>
-
 
 <div class="form-area">
-
-<div class="section-label">
-1. CRM and plan
-</div>
-
+<div class="section-label">1. CRM and plan</div>
 <div class="form-grid">
-
 <div class="field">
-
-<label for="provider">
-CRM provider
-</label>
-
+<label for="provider">CRM provider</label>
 <select id="provider">
-
 <option value="pipedrive">Pipedrive</option>
 <option value="zoho">Zoho CRM</option>
 <option value="freshsales">Freshsales</option>
 <option value="monday">monday CRM</option>
 <option value="hubspot">HubSpot Sales Hub</option>
 <option value="custom">Custom CRM</option>
-
 </select>
-
 </div>
-
-
 <div class="field">
-
-<label for="plan">
-Plan
-</label>
-
-<select id="plan">
-</select>
-
+<label for="plan">Plan</label>
+<select id="plan"></select>
 </div>
-
-
 <div class="field">
-
-<label for="users">
-People who need access
-</label>
-
-<input
-id="users"
-type="number"
-min="1"
-max="250"
-step="1"
-value="5"
->
-
-<small>
-Enter the number of people who need CRM access.
-</small>
-
+<label for="users">People who need access</label>
+<input id="users" type="number" min="1" max="250" step="1" value="5">
+<small>Enter the number of people who need CRM access.</small>
 </div>
-
-
 <div class="field">
-
-<label for="billing">
-Billing method
-</label>
-
+<label for="billing">Billing method</label>
 <select id="billing">
-
-<option value="annual">
-Annual billing
-</option>
-
-<option value="monthly">
-Monthly billing
-</option>
-
+<option value="annual">Annual billing</option>
+<option value="monthly">Monthly billing</option>
 </select>
-
-<small>
-The calculator uses the price fields below for the selected billing method.
-</small>
-
+<small>The calculator uses the price fields below for the selected billing method.</small>
+</div>
 </div>
 
-</div>
-
-
-<div class="section-label" style="margin-top:28px;">
-2. Provider pricing
-</div>
-
+<div class="section-label" style="margin-top:28px;">2. Provider pricing</div>
 <div class="form-grid three">
-
 <div class="field">
-
-<label for="monthlyPrice">
-Monthly price / seat
-</label>
-
-<div class="input-prefix">
-
-<span>$</span>
-
-<input
-id="monthlyPrice"
-type="number"
-min="0"
-step="0.01"
-value="24"
->
-
+<label for="monthlyPrice">Monthly price / seat</label>
+<div class="input-prefix"><span>$</span><input id="monthlyPrice" type="number" min="0" step="0.01" value="24"></div>
+<small>Enter the provider's monthly list price per seat.</small>
 </div>
-
-<small>
-Enter the provider's monthly list price per seat.
-</small>
-
-</div>
-
-
 <div class="field">
-
-<label for="annualPrice">
-Annual price / seat / month
-</label>
-
-<div class="input-prefix">
-
-<span>$</span>
-
-<input
-id="annualPrice"
-type="number"
-min="0"
-step="0.01"
-value="14"
->
-
+<label for="annualPrice">Annual price / seat / month</label>
+<div class="input-prefix"><span>$</span><input id="annualPrice" type="number" min="0" step="0.01" value="14"></div>
+<small>This is the monthly equivalent when billed annually.</small>
 </div>
-
-<small>
-This is the monthly equivalent when billed annually.
-</small>
-
-</div>
-
-
 <div class="field">
-
-<label for="tax">
-Tax / VAT
-</label>
-
-<div class="input-prefix">
-
-<span>%</span>
-
-<input
-id="tax"
-type="number"
-min="0"
-max="100"
-step="0.1"
-value="0"
->
-
+<label for="tax">Tax / VAT</label>
+<div class="input-prefix"><span>%</span><input id="tax" type="number" min="0" max="100" step="0.1" value="0"></div>
+<small>Optional. Enter 21 for 21% VAT.</small>
 </div>
-
-<small>
-Optional. Enter 21 for 21% VAT.
-</small>
-
 </div>
-
-</div>
-
-<div
-class="helper"
-id="planNote"
->
-</div>
-
+<div class="helper" id="planNote"></div>
 
 <details class="advanced">
-
-<summary>
-Advanced real-cost inputs
-</summary>
-
+<summary>Advanced real-cost inputs</summary>
 <div class="advanced-content">
 
-<div class="section-label">
-Growth and renewal assumptions
-</div>
-
+<div class="section-label">Growth and renewal assumptions</div>
 <div class="form-grid three">
-
 <div class="field">
-
-<label for="years">
-Projection period
-</label>
-
+<label for="years">Projection period</label>
 <select id="years">
-
-<option value="1">
-1 year
-</option>
-
-<option value="3" selected>
-3 years
-</option>
-
-<option value="5">
-5 years
-</option>
-
+<option value="1">1 year</option>
+<option value="3" selected>3 years</option>
+<option value="5">5 years</option>
 </select>
-
 </div>
-
-
 <div class="field">
-
-<label for="teamGrowth">
-Annual team growth
-</label>
-
-<div class="input-prefix">
-
-<span>%</span>
-
-<input
-id="teamGrowth"
-type="number"
-min="-90"
-max="500"
-step="1"
-value="0"
->
-
+<label for="teamGrowth">Annual team growth</label>
+<div class="input-prefix"><span>%</span><input id="teamGrowth" type="number" min="-90" max="500" step="1" value="0"></div>
+<small>Example: 20% means the team grows by 20% each year.</small>
 </div>
-
-<small>
-Example: 20% means the team grows by 20% each year.
-</small>
-
-</div>
-
-
 <div class="field">
-
-<label for="priceIncrease">
-Annual price increase
-</label>
-
-<div class="input-prefix">
-
-<span>%</span>
-
-<input
-id="priceIncrease"
-type="number"
-min="-90"
-max="100"
-step="0.5"
-value="0"
->
-
+<label for="priceIncrease">Annual price increase</label>
+<div class="input-prefix"><span>%</span><input id="priceIncrease" type="number" min="-90" max="100" step="0.5" value="0"></div>
+<small>A planning assumption applied at each renewal.</small>
+</div>
 </div>
 
-<small>
-A planning assumption applied at each renewal.
-</small>
-
-</div>
-
-</div>
-
-
-<div class="section-label" style="margin-top:24px;">
-Recurring and annual extras
-</div>
-
+<div class="section-label" style="margin-top:24px;">Recurring and annual extras</div>
 <div class="form-grid three">
-
 <div class="field">
-
-<label for="monthlyExtras">
-Monthly extras
-</label>
-
-<div class="input-prefix">
-
-<span>$</span>
-
-<input
-id="monthlyExtras"
-type="number"
-min="0"
-step="0.01"
-value="0"
->
-
+<label for="monthlyExtras">Monthly extras</label>
+<div class="input-prefix"><span>$</span><input id="monthlyExtras" type="number" min="0" step="0.01" value="0"></div>
+<small>Recurring add-ons or usage costs.</small>
 </div>
-
-<small>
-Recurring add-ons or usage costs.
-</small>
-
-</div>
-
-
 <div class="field">
-
-<label for="annualExtras">
-Annual extras
-</label>
-
-<div class="input-prefix">
-
-<span>$</span>
-
-<input
-id="annualExtras"
-type="number"
-min="0"
-step="0.01"
-value="0"
->
-
+<label for="annualExtras">Annual extras</label>
+<div class="input-prefix"><span>$</span><input id="annualExtras" type="number" min="0" step="0.01" value="0"></div>
+<small>Annual fees not included in the seat price.</small>
 </div>
-
-<small>
-Annual fees not included in the seat price.
-</small>
-
-</div>
-
-
 <div class="field">
-
-<label for="oneTime">
-One-time setup cost
-</label>
-
-<div class="input-prefix">
-
-<span>$</span>
-
-<input
-id="oneTime"
-type="number"
-min="0"
-step="0.01"
-value="0"
->
-
+<label for="oneTime">One-time setup cost</label>
+<div class="input-prefix"><span>$</span><input id="oneTime" type="number" min="0" step="0.01" value="0"></div>
+<small>External implementation, migration or setup fees.</small>
+</div>
 </div>
 
-<small>
-External implementation, migration or setup fees.
-</small>
-
-</div>
-
-</div>
-
-
-<div class="section-label" style="margin-top:24px;">
-Internal time and switching costs
-</div>
-
+<div class="section-label" style="margin-top:24px;">Internal time and switching costs</div>
 <div class="form-grid three">
-
 <div class="field">
-
-<label for="setupHours">
-Internal setup hours
-</label>
-
-<input
-id="setupHours"
-type="number"
-min="0"
-step="1"
-value="0"
->
-
-<small>
-Your team's internal implementation time.
-</small>
-
+<label for="setupHours">Internal setup hours</label>
+<input id="setupHours" type="number" min="0" step="1" value="0">
+<small>Your team's internal implementation time.</small>
 </div>
-
-
 <div class="field">
-
-<label for="hourlyRate">
-Internal hourly value
-</label>
-
-<div class="input-prefix">
-
-<span>$</span>
-
-<input
-id="hourlyRate"
-type="number"
-min="0"
-step="0.01"
-value="0"
->
-
+<label for="hourlyRate">Internal hourly value</label>
+<div class="input-prefix"><span>$</span><input id="hourlyRate" type="number" min="0" step="0.01" value="0"></div>
+<small>Used to value internal setup/admin time.</small>
 </div>
-
-<small>
-Used to value internal setup/admin time.
-</small>
-
-</div>
-
-
 <div class="field">
-
-<label for="adminHours">
-Ongoing admin hours / month
-</label>
-
-<input
-id="adminHours"
-type="number"
-min="0"
-step="0.5"
-value="0"
->
-
-<small>
-Internal CRM administration each month.
-</small>
-
+<label for="adminHours">Ongoing admin hours / month</label>
+<input id="adminHours" type="number" min="0" step="0.5" value="0">
+<small>Internal CRM administration each month.</small>
 </div>
-
 </div>
-
 
 <div class="form-grid">
-
 <div class="field">
-
-<label for="oldOverlapMonths">
-Old CRM overlap months
-</label>
-
-<input
-id="oldOverlapMonths"
-type="number"
-min="0"
-max="60"
-step="1"
-value="0"
->
-
-<small>
-How many months you expect to pay both systems.
-</small>
-
+<label for="oldOverlapMonths">Old CRM overlap months</label>
+<input id="oldOverlapMonths" type="number" min="0" max="60" step="1" value="0">
+<small>How many months you expect to pay both systems.</small>
 </div>
-
-
 <div class="field">
-
-<label for="oldCrmCost">
-Old CRM monthly cost
-</label>
-
-<div class="input-prefix">
-
-<span>$</span>
-
-<input
-id="oldCrmCost"
-type="number"
-min="0"
-step="0.01"
-value="0"
->
-
+<label for="oldCrmCost">Old CRM monthly cost</label>
+<div class="input-prefix"><span>$</span><input id="oldCrmCost" type="number" min="0" step="0.01" value="0"></div>
+<small>Used to estimate parallel-system cost during migration.</small>
+</div>
 </div>
 
-<small>
-Used to estimate parallel-system cost during migration.
-</small>
-
-</div>
-
-</div>
-
-
-<div class="section-label" style="margin-top:24px;">
-Optional future plan upgrade
-</div>
-
+<div class="section-label" style="margin-top:24px;">Optional future plan upgrade</div>
 <div class="form-grid three">
-
 <div class="field">
-
-<label for="upgradeYear">
-Upgrade beginning
-</label>
-
+<label for="upgradeYear">Upgrade beginning</label>
 <select id="upgradeYear">
-
-<option value="0">
-No planned upgrade
-</option>
-
-<option value="2">
-Beginning of Year 2
-</option>
-
-<option value="3">
-Beginning of Year 3
-</option>
-
-<option value="4">
-Beginning of Year 4
-</option>
-
-<option value="5">
-Beginning of Year 5
-</option>
-
+<option value="0">No planned upgrade</option>
+<option value="2">Beginning of Year 2</option>
+<option value="3">Beginning of Year 3</option>
+<option value="4">Beginning of Year 4</option>
+<option value="5">Beginning of Year 5</option>
 </select>
-
-<small>
-Choose when you expect to move to a higher plan.
-</small>
-
+<small>Choose when you expect to move to a higher plan.</small>
 </div>
-
-
 <div class="field">
-
-<label for="upgradePlan">
-Target plan
-</label>
-
-<select id="upgradePlan">
-</select>
-
-<small>
-Only plans higher than your current plan are available.
-</small>
-
+<label for="upgradePlan">Target plan</label>
+<select id="upgradePlan"></select>
+<small>Only plans higher than your current plan are available.</small>
 </div>
-
-
 <div class="field">
-
-<label for="upgradeReason">
-Reason
-</label>
-
+<label for="upgradeReason">Reason</label>
 <select id="upgradeReason">
-
-<option value="growth">
-Team growth
-</option>
-
-<option value="automation">
-Automation needs
-</option>
-
-<option value="reporting">
-Reporting needs
-</option>
-
-<option value="features">
-More features
-</option>
-
-<option value="support">
-Support requirements
-</option>
-
+<option value="growth">Team growth</option>
+<option value="automation">Automation needs</option>
+<option value="reporting">Reporting needs</option>
+<option value="features">More features</option>
+<option value="support">Support requirements</option>
 </select>
+</div>
+</div>
+<div class="helper"><strong>Upgrade timing:</strong> The selected upgrade is applied from the beginning of the chosen year.</div>
 
 </div>
-
-</div>
-
-<div class="helper">
-<strong>Upgrade timing:</strong>
-The selected upgrade is applied from the beginning of the chosen year.
-</div>
-
-</div>
-
 </details>
-
 
 <div class="actions">
-
-<button
-class="btn btn-primary"
-id="saveScenario"
-type="button"
->
-Save scenario
-</button>
-
-<button
-class="btn btn-blue"
-id="copyLink"
-type="button"
->
-Copy share link
-</button>
-
-<button
-class="btn btn-light"
-id="downloadCsv"
-type="button"
->
-Download CSV
-</button>
-
-<button
-class="btn btn-light"
-id="printPage"
-type="button"
->
-Print
-</button>
-
-<button
-class="btn btn-light"
-id="reset"
-type="button"
->
-Reset
-</button>
-
+<button class="btn btn-primary" id="saveScenario" type="button">Save scenario</button>
+<button class="btn btn-blue" id="copyLink" type="button">Copy share link</button>
+<button class="btn btn-light" id="downloadCsv" type="button">Download CSV</button>
+<button class="btn btn-light" id="printPage" type="button">Print</button>
+<button class="btn btn-light" id="reset" type="button">Reset</button>
 </div>
-
 </div>
-
 
 <div class="results">
-
-<div class="section-label">
-Your result
-</div>
-
+<div class="section-label">Your result</div>
 <div class="result-grid">
-
 <div class="result-card primary">
-
-<div class="label">
-Selected CRM
+<div class="label">Selected CRM</div>
+<div class="value" id="resultProvider">—</div>
+<div class="sub" id="resultPlan">—</div>
 </div>
-
-<div
-class="value"
-id="resultProvider"
->
-—
-</div>
-
-<div
-class="sub"
-id="resultPlan"
->
-—
-</div>
-
-</div>
-
-
 <div class="result-card">
-
-<div class="label">
-Year 1
+<div class="label">Year 1</div>
+<div class="value" id="year1">$0</div>
+<div class="sub">Total after tax</div>
 </div>
-
-<div
-class="value"
-id="year1"
->
-$0
-</div>
-
-<div class="sub">
-Total after tax
-</div>
-
-</div>
-
-
 <div class="result-card">
-
-<div class="label">
-Year 3
+<div class="label">Year 3</div>
+<div class="value" id="year3">$0</div>
+<div class="sub">Total after tax</div>
 </div>
-
-<div
-class="value"
-id="year3"
->
-$0
-</div>
-
-<div class="sub">
-Total after tax
-</div>
-
-</div>
-
-
 <div class="result-card">
-
-<div class="label">
-Year 5
+<div class="label">Year 5</div>
+<div class="value" id="year5">$0</div>
+<div class="sub">Total after tax</div>
 </div>
-
-<div
-class="value"
-id="year5"
->
-$0
-</div>
-
-<div class="sub">
-Total after tax
-</div>
-
-</div>
-
-
 <div class="result-card">
-
-<div class="label">
-Effective monthly
+<div class="label">Effective monthly</div>
+<div class="value" id="effectiveMonthly">$0</div>
+<div class="sub">Across selected period</div>
 </div>
-
-<div
-class="value"
-id="effectiveMonthly"
->
-$0
 </div>
-
-<div class="sub">
-Across selected period
+<div class="result-message" id="resultMessage">Enter your scenario to calculate the result.</div>
+<div class="result-message" id="billingSavings"></div>
+<div class="result-message" id="shareMessage"></div>
 </div>
-
-</div>
-
-</div>
-
-
-<div
-class="result-message"
-id="resultMessage"
->
-Enter your scenario to calculate the result.
-</div>
-
-
-<div
-class="result-message"
-id="billingSavings"
->
-</div>
-
-
-<div
-class="result-message"
-id="shareMessage"
->
-</div>
-
-</div>
-
 </section>
 
-
-<section>
-
-<h2>
-How your selected CRM changes as your team grows
-</h2>
-
-<p>
-A low starting price can become less attractive as the number of people needing access increases. This table exposes seat minimums, seat bundles and the effective cost per person.
-</p>
-
+<section id="examples">
+<h2>CRM cost examples</h2>
+<p>These worked examples use the same preset prices and seat rules as the calculator above, with annual billing, no tax and no extras. Enter the same inputs to reproduce them.</p>
+<h3>Example 1: 10 people over 3 years</h3>
 <div class="table-wrap">
-
 <table>
-
 <thead>
-
-<tr>
-<th>People</th>
-<th>Billable seats</th>
-<th>Monthly subscription</th>
-<th>Annual subscription</th>
-<th>Effective cost / person</th>
-<th>Cost shock</th>
-</tr>
-
+<tr><th>CRM</th><th>Plan</th><th>Price / seat / month</th><th>Per year</th><th>3 years</th></tr>
 </thead>
-
-<tbody id="growthBody">
+<tbody>
+<tr><td>Freshsales</td><td>Growth</td><td>$9</td><td>$1,080</td><td>$3,240</td></tr>
+<tr><td>monday CRM</td><td>Basic</td><td>$12</td><td>$1,440</td><td>$4,320</td></tr>
+<tr><td>Pipedrive</td><td>Lite</td><td>$14</td><td>$1,680</td><td>$5,040</td></tr>
+<tr><td>Zoho CRM</td><td>Standard</td><td>$14</td><td>$1,680</td><td>$5,040</td></tr>
 </tbody>
-
 </table>
-
 </div>
-
-</section>
-
-
-<section>
-
-<h2>
-Your long-term cost projection
-</h2>
-
-<p>
-The projection applies team growth, annual price increases and any planned plan upgrade at the beginning of the selected year. It is a planning model, not a prediction of future provider pricing.
-</p>
-
+<h3>Example 2: a seat minimum changes the price per person</h3>
+<p>monday CRM Basic bills at least 3 seats. A team of 2 people therefore pays 3 seats × $12 × 12 months = <strong>$432 per year</strong>. That is an effective <strong>$18 per person per month</strong> instead of the advertised $12.</p>
+<h3>Example 3: team growth plus a plan upgrade</h3>
+<p>Pipedrive Lite for a team of 5 that grows 20% a year and upgrades to Growth ($39 per seat) at the start of year 3:</p>
 <div class="table-wrap">
-
 <table>
-
 <thead>
-
-<tr>
-<th>Year</th>
-<th>People</th>
-<th>Plan</th>
-<th>Seats</th>
-<th>Price / seat</th>
-<th>Subscription</th>
-<th>Extras & other costs</th>
-<th>Total after tax</th>
-</tr>
-
+<tr><th>Year</th><th>People</th><th>Plan</th><th>Subscription</th></tr>
 </thead>
-
-<tbody id="projectionBody">
+<tbody>
+<tr><td>1</td><td>5</td><td>Lite</td><td>$840</td></tr>
+<tr><td>2</td><td>6</td><td>Lite</td><td>$1,008</td></tr>
+<tr><td>3</td><td>7</td><td>Growth</td><td>$3,276</td></tr>
+<tr><td><strong>Total</strong></td><td></td><td></td><td><strong>$5,124</strong></td></tr>
 </tbody>
-
 </table>
-
 </div>
-
+<p>Without the upgrade the same team pays $3,024 over 3 years, so the plan upgrade adds <strong>$2,100</strong>. Growth, not the headline price, is what changes the bill.</p>
 </section>
 
+<section>
+<h2>How your selected CRM changes as your team grows</h2>
+<p>A low starting price can become less attractive as the number of people needing access increases. This table exposes seat minimums, seat bundles and the effective cost per person.</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>People</th><th>Billable seats</th><th>Monthly subscription</th><th>Annual subscription</th><th>Effective cost / person</th><th>Cost shock</th></tr>
+</thead>
+<tbody id="growthBody"></tbody>
+</table>
+</div>
+</section>
 
 <section>
+<h2>Your long-term cost projection</h2>
+<p>The projection applies team growth, annual price increases and any planned plan upgrade at the beginning of the selected year. It is a planning model, not a prediction of future provider pricing.</p>
+<div class="table-wrap">
+<table>
+<thead>
+<tr><th>Year</th><th>People</th><th>Plan</th><th>Seats</th><th>Price / seat</th><th>Subscription</th><th>Extras & other costs</th><th>Total after tax</th></tr>
+</thead>
+<tbody id="projectionBody"></tbody>
+</table>
+</div>
+</section>
 
-<h2>
-Real Cost breakdown
-</h2>
-
+<section>
+<h2>Real Cost breakdown</h2>
 <div class="cards">
-
 <div class="info-card">
-
-<h3>
-Subscription
-</h3>
-
-<div
-class="metric"
-id="breakSubscription"
->
-$0
+<h3>Subscription</h3>
+<div class="metric" id="breakSubscription">$0</div>
+<p>Seat-based subscription cost across the selected period.</p>
 </div>
-
-<p>
-Seat-based subscription cost across the selected period.
-</p>
-
-</div>
-
-
 <div class="info-card">
-
-<h3>
-Extras & setup
-</h3>
-
-<div
-class="metric"
-id="breakExtras"
->
-$0
+<h3>Extras & setup</h3>
+<div class="metric" id="breakExtras">$0</div>
+<p>Known add-ons, annual fees, setup, internal time, overlap and switching costs.</p>
 </div>
-
-<p>
-Known add-ons, annual fees, setup, internal time, overlap and switching costs.
-</p>
-
-</div>
-
-
 <div class="info-card">
-
-<h3>
-Tax
-</h3>
-
-<div
-class="metric"
-id="breakTax"
->
-$0
+<h3>Tax</h3>
+<div class="metric" id="breakTax">$0</div>
+<p>Tax added using the percentage you entered.</p>
 </div>
-
-<p>
-Tax added using the percentage you entered.
-</p>
-
 </div>
-
-</div>
-
-
 <div class="callout">
-
-<h3>
-Commitment Cost
-</h3>
-
-<p>
-The estimated total cost of the selected scenario over the chosen period, including recurring subscription costs and the material additional costs you entered.
-</p>
-
-<div
-class="metric"
-id="commitmentCost"
->
-$0
+<h3>Commitment Cost</h3>
+<p>The estimated total cost of the selected scenario over the chosen period, including recurring subscription costs and the material additional costs you entered.</p>
+<div class="metric" id="commitmentCost">$0</div>
 </div>
-
-</div>
-
-
 <div class="callout yellow">
-
-<h3>
-Cost Shock
-</h3>
-
-<p>
-Cost Shock shows how much the annual modeled cost changes between the starting team and the largest modeled team in the long-term projection.
-</p>
-
-<div
-class="metric"
-id="costShock"
->
-0%
+<h3>Cost Shock</h3>
+<p>Cost Shock shows how much the annual modeled cost changes between the starting team and the largest modeled team in the long-term projection.</p>
+<div class="metric" id="costShock">0%</div>
 </div>
-
-</div>
-
 </section>
 
-
 <section>
-
-<h2>
-Annual billing vs monthly billing
-</h2>
-
+<h2>Annual billing vs monthly billing</h2>
 <div class="cards">
-
 <div class="info-card">
-
-<h3>
-Monthly billing (12 months)
-</h3>
-
-<div
-class="metric"
-id="monthlyBillingAnnual"
->
-$0
+<h3>Monthly billing (12 months)</h3>
+<div class="metric" id="monthlyBillingAnnual">$0</div>
+<p>Estimated first-year cost when the monthly price is paid for 12 months.</p>
 </div>
-
-<p>
-Estimated first-year cost when the monthly price is paid for 12 months.
-</p>
-
-</div>
-
-
 <div class="info-card">
-
-<h3>
-Annual billing (monthly equivalent)
-</h3>
-
-<div
-class="metric"
-id="annualBillingAnnual"
->
-$0
+<h3>Annual billing (monthly equivalent)</h3>
+<div class="metric" id="annualBillingAnnual">$0</div>
+<p>Estimated first-year subscription cost using the annual-billing seat price.</p>
 </div>
-
-<p>
-Estimated first-year subscription cost using the annual-billing seat price.
-</p>
-
-</div>
-
-
 <div class="info-card">
-
-<h3>
-Estimated difference
-</h3>
-
-<div
-class="metric green"
-id="billingDifference"
->
-$0
+<h3>Estimated difference</h3>
+<div class="metric green" id="billingDifference">$0</div>
+<p>Estimated first-year subscription difference between the two billing methods.</p>
 </div>
-
-<p>
-Estimated first-year subscription difference between the two billing methods.
-</p>
-
 </div>
-
-</div>
-
 </section>
 
-
 <section>
-
-<h2>
-Plan upgrade impact
-</h2>
-
+<h2>Plan upgrade impact</h2>
 <div class="cards">
-
 <div class="info-card">
-
-<h3>
-Current plan
-</h3>
-
-<div
-class="metric"
-id="upgradeCurrentPlan"
->
-—
+<h3>Current plan</h3>
+<div class="metric" id="upgradeCurrentPlan">—</div>
+<p>The plan used at the beginning of your scenario.</p>
 </div>
-
-<p>
-The plan used at the beginning of your scenario.
-</p>
-
-</div>
-
-
 <div class="info-card">
-
-<h3>
-Target plan
-</h3>
-
-<div
-class="metric"
-id="upgradeTargetPlan"
->
-—
+<h3>Target plan</h3>
+<div class="metric" id="upgradeTargetPlan">—</div>
+<p>The plan used after your planned upgrade year.</p>
 </div>
-
-<p>
-The plan used after your planned upgrade year.
-</p>
-
-</div>
-
-
 <div class="info-card">
-
-<h3>
-Estimated upgrade impact
-</h3>
-
-<div
-class="metric green"
-id="upgradeImpact"
->
-$0
+<h3>Estimated upgrade impact</h3>
+<div class="metric green" id="upgradeImpact">$0</div>
+<p>Estimated additional subscription cost caused by the planned upgrade.</p>
 </div>
-
-<p>
-Estimated additional subscription cost caused by the planned upgrade.
-</p>
-
 </div>
-
-</div>
-
 </section>
 
-
 <section>
-
-<h2>
-CRM cost comparison
-</h2>
-
-<p>
-This comparison uses the same team size, billing method and planning assumptions so you can see how the modeled total changes between providers.
-</p>
-
+<h2>CRM cost comparison</h2>
+<p>This comparison uses the same team size, billing method and planning assumptions so you can see how the modeled total changes between providers.</p>
 <div class="table-wrap">
-
 <table>
-
 <thead>
-
-<tr>
-<th>Rank</th>
-<th>CRM</th>
-<th>Plan</th>
-<th>Monthly equivalent</th>
-<th>Year 1</th>
-<th>3-Year total</th>
-<th>Fit</th>
-</tr>
-
+<tr><th>Rank</th><th>CRM</th><th>Plan</th><th>Monthly equivalent</th><th>Year 1</th><th>3-Year total</th><th>Fit</th></tr>
 </thead>
-
-<tbody id="rankingBody">
-</tbody>
-
+<tbody id="rankingBody"></tbody>
 </table>
-
 </div>
-
-<p class="source-note">
-Provider presets are research inputs rather than quotations. Provider pricing, taxes, billing rules, promotions, regional pricing and included features can change. Verify current provider pricing before purchasing.
-</p>
-
+<p class="source-note">Provider presets are research inputs rather than quotations. Provider pricing, taxes, billing rules, promotions, regional pricing and included features can change. Verify current provider pricing before purchasing.</p>
 </section>
 
-
 <section>
-
-<h2>
-Saved scenarios
-</h2>
-
-<div
-class="saved"
-id="savedScenarios"
->
-
-No saved scenarios yet.
-
-</div>
-
+<h2>Saved scenarios</h2>
+<div class="saved" id="savedScenarios">No saved scenarios yet.</div>
 </section>
 
-
 <section>
-
-<h2>
-What this CRM cost model includes
-</h2>
-
+<h2>What this CRM cost model includes</h2>
 <div class="cards">
-
-<div class="info-card">
-
-<h3>
-Subscription cost
-</h3>
-
-<p>
-The seat-based CRM subscription is calculated using the selected provider, plan, billing method and billable-seat rules.
-</p>
-
+<div class="info-card"><h3>Subscription cost</h3><p>The seat-based CRM subscription is calculated using the selected provider, plan, billing method and billable-seat rules.</p></div>
+<div class="info-card"><h3>Growth</h3><p>Increase or decrease the number of people each year to see how team growth changes the total commitment.</p></div>
+<div class="info-card"><h3>Renewal increases</h3><p>Add an annual price-increase assumption to test what happens if the provider raises prices over time.</p></div>
+<div class="info-card"><h3>Implementation</h3><p>Include external setup, migration and internal implementation time instead of looking only at the subscription invoice.</p></div>
+<div class="info-card"><h3>Administration</h3><p>Value ongoing internal CRM administration using monthly hours and an internal hourly rate.</p></div>
+<div class="info-card"><h3>Switching costs</h3><p>Model overlap with your previous CRM and other costs that occur when changing systems.</p></div>
+<div class="info-card"><h3>Plan upgrades</h3><p>Model a future move to a higher plan and see how that changes the long-term cost.</p></div>
+<div class="info-card"><h3>Tax / VAT</h3><p>Add your applicable tax rate so the displayed totals reflect the amount you expect to pay.</p></div>
+<div class="info-card"><h3>Custom pricing</h3><p>Use the Custom CRM option when you have a quote or provider price that is not represented by the preset providers.</p></div>
 </div>
-
-
-<div class="info-card">
-
-<h3>
-Growth
-</h3>
-
-<p>
-Increase or decrease the number of people each year to see how team growth changes the total commitment.
-</p>
-
-</div>
-
-
-<div class="info-card">
-
-<h3>
-Renewal increases
-</h3>
-
-<p>
-Add an annual price-increase assumption to test what happens if the provider raises prices over time.
-</p>
-
-</div>
-
-
-<div class="info-card">
-
-<h3>
-Implementation
-</h3>
-
-<p>
-Include external setup, migration and internal implementation time instead of looking only at the subscription invoice.
-</p>
-
-</div>
-
-
-<div class="info-card">
-
-<h3>
-Administration
-</h3>
-
-<p>
-Value ongoing internal CRM administration using monthly hours and an internal hourly rate.
-</p>
-
-</div>
-
-
-<div class="info-card">
-
-<h3>
-Switching costs
-</h3>
-
-<p>
-Model overlap with your previous CRM and other costs that occur when changing systems.
-</p>
-
-</div>
-
-
-<div class="info-card">
-
-<h3>
-Plan upgrades
-</h3>
-
-<p>
-Model a future move to a higher plan and see how that changes the long-term cost.
-</p>
-
-</div>
-
-
-<div class="info-card">
-
-<h3>
-Tax / VAT
-</h3>
-
-<p>
-Add your applicable tax rate so the displayed totals reflect the amount you expect to pay.
-</p>
-
-</div>
-
-
-<div class="info-card">
-
-<h3>
-Custom pricing
-</h3>
-
-<p>
-Use the Custom CRM option when you have a quote or provider price that is not represented by the preset providers.
-</p>
-
-</div>
-
-</div>
-
 </section>
 
-
 <section>
-
-<h2>
-How to use the result
-</h2>
-
+<h2>How to use the result</h2>
 <div class="callout green">
-
-<h3>
-Do not choose a CRM from the starting price alone.
-</h3>
-
-<p>
-Compare the first-year cost, long-term commitment, seat rules, growth cost, required plan changes and internal costs. A CRM with a higher starting price can become cheaper over several years if it avoids expensive upgrades or unnecessary seat commitments.
-</p>
-
+<h3>Do not choose a CRM from the starting price alone.</h3>
+<p>Compare the first-year cost, long-term commitment, seat rules, growth cost, required plan changes and internal costs. A CRM with a higher starting price can become cheaper over several years if it avoids expensive upgrades or unnecessary seat commitments.</p>
 </div>
-
-<p>
-The most useful number is often not the headline monthly price. Look at the total cost for the period you realistically expect to use the CRM.
-</p>
-
+<p>The most useful number is often not the headline monthly price. Look at the total cost for the period you realistically expect to use the CRM.</p>
 </section>
 
-
 <section>
-
-<h2>
-Related SaaSRealCost research
-</h2>
-
+<h2>Related SaaSRealCost research</h2>
 <div class="cards">
-
-<div class="info-card">
-
-<h3>
-Pipedrive Real Cost
-</h3>
-
-<p>
-See the broader real-cost analysis of Pipedrive beyond the starting subscription price.
-</p>
-
-<a href="https://saasrealcost.com/pipedrive-real-cost">
-Read Pipedrive Real Cost →
-</a>
-
+<div class="info-card"><h3>Pipedrive Real Cost</h3><p>See the broader real-cost analysis of Pipedrive beyond the starting subscription price.</p><a href="https://saasrealcost.com/pipedrive-real-cost">Read Pipedrive Real Cost →</a></div>
+<div class="info-card"><h3>Zoho CRM</h3><p>Broad CRM functionality with multiple editions and a free option for small teams.</p><a href="https://saasrealcost.com/zoho-crm-real-cost">Read Zoho Real Cost →</a></div>
+<div class="info-card"><h3>Freshsales</h3><p>Competitive entry pricing with higher tiers and additional features to consider.</p><a href="https://saasrealcost.com/freshsales-real-cost">Read Freshsales Real Cost →</a></div>
+<div class="info-card"><h3>monday CRM</h3><p>Flexible CRM with minimum-seat and seat-bundle rules that can affect the real bill.</p><a href="https://saasrealcost.com/monday-crm-real-cost">Read monday CRM Real Cost →</a></div>
+<div class="info-card"><h3>HubSpot Sales Hub</h3><p>Strong free and entry options, with higher-tier pricing and onboarding considerations.</p><a href="https://saasrealcost.com/hubspot-real-cost">Read HubSpot Real Cost →</a></div>
 </div>
-
-
-<div class="info-card">
-
-<h3>
-Zoho CRM
-</h3>
-
-<p>
-Broad CRM functionality with multiple editions and a free option for small teams.
-</p>
-
-<a href="https://saasrealcost.com/zoho-crm-real-cost">
-Read Zoho Real Cost →
-</a>
-
-</div>
-
-
-<div class="info-card">
-
-<h3>
-Freshsales
-</h3>
-
-<p>
-Competitive entry pricing with higher tiers and additional features to consider.
-</p>
-
-<a href="https://saasrealcost.com/freshsales-real-cost">
-Read Freshsales Real Cost →
-</a>
-
-</div>
-
-
-<div class="info-card">
-
-<h3>
-monday CRM
-</h3>
-
-<p>
-Flexible CRM with minimum-seat and seat-bundle rules that can affect the real bill.
-</p>
-
-<a href="https://saasrealcost.com/monday-crm-real-cost">
-Read monday CRM Real Cost →
-</a>
-
-</div>
-
-
-<div class="info-card">
-
-<h3>
-HubSpot Sales Hub
-</h3>
-
-<p>
-Strong free and entry options, with higher-tier pricing and onboarding considerations.
-</p>
-
-<a href="https://saasrealcost.com/hubspot-real-cost">
-Read HubSpot Real Cost →
-</a>
-
-</div>
-
-</div>
-
 </section>
-
 
 <section>
-
-<h2>
-Frequently asked questions
-</h2>
-
-
-<details class="faq">
-
-<summary>
-Does the CRM calculator use provider pricing?
-</summary>
-
-<p>
-The provider presets are based on published provider pricing used in SaaSRealCost research. They are starting points rather than quotations. Provider pricing, promotions, regional pricing, taxes and billing terms can change, so the final provider price should always be verified before purchase.
-</p>
-
-</details>
-
-
-<details class="faq">
-
-<summary>
-Why can the result be higher than price × users?
-</summary>
-
-<p>
-Some providers use minimum seats or seat bundles. monday CRM, for example, can use seat groups rather than a simple one-seat-per-person model. The calculator applies the modeled seat rules instead of blindly multiplying a headline price.
-</p>
-
-</details>
-
-
-<details class="faq">
-
-<summary>
-Why should I compare monthly and annual billing?
-</summary>
-
-<p>
-Annual billing can reduce the recurring seat price, while monthly billing can provide greater flexibility. The calculator shows both first-year estimates so you can see the financial difference.
-</p>
-
-</details>
-
-
-<details class="faq">
-
-<summary>
-What is Cost Shock?
-</summary>
-
-<p>
-Cost Shock is the percentage change in modeled annual cost between the starting team scenario and the largest modeled team in the projection. It shows how strongly the CRM bill responds to growth.
-</p>
-
-</details>
-
-
-<details class="faq">
-
-<summary>
-What is Commitment Cost?
-</summary>
-
-<p>
-Commitment Cost is the estimated total cost of the scenario over the selected period, including subscription costs and material known costs you enter.
-</p>
-
-</details>
-
-
-<details class="faq">
-
-<summary>
-Can I model a future plan upgrade?
-</summary>
-
-<p>
-Yes. Open Advanced real-cost inputs and select an upgrade year and target plan. The calculator then applies the target plan from the beginning of that year.
-</p>
-
-</details>
-
-
-<details class="faq">
-
-<summary>
-Does the calculator predict future CRM prices?
-</summary>
-
-<p>
-No. Any annual price increase is a planning assumption that you control. If you enter 5%, the calculator models a 5% increase at each renewal. It is not a provider forecast.
-</p>
-
-</details>
-
-
-<details class="faq">
-
-<summary>
-Are taxes included in the CRM cost calculation?
-</summary>
-
-<p>
-Taxes are included only when the user enters a tax or VAT percentage.
-</p>
-
-</details>
-
+<h2>Frequently asked questions</h2>
+<details class="faq"><summary>Does the CRM calculator use provider pricing?</summary><p>The provider presets are based on published provider pricing used in SaaSRealCost research. They are starting points rather than quotations. Provider pricing, promotions, regional pricing, taxes and billing terms can change, so the final provider price should always be verified before purchase.</p></details>
+<details class="faq"><summary>Why can the result be higher than price × users?</summary><p>Some providers use minimum seats or seat bundles. monday CRM, for example, can use seat groups rather than a simple one-seat-per-person model. The calculator applies the modeled seat rules instead of blindly multiplying a headline price.</p></details>
+<details class="faq"><summary>Why should I compare monthly and annual billing?</summary><p>Annual billing can reduce the recurring seat price, while monthly billing can provide greater flexibility. The calculator shows both first-year estimates so you can see the financial difference.</p></details>
+<details class="faq"><summary>What is Cost Shock?</summary><p>Cost Shock is the percentage change in modeled annual cost between the starting team scenario and the largest modeled team in the projection. It shows how strongly the CRM bill responds to growth.</p></details>
+<details class="faq"><summary>What is Commitment Cost?</summary><p>Commitment Cost is the estimated total cost of the scenario over the selected period, including subscription costs and material known costs you enter.</p></details>
+<details class="faq"><summary>Can I model a future plan upgrade?</summary><p>Yes. Open Advanced real-cost inputs and select an upgrade year and target plan. The calculator then applies the target plan from the beginning of that year.</p></details>
+<details class="faq"><summary>Does the calculator predict future CRM prices?</summary><p>No. Any annual price increase is a planning assumption that you control. If you enter 5%, the calculator models a 5% increase at each renewal. It is not a provider forecast.</p></details>
+<details class="faq"><summary>Are taxes included in the CRM cost calculation?</summary><p>Taxes are included only when the user enters a tax or VAT percentage.</p></details>
 </section>
 
-
-<p class="disclaimer">
-Prices and plans can change. Verify current provider pricing, billing terms, taxes and included features before purchasing. SaaSRealCost calculations are estimates based on the assumptions entered and available provider pricing information.
-</p>
+<p class="disclaimer">Prices and plans can change. Verify current provider pricing, billing terms, taxes and included features before purchasing. SaaSRealCost calculations are estimates based on the assumptions entered and available provider pricing information.</p>
 
 </main>
 
-
 <footer>
-
 <div class="footer-inner">
-
 <div class="footer-links">
-
-<a href="https://saasrealcost.com/">
-SaaSRealCost
-</a>
-
-<a href="https://saasrealcost.com/about">
-About
-</a>
-
-<a href="https://saasrealcost.com/affiliate-disclosure">
-Affiliate Disclosure
-</a>
-
-<a href="https://saasrealcost.com/privacy">
-Privacy
-</a>
-
+<a href="https://saasrealcost.com/">SaaSRealCost</a>
+<a href="https://saasrealcost.com/about">About</a>
+<a href="https://saasrealcost.com/affiliate-disclosure">Affiliate Disclosure</a>
+<a href="https://saasrealcost.com/privacy">Privacy</a>
 </div>
-
-<div>
-© SaaSRealCost. Independent SaaS cost research.
+<div>© SaaSRealCost. Independent SaaS cost research.</div>
 </div>
-
-</div>
-
 </footer>
 
-
 <script>
-
-const $ =
-  id =>
-    document.getElementById(id);
-
-
-const providers = {
-
-  pipedrive:{
-
-    name:"Pipedrive",
-
-    pricingUrl:
-      "https://www.pipedrive.com/en/pricing",
-
-    plans:{
-
-      lite:{
-        name:"Lite",
-        monthly:24,
-        annual:14,
-        rank:1,
-        note:"Pipedrive Lite preset."
-      },
-
-      growth:{
-        name:"Growth",
-        monthly:49,
-        annual:39,
-        rank:2,
-        note:"Pipedrive Growth preset."
-      },
-
-      premium:{
-        name:"Premium",
-        monthly:79,
-        annual:59,
-        rank:3,
-        note:"Pipedrive Premium preset."
-      },
-
-      ultimate:{
-        name:"Ultimate",
-        monthly:99,
-        annual:79,
-        rank:4,
-        note:"Pipedrive Ultimate preset."
-      }
-
-    }
-
-  },
-
-
-  zoho:{
-
-    name:"Zoho CRM",
-
-    pricingUrl:
-      "https://www.zoho.com/crm/zohocrm-pricing.html",
-
-    plans:{
-
-      free:{
-        name:"Free",
-        monthly:0,
-        annual:0,
-        rank:0,
-        free:true,
-        maxUsers:3,
-        note:"Free edition supports up to 3 users in this model."
-      },
-
-      standard:{
-        name:"Standard",
-        monthly:20,
-        annual:14,
-        rank:1,
-        note:"Zoho Standard preset."
-      },
-
-      professional:{
-        name:"Professional",
-        monthly:35,
-        annual:23,
-        rank:2,
-        note:"Zoho Professional preset."
-      },
-
-      enterprise:{
-        name:"Enterprise",
-        monthly:50,
-        annual:40,
-        rank:3,
-        note:"Zoho Enterprise preset."
-      },
-
-      ultimate:{
-        name:"Ultimate",
-        monthly:65,
-        annual:52,
-        rank:4,
-        note:"Zoho Ultimate preset."
-      }
-
-    }
-
-  },
-
-
-  freshsales:{
-
-    name:"Freshsales",
-
-    pricingUrl:
-      "https://www.freshworks.com/crm/pricing/",
-
-    plans:{
-
-      growth:{
-        name:"Growth",
-        monthly:null,
-        annual:9,
-        rank:1,
-        note:"Freshsales Growth annual preset. Monthly list pricing should be verified before entering a monthly scenario."
-      },
-
-      pro:{
-        name:"Pro",
-        monthly:null,
-        annual:39,
-        rank:2,
-        note:"Freshsales Pro annual preset."
-      },
-
-      enterprise:{
-        name:"Enterprise",
-        monthly:null,
-        annual:59,
-        rank:3,
-        note:"Freshsales Enterprise annual preset."
-      }
-
-    }
-
-  },
-
-
-  monday:{
-
-    name:"monday CRM",
-
-    pricingUrl:
-      "https://monday.com/pricing",
-
-    plans:{
-
-      basic:{
-        name:"Basic",
-        monthly:18,
-        annual:12,
-        rank:1,
-        minSeats:3,
-        seatStep:1,
-        note:"monday CRM Basic. The model applies a 3-seat minimum."
-      },
-
-      standard:{
-        name:"Standard",
-        monthly:25,
-        annual:17,
-        rank:2,
-        minSeats:3,
-        seatStep:1,
-        note:"monday CRM Standard. The model applies a 3-seat minimum."
-      },
-
-      pro:{
-        name:"Pro",
-        monthly:41,
-        annual:28,
-        rank:3,
-        minSeats:3,
-        seatStep:1,
-        note:"monday CRM Pro. The model applies a 3-seat minimum."
-      }
-
-    }
-
-  },
-
-
-  hubspot:{
-
-    name:"HubSpot Sales Hub",
-
-    pricingUrl:
-      "https://www.hubspot.com/pricing/sales",
-
-    plans:{
-
-      free:{
-        name:"Free",
-        monthly:0,
-        annual:0,
-        rank:0,
-        free:true,
-        maxUsers:2,
-        note:"HubSpot Sales Hub Free supports up to 2 users in this model."
-      },
-
-      starter:{
-        name:"Starter",
-        monthly:20,
-        annual:20,
-        rank:1,
-        note:"HubSpot Starter standard list-price preset. Promotional prices are not used in this model."
-      },
-
-      professional:{
-        name:"Professional",
-        monthly:100,
-        annual:90,
-        rank:2,
-        onboarding:1500,
-        note:"HubSpot Professional preset with modeled one-time onboarding."
-      },
-
-      enterprise:{
-        name:"Enterprise",
-        monthly:150,
-        annual:150,
-        rank:3,
-        onboarding:3500,
-        note:"HubSpot Enterprise preset with modeled one-time onboarding."
-      }
-
-    }
-
-  },
-
-
-  custom:{
-
-    name:"Custom CRM",
-
-    pricingUrl:"",
-
-    plans:{
-
-      custom:{
-        name:"Custom plan",
-        monthly:0,
-        annual:0,
-        rank:1,
-        note:"Enter the provider price manually. Seat rules and fees should also be entered manually."
-
-      }
-
-    }
-
-  }
-
+const $=id=>document.getElementById(id);
+
+const providers={
+pipedrive:{name:"Pipedrive",pricingUrl:"https://www.pipedrive.com/en/pricing",plans:{
+lite:{name:"Lite",monthly:24,annual:14,rank:1,note:"Pipedrive Lite preset."},
+growth:{name:"Growth",monthly:49,annual:39,rank:2,note:"Pipedrive Growth preset."},
+premium:{name:"Premium",monthly:79,annual:59,rank:3,note:"Pipedrive Premium preset."},
+ultimate:{name:"Ultimate",monthly:99,annual:79,rank:4,note:"Pipedrive Ultimate preset."}}},
+zoho:{name:"Zoho CRM",pricingUrl:"https://www.zoho.com/crm/zohocrm-pricing.html",plans:{
+free:{name:"Free",monthly:0,annual:0,rank:0,free:true,maxUsers:3,note:"Free edition supports up to 3 users in this model."},
+standard:{name:"Standard",monthly:20,annual:14,rank:1,note:"Zoho Standard preset."},
+professional:{name:"Professional",monthly:35,annual:23,rank:2,note:"Zoho Professional preset."},
+enterprise:{name:"Enterprise",monthly:50,annual:40,rank:3,note:"Zoho Enterprise preset."},
+ultimate:{name:"Ultimate",monthly:65,annual:52,rank:4,note:"Zoho Ultimate preset."}}},
+freshsales:{name:"Freshsales",pricingUrl:"https://www.freshworks.com/crm/pricing/",plans:{
+growth:{name:"Growth",monthly:null,annual:9,rank:1,note:"Freshsales Growth annual preset. Monthly list pricing should be verified before entering a monthly scenario."},
+pro:{name:"Pro",monthly:null,annual:39,rank:2,note:"Freshsales Pro annual preset."},
+enterprise:{name:"Enterprise",monthly:null,annual:59,rank:3,note:"Freshsales Enterprise annual preset."}}},
+monday:{name:"monday CRM",pricingUrl:"https://monday.com/pricing",plans:{
+basic:{name:"Basic",monthly:18,annual:12,rank:1,minSeats:3,seatStep:1,note:"monday CRM Basic. The model applies a 3-seat minimum."},
+standard:{name:"Standard",monthly:25,annual:17,rank:2,minSeats:3,seatStep:1,note:"monday CRM Standard. The model applies a 3-seat minimum."},
+pro:{name:"Pro",monthly:41,annual:28,rank:3,minSeats:3,seatStep:1,note:"monday CRM Pro. The model applies a 3-seat minimum."}}},
+hubspot:{name:"HubSpot Sales Hub",pricingUrl:"https://www.hubspot.com/pricing/sales",plans:{
+free:{name:"Free",monthly:0,annual:0,rank:0,free:true,maxUsers:2,note:"HubSpot Sales Hub Free supports up to 2 users in this model."},
+starter:{name:"Starter",monthly:20,annual:7,rank:1,note:"HubSpot Starter: $7 per seat per month when billed annually (HubSpot notes this discount is for new customers only) and $20 per seat per month with monthly billing."},
+professional:{name:"Professional",monthly:100,annual:90,rank:2,onboarding:1500,note:"HubSpot Professional preset with modeled one-time onboarding."},
+enterprise:{name:"Enterprise",monthly:150,annual:150,rank:3,onboarding:3500,note:"HubSpot Enterprise preset with modeled one-time onboarding."}}},
+custom:{name:"Custom CRM",pricingUrl:"",plans:{
+custom:{name:"Custom plan",monthly:0,annual:0,rank:1,note:"Enter the provider price manually. Seat rules and fees should also be entered manually."}}}
 };
 
-
 function currentPlan(){
-
-  const providerKey =
-    $("provider").value;
-
-  const provider =
-    providers[providerKey];
-
-  if(!provider){
-
-    return {
-      providerKey:null,
-      provider:null,
-      planKey:null,
-      plan:null
-    };
-
-  }
-
-  const planKey =
-    $("plan").value;
-
-  const plan =
-    provider.plans[planKey];
-
-  return {
-    providerKey,
-    provider,
-    planKey,
-    plan
-  };
-
+const providerKey=$("provider").value;
+const provider=providers[providerKey];
+if(!provider)return{providerKey:null,provider:null,planKey:null,plan:null};
+const planKey=$("plan").value;
+return{providerKey,provider,planKey,plan:provider.plans[planKey]};
 }
-
 
 function money(value){
-
-  if(
-    value === null ||
-    value === undefined ||
-    !Number.isFinite(
-      Number(value)
-    )
-  ){
-
-    return "N/A";
-
-  }
-
-  return new Intl.NumberFormat(
-    "en-US",
-    {
-      style:"currency",
-      currency:"USD",
-      maximumFractionDigits:2
-    }
-  ).format(
-    Number(value)
-  );
-
+if(value===null||value===undefined||!Number.isFinite(Number(value)))return"N/A";
+return new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:2}).format(Number(value));
 }
-
 
 function number(value){
-
-  const n =
-    parseFloat(value);
-
-  return Number.isFinite(n)
-    ? n
-    : 0;
-
+const n=parseFloat(value);
+return Number.isFinite(n)?n:0;
 }
-
 
 function percent(value){
-
-  return (
-    Number(value) || 0
-  ).toFixed(1) + "%";
-
+return(Number(value)||0).toFixed(1)+"%";
 }
 
-
-function billableSeats(
-  providerKey,
-  planKey,
-  users
-){
-
-  const provider =
-    providers[providerKey];
-
-  if(!provider)
-    return null;
-
-  const plan =
-    provider.plans[planKey];
-
-  if(!plan)
-    return null;
-
-  const u =
-    Math.max(
-      1,
-      Math.round(
-        Number(users) || 1
-      )
-    );
-
-  if(
-    plan.maxUsers &&
-    u > plan.maxUsers
-  ){
-
-    return null;
-
-  }
-
-  const min =
-    plan.minSeats || 1;
-
-  const step =
-    plan.seatStep || 1;
-
-  return Math.max(
-    min,
-    Math.ceil(
-      u / step
-    ) * step
-  );
-
+function billableSeats(providerKey,planKey,users){
+const provider=providers[providerKey];
+if(!provider)return null;
+const plan=provider.plans[planKey];
+if(!plan)return null;
+const u=Math.max(1,Math.round(Number(users)||1));
+if(plan.maxUsers&&u>plan.maxUsers)return null;
+const min=plan.minSeats||1;
+const step=plan.seatStep||1;
+return Math.max(min,Math.ceil(u/step)*step);
 }
 
-
-function planPrice(
-  inputs,
-  year
-){
-
-  let plan =
-    inputs.plan;
-
-  if(
-    inputs.upgradeYear > 0 &&
-    inputs.upgradePlan &&
-    year >= inputs.upgradeYear
-  ){
-
-    const upgraded =
-      providers[
-        inputs.providerKey
-      ] &&
-      providers[
-        inputs.providerKey
-      ].plans[
-        inputs.upgradePlan
-      ];
-
-    if(upgraded){
-
-      plan =
-        upgraded;
-
-    }
-
-  }
-
-  const base =
-    inputs.billing === "annual"
-      ? plan.annual
-      : plan.monthly;
-
-  if(
-    base === null ||
-    base === undefined ||
-    !Number.isFinite(
-      Number(base)
-    )
-  ){
-
-    return null;
-
-  }
-
-  return (
-    Number(base) *
-    Math.pow(
-      1 + inputs.priceIncrease,
-      year - 1
-    )
-  );
-
+/* FIX 2: the typed price fields are now used for the selected plan.
+   Upgrade plans and other providers in the ranking keep their preset prices. */
+function basePriceFor(inputs,plan,isBase,billing){
+let base=billing==="annual"?plan.annual:plan.monthly;
+if(isBase&&inputs.useTyped){
+const raw=billing==="annual"?inputs.annualPriceRaw:inputs.monthlyPriceRaw;
+const n=parseFloat(raw);
+if(raw!==""&&raw!==undefined&&Number.isFinite(n)&&n>=0)base=n;
+}
+return base;
 }
 
+function upgradedPlan(inputs,year){
+if(inputs.upgradeYear>0&&inputs.upgradePlan&&year>=inputs.upgradeYear){
+const p=providers[inputs.providerKey];
+const up=p&&p.plans[inputs.upgradePlan];
+if(up)return up;
+}
+return null;
+}
+
+function planPrice(inputs,year){
+const up=upgradedPlan(inputs,year);
+const plan=up||inputs.plan;
+const base=basePriceFor(inputs,plan,!up,inputs.billing);
+if(base===null||base===undefined||!Number.isFinite(Number(base)))return null;
+return Number(base)*Math.pow(1+inputs.priceIncrease,year-1);
+}
 
 function readInputs(){
-
-  const data =
-    currentPlan();
-
-  return {
-
-    providerKey:
-      data.providerKey,
-
-    provider:
-      data.provider,
-
-    planKey:
-      data.planKey,
-
-    plan:
-      data.plan,
-
-    users:
-      Math.max(
-        1,
-        Math.min(
-          250,
-          Math.round(
-            number(
-              $("users").value
-            )
-          )
-        )
-      ),
-
-    billing:
-      $("billing").value,
-
-    years:
-      Number(
-        $("years").value
-      ) || 1,
-
-    monthlyPrice:
-      number(
-        $("monthlyPrice").value
-      ),
-
-    annualPrice:
-      number(
-        $("annualPrice").value
-      ),
-
-    tax:
-      number(
-        $("tax").value
-      ) / 100,
-
-    monthlyExtras:
-      number(
-        $("monthlyExtras").value
-      ),
-
-    annualExtras:
-      number(
-        $("annualExtras").value
-      ),
-
-    oneTime:
-      number(
-        $("oneTime").value
-      ),
-
-    teamGrowth:
-      number(
-        $("teamGrowth").value
-      ) / 100,
-
-    priceIncrease:
-      number(
-        $("priceIncrease").value
-      ) / 100,
-
-    exitReserve:
-      number(
-        $("exitReserve").value
-      ),
-
-    setupHours:
-      number(
-        $("setupHours").value
-      ),
-
-    hourlyRate:
-      number(
-        $("hourlyRate").value
-      ),
-
-    adminHours:
-      number(
-        $("adminHours").value
-      ),
-
-    oldOverlapMonths:
-      number(
-        $("oldOverlapMonths").value
-      ),
-
-    oldCrmCost:
-      number(
-        $("oldCrmCost").value
-      ),
-
-    upgradeYear:
-      Number(
-        $("upgradeYear").value
-      ) || 0,
-
-    upgradePlan:
-      $("upgradePlan").value || "",
-
-    upgradeReason:
-      $("upgradeReason").value || "growth"
-
-  };
-
+const data=currentPlan();
+return{
+providerKey:data.providerKey,
+provider:data.provider,
+planKey:data.planKey,
+plan:data.plan,
+users:Math.max(1,Math.min(250,Math.round(number($("users").value)))),
+billing:$("billing").value,
+years:Number($("years").value)||1,
+monthlyPrice:number($("monthlyPrice").value),
+annualPrice:number($("annualPrice").value),
+monthlyPriceRaw:$("monthlyPrice").value,
+annualPriceRaw:$("annualPrice").value,
+useTyped:true,
+tax:number($("tax").value)/100,
+monthlyExtras:number($("monthlyExtras").value),
+annualExtras:number($("annualExtras").value),
+oneTime:number($("oneTime").value),
+teamGrowth:number($("teamGrowth").value)/100,
+priceIncrease:number($("priceIncrease").value)/100,
+/* FIX 1: there is no exitReserve field in the HTML, so read it safely */
+exitReserve:number($("exitReserve")?$("exitReserve").value:0),
+setupHours:number($("setupHours").value),
+hourlyRate:number($("hourlyRate").value),
+adminHours:number($("adminHours").value),
+oldOverlapMonths:number($("oldOverlapMonths").value),
+oldCrmCost:number($("oldCrmCost").value),
+upgradeYear:Number($("upgradeYear").value)||0,
+upgradePlan:$("upgradePlan").value||"",
+upgradeReason:$("upgradeReason").value||"growth"
+};
 }
 
-
-function calculateYear(
-  inputs,
-  year
-){
-
-  const rawUsers =
-    Math.max(
-      1,
-      Math.round(
-        inputs.users *
-        Math.pow(
-          1 + inputs.teamGrowth,
-          year - 1
-        )
-      )
-    );
-
-  let plan =
-    inputs.plan;
-
-  let planKey =
-    inputs.planKey;
-
-  if(
-    inputs.upgradeYear > 0 &&
-    inputs.upgradePlan &&
-    year >= inputs.upgradeYear
-  ){
-
-    const upgraded =
-      providers[
-        inputs.providerKey
-      ] &&
-      providers[
-        inputs.providerKey
-      ].plans[
-        inputs.upgradePlan
-      ];
-
-    if(upgraded){
-
-      plan =
-        upgraded;
-
-      planKey =
-        inputs.upgradePlan;
-
-    }
-
-  }
-
-  const seats =
-    billableSeats(
-      inputs.providerKey,
-      planKey,
-      rawUsers
-    );
-
-  if(
-    seats === null ||
-    !plan
-  ){
-
-    return {
-
-      year,
-      rawUsers,
-      plan,
-      planKey,
-      seats:null,
-      price:null,
-      subscription:null,
-      recurringExtras:0,
-      annualExtras:0,
-      internalAdmin:0,
-      firstYearSetup:0,
-      exitCost:0,
-      subtotal:null,
-      tax:null,
-      total:null,
-      invalid:true
-
-    };
-
-  }
-
-  const basePrice =
-    inputs.billing === "annual"
-      ? plan.annual
-      : plan.monthly;
-
-  if(
-    basePrice === null ||
-    basePrice === undefined
-  ){
-
-    return {
-
-      year,
-      rawUsers,
-      plan,
-      planKey,
-      seats,
-      price:null,
-      subscription:null,
-      recurringExtras:0,
-      annualExtras:0,
-      internalAdmin:0,
-      firstYearSetup:0,
-      exitCost:0,
-      subtotal:null,
-      tax:null,
-      total:null,
-      invalid:true
-
-    };
-
-  }
-
-  const price =
-    Number(basePrice) *
-    Math.pow(
-      1 + inputs.priceIncrease,
-      year - 1
-    );
-
-  let subscription;
-
-  if(
-    inputs.billing === "annual"
-  ){
-
-    subscription =
-      seats *
-      price *
-      12;
-
-  }else{
-
-    subscription =
-      seats *
-      price *
-      12;
-
-  }
-
-  const recurringExtras =
-    inputs.monthlyExtras *
-    12;
-
-  const annualExtras =
-    inputs.annualExtras;
-
-  const internalAdmin =
-    inputs.adminHours *
-    inputs.hourlyRate *
-    12;
-
-  let firstYearSetup =
-    0;
-
-  if(
-    year === 1
-  ){
-
-    firstYearSetup +=
-      inputs.oneTime;
-
-    firstYearSetup +=
-      inputs.setupHours *
-      inputs.hourlyRate;
-
-    firstYearSetup +=
-      inputs.oldOverlapMonths *
-      inputs.oldCrmCost;
-
-  }
-
-  if(
-    year === 1 &&
-    plan.onboarding
-  ){
-
-    firstYearSetup +=
-      Number(
-        plan.onboarding
-      );
-
-  }
-
-  const exitCost =
-    year === inputs.years
-      ? inputs.exitReserve
-      : 0;
-
-  const subtotal =
-    subscription +
-    recurringExtras +
-    annualExtras +
-    internalAdmin +
-    firstYearSetup +
-    exitCost;
-
-  const tax =
-    subtotal *
-    inputs.tax;
-
-  const total =
-    subtotal +
-    tax;
-
-  return {
-
-    year,
-    rawUsers,
-    plan,
-    planKey,
-    seats,
-    price,
-    subscription,
-    recurringExtras,
-    annualExtras,
-    internalAdmin,
-    firstYearSetup,
-    exitCost,
-    subtotal,
-    tax,
-    total,
-    invalid:false
-
-  };
-
+function calculateYear(inputs,year){
+const rawUsers=Math.max(1,Math.round(inputs.users*Math.pow(1+inputs.teamGrowth,year-1)));
+let plan=inputs.plan;
+let planKey=inputs.planKey;
+let isBase=true;
+const up=upgradedPlan(inputs,year);
+if(up){plan=up;planKey=inputs.upgradePlan;isBase=false;}
+const seats=billableSeats(inputs.providerKey,planKey,rawUsers);
+const invalidYear=(s,p)=>({year,rawUsers,plan,planKey,seats:s,price:p,subscription:null,recurringExtras:0,annualExtras:0,internalAdmin:0,firstYearSetup:0,exitCost:0,subtotal:null,tax:null,total:null,invalid:true});
+if(seats===null||!plan)return invalidYear(null,null);
+const basePrice=basePriceFor(inputs,plan,isBase,inputs.billing);
+if(basePrice===null||basePrice===undefined)return invalidYear(seats,null);
+const price=Number(basePrice)*Math.pow(1+inputs.priceIncrease,year-1);
+const subscription=seats*price*12;
+const recurringExtras=inputs.monthlyExtras*12;
+const annualExtras=inputs.annualExtras;
+const internalAdmin=inputs.adminHours*inputs.hourlyRate*12;
+let firstYearSetup=0;
+if(year===1){
+firstYearSetup+=inputs.oneTime;
+firstYearSetup+=inputs.setupHours*inputs.hourlyRate;
+firstYearSetup+=inputs.oldOverlapMonths*inputs.oldCrmCost;
+}
+if(year===1&&plan.onboarding)firstYearSetup+=Number(plan.onboarding);
+const exitCost=year===inputs.years?inputs.exitReserve:0;
+const subtotal=subscription+recurringExtras+annualExtras+internalAdmin+firstYearSetup+exitCost;
+const tax=subtotal*inputs.tax;
+const total=subtotal+tax;
+return{year,rawUsers,plan,planKey,seats,price,subscription,recurringExtras,annualExtras,internalAdmin,firstYearSetup,exitCost,subtotal,tax,total,invalid:false};
 }
 
-
-function calculateScenario(
-  inputs
-){
-
-  const years = [];
-
-  for(
-    let year = 1;
-    year <= inputs.years;
-    year++
-  ){
-
-    years.push(
-      calculateYear(
-        inputs,
-        year
-      )
-    );
-
-  }
-
-  return years;
-
+function calculateScenario(inputs){
+const years=[];
+for(let year=1;year<=inputs.years;year++)years.push(calculateYear(inputs,year));
+return years;
 }
 
-
-function firstYearSubscription(
-  inputs,
-  billing
-){
-
-  const clone = {
-    ...inputs,
-    billing
-  };
-
-  const result =
-    calculateYear(
-      clone,
-      1
-    );
-
-  if(
-    result.invalid ||
-    result.subscription === null
-  ){
-
-    return null;
-
-  }
-
-  return result.subscription;
-
+function firstYearSubscription(inputs,billing){
+const result=calculateYear({...inputs,billing},1);
+if(result.invalid||result.subscription===null)return null;
+return result.subscription;
 }
-
-
-function updatePlanUpgradeUI(){
-
-  const data =
-    currentPlan();
-
-  const target =
-    $("upgradePlan");
-
-  if(!target)
-    return;
-
-  if(
-    !data.provider ||
-    !data.plan
-  ){
-
-    target.innerHTML =
-      '<option value="">Select a higher plan</option>';
-
-    return;
-
-  }
-
-  fillUpgradePlans();
-
-}
-
 
 function fillPlans(){
-
-  const providerKey =
-    $("provider").value;
-
-  const provider =
-    providers[
-      providerKey
-    ];
-
-  const select =
-    $("plan");
-
-  const previous =
-    select.value;
-
-  select.innerHTML = "";
-
-  Object.entries(
-    provider.plans
-  ).forEach(
-    ([key,plan]) => {
-
-      const option =
-        document.createElement(
-          "option"
-        );
-
-      option.value =
-        key;
-
-      option.textContent =
-        plan.name;
-
-      select.appendChild(
-        option
-      );
-
-    }
-  );
-
-  if(
-    provider.plans[previous]
-  ){
-
-    select.value =
-      previous;
-
-  }else{
-
-    select.value =
-      Object.keys(
-        provider.plans
-      )[0];
-
-  }
-
-  fillPresetPrices();
-  fillUpgradePlans();
-
+const providerKey=$("provider").value;
+const provider=providers[providerKey];
+const select=$("plan");
+const previous=select.value;
+select.innerHTML="";
+Object.entries(provider.plans).forEach(([key,plan])=>{
+const option=document.createElement("option");
+option.value=key;
+option.textContent=plan.name;
+select.appendChild(option);
+});
+if(provider.plans[previous])select.value=previous;
+else select.value=Object.keys(provider.plans)[0];
+fillPresetPrices();
+fillUpgradePlans();
 }
-
 
 function fillPresetPrices(){
-
-  const data =
-    currentPlan();
-
-  if(!data.plan)
-    return;
-
-  if(
-    data.providerKey !== "custom"
-  ){
-
-    $("monthlyPrice").value =
-      data.plan.monthly === null
-        ? ""
-        : data.plan.monthly;
-
-    $("annualPrice").value =
-      data.plan.annual === null
-        ? ""
-        : data.plan.annual;
-
-  }
-
-  $("planNote").innerHTML =
-    data.plan.note +
-    (
-      data.providerKey !== "custom"
-        ? ' <a href="' +
-          data.provider.pricingUrl +
-          '" target="_blank" rel="noopener">Verify provider pricing →</a>'
-        : ""
-    );
-
-  calculate();
-
+const data=currentPlan();
+if(!data.plan)return;
+if(data.providerKey!=="custom"){
+$("monthlyPrice").value=data.plan.monthly===null?"":data.plan.monthly;
+$("annualPrice").value=data.plan.annual===null?"":data.plan.annual;
 }
-
+$("planNote").innerHTML=data.plan.note+(data.providerKey!=="custom"?' <a href="'+data.provider.pricingUrl+'" target="_blank" rel="noopener">Verify provider pricing →</a>':"");
+calculate();
+}
 
 function fillUpgradePlans(){
-
-  const data =
-    currentPlan();
-
-  const select =
-    $("upgradePlan");
-
-  if(!select || !data.provider)
-    return;
-
-  const previous =
-    select.value;
-
-  select.innerHTML =
-    '<option value="">Select a higher plan</option>';
-
-  let currentFound = false;
-
-  Object.entries(
-    data.provider.plans
-  ).forEach(
-    ([key,plan]) => {
-
-      if(
-        key === data.planKey
-      ){
-
-        currentFound = true;
-        return;
-
-      }
-
-      if(
-        !currentFound ||
-        plan.free
-      ){
-
-        return;
-
-      }
-
-      const option =
-        document.createElement(
-          "option"
-        );
-
-      option.value =
-        key;
-
-      option.textContent =
-        plan.name;
-
-      select.appendChild(
-        option
-      );
-
-    }
-  );
-
-  if(
-    data.provider.plans[previous] &&
-    Array.from(select.options).some(
-      option =>
-        option.value === previous
-    )
-  ){
-
-    select.value =
-      previous;
-
-  }else{
-
-    select.value =
-      "";
-
-  }
-
+const data=currentPlan();
+const select=$("upgradePlan");
+if(!select||!data.provider)return;
+const previous=select.value;
+select.innerHTML='<option value="">Select a higher plan</option>';
+let currentFound=false;
+Object.entries(data.provider.plans).forEach(([key,plan])=>{
+if(key===data.planKey){currentFound=true;return;}
+if(!currentFound||plan.free)return;
+const option=document.createElement("option");
+option.value=key;
+option.textContent=plan.name;
+select.appendChild(option);
+});
+if(data.provider.plans[previous]&&Array.from(select.options).some(o=>o.value===previous))select.value=previous;
+else select.value="";
 }
 
+function sumBy(years,key){
+return years.reduce((s,i)=>s+i[key],0);
+}
 
 function calculate(){
+const inputs=readInputs();
+if(!inputs.provider||!inputs.plan)return;
+const years=calculateScenario(inputs);
+const first=years[0];
+const anyInvalid=years.some(i=>i.invalid);
+const selectedTotal=anyInvalid?null:sumBy(years,"total");
+const currentMonthly=planPrice(inputs,1);
+const currentSeats=first?first.seats:null;
 
-  const inputs =
-    readInputs();
+$("resultProvider").textContent=inputs.provider.name;
+$("resultPlan").textContent=inputs.plan.name;
+$("year1").textContent=first.invalid?"N/A":money(first.total);
+$("year3").textContent=years[2]&&!years[2].invalid?money(years[2].total):"N/A";
+$("year5").textContent=years[4]&&!years[4].invalid?money(years[4].total):"N/A";
+$("effectiveMonthly").textContent=selectedTotal===null?"N/A":money(selectedTotal/(inputs.years*12));
 
-  if(
-    !inputs.provider ||
-    !inputs.plan
-  ){
+const last=years[years.length-1];
+const shock=first&&!first.invalid&&first.total>0&&last&&!last.invalid?((last.total-first.total)/first.total)*100:0;
+$("costShock").textContent=percent(shock);
+$("commitmentCost").textContent=selectedTotal===null?"N/A":money(selectedTotal);
+$("breakSubscription").textContent=anyInvalid?"N/A":money(sumBy(years,"subscription"));
+$("breakExtras").textContent=anyInvalid?"N/A":money(years.reduce((s,i)=>s+i.recurringExtras+i.annualExtras+i.internalAdmin+i.firstYearSetup+i.exitCost,0));
+$("breakTax").textContent=anyInvalid?"N/A":money(sumBy(years,"tax"));
 
-    return;
+let message="<strong>"+inputs.provider.name+" "+inputs.plan.name+":</strong> "+(currentMonthly===null?"Monthly pricing is not available in the preset.":money(currentMonthly));
+if(currentSeats!==null&&currentSeats>inputs.users){
+const unused=currentSeats-inputs.users;
+message+=" The plan bills "+currentSeats+" seats, so you would pay for "+unused+" unused seat"+(unused===1?"":"s")+" at this team size.";
+}
+if(inputs.upgradeYear>0&&inputs.upgradePlan){
+const upgrade=providers[inputs.providerKey]&&providers[inputs.providerKey].plans[inputs.upgradePlan];
+if(upgrade)message+=" Your model upgrades to "+upgrade.name+" at the beginning of year "+inputs.upgradeYear+".";
+}
+$("resultMessage").innerHTML=message;
+$("resultMessage").className="result-message good";
 
-  }
-
-  const years =
-    calculateScenario(
-      inputs
-    );
-
-  const first =
-    years[0];
-
-  const selectedTotal =
-    years.every(
-      item =>
-        !item.invalid
-    )
-      ? years.reduce(
-          (
-            sum,
-            item
-          ) =>
-            sum +
-            item.total,
-          0
-        )
-      : null;
-
-  const currentMonthly =
-    planPrice(
-      inputs,
-      1
-    );
-
-  const currentSeats =
-    first
-      ? first.seats
-      : null;
-
-  $("resultProvider").textContent =
-    inputs.provider.name;
-
-  $("resultPlan").textContent =
-    inputs.plan.name;
-
-  $("year1").textContent =
-    first.invalid
-      ? "N/A"
-      : money(
-          first.total
-        );
-
-  $("year3").textContent =
-    years[2] &&
-    !years[2].invalid
-      ? money(
-          years[2].total
-        )
-      : "N/A";
-
-  $("year5").textContent =
-    years[4] &&
-    !years[4].invalid
-      ? money(
-          years[4].total
-        )
-      : "N/A";
-
-  $("effectiveMonthly").textContent =
-    selectedTotal === null
-      ? "N/A"
-      : money(
-          selectedTotal /
-          (
-            inputs.years *
-            12
-          )
-        );
-
-  const shock =
-    first &&
-    !first.invalid &&
-    first.total > 0 &&
-    years[years.length - 1] &&
-    !years[years.length - 1].invalid
-      ? (
-          (
-            years[years.length - 1].total -
-            first.total
-          ) /
-          first.total
-        ) * 100
-      : 0;
-
-  $("costShock").textContent =
-    percent(shock);
-
-  $("commitmentCost").textContent =
-    selectedTotal === null
-      ? "N/A"
-      : money(selectedTotal);
-
-  $("breakSubscription").textContent =
-    years.some(
-      item =>
-        item.invalid
-    )
-      ? "N/A"
-      : money(
-          years.reduce(
-            (
-              sum,
-              item
-            ) =>
-              sum +
-              item.subscription,
-            0
-          )
-        );
-
-  $("breakExtras").textContent =
-    years.some(
-      item =>
-        item.invalid
-    )
-      ? "N/A"
-      : money(
-          years.reduce(
-            (
-              sum,
-              item
-            ) =>
-              sum +
-              item.recurringExtras +
-              item.annualExtras +
-              item.internalAdmin +
-              item.firstYearSetup +
-              item.exitCost,
-            0
-          )
-        );
-
-  $("breakTax").textContent =
-    years.some(
-      item =>
-        item.invalid
-    )
-      ? "N/A"
-      : money(
-          years.reduce(
-            (
-              sum,
-              item
-            ) =>
-              sum +
-              item.tax,
-            0
-          )
-        );
-
-  let message =
-    "<strong>" +
-    inputs.provider.name +
-    " " +
-    inputs.plan.name +
-    ":</strong> " +
-    (
-      currentMonthly === null
-        ? "Monthly pricing is not available in the preset."
-        : money(currentMonthly)
-    );
-
-  if(
-    currentSeats !== null &&
-    currentSeats > inputs.users
-  ){
-
-    message +=
-      " The plan bills " +
-      currentSeats +
-      " seats, so you would pay for " +
-      (
-        currentSeats -
-        inputs.users
-      ) +
-      " unused seat" +
-      (
-        currentSeats -
-        inputs.users === 1
-          ? ""
-          : "s"
-      ) +
-      " at this team size.";
-
-  }
-
-  if(
-    inputs.upgradeYear > 0 &&
-    inputs.upgradePlan
-  ){
-
-    const upgrade =
-      providers[
-        inputs.providerKey
-      ] &&
-      providers[
-        inputs.providerKey
-      ].plans[
-        inputs.upgradePlan
-      ];
-
-    if(upgrade){
-
-      message +=
-        " Your model upgrades to " +
-        upgrade.name +
-        " at the beginning of year " +
-        inputs.upgradeYear +
-        ".";
-
-    }
-
-  }
-
-  $("resultMessage").innerHTML =
-    message;
-
-  $("resultMessage").className =
-    "result-message good";
-
-  const monthlyAnnual =
-    firstYearSubscription(
-      inputs,
-      "monthly"
-    );
-
-  const annualAnnual =
-    firstYearSubscription(
-      inputs,
-      "annual"
-    );
-
-  $("monthlyBillingAnnual").textContent =
-    monthlyAnnual === null
-      ? "N/A"
-      : money(monthlyAnnual);
-
-  $("annualBillingAnnual").textContent =
-    annualAnnual === null
-      ? "N/A"
-      : money(annualAnnual);
-
-  const difference =
-    monthlyAnnual !== null &&
-    annualAnnual !== null
-      ? monthlyAnnual -
-        annualAnnual
-      : null;
-
-  $("billingDifference").textContent =
-    difference === null
-      ? "N/A"
-      : money(
-          Math.abs(
-            difference
-          )
-        );
-
-  if(
-    difference !== null &&
-    difference > 0
-  ){
-
-    $("billingSavings").innerHTML =
-      "<strong>Annual billing saves an estimated " +
-      money(difference) +
-      " in year one</strong> compared with paying the monthly list price for 12 months.";
-
-    $("billingSavings").className =
-      "result-message good";
-
-  }else if(
-    difference !== null &&
-    difference < 0
-  ){
-
-    $("billingSavings").innerHTML =
-      "<strong>Monthly billing is lower by " +
-      money(
-        Math.abs(
-          difference
-        )
-      ) +
-      " in this model.</strong>";
-
-    $("billingSavings").className =
-      "result-message warn";
-
-  }else if(
-    difference === 0
-  ){
-
-    $("billingSavings").innerHTML =
-      "The two billing methods produce the same modeled subscription cost.";
-
-    $("billingSavings").className =
-      "result-message";
-
-  }else{
-
-    $("billingSavings").innerHTML =
-      "A monthly-versus-annual comparison is not available from the current provider pricing inputs.";
-
-    $("billingSavings").className =
-      "result-message warn";
-
-  }
-
-  renderProjection(
-    years
-  );
-
-  renderGrowth(
-    inputs
-  );
-
-  renderRanking(
-    inputs
-  );
-
-  renderUpgradeImpact(
-    inputs
-  );
-
-  const shareUrl =
-    buildShareUrl(
-      inputs
-    );
-
-  $("copyLink").dataset.url =
-    shareUrl;
-
-  $("shareMessage").innerHTML =
-    "Shareable scenario link ready.";
-
+const monthlyAnnual=firstYearSubscription(inputs,"monthly");
+const annualAnnual=firstYearSubscription(inputs,"annual");
+$("monthlyBillingAnnual").textContent=monthlyAnnual===null?"N/A":money(monthlyAnnual);
+$("annualBillingAnnual").textContent=annualAnnual===null?"N/A":money(annualAnnual);
+const difference=monthlyAnnual!==null&&annualAnnual!==null?monthlyAnnual-annualAnnual:null;
+$("billingDifference").textContent=difference===null?"N/A":money(Math.abs(difference));
+if(difference!==null&&difference>0){
+$("billingSavings").innerHTML="<strong>Annual billing saves an estimated "+money(difference)+" in year one</strong> compared with paying the monthly list price for 12 months.";
+$("billingSavings").className="result-message good";
+}else if(difference!==null&&difference<0){
+$("billingSavings").innerHTML="<strong>Monthly billing is lower by "+money(Math.abs(difference))+" in this model.</strong>";
+$("billingSavings").className="result-message warn";
+}else if(difference===0){
+$("billingSavings").innerHTML="The two billing methods produce the same modeled subscription cost.";
+$("billingSavings").className="result-message";
+}else{
+$("billingSavings").innerHTML="A monthly-versus-annual comparison is not available from the current provider pricing inputs.";
+$("billingSavings").className="result-message warn";
 }
 
-
-function renderProjection(
-  years
-){
-
-  const body =
-    $("projectionBody");
-
-  body.innerHTML =
-    "";
-
-  years.forEach(
-    item => {
-
-      if(item.invalid){
-
-        body.innerHTML += `
-          <tr>
-            <td>${item.year}</td>
-            <td>${item.rawUsers}</td>
-            <td>${item.plan ? item.plan.name : "Not available"}</td>
-            <td>—</td>
-            <td>—</td>
-            <td>Not available</td>
-            <td>Check pricing or plan limits</td>
-            <td>—</td>
-          </tr>
-        `;
-
-        return;
-
-      }
-
-      const extras =
-        item.recurringExtras +
-        item.annualExtras +
-        item.internalAdmin +
-        item.firstYearSetup +
-        item.exitCost;
-
-      body.innerHTML += `
-        <tr>
-          <td><strong>${item.year}</strong></td>
-          <td>${item.rawUsers}</td>
-          <td>${item.plan.name}</td>
-          <td>${item.seats}</td>
-          <td>${money(item.price)}</td>
-          <td>${money(item.subscription)}</td>
-          <td>${money(extras)}</td>
-          <td>${money(item.total)}</td>
-        </tr>
-      `;
-
-    }
-  );
-
+renderProjection(years);
+renderGrowth(inputs);
+renderRanking(inputs);
+renderUpgradeImpact(inputs);
+$("copyLink").dataset.url=buildShareUrl(inputs);
+$("shareMessage").innerHTML="Shareable scenario link ready.";
 }
 
-
-function renderGrowth(
-  inputs
-){
-
-  const body =
-    $("growthBody");
-
-  body.innerHTML =
-    "";
-
-  const sizes =
-    [1,3,5,10,25,50,100,250];
-
-  let firstAnnual =
-    null;
-
-  sizes.forEach(
-    size => {
-
-      const seats =
-        billableSeats(
-          inputs.providerKey,
-          inputs.planKey,
-          size
-        );
-
-      if(
-        seats === null
-      ){
-
-        body.innerHTML += `
-          <tr>
-            <td>${size}</td>
-            <td colspan="5">Not available at this team size.</td>
-          </tr>
-        `;
-
-        return;
-
-      }
-
-      const price =
-        planPrice(
-          {
-            ...inputs,
-            users:size,
-            teamGrowth:0,
-            priceIncrease:0,
-            upgradeYear:0,
-            upgradePlan:""
-          },
-          1
-        );
-
-      const monthly =
-        price === null
-          ? null
-          : (
-              seats *
-              price +
-              inputs.monthlyExtras
-            ) *
-            (
-              1 +
-              inputs.tax
-            );
-
-      const annual =
-        price === null
-          ? null
-          : (
-              (
-                seats *
-                price *
-                12
-              ) +
-              inputs.monthlyExtras *
-              12 +
-              inputs.annualExtras +
-              (
-                size === inputs.users
-                  ? inputs.oneTime
-                  : 0
-              )
-            ) *
-            (
-              1 +
-              inputs.tax
-            );
-
-      if(
-        annual !== null &&
-        firstAnnual === null
-      ){
-
-        firstAnnual =
-          annual;
-
-      }
-
-      const shock =
-        firstAnnual !== null &&
-        annual !== null &&
-        firstAnnual > 0
-          ? (
-              (
-                annual -
-                firstAnnual
-              ) /
-              firstAnnual
-            ) * 100
-          : 0;
-
-      const effective =
-        monthly !== null
-          ? monthly / size
-          : null;
-
-      body.innerHTML += `
-        <tr>
-          <td><strong>${size}</strong></td>
-          <td>${seats}</td>
-          <td>${monthly === null ? "N/A" : money(monthly)}</td>
-          <td>${annual === null ? "N/A" : money(annual)}</td>
-          <td>${effective === null ? "N/A" : money(effective)}</td>
-          <td>${percent(shock)}</td>
-        </tr>
-      `;
-
-    }
-  );
-
+function renderProjection(years){
+const body=$("projectionBody");
+body.innerHTML="";
+years.forEach(item=>{
+if(item.invalid){
+body.innerHTML+=`<tr><td>${item.year}</td><td>${item.rawUsers}</td><td>${item.plan?item.plan.name:"Not available"}</td><td>—</td><td>—</td><td>Not available</td><td>Check pricing or plan limits</td><td>—</td></tr>`;
+return;
+}
+const extras=item.recurringExtras+item.annualExtras+item.internalAdmin+item.firstYearSetup+item.exitCost;
+body.innerHTML+=`<tr><td><strong>${item.year}</strong></td><td>${item.rawUsers}</td><td>${item.plan.name}</td><td>${item.seats}</td><td>${money(item.price)}</td><td>${money(item.subscription)}</td><td>${money(extras)}</td><td>${money(item.total)}</td></tr>`;
+});
 }
 
-
-function renderUpgradeImpact(
-  inputs
-){
-
-  const current =
-    inputs.plan;
-
-  $("upgradeCurrentPlan").textContent =
-    current
-      ? current.name
-      : "—";
-
-  if(
-    !inputs.upgradeYear ||
-    !inputs.upgradePlan
-  ){
-
-    $("upgradeTargetPlan").textContent =
-      "None";
-
-    $("upgradeImpact").textContent =
-      "$0";
-
-    return;
-
-  }
-
-  const target =
-    providers[
-      inputs.providerKey
-    ] &&
-    providers[
-      inputs.providerKey
-    ].plans[
-      inputs.upgradePlan
-    ];
-
-  if(!target){
-
-    $("upgradeTargetPlan").textContent =
-      "N/A";
-
-    $("upgradeImpact").textContent =
-      "N/A";
-
-    return;
-
-  }
-
-  $("upgradeTargetPlan").textContent =
-    target.name;
-
-  const baselineInputs = {
-    ...inputs,
-    upgradeYear:0,
-    upgradePlan:""
-  };
-
-  const upgradedInputs = {
-    ...inputs
-  };
-
-  const baseline =
-    calculateScenario(
-      baselineInputs
-    );
-
-  const upgraded =
-    calculateScenario(
-      upgradedInputs
-    );
-
-  if(
-    baseline.some(
-      item =>
-        item.invalid
-    ) ||
-    upgraded.some(
-      item =>
-        item.invalid
-    )
-  ){
-
-    $("upgradeImpact").textContent =
-      "N/A";
-
-    return;
-
-  }
-
-  const baselineTotal =
-    baseline.reduce(
-      (
-        sum,
-        item
-      ) =>
-        sum +
-        item.subscription,
-      0
-    );
-
-  const upgradedTotal =
-    upgraded.reduce(
-      (
-        sum,
-        item
-      ) =>
-        sum +
-        item.subscription,
-      0
-    );
-
-  const impact =
-    Math.max(
-      0,
-      upgradedTotal -
-      baselineTotal
-    );
-
-  $("upgradeImpact").textContent =
-    money(impact);
-
+function renderGrowth(inputs){
+const body=$("growthBody");
+body.innerHTML="";
+const sizes=[1,3,5,10,25,50,100,250];
+let firstAnnual=null;
+sizes.forEach(size=>{
+const seats=billableSeats(inputs.providerKey,inputs.planKey,size);
+if(seats===null){
+body.innerHTML+=`<tr><td>${size}</td><td colspan="5">Not available at this team size.</td></tr>`;
+return;
+}
+const price=planPrice({...inputs,users:size,teamGrowth:0,priceIncrease:0,upgradeYear:0,upgradePlan:""},1);
+const monthly=price===null?null:(seats*price+inputs.monthlyExtras)*(1+inputs.tax);
+const annual=price===null?null:((seats*price*12)+inputs.monthlyExtras*12+inputs.annualExtras+(size===inputs.users?inputs.oneTime:0))*(1+inputs.tax);
+if(annual!==null&&firstAnnual===null)firstAnnual=annual;
+const shock=firstAnnual!==null&&annual!==null&&firstAnnual>0?((annual-firstAnnual)/firstAnnual)*100:0;
+const effective=monthly!==null?monthly/size:null;
+body.innerHTML+=`<tr><td><strong>${size}</strong></td><td>${seats}</td><td>${monthly===null?"N/A":money(monthly)}</td><td>${annual===null?"N/A":money(annual)}</td><td>${effective===null?"N/A":money(effective)}</td><td>${percent(shock)}</td></tr>`;
+});
 }
 
-
-function providerFit(
-  inputs,
-  providerKey
-){
-
-  const provider =
-    providers[providerKey];
-
-  if(!provider)
-    return {
-      fit:false,
-      reason:"Provider unavailable."
-    };
-
-  let planKey =
-    null;
-
-  const plans =
-    Object.entries(
-      provider.plans
-    );
-
-  for(
-    const [
-      key,
-      plan
-    ]
-    of plans
-  ){
-
-    if(
-      plan.free &&
-      plan.maxUsers &&
-      inputs.users > plan.maxUsers
-    ){
-
-      continue;
-
-    }
-
-    if(
-      plan.maxUsers &&
-      inputs.users > plan.maxUsers
-    ){
-
-      continue;
-
-    }
-
-    planKey =
-      key;
-
-    break;
-
-  }
-
-  if(!planKey){
-
-    return {
-      fit:false,
-      reason:"Team size exceeds modeled provider limits."
-    };
-
-  }
-
-  return {
-    fit:true,
-    planKey,
-    plan:
-      provider.plans[
-        planKey
-      ]
-  };
-
+function renderUpgradeImpact(inputs){
+$("upgradeCurrentPlan").textContent=inputs.plan?inputs.plan.name:"—";
+if(!inputs.upgradeYear||!inputs.upgradePlan){
+$("upgradeTargetPlan").textContent="None";
+$("upgradeImpact").textContent="$0";
+return;
+}
+const target=providers[inputs.providerKey]&&providers[inputs.providerKey].plans[inputs.upgradePlan];
+if(!target){
+$("upgradeTargetPlan").textContent="N/A";
+$("upgradeImpact").textContent="N/A";
+return;
+}
+$("upgradeTargetPlan").textContent=target.name;
+const baseline=calculateScenario({...inputs,upgradeYear:0,upgradePlan:""});
+const upgraded=calculateScenario({...inputs});
+if(baseline.some(i=>i.invalid)||upgraded.some(i=>i.invalid)){
+$("upgradeImpact").textContent="N/A";
+return;
+}
+$("upgradeImpact").textContent=money(Math.max(0,sumBy(upgraded,"subscription")-sumBy(baseline,"subscription")));
 }
 
-
-function renderRanking(
-  inputs
-){
-
-  const body =
-    $("rankingBody");
-
-  body.innerHTML =
-    "";
-
-  const results = [];
-
-  Object.keys(
-    providers
-  )
-  .filter(
-    key =>
-      key !== "custom"
-  )
-  .forEach(
-    key => {
-
-      const fit =
-        providerFit(
-          inputs,
-          key
-        );
-
-      if(!fit.fit){
-
-        results.push({
-
-          key,
-          provider:
-            providers[key],
-
-          fit:false,
-
-          reason:
-            fit.reason
-
-        });
-
-        return;
-
-      }
-
-      const providerInputs = {
-        ...inputs,
-
-        providerKey:key,
-
-        provider:
-          providers[key],
-
-        planKey:
-          fit.planKey,
-
-        plan:
-          fit.plan
-
-      };
-
-      const years =
-        calculateScenario(
-          providerInputs
-        );
-
-      const invalid =
-        years.some(
-          item =>
-            item.invalid
-        );
-
-      if(invalid){
-
-        results.push({
-
-          key,
-          provider:
-            providers[key],
-
-          fit:false,
-
-          reason:
-            "Current pricing inputs do not support this billing method."
-
-        });
-
-        return;
-
-      }
-
-      const total =
-        years.reduce(
-          (
-            sum,
-            item
-          ) =>
-            sum +
-            item.total,
-          0
-        );
-
-      const monthly =
-        planPrice(
-          providerInputs,
-          1
-        );
-
-      results.push({
-
-        key,
-
-        provider:
-          providers[key],
-
-        fit:true,
-
-        plan:
-          fit.plan,
-
-        planKey:
-          fit.planKey,
-
-        total,
-
-        year1:
-          years[0].total,
-
-        monthly,
-
-        reason:
-          reasonFor(
-            providerInputs
-          )
-
-      });
-
-    }
-  );
-
-  const valid =
-    results
-      .filter(
-        item =>
-          item.fit
-      )
-      .sort(
-        (
-          a,
-          b
-        ) =>
-          a.total -
-          b.total
-      );
-
-  const invalid =
-    results
-      .filter(
-        item =>
-          !item.fit
-      );
-
-  const ordered =
-    [
-      ...valid,
-      ...invalid
-    ];
-
-  ordered.forEach(
-    (
-      item,
-      index
-    ) => {
-
-      if(!item.fit){
-
-        body.innerHTML += `
-          <tr>
-            <td>—</td>
-            <td><strong>${item.provider.name}</strong></td>
-            <td>—</td>
-            <td>—</td>
-            <td>—</td>
-            <td>—</td>
-            <td><span class="status na">${escapeHtml(item.reason)}</span></td>
-          </tr>
-        `;
-
-        return;
-
-      }
-
-      body.innerHTML += `
-        <tr>
-          <td><strong>${index + 1}</strong></td>
-          <td><strong>${item.provider.name}</strong></td>
-          <td>${item.plan.name}</td>
-          <td>${item.monthly === null ? "N/A" : money(item.monthly)}</td>
-          <td>${money(item.year1)}</td>
-          <td>${money(item.total)}</td>
-          <td><span class="status">${escapeHtml(item.reason)}</span></td>
-        </tr>
-      `;
-
-    }
-  );
-
+function providerFit(inputs,providerKey){
+const provider=providers[providerKey];
+if(!provider)return{fit:false,reason:"Provider unavailable."};
+let planKey=null;
+for(const[key,plan]of Object.entries(provider.plans)){
+if(plan.free&&plan.maxUsers&&inputs.users>plan.maxUsers)continue;
+if(plan.maxUsers&&inputs.users>plan.maxUsers)continue;
+planKey=key;
+break;
+}
+if(!planKey)return{fit:false,reason:"Team size exceeds modeled provider limits."};
+return{fit:true,planKey,plan:provider.plans[planKey]};
 }
 
-
-function reasonFor(
-  inputs
-){
-
-  if(
-    inputs.plan &&
-    inputs.plan.free
-  ){
-
-    return "Free";
-
-  }
-
-  if(
-    inputs.providerKey === "monday"
-  ){
-
-    return inputs.users < 3
-      ? "3-seat minimum"
-      : "Seat-based";
-
-  }
-
-  if(
-    inputs.providerKey === "zoho"
-  ){
-
-    return "Flexible tiers";
-
-  }
-
-  if(
-    inputs.providerKey === "hubspot"
-  ){
-
-    return "Tiered plans";
-
-  }
-
-  if(
-    inputs.providerKey === "freshsales"
-  ){
-
-    return "Tiered plans";
-
-  }
-
-  if(
-    inputs.providerKey === "pipedrive"
-  ){
-
-    return "Tiered plans";
-
-  }
-
-  return "Modeled fit";
-
+function renderRanking(inputs){
+const body=$("rankingBody");
+body.innerHTML="";
+const results=[];
+Object.keys(providers).filter(key=>key!=="custom").forEach(key=>{
+const fit=providerFit(inputs,key);
+if(!fit.fit){
+results.push({key,provider:providers[key],fit:false,reason:fit.reason});
+return;
+}
+/* typed prices only apply to the selected provider's selected plan */
+const providerInputs={...inputs,providerKey:key,provider:providers[key],planKey:fit.planKey,plan:fit.plan,useTyped:key===inputs.providerKey&&fit.planKey===inputs.planKey};
+const years=calculateScenario(providerInputs);
+if(years.some(i=>i.invalid)){
+results.push({key,provider:providers[key],fit:false,reason:"Current pricing inputs do not support this billing method."});
+return;
+}
+results.push({key,provider:providers[key],fit:true,plan:fit.plan,planKey:fit.planKey,total:sumBy(years,"total"),year1:years[0].total,monthly:planPrice(providerInputs,1),reason:reasonFor(providerInputs)});
+});
+const valid=results.filter(i=>i.fit).sort((a,b)=>a.total-b.total);
+const invalid=results.filter(i=>!i.fit);
+[...valid,...invalid].forEach((item,index)=>{
+if(!item.fit){
+body.innerHTML+=`<tr><td>—</td><td><strong>${item.provider.name}</strong></td><td>—</td><td>—</td><td>—</td><td>—</td><td><span class="status na">${escapeHtml(item.reason)}</span></td></tr>`;
+return;
+}
+body.innerHTML+=`<tr><td><strong>${index+1}</strong></td><td><strong>${item.provider.name}</strong></td><td>${item.plan.name}</td><td>${item.monthly===null?"N/A":money(item.monthly)}</td><td>${money(item.year1)}</td><td>${money(item.total)}</td><td><span class="status">${escapeHtml(item.reason)}</span></td></tr>`;
+});
 }
 
-
-function escapeHtml(
-  value
-){
-
-  return String(value)
-    .replace(
-      /&/g,
-      "&amp;"
-    )
-    .replace(
-      /</g,
-      "&lt;"
-    )
-    .replace(
-      />/g,
-      "&gt;"
-    )
-    .replace(
-      /"/g,
-      "&quot;"
-    )
-    .replace(
-      /'/g,
-      "&#039;"
-    );
-
+function reasonFor(inputs){
+if(inputs.plan&&inputs.plan.free)return"Free";
+if(inputs.providerKey==="monday")return inputs.users<3?"3-seat minimum":"Seat-based";
+if(inputs.providerKey==="zoho")return"Flexible tiers";
+if(inputs.providerKey==="hubspot")return"Tiered plans";
+if(inputs.providerKey==="freshsales")return"Tiered plans";
+if(inputs.providerKey==="pipedrive")return"Tiered plans";
+return"Modeled fit";
 }
 
-
-function buildShareUrl(
-  inputs
-){
-
-  const params =
-    new URLSearchParams();
-
-  const state = {
-
-    provider:
-      inputs.providerKey,
-
-    plan:
-      inputs.planKey,
-
-    users:
-      inputs.users,
-
-    billing:
-      inputs.billing,
-
-    years:
-      inputs.years,
-
-    monthlyPrice:
-      inputs.monthlyPrice,
-
-    annualPrice:
-      inputs.annualPrice,
-
-    tax:
-      inputs.tax * 100,
-
-    monthlyExtras:
-      inputs.monthlyExtras,
-
-    annualExtras:
-      inputs.annualExtras,
-
-    oneTime:
-      inputs.oneTime,
-
-    teamGrowth:
-      inputs.teamGrowth * 100,
-
-    priceIncrease:
-      inputs.priceIncrease * 100,
-
-    exitReserve:
-      inputs.exitReserve,
-
-    setupHours:
-      inputs.setupHours,
-
-    hourlyRate:
-      inputs.hourlyRate,
-
-    adminHours:
-      inputs.adminHours,
-
-    oldOverlapMonths:
-      inputs.oldOverlapMonths,
-
-    oldCrmCost:
-      inputs.oldCrmCost,
-
-    upgradeYear:
-      inputs.upgradeYear,
-
-    upgradePlan:
-      inputs.upgradePlan,
-
-    upgradeReason:
-      inputs.upgradeReason
-
-  };
-
-  Object.entries(
-    state
-  ).forEach(
-    (
-      [
-        key,
-        value
-      ]
-    ) => {
-
-      if(
-        value !== "" &&
-        value !== null &&
-        value !== undefined
-      ){
-
-        params.set(
-          key,
-          value
-        );
-
-      }
-
-    }
-  );
-
-  return (
-    location.origin +
-    location.pathname +
-    "?" +
-    params.toString()
-  );
-
+function escapeHtml(value){
+return String(value).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#039;");
 }
 
+/* Scenario state used for share links and saved scenarios.
+   Price fields are stored as typed so an empty monthly price stays empty. */
+function scenarioState(inputs){
+return{
+provider:inputs.providerKey,
+plan:inputs.planKey,
+users:inputs.users,
+billing:inputs.billing,
+years:inputs.years,
+monthlyPrice:inputs.monthlyPriceRaw,
+annualPrice:inputs.annualPriceRaw,
+tax:inputs.tax*100,
+monthlyExtras:inputs.monthlyExtras,
+annualExtras:inputs.annualExtras,
+oneTime:inputs.oneTime,
+teamGrowth:inputs.teamGrowth*100,
+priceIncrease:inputs.priceIncrease*100,
+exitReserve:inputs.exitReserve,
+setupHours:inputs.setupHours,
+hourlyRate:inputs.hourlyRate,
+adminHours:inputs.adminHours,
+oldOverlapMonths:inputs.oldOverlapMonths,
+oldCrmCost:inputs.oldCrmCost,
+upgradeYear:inputs.upgradeYear,
+upgradePlan:inputs.upgradePlan,
+upgradeReason:inputs.upgradeReason
+};
+}
+
+function buildShareUrl(inputs){
+const params=new URLSearchParams();
+Object.entries(scenarioState(inputs)).forEach(([key,value])=>{
+if(value!==""&&value!==null&&value!==undefined)params.set(key,value);
+});
+return location.origin+location.pathname+"?"+params.toString();
+}
 
 function allInputIds(){
-
-  return [
-
-    "provider",
-    "plan",
-    "users",
-    "billing",
-    "monthlyPrice",
-    "annualPrice",
-    "tax",
-    "years",
-    "monthlyExtras",
-    "annualExtras",
-    "oneTime",
-    "teamGrowth",
-    "priceIncrease",
-    "exitReserve",
-    "setupHours",
-    "hourlyRate",
-    "adminHours",
-    "oldOverlapMonths",
-    "oldCrmCost",
-    "upgradeYear",
-    "upgradePlan",
-    "upgradeReason"
-
-  ];
-
+return["provider","plan","users","billing","monthlyPrice","annualPrice","tax","years","monthlyExtras","annualExtras","oneTime","teamGrowth","priceIncrease","exitReserve","setupHours","hourlyRate","adminHours","oldOverlapMonths","oldCrmCost","upgradeYear","upgradePlan","upgradeReason"];
 }
 
+const STORE_KEY="saasrealcost_crm_scenarios";
+
+function readSaved(){
+try{return JSON.parse(localStorage.getItem(STORE_KEY)||"[]");}
+catch(error){return[];}
+}
 
 function saveScenario(){
-
-  const inputs =
-    readInputs();
-
-  let saved = [];
-
-  try{
-
-    saved =
-      JSON.parse(
-        localStorage.getItem(
-          "saasrealcost_crm_scenarios"
-        ) || "[]"
-      );
-
-  }catch(error){
-
-    saved = [];
-
-  }
-
-  const id =
-    Date.now().toString();
-
-  const name =
-    inputs.provider.name +
-    " — " +
-    inputs.plan.name +
-    " — " +
-    inputs.users +
-    " people";
-
-  saved.push({
-
-    id,
-
-    name,
-
-    state:{
-
-      provider:
-        inputs.providerKey,
-
-      plan:
-        inputs.planKey,
-
-      users:
-        inputs.users,
-
-      billing:
-        inputs.billing,
-
-      years:
-        inputs.years,
-
-      monthlyPrice:
-        inputs.monthlyPrice,
-
-      annualPrice:
-        inputs.annualPrice,
-
-      tax:
-        inputs.tax * 100,
-
-      monthlyExtras:
-        inputs.monthlyExtras,
-
-      annualExtras:
-        inputs.annualExtras,
-
-      oneTime:
-        inputs.oneTime,
-
-      teamGrowth:
-        inputs.teamGrowth * 100,
-
-      priceIncrease:
-        inputs.priceIncrease * 100,
-
-      exitReserve:
-        inputs.exitReserve,
-
-      setupHours:
-        inputs.setupHours,
-
-      hourlyRate:
-        inputs.hourlyRate,
-
-      adminHours:
-        inputs.adminHours,
-
-      oldOverlapMonths:
-        inputs.oldOverlapMonths,
-
-      oldCrmCost:
-        inputs.oldCrmCost,
-
-      upgradeYear:
-        inputs.upgradeYear,
-
-      upgradePlan:
-        inputs.upgradePlan,
-
-      upgradeReason:
-        inputs.upgradeReason
-
-    }
-
-  });
-
-  localStorage.setItem(
-    "saasrealcost_crm_scenarios",
-    JSON.stringify(saved)
-  );
-
-  renderSaved();
-
+const inputs=readInputs();
+const saved=readSaved();
+saved.push({id:Date.now().toString(),name:inputs.provider.name+" — "+inputs.plan.name+" — "+inputs.users+" people",state:scenarioState(inputs)});
+try{localStorage.setItem(STORE_KEY,JSON.stringify(saved));}catch(error){}
+renderSaved();
 }
-
 
 function renderSaved(){
-
-  const box =
-    $("savedScenarios");
-
-  let saved = [];
-
-  try{
-
-    saved =
-      JSON.parse(
-        localStorage.getItem(
-          "saasrealcost_crm_scenarios"
-        ) || "[]"
-      );
-
-  }catch(error){
-
-    saved = [];
-
-  }
-
-  if(
-    saved.length === 0
-  ){
-
-    box.textContent =
-      "No saved scenarios yet.";
-
-    return;
-
-  }
-
-  box.innerHTML =
-    "";
-
-  saved.forEach(
-    item => {
-
-      const row =
-        document.createElement(
-          "div"
-        );
-
-      row.className =
-        "saved-item";
-
-      const name =
-        document.createElement(
-          "div"
-        );
-
-      name.className =
-        "saved-name";
-
-      name.textContent =
-        item.name;
-
-      const actions =
-        document.createElement(
-          "div"
-        );
-
-      actions.className =
-        "saved-actions";
-
-      const load =
-        document.createElement(
-          "button"
-        );
-
-      load.className =
-        "small-btn";
-
-      load.type =
-        "button";
-
-      load.textContent =
-        "Load";
-
-      load.addEventListener(
-        "click",
-        () =>
-          loadSaved(
-            item.id
-          )
-      );
-
-      const del =
-        document.createElement(
-          "button"
-        );
-
-      del.className =
-        "small-btn";
-
-      del.type =
-        "button";
-
-      del.textContent =
-        "Delete";
-
-      del.addEventListener(
-        "click",
-        () =>
-          deleteSaved(
-            item.id
-          )
-      );
-
-      actions.appendChild(
-        load
-      );
-
-      actions.appendChild(
-        del
-      );
-
-      row.appendChild(
-        name
-      );
-
-      row.appendChild(
-        actions
-      );
-
-      box.appendChild(
-        row
-      );
-
-    }
-  );
-
+const box=$("savedScenarios");
+const saved=readSaved();
+if(saved.length===0){
+box.textContent="No saved scenarios yet.";
+return;
+}
+box.innerHTML="";
+saved.forEach(item=>{
+const row=document.createElement("div");
+row.className="saved-item";
+const name=document.createElement("div");
+name.className="saved-name";
+name.textContent=item.name;
+const actions=document.createElement("div");
+actions.className="saved-actions";
+const load=document.createElement("button");
+load.className="small-btn";
+load.type="button";
+load.textContent="Load";
+load.addEventListener("click",()=>loadSaved(item.id));
+const del=document.createElement("button");
+del.className="small-btn";
+del.type="button";
+del.textContent="Delete";
+del.addEventListener("click",()=>deleteSaved(item.id));
+actions.appendChild(load);
+actions.appendChild(del);
+row.appendChild(name);
+row.appendChild(actions);
+box.appendChild(row);
+});
 }
 
-
-function applyState(
-  state
-){
-
-  if(
-    !state ||
-    !providers[
-      state.provider
-    ]
-  ){
-
-    return;
-
-  }
-
-  $("provider").value =
-    state.provider;
-
-  fillPlans();
-
-  if(
-    providers[
-      state.provider
-    ].plans[
-      state.plan
-    ]
-  ){
-
-    $("plan").value =
-      state.plan;
-
-  }
-
-  allInputIds().forEach(
-    id => {
-
-      if(
-        state[id] !== undefined &&
-        $(id)
-      ){
-
-        $(id).value =
-          state[id];
-
-      }
-
-    }
-  );
-
-  fillUpgradePlans();
-
-  if(
-    state.upgradePlan &&
-    providers[
-      state.provider
-    ] &&
-    providers[
-      state.provider
-    ].plans[
-      state.upgradePlan
-    ]
-  ){
-
-    const allowed =
-      Array.from(
-        $("upgradePlan").options
-      ).some(
-        option =>
-          option.value ===
-          state.upgradePlan
-      );
-
-    if(allowed){
-
-      $("upgradePlan").value =
-        state.upgradePlan;
-
-    }
-
-  }
-
-  const plan =
-    currentPlan();
-
-  $("planNote").innerHTML =
-    plan.plan
-      ? plan.plan.note +
-        (
-          plan.providerKey !== "custom"
-            ? ' <a href="' +
-              plan.provider.pricingUrl +
-              '" target="_blank" rel="noopener">Verify provider pricing →</a>'
-            : ""
-        )
-      : "";
-
-  calculate();
-
+function applyState(state){
+if(!state||!providers[state.provider])return;
+$("provider").value=state.provider;
+fillPlans();
+if(providers[state.provider].plans[state.plan])$("plan").value=state.plan;
+allInputIds().forEach(id=>{
+if(state[id]!==undefined&&$(id))$(id).value=state[id];
+});
+fillUpgradePlans();
+if(state.upgradePlan&&providers[state.provider].plans[state.upgradePlan]){
+const allowed=Array.from($("upgradePlan").options).some(o=>o.value===state.upgradePlan);
+if(allowed)$("upgradePlan").value=state.upgradePlan;
 }
-
+const plan=currentPlan();
+$("planNote").innerHTML=plan.plan?plan.plan.note+(plan.providerKey!=="custom"?' <a href="'+plan.provider.pricingUrl+'" target="_blank" rel="noopener">Verify provider pricing →</a>':""):"";
+calculate();
+}
 
 function loadFromUrl(){
-
-  const params =
-    new URLSearchParams(
-      location.search
-    );
-
-  if(
-    !params.has("provider")
-  ){
-
-    fillPlans();
-
-    return;
-
-  }
-
-  const state = {};
-
-  allInputIds().forEach(
-    id => {
-
-      if(
-        params.has(id)
-      ){
-
-        state[id] =
-          params.get(id);
-
-      }
-
-    }
-  );
-
-  if(
-    !providers[
-      state.provider
-    ]
-  ){
-
-    fillPlans();
-
-    return;
-
-  }
-
-  applyState(
-    state
-  );
-
+const params=new URLSearchParams(location.search);
+if(!params.has("provider")){
+fillPlans();
+return;
+}
+const state={};
+allInputIds().forEach(id=>{
+if(params.has(id))state[id]=params.get(id);
+});
+if(!providers[state.provider]){
+fillPlans();
+return;
+}
+applyState(state);
 }
 
-
-function loadSaved(
-  id
-){
-
-  let saved = [];
-
-  try{
-
-    saved =
-      JSON.parse(
-        localStorage.getItem(
-          "saasrealcost_crm_scenarios"
-        ) || "[]"
-      );
-
-  }catch(error){
-
-    saved = [];
-
-  }
-
-  const item =
-    saved.find(
-      scenario =>
-        scenario.id === id
-    );
-
-  if(item){
-
-    applyState(
-      item.state
-    );
-
-    document
-      .getElementById(
-        "calculator"
-      )
-      .scrollIntoView({
-        behavior:"smooth"
-      });
-
-  }
-
+function loadSaved(id){
+const item=readSaved().find(s=>s.id===id);
+if(item){
+applyState(item.state);
+document.getElementById("calculator").scrollIntoView({behavior:"smooth"});
+}
 }
 
-
-function deleteSaved(
-  id
-){
-
-  let saved = [];
-
-  try{
-
-    saved =
-      JSON.parse(
-        localStorage.getItem(
-          "saasrealcost_crm_scenarios"
-        ) || "[]"
-      );
-
-  }catch(error){
-
-    saved = [];
-
-  }
-
-  saved =
-    saved.filter(
-      item =>
-        item.id !== id
-    );
-
-  localStorage.setItem(
-    "saasrealcost_crm_scenarios",
-    JSON.stringify(saved)
-  );
-
-  renderSaved();
-
+function deleteSaved(id){
+const saved=readSaved().filter(item=>item.id!==id);
+try{localStorage.setItem(STORE_KEY,JSON.stringify(saved));}catch(error){}
+renderSaved();
 }
 
-
-function csvEscape(
-  value
-){
-
-  const text =
-    String(value);
-
-  if(
-    text.includes(",") ||
-    text.includes('"') ||
-    text.includes("\n")
-  ){
-
-    return '"' +
-      text.replace(
-        /"/g,
-        '""'
-      ) +
-      '"';
-
-  }
-
-  return text;
-
+function csvEscape(value){
+const text=String(value);
+if(text.includes(",")||text.includes('"')||text.includes("\n"))return'"'+text.replace(/"/g,'""')+'"';
+return text;
 }
-
 
 function downloadCsv(){
-
-  const inputs =
-    readInputs();
-
-  const years =
-    calculateScenario(
-      inputs
-    );
-
-  const rows = [
-
-    [
-      "SaaSRealCost CRM Cost Calculator"
-    ],
-
-    [
-      "Provider",
-      inputs.provider.name
-    ],
-
-    [
-      "Plan",
-      inputs.plan.name
-    ],
-
-    [
-      "People",
-      inputs.users
-    ],
-
-    [
-      "Billing",
-      inputs.billing
-    ],
-
-    [
-      "Projection years",
-      inputs.years
-    ],
-
-    [
-      "Annual team growth",
-      percent(
-        inputs.teamGrowth * 100
-      )
-    ],
-
-    [
-      "Annual price increase",
-      percent(
-        inputs.priceIncrease * 100
-      )
-    ],
-
-    [
-      "Upgrade year",
-      inputs.upgradeYear || "None"
-    ],
-
-    [
-      "Upgrade plan",
-      inputs.upgradePlan || "None"
-    ],
-
-    [],
-
-    [
-      "Year",
-      "People",
-      "Plan",
-      "Billable seats",
-      "Price per seat",
-      "Subscription",
-      "Extras and other costs",
-      "Tax",
-      "Total"
-    ]
-
-  ];
-
-  years.forEach(
-    (
-      item,
-      index
-    ) => {
-
-      if(
-        item.invalid
-      ){
-
-        rows.push([
-          index + 1,
-          item.rawUsers,
-          item.plan
-            ? item.plan.name
-            : "Not available",
-          "Not available",
-          "",
-          "",
-          "",
-          "",
-          ""
-        ]);
-
-        return;
-
-      }
-
-      const extras =
-        item.recurringExtras +
-        item.annualExtras +
-        item.internalAdmin +
-        item.firstYearSetup +
-        item.exitCost;
-
-      rows.push([
-
-        index + 1,
-
-        item.rawUsers,
-
-        item.plan.name,
-
-        item.seats,
-
-        item.price.toFixed(2),
-
-        item.subscription.toFixed(2),
-
-        extras.toFixed(2),
-
-        item.tax.toFixed(2),
-
-        item.total.toFixed(2)
-
-      ]);
-
-    }
-  );
-
-  const csv =
-    rows
-      .map(
-        row =>
-          row
-            .map(
-              csvEscape
-            )
-            .join(",")
-      )
-      .join("\n");
-
-  const blob =
-    new Blob(
-      [csv],
-      {
-        type:
-          "text/csv;charset=utf-8;"
-      }
-    );
-
-  const url =
-    URL.createObjectURL(
-      blob
-    );
-
-  const link =
-    document.createElement(
-      "a"
-    );
-
-  link.href =
-    url;
-
-  link.download =
-    "saasrealcost-crm-cost-scenario.csv";
-
-  document.body.appendChild(
-    link
-  );
-
-  link.click();
-
-  link.remove();
-
-  URL.revokeObjectURL(
-    url
-  );
-
+const inputs=readInputs();
+const years=calculateScenario(inputs);
+const rows=[
+["SaaSRealCost CRM Cost Calculator"],
+["Provider",inputs.provider.name],
+["Plan",inputs.plan.name],
+["People",inputs.users],
+["Billing",inputs.billing],
+["Projection years",inputs.years],
+["Annual team growth",percent(inputs.teamGrowth*100)],
+["Annual price increase",percent(inputs.priceIncrease*100)],
+["Upgrade year",inputs.upgradeYear||"None"],
+["Upgrade plan",inputs.upgradePlan||"None"],
+[],
+["Year","People","Plan","Billable seats","Price per seat","Subscription","Extras and other costs","Tax","Total"]
+];
+years.forEach((item,index)=>{
+if(item.invalid){
+rows.push([index+1,item.rawUsers,item.plan?item.plan.name:"Not available","Not available","","","","",""]);
+return;
+}
+const extras=item.recurringExtras+item.annualExtras+item.internalAdmin+item.firstYearSetup+item.exitCost;
+rows.push([index+1,item.rawUsers,item.plan.name,item.seats,item.price.toFixed(2),item.subscription.toFixed(2),extras.toFixed(2),item.tax.toFixed(2),item.total.toFixed(2)]);
+});
+const csv=rows.map(row=>row.map(csvEscape).join(",")).join("\n");
+const blob=new Blob([csv],{type:"text/csv;charset=utf-8;"});
+const url=URL.createObjectURL(blob);
+const link=document.createElement("a");
+link.href=url;
+link.download="saasrealcost-crm-cost-scenario.csv";
+document.body.appendChild(link);
+link.click();
+link.remove();
+URL.revokeObjectURL(url);
 }
 
-
-$("provider").addEventListener(
-  "change",
-  function(){
-
-    fillPlans();
-
-  }
-);
-
-
-$("plan").addEventListener(
-  "change",
-  function(){
-
-    fillPresetPrices();
-    fillUpgradePlans();
-
-  }
-);
-
-
-$("upgradeYear").addEventListener(
-  "change",
-  calculate
-);
-
-
-$("upgradePlan").addEventListener(
-  "change",
-  calculate
-);
-
-
-$("upgradeReason").addEventListener(
-  "change",
-  calculate
-);
-
-
-allInputIds().forEach(
-  id => {
-
-    const element =
-      $(id);
-
-    if(!element)
-      return;
-
-    element.addEventListener(
-      "input",
-      calculate
-    );
-
-    element.addEventListener(
-      "change",
-      calculate
-    );
-
-  }
-);
-
-
-$("saveScenario").addEventListener(
-  "click",
-  saveScenario
-);
-
-
-$("copyLink").addEventListener(
-  "click",
-  async function(){
-
-    const url =
-      this.dataset.url ||
-      location.href;
-
-    try{
-
-      await navigator.clipboard.writeText(
-        url
-      );
-
-      this.textContent =
-        "Copied";
-
-      setTimeout(
-        () => {
-
-          this.textContent =
-            "Copy share link";
-
-        },
-        1400
-      );
-
-    }catch(error){
-
-      prompt(
-        "Copy this share link:",
-        url
-      );
-
-    }
-
-  }
-);
-
-
-$("downloadCsv").addEventListener(
-  "click",
-  downloadCsv
-);
-
-
-$("printPage").addEventListener(
-  "click",
-  () =>
-    window.print()
-);
-
-
-$("reset").addEventListener(
-  "click",
-  function(){
-
-    const defaults = {
-
-      provider:"pipedrive",
-
-      plan:"lite",
-
-      users:"5",
-
-      billing:"annual",
-
-      years:"3",
-
-      monthlyPrice:"24",
-
-      annualPrice:"14",
-
-      tax:"0",
-
-      monthlyExtras:"0",
-
-      annualExtras:"0",
-
-      oneTime:"0",
-
-      teamGrowth:"0",
-
-      priceIncrease:"0",
-
-      exitReserve:"0",
-
-      setupHours:"0",
-
-      hourlyRate:"0",
-
-      adminHours:"0",
-
-      oldOverlapMonths:"0",
-
-      oldCrmCost:"0",
-
-      upgradeYear:"0",
-
-      upgradePlan:"",
-
-      upgradeReason:"growth"
-
-    };
-
-    applyState(
-      defaults
-    );
-
-    history.replaceState(
-      null,
-      "",
-      location.pathname
-    );
-
-  }
-);
-
-
-$("menuButton").addEventListener(
-  "click",
-  function(){
-
-    const panel =
-      $("menuPanel");
-
-    const open =
-      panel.classList.toggle(
-        "open"
-      );
-
-    this.setAttribute(
-      "aria-expanded",
-      open
-        ? "true"
-        : "false"
-    );
-
-    this.textContent =
-      open
-        ? "✕"
-        : "☰";
-
-    document.body.classList.toggle(
-      "menu-open",
-      open
-    );
-
-  }
-);
-
-
-document
-  .querySelectorAll(
-    "#menuPanel a"
-  )
-  .forEach(
-    link => {
-
-      link.addEventListener(
-        "click",
-        () => {
-
-          $("menuPanel")
-            .classList.remove(
-              "open"
-            );
-
-          $("menuButton")
-            .setAttribute(
-              "aria-expanded",
-              "false"
-            );
-
-          $("menuButton").textContent =
-            "☰";
-
-          document.body.classList.remove(
-            "menu-open"
-          );
-
-        }
-      );
-
-    }
-  );
-
+$("provider").addEventListener("change",function(){fillPlans();});
+$("plan").addEventListener("change",function(){fillPresetPrices();fillUpgradePlans();});
+$("upgradeYear").addEventListener("change",calculate);
+$("upgradePlan").addEventListener("change",calculate);
+$("upgradeReason").addEventListener("change",calculate);
+
+allInputIds().forEach(id=>{
+const element=$(id);
+if(!element)return;
+element.addEventListener("input",calculate);
+element.addEventListener("change",calculate);
+});
+
+$("saveScenario").addEventListener("click",saveScenario);
+
+$("copyLink").addEventListener("click",async function(){
+const url=this.dataset.url||location.href;
+try{
+await navigator.clipboard.writeText(url);
+this.textContent="Copied";
+setTimeout(()=>{this.textContent="Copy share link";},1400);
+}catch(error){
+prompt("Copy this share link:",url);
+}
+});
+
+$("downloadCsv").addEventListener("click",downloadCsv);
+$("printPage").addEventListener("click",()=>window.print());
+
+$("reset").addEventListener("click",function(){
+applyState({provider:"pipedrive",plan:"lite",users:"5",billing:"annual",years:"3",monthlyPrice:"24",annualPrice:"14",tax:"0",monthlyExtras:"0",annualExtras:"0",oneTime:"0",teamGrowth:"0",priceIncrease:"0",exitReserve:"0",setupHours:"0",hourlyRate:"0",adminHours:"0",oldOverlapMonths:"0",oldCrmCost:"0",upgradeYear:"0",upgradePlan:"",upgradeReason:"growth"});
+history.replaceState(null,"",location.pathname);
+});
+
+$("menuButton").addEventListener("click",function(){
+const panel=$("menuPanel");
+const open=panel.classList.toggle("open");
+this.setAttribute("aria-expanded",open?"true":"false");
+this.textContent=open?"✕":"☰";
+document.body.classList.toggle("menu-open",open);
+});
+
+document.querySelectorAll("#menuPanel a").forEach(link=>{
+link.addEventListener("click",()=>{
+$("menuPanel").classList.remove("open");
+$("menuButton").setAttribute("aria-expanded","false");
+$("menuButton").textContent="☰";
+document.body.classList.remove("menu-open");
+});
+});
 
 loadFromUrl();
 renderSaved();
-
 </script>
 
-
 <script type="application/ld+json">
-
 {
-  "@context":"https://schema.org",
-  "@type":"WebApplication",
-  "name":"CRM Cost Calculator",
-  "url":"https://saasrealcost.com/crm-cost-calculator1",
-  "applicationCategory":"BusinessApplication",
-  "operatingSystem":"Web Browser",
-  "description":"Calculate CRM subscription and real-cost scenarios by team size, billing method, seat rules, plan upgrades, extras, taxes, growth, implementation and renewal assumptions.",
-  "offers":{
-    "@type":"Offer",
-    "price":"0",
-    "priceCurrency":"USD"
-  },
-  "publisher":{
-    "@type":"Organization",
-    "name":"SaaSRealCost",
-    "url":"https://saasrealcost.com/"
-  }
+"@context":"https://schema.org",
+"@type":"WebApplication",
+"name":"CRM Cost Calculator",
+"url":"https://saasrealcost.com/crm-cost-calculator1",
+"applicationCategory":"BusinessApplication",
+"operatingSystem":"Web Browser",
+"description":"Calculate CRM subscription and real-cost scenarios by team size, billing method, seat rules, plan upgrades, extras, taxes, growth, implementation and renewal assumptions.",
+"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+"publisher":{"@type":"Organization","name":"SaaSRealCost","url":"https://saasrealcost.com/"}
 }
-
 </script>
 
-
 <script type="application/ld+json">
-
 {
-  "@context":"https://schema.org",
-  "@type":"FAQPage",
-  "mainEntity":[
-
-    {
-      "@type":"Question",
-      "name":"Does the CRM calculator use provider pricing?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"The provider presets are based on published provider pricing used in SaaSRealCost research. They are starting points rather than quotations."
-      }
-    },
-
-    {
-      "@type":"Question",
-      "name":"Why can the CRM cost be higher than price times users?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Some providers use minimum seats or seat bundles. The calculator models those rules where they are known."
-      }
-    },
-
-    {
-      "@type":"Question",
-      "name":"Why compare monthly and annual CRM billing?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Annual billing can reduce the recurring seat price while monthly billing can provide more flexibility. The calculator shows the first-year difference."
-      }
-    },
-
-    {
-      "@type":"Question",
-      "name":"What is CRM Cost Shock?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Cost Shock measures the percentage change in annual modeled cost between the starting team scenario and a larger team scenario."
-      }
-    },
-
-    {
-      "@type":"Question",
-      "name":"What is Commitment Cost?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Commitment Cost is the estimated total cost over the selected period including the subscription and material known costs entered by the user."
-      }
-    },
-
-    {
-      "@type":"Question",
-      "name":"Can I model a future CRM plan upgrade?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Yes. The calculator can apply a selected higher plan from the beginning of a future year."
-      }
-    },
-
-    {
-      "@type":"Question",
-      "name":"Does the CRM calculator predict future prices?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"No. Any annual price increase is a planning assumption entered by the user."
-      }
-    },
-
-    {
-      "@type":"Question",
-      "name":"Are taxes included in the CRM cost calculation?",
-      "acceptedAnswer":{
-        "@type":"Answer",
-        "text":"Taxes are included only when the user enters a tax or VAT percentage."
-      }
-    }
-
-  ]
+"@context":"https://schema.org",
+"@type":"FAQPage",
+"mainEntity":[
+{"@type":"Question","name":"Does the CRM calculator use provider pricing?","acceptedAnswer":{"@type":"Answer","text":"The provider presets are based on published provider pricing used in SaaSRealCost research. They are starting points rather than quotations."}},
+{"@type":"Question","name":"Why can the CRM cost be higher than price times users?","acceptedAnswer":{"@type":"Answer","text":"Some providers use minimum seats or seat bundles. The calculator models those rules where they are known."}},
+{"@type":"Question","name":"Why compare monthly and annual CRM billing?","acceptedAnswer":{"@type":"Answer","text":"Annual billing can reduce the recurring seat price while monthly billing can provide more flexibility. The calculator shows the first-year difference."}},
+{"@type":"Question","name":"What is CRM Cost Shock?","acceptedAnswer":{"@type":"Answer","text":"Cost Shock measures the percentage change in annual modeled cost between the starting team scenario and a larger team scenario."}},
+{"@type":"Question","name":"What is Commitment Cost?","acceptedAnswer":{"@type":"Answer","text":"Commitment Cost is the estimated total cost over the selected period including the subscription and material known costs entered by the user."}},
+{"@type":"Question","name":"Can I model a future CRM plan upgrade?","acceptedAnswer":{"@type":"Answer","text":"Yes. The calculator can apply a selected higher plan from the beginning of a future year."}},
+{"@type":"Question","name":"Does the CRM calculator predict future prices?","acceptedAnswer":{"@type":"Answer","text":"No. Any annual price increase is a planning assumption entered by the user."}},
+{"@type":"Question","name":"Are taxes included in the CRM cost calculation?","acceptedAnswer":{"@type":"Answer","text":"Taxes are included only when the user enters a tax or VAT percentage."}}
+]
 }
-
 </script>
 
 </body>
