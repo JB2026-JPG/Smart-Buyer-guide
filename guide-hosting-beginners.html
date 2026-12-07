@@ -1,1320 +1,217 @@
-<!doctype html>
-<html lang="en">
-<head>
-
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-
-<title>Best Web Hosting for Beginners: A No-Jargon Guide | SaaSRealCost</title>
-
-<meta name="description"
-content="Choosing web hosting for your first website? Learn what hosting actually is, compare beginner-friendly hosts, understand renewal costs, and choose the right option without overpaying.">
-
-<link rel="canonical" href="https://saasrealcost.com/guide-hosting-beginners">
-
-<meta property="og:title" content="Best Web Hosting for Beginners: A No-Jargon Guide">
-<meta property="og:description" content="Compare beginner-friendly web hosting, understand renewal costs and choose the right hosting plan without paying for features you do not need.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://saasrealcost.com/guide-hosting-beginners">
-<meta property="og:image" content="https://saasrealcost.com/icon-hosting.svg">
-
-<link rel="stylesheet" href="/style.css">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-
-<!-- Google Analytics -->
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>How to Build Your First Website: Domain, Hosting and Launch Step by Step | SaaSRealCost</title>
+<meta name="description" content="Building your first website? Follow five steps from choosing a domain and hosting route to launch, learn the words you will meet, and see what beginners can ignore." />
+<link rel="canonical" href="https://saasrealcost.com/guide-hosting-beginners" />
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+<meta property="og:title" content="How to Build Your First Website: Domain, Hosting and Launch" />
+<meta property="og:description" content="Five steps from domain to launch, a plain-English glossary, and what beginners can ignore." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://saasrealcost.com/guide-hosting-beginners" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-89RYYZGH1F"></script>
 <script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-89RYYZGH1F');
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-89RYYZGH1F');
 </script>
-
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://saasrealcost.com/#org","name":"SaaSRealCost","url":"https://saasrealcost.com/"},
+{"@type":"Article","headline":"How to Build Your First Website: Domain, Hosting and Launch Step by Step","description":"Five steps from domain to launch, a plain-English glossary, and what beginners can ignore.","author":{"@id":"https://saasrealcost.com/#org"},"publisher":{"@id":"https://saasrealcost.com/#org"},"mainEntityOfPage":"https://saasrealcost.com/guide-hosting-beginners"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://saasrealcost.com/"},{"@type":"ListItem","position":2,"name":"Web hosting guide","item":"https://saasrealcost.com/guide-hosting"},{"@type":"ListItem","position":3,"name":"Hosting for beginners","item":"https://saasrealcost.com/guide-hosting-beginners"}]},
+{"@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Can I switch hosts later if I choose the wrong one?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Most websites can be moved to another provider. WordPress sites are generally portable, though migration takes some preparation."}},{"@type": "Question", "name": "Do I need technical skills to manage hosting?", "acceptedAnswer": {"@type": "Answer", "text": "Not for basic use. Modern hosting dashboards are point-and-click, and technical knowledge matters more as a site grows more complex."}},{"@type": "Question", "name": "Do I need to buy a domain separately?", "acceptedAnswer": {"@type": "Answer", "text": "A domain and hosting are technically separate services, even when one company sells both. Many hosts include a domain for the first year, so check what it costs after that."}},{"@type": "Question", "name": "Do I need WordPress?", "acceptedAnswer": {"@type": "Answer", "text": "No. WordPress suits blogs, business sites and small shops that may grow. A website builder can be easier for a very simple site."}},{"@type": "Question", "name": "Do I need the most expensive plan?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. A new site needs enough storage, security and support for today, and you can upgrade later if it grows."}},{"@type": "Question", "name": "How long should my first hosting term be?", "acceptedAnswer": {"@type": "Answer", "text": "Match it to how long you expect to keep the site. A longer term often lowers the monthly price but raises what you pay upfront, so avoid terms longer than you are sure about."}}]}
+]}
+</script>
 <style>
-
-:root{
---src-ink:#172033;
---src-muted:#667085;
---src-blue:#1769e0;
---src-border:#e4e8ef;
---src-soft:#f7f9fc;
-}
-
-*{
-box-sizing:border-box;
-}
-
-body{
-margin:0;
-background:#fff;
-color:var(--src-ink);
-font-family:Arial,Helvetica,sans-serif;
-line-height:1.65;
-}
-
-.wrap{
-max-width:1080px;
-margin:0 auto;
-padding-left:24px;
-padding-right:24px;
-}
-
-.nav{
-min-height:74px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:24px;
-border-bottom:1px solid var(--src-border);
-}
-
-.brand{
-font-size:21px;
-font-weight:800;
-letter-spacing:-.4px;
-color:var(--src-ink);
-text-decoration:none;
-white-space:nowrap;
-}
-
-.brand span{
-color:var(--src-blue);
-}
-
-.navlinks{
-display:flex;
-align-items:center;
-gap:20px;
-font-size:14px;
-font-weight:700;
-}
-
-.navlinks a{
-color:var(--src-ink);
-text-decoration:none;
-}
-
-.navlinks a:hover{
-color:var(--src-blue);
-}
-
-.menu{
-position:relative;
-}
-
-.menu summary{
-list-style:none;
-cursor:pointer;
-font-weight:700;
-color:var(--src-ink);
-}
-
-.menu summary::-webkit-details-marker{
-display:none;
-}
-
-.menu summary::after{
-content:" ▾";
-color:var(--src-blue);
-}
-
-.menu-panel{
-position:absolute;
-right:0;
-top:30px;
-width:220px;
-background:#fff;
-border:1px solid var(--src-border);
-border-radius:12px;
-box-shadow:0 12px 30px rgba(23,32,51,.10);
-padding:10px;
-z-index:20;
-}
-
-.menu-panel a{
-display:block;
-padding:9px 10px;
-border-radius:8px;
-font-weight:600;
-}
-
-.menu-panel a:hover{
-background:var(--src-soft);
-}
-
-.hero{
-padding:70px 0 58px;
-max-width:850px;
-}
-
-.hero-icon{
-width:56px;
-height:56px;
-margin-bottom:18px;
-}
-
-.eyebrow{
-font-size:12px;
-font-weight:800;
-letter-spacing:1.4px;
-color:var(--src-blue);
-margin-bottom:14px;
-}
-
-h1{
-font-size:48px;
-line-height:1.08;
-letter-spacing:-1.6px;
-margin:0 0 20px;
-color:var(--src-ink);
-}
-
-h2{
-font-size:30px;
-line-height:1.2;
-letter-spacing:-.7px;
-margin:0 0 16px;
-}
-
-h3{
-font-size:20px;
-line-height:1.3;
-margin:0 0 12px;
-}
-
-p{
-margin:0 0 18px;
-}
-
-.lead{
-font-size:20px;
-line-height:1.65;
-color:var(--src-muted);
-max-width:800px;
-}
-
-.muted{
-color:var(--src-muted);
-}
-
-.section{
-padding:34px 0;
-}
-
-.beginner-wrap{
-max-width:1080px;
-margin:auto;
-}
-
-.decision-grid{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:18px;
-}
-
-.decision-card,
-.host-card,
-.cost-card,
-.checklist,
-.card{
-background:#fff;
-border:1px solid var(--src-border);
-border-radius:16px;
-padding:24px;
-}
-
-.decision-card h3,
-.host-card h3,
-.cost-card h3{
-margin-top:0;
-}
-
-.host-grid{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:18px;
-}
-
-.host-card .fit{
-display:inline-block;
-font-size:.72rem;
-font-weight:800;
-letter-spacing:.5px;
-padding:5px 9px;
-border-radius:999px;
-background:#edf3ff;
-color:#2864d7;
-margin-bottom:10px;
-}
-
-.cost-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:18px;
-}
-
-.checklist{
-padding:26px;
-}
-
-.checklist li{
-margin-bottom:10px;
-}
-
-.notice{
-background:#f7f9fc;
-border:1px solid var(--src-border);
-border-radius:16px;
-padding:24px;
-margin-top:22px;
-}
-
-.notice strong{
-color:var(--src-ink);
-}
-
-.notice a,
-.internal-links a{
-color:var(--src-blue);
-font-weight:800;
-text-decoration:none;
-}
-
-.notice a:hover,
-.internal-links a:hover{
-text-decoration:underline;
-}
-
-.btn{
-display:inline-block;
-background:var(--src-blue);
-color:#fff !important;
-text-decoration:none;
-font-weight:800;
-padding:13px 20px;
-border-radius:10px;
-border:1px solid var(--src-blue);
-transition:.15s ease;
-}
-
-.btn:hover{
-background:#1258bf;
-border-color:#1258bf;
-}
-
-.internal-links{
-display:grid;
-gap:12px;
-margin-top:20px;
-}
-
-ul{
-padding-left:22px;
-}
-
-li{
-margin-bottom:12px;
-}
-
-details.card{
-padding:22px 24px;
-}
-
-details summary{
-color:var(--src-ink);
-}
-
-footer{
-padding-top:40px;
-padding-bottom:45px;
-margin-top:30px;
-border-top:1px solid var(--src-border);
-color:var(--src-muted);
-font-size:14px;
-}
-
-footer a{
-color:var(--src-muted);
-text-decoration:none;
-}
-
-footer a:hover{
-color:var(--src-blue);
-}
-
-@media(max-width:760px){
-
-.wrap{
-padding-left:18px;
-padding-right:18px;
-}
-
-.nav{
-min-height:68px;
-}
-
-.navlinks > a{
-display:none;
-}
-
-.hero{
-padding:50px 0 42px;
-}
-
-h1{
-font-size:38px;
-letter-spacing:-1.1px;
-}
-
-h2{
-font-size:27px;
-}
-
-.lead{
-font-size:18px;
-}
-
-.decision-grid,
-.host-grid,
-.cost-grid{
-grid-template-columns:1fr;
-}
-
-.section{
-padding:27px 0;
-}
-
-.menu-panel{
-right:-4px;
-}
-
-}
-
-table.prices{border-collapse:collapse;width:100%;min-width:640px;font-size:15px}
-.prices th,.prices td{border:1px solid var(--src-border);padding:10px;text-align:left}
-.prices th{background:var(--src-soft)}
-
-</style>
-
-<script type="application/ld+json">
-{
-"@context":"https://schema.org",
-"@type":"Article",
-"headline":"Best Web Hosting for Beginners: A No-Jargon Guide",
-"description":"A practical guide to choosing beginner-friendly web hosting, comparing real costs, renewal pricing, support and important hosting features.",
-"author":{"@type":"Organization","name":"SaaSRealCost"},
-"publisher":{
-"@type":"Organization",
-"name":"SaaSRealCost"
-},
-"mainEntityOfPage":{
-"@type":"WebPage",
-"@id":"https://saasrealcost.com/guide-hosting-beginners"
-}
-}
-</script>
-
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#172033;font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:#2563eb}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #93b4f5;outline-offset:2px}
+.container{width:min(1080px,calc(100% - 32px));margin:0 auto}
+.site-header{border-bottom:1px solid #e5e7eb;background:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:70px;position:relative}
+.brand{color:#172033;text-decoration:none;font-size:21px;font-weight:800;letter-spacing:-.6px}.brand span{color:#2563eb}
+.menu-toggle{background:#172033;color:#fff;border:0;border-radius:8px;padding:10px 16px;font:600 14px Arial,sans-serif;cursor:pointer}
+.main-menu{display:none;position:absolute;top:calc(100% - 1px);right:0;z-index:50;min-width:250px;padding:10px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.1)}
+.main-menu.open{display:block}
+.main-menu a{display:block;padding:10px 12px;color:#172033;text-decoration:none;font-size:14px;border-radius:6px}.main-menu a:hover{background:#eff6ff;color:#2563eb}
+.hero{padding:60px 0 52px;border-bottom:1px solid #eef0f3}
+.crumbs{font-size:13px;color:#64748b;margin-bottom:14px}.crumbs a{color:#64748b}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(240px,.7fr);gap:48px;align-items:center}
+h1{margin:0 0 18px;font-size:clamp(33px,5vw,50px);line-height:1.1;letter-spacing:-1.5px}
+.hero p{margin:0 0 14px;color:#4b5563;font-size:18px;max-width:720px}
+.byline{font-size:14px;color:#64748b}
+.btn{display:inline-block;background:#2563eb;color:#fff;text-decoration:none;border-radius:9px;padding:14px 24px;font-weight:700;font-size:16px;border:1px solid #2563eb}
+.btn:hover{background:#1d4ed8;color:#fff}
+.btn.alt{background:#fff;color:#2563eb}.btn.alt:hover{background:#eff6ff;color:#1d4ed8}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 10px}
+.disc{font-size:13px;color:#64748b;margin:0}
+.score{background:#f8fafc;border:1px solid #e5e7eb;border-radius:14px;padding:26px;text-align:center}
+.score b{display:block;font-size:54px;line-height:1;color:#2563eb;letter-spacing:-2px}
+.score span{color:#64748b;font-size:14px}
+.score a{display:block;margin-top:10px;font-size:14px}
+section{padding:56px 0}
+.alt{background:#f8fafc}
+h2{margin:0 0 10px;font-size:clamp(26px,4vw,34px);line-height:1.2;letter-spacing:-.7px}
+h3{margin:0 0 8px;font-size:19px}
+.sub{margin:0 0 26px;color:#4b5563;font-size:17px;max-width:760px}
+.grid2,.grid3{display:grid;gap:18px}
+.grid2{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:24px}
+.card p{margin:0;color:#4b5563}
+.card.yes{border-top:3px solid #2563eb}.card.no{border-top:3px solid #94a3b8}
+.card ul{margin:10px 0 0;padding-left:20px;color:#4b5563}
+.steps{display:grid;gap:14px;padding:0;margin:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px 18px 66px}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:18px;width:34px;height:34px;border-radius:50%;background:#eff6ff;color:#2563eb;font-weight:800;text-align:center;line-height:34px}
+.steps b{display:block}.steps span{color:#4b5563;font-size:15px}
+.tw{overflow-x:auto;background:#fff;border:1px solid #e2e8f0;border-radius:12px}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:15px 17px;text-align:left;border-bottom:1px solid #e5e7eb;font-size:15px;color:#374151;vertical-align:top}
+th{background:#f8fafc;color:#172033}tr:last-child td{border-bottom:0}td:first-child{font-weight:700;color:#172033}
+.calc{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:26px}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.f label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+.f input{width:100%;border:1px solid #ccd3de;border-radius:8px;padding:10px 11px;font-size:15px;color:#172033}
+.err{color:#b42318;font-size:14px;min-height:1.2em;margin:10px 0 0}
+.out{margin-top:16px;padding:20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px}
+.out .big{font-size:28px;font-weight:800;margin:0 0 4px}
+.out p{margin:0;color:#4b5563;font-size:15px}
+.tot{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.tot div{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px}.tot strong{display:block;font-size:19px}.tot span{font-size:13px;color:#64748b}
+.cta{background:#eff6ff;border:1px solid #bfdbfe;border-radius:16px;padding:40px;text-align:center}
+.cta p{max-width:660px;margin:0 auto 22px;color:#4b5563;font-size:17px}
+.cta .actions{justify-content:center}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.checks li{position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:9px;padding:14px 16px 14px 44px}
+.checks li::before{content:"✓";position:absolute;left:16px;color:#2563eb;font-weight:800}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.links a{display:block;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:16px;text-decoration:none;color:#172033;font-weight:700}.links a:hover{border-color:#bfdbfe;background:#eff6ff;color:#2563eb}
+.links span{display:block;font-weight:400;font-size:14px;color:#64748b;margin-top:3px}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:15px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:#4b5563;font-size:15px}
+.banner{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px}.banner img{display:block;width:100%;height:auto;border-radius:9px}
+footer{border-top:1px solid #e5e7eb;padding:34px 0;font-size:13px;color:#64748b}
+footer a{color:#4b5563;text-decoration:none}footer p{margin:0 0 8px}
+@media(max-width:860px){.hero-grid,.grid2,.grid3,.fields,.links,.tot{grid-template-columns:1fr}.hero{padding:40px 0 36px}section{padding:42px 0}.cta{padding:28px 20px}.btn{width:100%;text-align:center}.main-menu{left:0;min-width:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.rate{font-weight:800;color:#2563eb;white-space:nowrap}.sum td{font-weight:800;background:#f8fafc}table{min-width:760px}.sec-alt{background:#f8fafc}dl{margin:0}dt{font-weight:800;margin-top:14px}dd{margin:2px 0 0;color:#4b5563}</style>
+<script src="/affiliate-config.js" defer></script>
+<script src="/demand-finder.js" defer></script>
 </head>
-
 <body>
+<header class="site-header"><div class="container bar">
+<a class="brand" href="/">SaaS<span>RealCost</span></a>
+<button class="menu-toggle" id="mt" type="button" aria-expanded="false" aria-controls="mm">☰ Menu</button>
+<nav id="mm" class="main-menu" aria-label="Main menu">
+<a href="/">Home</a><a href="/guide-hosting">Web Hosting Guide</a><a href="/guide-hosting-cheap">Cheap Hosting Guide</a><a href="/guide-hosting-small-business">Hosting for Small Business</a><a href="/web-hosting-costs-explained">Web Hosting Costs</a><a href="/bluehost-real-cost">Bluehost Real Cost</a><a href="/guide-business-software">Business Software Guide</a><a href="/real-cost-scores">Real Cost Scores</a><a href="/about">About</a>
+</nav></div></header>
+<main>
+<div class="hero"><div class="container">
+<div class="crumbs"><a href="/">Home</a> / <a href="/guide-hosting">Web hosting guide</a> / Hosting for beginners</div>
+<h1>How to build your first website: domain, hosting and launch</h1>
+<p class="lead" style="color:#4b5563;font-size:18px;max-width:760px">You do not need technical skills or the most expensive plan. You need a domain, a place to host the site, and a short path to launch. Here it is in five steps.</p>
+<p class="byline">By the SaaSRealCost research team. <a href="/real-cost-methodology-v2">How we research</a></p>
+</div></div>
 
-<main class="wrap">
-
-<!-- HEADER -->
-
-<nav class="nav">
-
-<a class="brand" href="/">
-SaaS<span>RealCost</span>
-</a>
-
-<div class="navlinks">
-
-<a href="/">
-Home
-</a>
-
-<a href="/guide-hosting">
-Hosting Guide
-</a>
-
-<details class="menu">
-
-<summary>
-Menu
-</summary>
-
-<div class="menu-panel">
-
-<a href="/guide-business-software">
-Business Software Guide
-</a>
-
-<a href="/guide-crm">
-CRM Guide
-</a>
-
-<a href="/guide-email-marketing">
-Email Marketing Guide
-</a>
-
-<a href="/guide-hosting">
-Hosting Guide
-</a>
-
-<a href="/real-cost-scores">
-Real Cost Scores
-</a>
-
-<a href="/about">
-About & Methodology
-</a>
-
+<section><div class="container">
+<h2>Choose your route first</h2>
+<p class="sub">Most first websites take one of three routes. Pick the one that matches how much control you want.</p>
+<div class="grid3">
+<div class="card"><h3>Website builder</h3><p>Editor and hosting in one subscription. Fastest for a simple site, with less freedom to move later.</p></div>
+<div class="card"><h3>WordPress on shared hosting</h3><p>Widely supported and easy to expand. You manage a little more, and the site is easy to move.</p></div>
+<div class="card"><h3>Ready-made AI builder</h3><p>Gives you a first draft quickly. Good for getting started, so check what you can edit and export.</p></div>
 </div>
+</div></section>
 
-</details>
+<section class="sec-alt"><div class="container">
+<h2>Five steps from idea to launch</h2>
+<ol class="steps">
+<li><b>Pick a name and check the domain</b><span>Short, easy to spell and tied to what the site is about. Check that the domain is available and what it costs to renew after the first year.</span></li>
+<li><b>Choose your route</b><span>Builder for the simplest site, WordPress on shared hosting if you may grow. Our <a href="/guide-hosting">hosting guide</a> compares the types in more detail.</span></li>
+<li><b>Choose a plan and a term</b><span>Take the entry plan that has what you need, and a term you are sure to keep. Read <a href="/guide-hosting-cheap">our guide to cheap-hosting price traps</a> before you accept the lowest headline price.</span></li>
+<li><b>Set up and secure</b><span>Install WordPress or open the builder, switch on SSL, set a strong admin password and turn on backups.</span></li>
+<li><b>Launch with the basics</b><span>Publish a home page, an about page, a contact page and a privacy page, then test the site on your phone.</span></li>
+</ol>
+</div></section>
 
+<section><div class="container">
+<h2>The words you will meet, in plain English</h2>
+<dl>
+<dt>Domain</dt><dd>The address people type, such as yourname.com.</dd>
+<dt>Hosting</dt><dd>The service that stores your site's files and shows them to visitors.</dd>
+<dt>Nameservers (DNS)</dt><dd>Settings that point your domain to your hosting. Hosts usually set them for you.</dd>
+<dt>SSL</dt><dd>Encrypts the connection and gives the padlock in the browser. It should come included.</dd>
+<dt>Control panel</dt><dd>The dashboard where you manage your hosting, often cPanel or a custom one.</dd>
+<dt>WordPress</dt><dd>Free software for building and managing a website, installed on your hosting.</dd>
+<dt>Backup</dt><dd>A saved copy of your site you can restore if something breaks.</dd>
+<dt>Staging</dt><dd>A private test copy of your site where you try changes before they go live.</dd>
+</dl>
+</div></section>
+
+<section class="sec-alt"><div class="container">
+<h2>What beginners can ignore</h2>
+<p class="sub">These topics matter for large sites. For a first website, skip them for now.</p>
+<div class="grid2">
+<div class="card"><h3>Safe to skip today</h3><ul><li>Server types such as VPS and dedicated</li><li>Content delivery networks, unless the host includes one</li><li>Advanced caching settings</li><li>Paying for several sites you do not have</li></ul></div>
+<div class="card"><h3>Do not skip</h3><ul><li>SSL and a strong admin password</li><li>Automatic backups</li><li>Knowing the renewal price</li><li>Knowing how to export your site</li></ul></div>
 </div>
+</div></section>
 
-</nav>
-
-
-<!-- HERO -->
-
-<section class="hero">
-
-<img
-class="hero-icon"
-src="/icon-hosting.svg"
-alt=""
-width="56"
-height="56"
-/>
-
-<div class="eyebrow">
-HOSTING FOR BEGINNERS
+<section><div class="container">
+<div class="cta" id="cta">
+<h2>Ready to set up your first site?</h2>
+<p>Bluehost is a familiar choice for first WordPress sites. Check the current offer and plan details, and read our review for the renewal and refund terms before you buy.</p>
+<div class="actions"><a class="btn" id="ctaBtn" href="https://bluehost.sjv.io/c/7706622/1376228/11352" target="_blank" rel="nofollow sponsored noopener">Check Bluehost for beginners</a></div>
+<p class="disc">We may earn a commission if you buy through our link, at no extra cost to you. <a href="/bluehost-real-cost">Bluehost real cost review</a> · <a href="/affiliate-disclosure">Affiliate disclosure</a></p>
 </div>
-
-<h1>
-Best web hosting for your first website
-</h1>
-
-<p class="muted" style="font-size:14px">By the SaaSRealCost editorial team<br>We may earn a commission if you buy through our links. <a href="/affiliate-disclosure">Affiliate disclosure</a></p>
-
-<p class="lead">
-If you've never bought hosting before, the options can feel confusing.
-You do not need the most expensive plan or the most technical setup.
-You need hosting that is easy to start with, provides the essentials,
-and still makes financial sense when your introductory price ends.
-</p>
-
-</section>
-
-
-<!-- QUICK DECISION -->
-
-<section class="section">
-
-<div class="beginner-wrap">
-
-<h2>
-Quick decision: what kind of beginner are you?
-</h2>
-
-<p class="muted">
-The best host depends on what you are building and what matters most to you.
-There is no single hosting provider that is cheapest or best for everyone.
-</p>
-
-<div class="decision-grid">
-
-<div class="decision-card">
-
-<h3>
-I want the easiest possible start
-</h3>
-
-<p class="muted">
-Look for a simple control panel, one-click WordPress installation,
-website-building tools and clear support. Avoid paying for advanced
-server features you are unlikely to use.
-</p>
-
-</div>
-
-
-<div class="decision-card">
-
-<h3>
-I want the lowest practical cost
-</h3>
-
-<p class="muted">
-Compare the introductory price with the renewal price. A very cheap first
-year does not necessarily mean the cheapest hosting over several years.
-</p>
-
-</div>
-
-
-<div class="decision-card">
-
-<h3>
-I want strong support
-</h3>
-
-<p class="muted">
-For a first website, responsive support can be worth more than a small
-difference in monthly hosting cost.
-</p>
-
-</div>
-
-
-<div class="decision-card">
-
-<h3>
-I want room to grow
-</h3>
-
-<p class="muted">
-Choose a host that can handle additional websites, traffic and features
-without forcing you to rebuild everything immediately.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- WHAT HOSTING IS -->
-
-<section class="section">
-
-<div class="beginner-wrap">
-
-<h2>
-What is hosting, actually?
-</h2>
-
-<p>
-Web hosting is the service that stores your website's files and makes them
-available to visitors on the internet. Without hosting, a website has
-nowhere to live online.
-</p>
-
-<p>
-A simple way to think about it is this: your <strong>domain</strong> is the
-address people type into their browser, while <strong>hosting</strong> is
-the space where the website itself is stored.
-</p>
-
-<p>
-For a beginner, you generally do not need to understand servers, databases
-or technical infrastructure before getting started. A good beginner hosting
-provider handles much of that complexity through its control panel.
-</p>
-
-</div>
-
-</section>
-
-
-<!-- DOMAIN -->
-
-<section class="section">
-
-<div class="beginner-wrap">
-
-<h2>
-Do you need a domain separately?
-</h2>
-
-<p>
-Usually, a domain and hosting are technically separate services, even when
-a hosting company sells them together.
-</p>
-
-<p>
-Many hosting providers offer a domain free for the first year on qualifying
-plans. That can reduce the initial cost, but you should check what happens
-when the domain renews.
-</p>
-
-<div class="notice">
-
-<strong>
-Beginner tip:
-</strong>
-
-Do not compare hosting prices without checking whether the domain,
-SSL, backups and other essentials are included. A lower advertised price
-can become less attractive when important extras are added later.
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- WORDPRESS -->
-
-<section class="section">
-
-<div class="beginner-wrap">
-
-<h2>
-Should you use WordPress?
-</h2>
-
-<p>
-For many beginners, WordPress is a practical choice because it is widely
-supported and can usually be installed without technical setup.
-</p>
-
-<p>
-It is especially useful if you want to build a blog, business website,
-content site or small online store and expect to expand it later.
-</p>
-
-<p>
-You do not have to use WordPress, however. Website builders can be easier
-for someone who wants a very simple visual setup and does not want to manage
-plugins or other WordPress-specific tasks.
-</p>
-
-</div>
-
-</section>
-
-
-<!-- SSL -->
-
-<section class="section">
-
-<div class="beginner-wrap">
-
-<h2>
-What about SSL?
-</h2>
-
-<p>
-SSL encrypts the connection between your website and its visitors and is
-normally represented by the padlock in a browser.
-</p>
-
-<p>
-For a modern beginner website, basic SSL should normally be included by the
-hosting provider rather than treated as an expensive optional upgrade.
-</p>
-
-<p>
-If a provider's advertised hosting price looks attractive but important
-security basics require significant additional payments, include those
-costs in your comparison.
-</p>
-
-</div>
-
-</section>
-
-
-<!-- HOW WE EVALUATE -->
-
-<section class="section">
-
-<div class="beginner-wrap">
-
-<h2>
-How we evaluate hosting for beginners
-</h2>
-
-<p>
-At SaaSRealCost, we look beyond the headline introductory price. For
-beginners, we pay particular attention to five practical questions:
-</p>
-
-<ul>
-
-<li>
-<strong>How easy is it to get started?</strong>
-Can a first-time website owner set up the essentials without technical
-knowledge?
-</li>
-
-<li>
-<strong>What happens after the introductory period?</strong>
-Does the renewal price materially change the long-term cost?
-</li>
-
-<li>
-<strong>What is included?</strong>
-Are SSL, backups, migration tools, domains or website-building tools
-included?
-</li>
-
-<li>
-<strong>How much support is available?</strong>
-Can a beginner get help when something goes wrong?
-</li>
-
-<li>
-<strong>How easy is it to leave?</strong>
-Can you cancel or move your website without unnecessary difficulty?
-</li>
-
+</div></section>
+
+<section class="sec-alt"><div class="container">
+<h2>Your first-month checklist</h2>
+<ul class="checks">
+<li>Publish the home, about, contact and privacy pages.</li>
+<li>Check that the site loads over HTTPS and looks right on a phone.</li>
+<li>Confirm that automatic backups are running.</li>
+<li>Set up a professional email address on your domain.</li>
+<li>Connect basic site analytics.</li>
+<li>Put the renewal date and price in your calendar.</li>
 </ul>
+</div></section>
 
-<div class="notice">
+<section><div class="container">
+<h2>Beginner hosting questions</h2>
+<details><summary>Can I switch hosts later if I choose the wrong one?</summary><p>Yes. Most websites can be moved to another provider. WordPress sites are generally portable, though migration takes some preparation.</p></details><details><summary>Do I need technical skills to manage hosting?</summary><p>Not for basic use. Modern hosting dashboards are point-and-click, and technical knowledge matters more as a site grows more complex.</p></details><details><summary>Do I need to buy a domain separately?</summary><p>A domain and hosting are technically separate services, even when one company sells both. Many hosts include a domain for the first year, so check what it costs after that.</p></details><details><summary>Do I need WordPress?</summary><p>No. WordPress suits blogs, business sites and small shops that may grow. A website builder can be easier for a very simple site.</p></details><details><summary>Do I need the most expensive plan?</summary><p>Usually not. A new site needs enough storage, security and support for today, and you can upgrade later if it grows.</p></details><details><summary>How long should my first hosting term be?</summary><p>Match it to how long you expect to keep the site. A longer term often lowers the monthly price but raises what you pay upfront, so avoid terms longer than you are sure about.</p></details>
+</div></section>
 
-<strong>
-Want the full cost picture?
-</strong>
-
-<p style="margin:8px 0 0">
-
-Our detailed hosting-cost guide explains introductory pricing, renewal
-costs, WordPress costs, extras and the longer-term cost of hosting.
-
-<a href="/web-hosting-costs-explained">
-See what web hosting really costs →
-</a>
-
-</p>
-
+<section class="sec-alt"><div class="container">
+<h2>Where to go next</h2>
+<div class="links">
+<a href="/guide-hosting">Web hosting guide<span>Compare hosting types and plans.</span></a>
+<a href="/guide-hosting-cheap">Cheap web hosting<span>Price traps and what cheap plans leave out.</span></a>
+<a href="/guide-hosting-small-business">Hosting for small business<span>Reliability, support and room to grow.</span></a>
+<a href="/web-hosting-costs-explained">Web hosting costs explained<span>Every cost layer in detail.</span></a>
+<a href="/bluehost-real-cost">Bluehost real cost<span>Review and score.</span></a>
+<a href="/real-cost-scores">Real Cost Scores<span>Compare providers side by side.</span></a>
 </div>
-
-</div>
-
-</section>
-
-
-<!-- PRICE TABLE -->
-<section class="section">
-<h2>What four beginner hosts really cost</h2>
-<p>Entry plans in US dollars, excluding tax and domain renewal. Based on published pricing and third-party price checks; check the current price with the provider before you buy.</p>
-<div style="overflow-x:auto">
-<table class="prices">
-<tr><th>Host and plan</th><th>Intro price</th><th>Renews at</th><th>Paid in first 3 years</th><th>Paid over 6 years</th></tr>
-<tr><td>Hostinger Premium</td><td>$1.99/mo, 48 months</td><td>$10.99/mo</td><td>$95.52*</td><td>$359.28</td></tr>
-<tr><td>Bluehost Starter</td><td>$3.99/mo, 36 months</td><td>$9.99/mo</td><td>$143.64</td><td>$503.28</td></tr>
-<tr><td>SiteGround StartUp</td><td>$2.99/mo, 12 months</td><td>$17.99/mo</td><td>$467.64</td><td>$1,115.28</td></tr>
-<tr><td>HostArmada Start Dock</td><td>$2.39/mo, 36 months</td><td>$9.95/mo</td><td>$85.97</td><td>$444.17</td></tr>
-</table>
-</div>
-<p class="muted">*Covers 48 months. The 6-year totals assume the listed renewal prices stay the same. Sale prices can change at any time.</p>
-<h3>Which one we would pick, based on price and plan limits</h3>
-<ul>
-<li><strong>Lowest cost over 6 years:</strong> Hostinger, if you can pay four years upfront.</li>
-<li><strong>Lowest payment for 3 years:</strong> HostArmada, for one website.</li>
-<li><strong>Several websites:</strong> Bluehost Starter allows up to 10.</li>
-<li><strong>SiteGround:</strong> only if its support and daily backups are worth the higher renewal to you.</li>
-</ul>
-</section>
-
-<!-- HOSTING OPTIONS -->
-
-<section class="section">
-
-<div class="beginner-wrap">
-
-<h2>
-Popular hosting options for beginners
-</h2>
-
-<p class="muted">
-These providers solve the beginner problem in slightly different ways.
-The right choice depends on your priorities rather than simply the
-lowest advertised price.
-</p>
-
-<div class="host-grid">
-
-
-<!-- HOSTINGER -->
-
-<div class="host-card">
-
-<span class="fit">
-EASIEST SETUP
-</span>
-
-<h3>
-Hostinger
-</h3>
-
-<p class="muted">
-Hostinger is designed around a relatively simple hosting experience,
-with a beginner-friendly control panel, WordPress installation and
-website-building tools.
-</p>
-
-<p>
-<strong>Best fit:</strong>
-Someone who wants an easy start and a modern hosting dashboard.
-</p>
-
-<p>
-<strong>Watch:</strong>
-Introductory pricing and the commitment required to obtain the lowest
-headline price.
-</p>
-
-</div>
-
-
-<!-- BLUEHOST -->
-
-<div class="host-card">
-
-<span class="fit">
-STRONG BEGINNER SUPPORT
-</span>
-
-<h3>
-Bluehost
-</h3>
-
-<p class="muted">
-Bluehost is a well-known option for WordPress beginners and offers
-features such as SSL, website tools and support aimed at people setting
-up their first site.
-</p>
-
-<p>
-<strong>Best fit:</strong>
-Beginners who value a familiar WordPress-focused hosting option and
-accessible support.
-</p>
-
-<p>
-<strong>Watch:</strong>
-Compare the introductory price with renewal pricing before committing.
-</p>
-
-<a
-href="/bluehost-real-cost"
-style="color:#1769e0;font-weight:800;text-decoration:none"
->
-See Bluehost Real Cost →
-</a>
-
-</div>
-
-
-<!-- SITEGROUND -->
-
-<div class="host-card">
-
-<span class="fit">
-SUPPORT-FOCUSED
-</span>
-
-<h3>
-SiteGround
-</h3>
-
-<p class="muted">
-SiteGround can appeal to beginners who place a high value on support,
-managed features and an easy-to-use hosting environment.
-</p>
-
-<p>
-<strong>Best fit:</strong>
-Website owners who are willing to pay more for a strong support-oriented
-hosting experience.
-</p>
-
-<p>
-<strong>Watch:</strong>
-Renewal pricing can make the long-term cost less attractive than the
-initial offer suggests.
-</p>
-
-</div>
-
-
-<!-- HOSTARMADA -->
-
-<div class="host-card">
-
-<span class="fit">
-FEATURE-RICH START
-</span>
-
-<h3>
-HostArmada
-</h3>
-
-<p class="muted">
-HostArmada is another option for beginners who want features such as
-website tools, SSL and backups included in a relatively managed hosting
-environment.
-</p>
-
-<p>
-<strong>Best fit:</strong>
-Beginners who want more included features without moving immediately
-into advanced hosting.
-</p>
-
-<p>
-<strong>Watch:</strong>
-Compare brand familiarity, support experience and renewal costs with
-larger providers.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- BLUEHOST CTA -->
-
-<section class="section">
-
-<div class="beginner-wrap">
-
-<div id="cta" class="card" style="background:#f7f9fc">
-
-<h2>
-Check beginner-friendly hosting
-</h2>
-
-<p class="muted">
-Bluehost is one of the common starting points for a first website.
-Before purchasing, compare the current offer with the renewal price,
-included features and cancellation terms.
-</p>
-
-<a
-class="btn"
-href="https://bluehost.sjv.io/xJvPrd"
-target="_blank"
-rel="nofollow sponsored noopener"
->
-Check Bluehost's current plans →
-</a>
-
-<p class="muted" style="margin-top:12px">
-
-Want to compare more than one provider?
-
-<a href="/guide-hosting">
-See the complete hosting guide
-</a>
-
-or read our
-<a href="/web-hosting-costs-explained">
-web hosting cost analysis
-</a>.
-
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- FAQ -->
-
-<section class="section">
-
-<div class="beginner-wrap">
-
-<h2>
-Frequently asked questions
-</h2>
-
-
-<details class="card" style="margin-bottom:12px">
-
-<summary style="font-weight:700;cursor:pointer">
-Can I switch hosts later if I choose the wrong one?
-</summary>
-
-<p class="muted" style="margin-top:10px">
-
-Yes. Most websites can be moved to another hosting provider. WordPress
-sites are generally portable, although migration can take some preparation.
-
-</p>
-
-</details>
-
-
-<details class="card" style="margin-bottom:12px">
-
-<summary style="font-weight:700;cursor:pointer">
-Do I need technical skills to manage hosting?
-</summary>
-
-<p class="muted" style="margin-top:10px">
-
-Not for basic use. Modern hosting dashboards are designed around
-point-and-click controls. Technical knowledge becomes more useful as a
-website becomes more complex.
-
-</p>
-
-</details>
-
-
-<details class="card" style="margin-bottom:12px">
-
-<summary style="font-weight:700;cursor:pointer">
-How much should a beginner expect to pay?
-</summary>
-
-<p class="muted" style="margin-top:10px">
-
-Entry-level hosting can be inexpensive during an introductory period.
-However, the renewal price, domain, backups and other extras can change
-the real cost substantially.
-
-</p>
-
-</details>
-
-
-<details class="card">
-
-<summary style="font-weight:700;cursor:pointer">
-Do I need the most expensive hosting plan?
-</summary>
-
-<p class="muted" style="margin-top:10px">
-
-Usually not. A new website generally needs enough storage, performance,
-security and support for its current requirements. You can upgrade later
-if the website grows.
-
-</p>
-
-</details>
-
-</div>
-
-</section>
-
-
-<!-- BUYING CHECKLIST -->
-<section class="section">
-<h2>Before you buy: five checks</h2>
-<div class="checklist"><ul>
-<li>How long the introductory price lasts and what you pay upfront</li>
-<li>The renewal price, including the domain after any free year</li>
-<li>Whether SSL, backups and migration are included</li>
-<li>How many websites the plan allows and how to reach support</li>
-<li>The refund and cancellation terms</li>
-</ul></div>
-</section>
-
-<!-- INTERNAL RESEARCH -->
-
-<section class="section">
-
-<div class="beginner-wrap">
-
-<div class="notice">
-
-<h2 style="margin-top:0">
-Continue your hosting research
-</h2>
-
-<p>
-Use the related SaaSRealCost resources to compare hosting from different
-angles rather than relying on one advertised price.
-</p>
-
-<div class="internal-links">
-
-<a href="/guide-hosting">
-Complete Hosting Buying Guide →
-</a>
-
-<a href="/web-hosting-costs-explained">
-Web Hosting Costs Explained →
-</a>
-
-<a href="/bluehost-real-cost">
-Bluehost Real Cost Analysis →
-</a>
-
-<a href="/guide-hosting-small-business">
-Best Hosting for Small Business →
-</a>
-
-<a href="/guide-hosting-cheap">
-Cheap Web Hosting Guide →
-</a>
-
-<a href="/real-cost-report">
-Live SaaS Pricing Reporter →
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- EDITORIAL NOTE -->
-
-<section class="section">
-
-<div class="beginner-wrap">
-
-<div class="notice">
-
-<strong>
-SaaSRealCost editorial note:
-</strong>
-
-<p style="margin:8px 0 0">
-
-This guide is designed to help beginners compare hosting based on practical
-cost, features, support and long-term value. Provider pricing, features,
-discounts and terms can change, so verify the current information with the
-provider before purchasing.
-
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-
+</div></section>
 </main>
-
-
-<!-- FOOTER -->
-
-<footer class="wrap">
-
-Independent buyer information.
-Verify current pricing and terms with the provider.
-
-· <a href="/about">About</a>
-
-· <a href="/affiliate-disclosure">
-Affiliate disclosure
-</a>
-
-· <a href="/privacy">
-Privacy
-</a>
-
-</footer>
-
-
-<script src="/affiliate-config.js"></script>
-<script src="/demand-finder.js"></script>
-
-
+<footer><div class="container">
+<p>SaaSRealCost. Independent software cost research.</p>
+<p><a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/affiliate-disclosure">Affiliate Disclosure</a></p>
+<p>Affiliate disclosure: some links on this page are affiliate links. If you buy through one, we may earn a commission at no extra cost to you. Plans, prices and terms change, so confirm current details with the provider.</p>
+</div></footer>
 <script>
-
-const a = SBG.affiliateLink('hosting');
-
-if (a) {
-
-document.getElementById('cta').innerHTML =
-
-'<h2>Check beginner-friendly hosting</h2>' +
-
-'<p class="muted">' +
-'Review the current offer and verify its renewal, included features and cancellation terms before committing.' +
-'</p>' +
-
-'<a class="btn" href="' +
-
-a.replace(/"/g,'&quot;') +
-
-'" target="_blank" rel="nofollow sponsored noopener">' +
-
-'Check beginner-friendly hosting →' +
-
-'</a>' +
-
-'<p class="muted" style="margin-top:12px">' +
-
-'Want to compare more than one provider? ' +
-
-'<a href="/guide-hosting">See the complete hosting guide</a>.' +
-
-'</p>';
-
-}
-
+(function(){
+var mt=document.getElementById("mt"),mm=document.getElementById("mm");
+mt.addEventListener("click",function(){var o=mm.classList.toggle("open");mt.setAttribute("aria-expanded",o)});
+document.addEventListener("click",function(e){if(!mm.contains(e.target)&&!mt.contains(e.target)){mm.classList.remove("open");mt.setAttribute("aria-expanded","false")}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){mm.classList.remove("open");mt.setAttribute("aria-expanded","false");mt.focus()}});
+window.addEventListener("load",function(){
+try{if(window.SBG&&typeof SBG.affiliateLink==="function"){var a=SBG.affiliateLink("hosting");if(a)document.getElementById("ctaBtn").href=a}}catch(e){}
+});
+})();
 </script>
-
-
-<!-- FAQ STRUCTURED DATA -->
-
-<script type="application/ld+json">
-
-{
-"@context":"https://schema.org",
-"@type":"FAQPage",
-"mainEntity":[
-
-{
-"@type":"Question",
-"name":"Can I switch hosts later if I choose the wrong one?",
-"acceptedAnswer":{
-"@type":"Answer",
-"text":"Yes. Most websites can be moved to another hosting provider. WordPress sites are generally portable, although migration can take some preparation."
-}
-},
-
-{
-"@type":"Question",
-"name":"Do I need technical skills to manage hosting?",
-"acceptedAnswer":{
-"@type":"Answer",
-"text":"Not for basic use. Modern hosting dashboards are designed around point-and-click controls. Technical knowledge becomes more useful as a website becomes more complex."
-}
-},
-
-{
-"@type":"Question",
-"name":"How much should a beginner expect to pay?",
-"acceptedAnswer":{
-"@type":"Answer",
-"text":"Entry-level hosting can be inexpensive during an introductory period. However, the renewal price, domain, backups and other extras can change the real cost substantially."
-}
-},
-
-{
-"@type":"Question",
-"name":"Do I need the most expensive hosting plan?",
-"acceptedAnswer":{
-"@type":"Answer",
-"text":"Usually not. A new website generally needs enough storage, performance, security and support for its current requirements. You can upgrade later if the website grows."
-}
-}
-
-]
-}
-
-</script>
-
-
-</body>
-</html>
+</body></html>
