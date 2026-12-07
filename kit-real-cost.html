@@ -1,1562 +1,265 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>Kit Real Cost: What Does Kit Really Cost as Your List Grows?</title>
-
-<meta name="description"
-content="What does Kit really cost as your email list grows? Compare Kit's Free, Creator and Pro plans, subscriber-based pricing, growth costs and when upgrading makes sense.">
-
-<link rel="canonical" href="https://saasrealcost.com/kit-real-cost">
-
-<link rel="stylesheet" href="/style.css">
-
-<style>
-/* =========================================================
-   KIT REAL COST — HUBSPOT-STYLE LIGHT DESIGN
-   Page-specific styling only
-   ========================================================= */
-
-html,
-body {
-  background: #ffffff !important;
-  color: #172033;
-}
-
-body {
-  margin: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.65;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-a {
-  color: #2563eb;
-}
-
-.container {
-  width: min(1120px, calc(100% - 40px));
-  margin: 0 auto;
-}
-
-/* =========================
-   HEADER
-   ========================= */
-
-.site-header {
-  background: #ffffff !important;
-  border-bottom: 1px solid #e5e7eb;
-}
-
-.header-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  position: relative;
-  min-height: 76px;
-}
-
-.brand {
-  color: #172033 !important;
-  text-decoration: none;
-  font-size: 21px;
-  line-height: 1.2;
-  font-weight: 800;
-  letter-spacing: -.7px;
-}
-
-.brand span {
-  color: #2563eb;
-}
-
-.brand:hover {
-  text-decoration: none;
-}
-
-.menu-toggle {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  background: #172033 !important;
-  color: #ffffff !important;
-  border: 0;
-  border-radius: 7px;
-  padding: 10px 16px;
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.menu-toggle:hover {
-  background: #2563eb !important;
-}
-
-.main-menu {
-  display: none;
-  position: absolute;
-  top: calc(100% - 1px);
-  right: 0;
-  z-index: 1000;
-  min-width: 240px;
-  padding: 10px;
-  background: #ffffff !important;
-  border: 1px solid #e5e7eb;
-  border-radius: 10px;
-  box-shadow: 0 8px 24px rgba(0,0,0,.10);
-}
-
-.main-menu.open {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.main-menu a {
-  display: block;
-  padding: 11px 12px;
-  color: #172033 !important;
-  text-decoration: none;
-  font-size: 14px;
-  border-radius: 6px;
-}
-
-.main-menu a:hover {
-  background: #eff6ff !important;
-  color: #2563eb !important;
-}
-
-/* =========================
-   GENERAL
-   ========================= */
-
-.kit-page,
-.kit-page main,
-.kit-page section {
-  color: #172033;
-}
-
-.kit-page {
-  background: #ffffff !important;
-}
-
-.eyebrow {
-  color: #2563eb;
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 1.2px;
-  text-transform: uppercase;
-  margin-bottom: 18px;
-}
-
-h1,
-h2,
-h3 {
-  color: #172033;
-  line-height: 1.2;
-}
-
-h1 {
-  font-size: clamp(36px, 5vw, 58px);
-  letter-spacing: -1.5px;
-  margin: 0 0 22px;
-}
-
-h2 {
-  font-size: clamp(28px, 3.5vw, 40px);
-  letter-spacing: -.8px;
-  margin: 0 0 20px;
-}
-
-h3 {
-  font-size: 20px;
-  margin: 0 0 12px;
-}
-
-p {
-  margin: 0 0 18px;
-}
-
-ul {
-  margin-top: 12px;
-  padding-left: 22px;
-}
-
-li {
-  margin-bottom: 8px;
-}
-
-/* =========================
-   HERO
-   ========================= */
-
-.hero {
-  background: #ffffff !important;
-  padding: 72px 0 68px;
-  border-bottom: 1px solid #eef0f3;
-}
-
-.hero-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 300px;
-  gap: 60px;
-  align-items: center;
-}
-
-.hero-copy {
-  max-width: 780px;
-}
-
-.hero-copy > p {
-  max-width: 760px;
-  font-size: 18px;
-  color: #4b5563;
-}
-
-.score-card {
-  background: #ffffff !important;
-  border: 1px solid #dfe4ea;
-  border-radius: 14px;
-  padding: 28px 24px;
-  text-align: center;
-  box-shadow: 0 8px 24px rgba(23,32,51,.06);
-}
-
-.score-label {
-  font-size: 13px;
-  font-weight: 700;
-  color: #6b7280;
-  text-transform: uppercase;
-  letter-spacing: .9px;
-  margin-bottom: 8px;
-}
-
-.score-number {
-  font-size: 52px;
-  line-height: 1;
-  font-weight: 800;
-  color: #2563eb;
-  margin-bottom: 8px;
-}
-
-.score-description {
-  color: #4b5563;
-  font-size: 14px;
-}
-
-/* =========================
-   BUTTON
-   ========================= */
-
-.cta-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-top: 8px;
-  padding: 13px 20px;
-  border-radius: 7px;
-  background: #2563eb !important;
-  color: #ffffff !important;
-  text-decoration: none;
-  font-weight: 700;
-  font-size: 15px;
-  transition: background .2s ease;
-}
-
-.cta-button:hover {
-  background: #1d4ed8 !important;
-  color: #ffffff !important;
-  text-decoration: none;
-}
-
-.affiliate-note {
-  margin-top: 12px;
-  font-size: 12px;
-  color: #6b7280;
-  max-width: 620px;
-}
-
-/* =========================
-   CONTENT SECTIONS
-   ========================= */
-
-.content-section {
-  background: #ffffff !important;
-  padding: 68px 0;
-}
-
-.content-section.alt {
-  background: #f8fafc !important;
-}
-
-.section-intro {
-  max-width: 760px;
-  color: #4b5563;
-  margin-bottom: 34px;
-}
-
-/* =========================
-   TWO COLUMN
-   ========================= */
-
-.two-column {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 24px;
-}
-
-.info-card {
-  background: #ffffff !important;
-  border: 1px solid #e1e5ea;
-  border-radius: 12px;
-  padding: 26px;
-}
-
-.info-card p:last-child {
-  margin-bottom: 0;
-}
-
-/* =========================
-   TABLES
-   ========================= */
-
-.table-wrap {
-  overflow-x: auto;
-  background: #ffffff;
-  border: 1px solid #dfe4ea;
-  border-radius: 12px;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-  min-width: 650px;
-  background: #ffffff;
-}
-
-th,
-td {
-  padding: 16px 18px;
-  text-align: left;
-  border-bottom: 1px solid #e5e7eb;
-}
-
-th {
-  background: #f8fafc;
-  color: #172033;
-  font-weight: 700;
-}
-
-td {
-  color: #374151;
-}
-
-tr:last-child td {
-  border-bottom: 0;
-}
-
-/* =========================
-   NUMBERED FACTORS
-   ========================= */
-
-.factor-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.factor-card {
-  background: #ffffff !important;
-  border: 1px solid #e1e5ea;
-  border-radius: 12px;
-  padding: 24px;
-}
-
-.factor-number {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: #eff6ff;
-  color: #2563eb;
-  font-weight: 800;
-  margin-bottom: 15px;
-}
-
-.factor-card p:last-child {
-  margin-bottom: 0;
-}
-
-/* =========================
-   GROWTH / PLAN CARDS
-   ========================= */
-
-.growth-grid,
-.plan-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.growth-card,
-.plan-card {
-  background: #ffffff !important;
-  border: 1px solid #e1e5ea;
-  border-radius: 12px;
-  padding: 25px;
-}
-
-.growth-card p:last-child,
-.plan-card p:last-child {
-  margin-bottom: 0;
-}
-
-/* =========================
-   SCORE SECTION
-   ========================= */
-
-.score-section {
-  background: #f8fafc !important;
-  padding: 72px 0;
-}
-
-.score-section .score-main {
-  display: grid;
-  grid-template-columns: 220px minmax(0, 1fr);
-  gap: 45px;
-  align-items: start;
-}
-
-.big-score {
-  background: #ffffff;
-  border: 1px solid #dfe4ea;
-  border-radius: 14px;
-  padding: 28px 20px;
-  text-align: center;
-}
-
-.big-score-number {
-  font-size: 48px;
-  line-height: 1;
-  font-weight: 800;
-  color: #2563eb;
-}
-
-.score-items {
-  display: grid;
-  gap: 12px;
-}
-
-.score-item {
-  display: grid;
-  grid-template-columns: 150px 1fr;
-  gap: 15px;
-  padding: 16px 0;
-  border-bottom: 1px solid #e5e7eb;
-}
-
-.score-item:last-child {
-  border-bottom: 0;
-}
-
-.score-item strong {
-  color: #172033;
-}
-
-.score-item span {
-  color: #4b5563;
-}
-
-/* =========================
-   CHECKLIST
-   ========================= */
-
-.checklist {
-  background: #ffffff !important;
-  border: 1px solid #dfe4ea;
-  border-radius: 12px;
-  padding: 28px;
-}
-
-.checklist ul {
-  margin-bottom: 0;
-}
-
-/* =========================
-   VERDICT
-   ========================= */
-
-.verdict-box {
-  background: #ffffff !important;
-  border-left: 4px solid #2563eb;
-  border-top: 1px solid #e1e5ea;
-  border-right: 1px solid #e1e5ea;
-  border-bottom: 1px solid #e1e5ea;
-  border-radius: 0 10px 10px 0;
-  padding: 28px;
-  max-width: 900px;
-}
-
-/* =========================
-   FINAL CTA
-   ========================= */
-
-.cta-section {
-  background: #ffffff !important;
-  padding: 72px 0;
-  border-top: 1px solid #eef0f3;
-}
-
-.cta-box {
-  background: #f8fafc !important;
-  border: 1px solid #e1e5ea;
-  border-radius: 14px;
-  padding: 42px;
-  text-align: center;
-}
-
-.cta-box p {
-  max-width: 700px;
-  margin: 0 auto 20px;
-  color: #4b5563;
-}
-
-/* =========================
-   FOOTER
-   ========================= */
-
-.site-footer {
-  background: #ffffff !important;
-  color: #6b7280;
-  border-top: 1px solid #e5e7eb;
-  padding: 35px 0;
-}
-
-.site-footer a {
-  color: #4b5563;
-  text-decoration: none;
-}
-
-.site-footer a:hover {
-  color: #2563eb;
-}
-
-.footer-small {
-  font-size: 13px;
-  line-height: 1.6;
-}
-
-.footer-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  margin-top: 12px;
-}
-
-/* =========================
-   RESPONSIVE
-   ========================= */
-
-@media (max-width: 850px) {
-
-  .hero-grid {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-
-  .score-card {
-    max-width: 340px;
-  }
-
-  .growth-grid,
-  .plan-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .score-section .score-main {
-    grid-template-columns: 1fr;
-  }
-
-  .big-score {
-    max-width: 300px;
-  }
-}
-
-@media (max-width: 700px) {
-
-  .container {
-    width: min(100% - 28px, 1120px);
-  }
-
-  .hero {
-    padding: 50px 0 48px;
-  }
-
-  .content-section,
-  .score-section,
-  .cta-section {
-    padding: 52px 0;
-  }
-
-  h1 {
-    font-size: 38px;
-  }
-
-  h2 {
-    font-size: 30px;
-  }
-
-  .two-column,
-  .factor-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .cta-box {
-    padding: 30px 22px;
-  }
-
-  .score-item {
-    grid-template-columns: 1fr;
-    gap: 5px;
-  }
-
-  .header-inner {
-    min-height: 66px;
-  }
-
-  .brand {
-    font-size: 20px;
-  }
-
-  .menu-toggle {
-    padding: 9px 13px;
-  }
-
-  .main-menu {
-    left: 0;
-    right: 0;
-    min-width: 0;
-  }
-}
-</style>
-
-<!-- Structured data -->
+<html lang="en"><head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kit Review: Real Cost, Free Plan Limits and When to Upgrade | SaaSRealCost</title>
+<meta name="description" content="Is Kit worth it? See how Kit pricing works as your list grows, when the Free plan stops being enough, who should choose it, and estimate your own cost." />
+<link rel="canonical" href="https://saasrealcost.com/kit-real-cost" />
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+<meta property="og:title" content="Kit Review: Real Cost, Free Plan Limits and When to Upgrade" />
+<meta property="og:description" content="How Kit pricing works as your list grows, who should choose it, and a calculator for your own cost." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://saasrealcost.com/kit-real-cost" />
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Article",
-  "headline": "Kit Real Cost: What Does Kit Really Cost as Your List Grows?",
-  "description": "What does Kit really cost as your email list grows? Compare Kit's Free, Creator and Pro plans, subscriber-based pricing, growth costs and when upgrading makes sense.",
-  "publisher": {
-    "@type": "Organization",
-    "name": "SaaSRealCost"
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://saasrealcost.com/kit-real-cost"
-  }
-}
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://saasrealcost.com/#org","name":"SaaSRealCost","url":"https://saasrealcost.com/"},
+{"@type":"Article","headline":"Kit Review: Real Cost, Free Plan Limits and When to Upgrade","description":"How Kit pricing works as your list grows, who should choose it, and a calculator for your own cost.","author":{"@id":"https://saasrealcost.com/#org"},"publisher":{"@id":"https://saasrealcost.com/#org"},"mainEntityOfPage":"https://saasrealcost.com/kit-real-cost"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://saasrealcost.com/"},{"@type":"ListItem","position":2,"name":"Email marketing guide","item":"https://saasrealcost.com/guide-email-marketing"},{"@type":"ListItem","position":3,"name":"Kit real cost","item":"https://saasrealcost.com/kit-real-cost"}]},
+{"@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Is Kit worth it?", "acceptedAnswer": {"@type": "Answer", "text": "Kit is worth considering for creators who want to build an email audience with a low starting cost and add paid features only when they need them. It is a weaker choice if you need complex enterprise automation or choose purely on the lowest paid price."}},{"@type": "Question", "name": "Is Kit really free?", "acceptedAnswer": {"@type": "Answer", "text": "Kit offers a Free plan for eligible creators with real limits on subscribers and features. Check the current limits on Kit's pricing page, because they can change."}},{"@type": "Question", "name": "When do I have to pay for Kit?", "acceptedAnswer": {"@type": "Answer", "text": "Usually when you need features that sit on paid plans, such as automations and sequences, or when your audience grows past the free limit. Paid pricing is tied to subscriber count."}},{"@type": "Question", "name": "Do inactive subscribers cost money?", "acceptedAnswer": {"@type": "Answer", "text": "On subscriber-based pricing, contacts who never engage can still count toward your tier. Cleaning your list regularly keeps the cost tied to people who actually read your emails."}},{"@type": "Question", "name": "Can I leave Kit later?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. You can generally export your subscribers and move to another platform, but you need to rebuild forms, automations and pages, so factor in that time before making Kit central to your business."}}]}
+]}
 </script>
-
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#172033;font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:#2563eb}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #93b4f5;outline-offset:2px}
+.container{width:min(1080px,calc(100% - 32px));margin:0 auto}
+.site-header{border-bottom:1px solid #e5e7eb;background:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:70px;position:relative}
+.brand{color:#172033;text-decoration:none;font-size:21px;font-weight:800;letter-spacing:-.6px}.brand span{color:#2563eb}
+.menu-toggle{background:#172033;color:#fff;border:0;border-radius:8px;padding:10px 16px;font:600 14px Arial,sans-serif;cursor:pointer}
+.main-menu{display:none;position:absolute;top:calc(100% - 1px);right:0;z-index:50;min-width:250px;padding:10px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.1)}
+.main-menu.open{display:block}
+.main-menu a{display:block;padding:10px 12px;color:#172033;text-decoration:none;font-size:14px;border-radius:6px}.main-menu a:hover{background:#eff6ff;color:#2563eb}
+.hero{padding:60px 0 52px;border-bottom:1px solid #eef0f3}
+.crumbs{font-size:13px;color:#64748b;margin-bottom:14px}.crumbs a{color:#64748b}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(240px,.7fr);gap:48px;align-items:center}
+h1{margin:0 0 18px;font-size:clamp(33px,5vw,50px);line-height:1.1;letter-spacing:-1.5px}
+.hero p{margin:0 0 14px;color:#4b5563;font-size:18px;max-width:720px}
+.byline{font-size:14px;color:#64748b}
+.btn{display:inline-block;background:#2563eb;color:#fff;text-decoration:none;border-radius:9px;padding:14px 24px;font-weight:700;font-size:16px;border:1px solid #2563eb}
+.btn:hover{background:#1d4ed8;color:#fff}
+.btn.alt{background:#fff;color:#2563eb}.btn.alt:hover{background:#eff6ff;color:#1d4ed8}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 10px}
+.disc{font-size:13px;color:#64748b;margin:0}
+.score{background:#f8fafc;border:1px solid #e5e7eb;border-radius:14px;padding:26px;text-align:center}
+.score b{display:block;font-size:54px;line-height:1;color:#2563eb;letter-spacing:-2px}
+.score span{color:#64748b;font-size:14px}
+.score a{display:block;margin-top:10px;font-size:14px}
+section{padding:56px 0}
+.alt{background:#f8fafc}
+h2{margin:0 0 10px;font-size:clamp(26px,4vw,34px);line-height:1.2;letter-spacing:-.7px}
+h3{margin:0 0 8px;font-size:19px}
+.sub{margin:0 0 26px;color:#4b5563;font-size:17px;max-width:760px}
+.grid2,.grid3{display:grid;gap:18px}
+.grid2{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:24px}
+.card p{margin:0;color:#4b5563}
+.card.yes{border-top:3px solid #2563eb}.card.no{border-top:3px solid #94a3b8}
+.card ul{margin:10px 0 0;padding-left:20px;color:#4b5563}
+.steps{display:grid;gap:14px;padding:0;margin:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px 18px 66px}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:18px;width:34px;height:34px;border-radius:50%;background:#eff6ff;color:#2563eb;font-weight:800;text-align:center;line-height:34px}
+.steps b{display:block}.steps span{color:#4b5563;font-size:15px}
+.tw{overflow-x:auto;background:#fff;border:1px solid #e2e8f0;border-radius:12px}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:15px 17px;text-align:left;border-bottom:1px solid #e5e7eb;font-size:15px;color:#374151;vertical-align:top}
+th{background:#f8fafc;color:#172033}tr:last-child td{border-bottom:0}td:first-child{font-weight:700;color:#172033}
+.calc{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:26px}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.f label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+.f input{width:100%;border:1px solid #ccd3de;border-radius:8px;padding:10px 11px;font-size:15px;color:#172033}
+.err{color:#b42318;font-size:14px;min-height:1.2em;margin:10px 0 0}
+.out{margin-top:16px;padding:20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px}
+.out .big{font-size:28px;font-weight:800;margin:0 0 4px}
+.out p{margin:0;color:#4b5563;font-size:15px}
+.tot{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.tot div{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px}.tot strong{display:block;font-size:19px}.tot span{font-size:13px;color:#64748b}
+.cta{background:#eff6ff;border:1px solid #bfdbfe;border-radius:16px;padding:40px;text-align:center}
+.cta p{max-width:660px;margin:0 auto 22px;color:#4b5563;font-size:17px}
+.cta .actions{justify-content:center}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.checks li{position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:9px;padding:14px 16px 14px 44px}
+.checks li::before{content:"✓";position:absolute;left:16px;color:#2563eb;font-weight:800}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.links a{display:block;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:16px;text-decoration:none;color:#172033;font-weight:700}.links a:hover{border-color:#bfdbfe;background:#eff6ff;color:#2563eb}
+.links span{display:block;font-weight:400;font-size:14px;color:#64748b;margin-top:3px}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:15px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:#4b5563;font-size:15px}
+.banner{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px}.banner img{display:block;width:100%;height:auto;border-radius:9px}
+footer{border-top:1px solid #e5e7eb;padding:34px 0;font-size:13px;color:#64748b}
+footer a{color:#4b5563;text-decoration:none}footer p{margin:0 0 8px}
+@media(max-width:860px){.hero-grid,.grid2,.grid3,.fields,.links,.tot{grid-template-columns:1fr}.hero{padding:40px 0 36px}section{padding:42px 0}.cta{padding:28px 20px}.btn{width:100%;text-align:center}.main-menu{left:0;min-width:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
-
 <body>
-
-<header class="site-header">
-  <div class="container header-inner">
-
-    <a class="brand" href="/">
-      SaaS<span>RealCost</span>
-    </a>
-
-    <button class="menu-toggle"
-            type="button"
-            aria-expanded="false"
-            aria-controls="main-menu">
-      ☰ Menu
-    </button>
-
-    <nav id="main-menu" class="main-menu">
-      <a href="/">Home</a>
-      <a href="/real-cost-scores">Real Cost Scores</a>
-      <a href="/guide-hosting">Web Hosting Guide</a>
-      <a href="/guide-crm">CRM Guide</a>
-      <a href="/guide-email-marketing">Email Marketing Guide</a>
-      <a href="/guide-business-software">Business Software Guide</a>
-      <a href="/real-cost-report">Live Pricing</a>
-      <a href="/about">About</a>
-    </nav>
-
-  </div>
-</header>
-
-
-<main class="kit-page">
-
-<!-- =========================
-     HERO
-     ========================= -->
-
-<section class="hero">
-  <div class="container hero-grid">
-
-    <div class="hero-copy">
-
-      <div class="eyebrow">
-        INDEPENDENT SAAS COST RESEARCH
-      </div>
-
-      <h1>
-        Kit Real Cost: What Does Kit Really Cost as Your List Grows?
-      </h1>
-
-      <p>
-        Kit is unusual in email marketing because its current Free plan can
-        support up to 10,000 subscribers. The important question is not simply
-        whether Kit is cheap today, but what you will need as your audience
-        and business grow.
-      </p>
-
-      <a
-        class="cta-button"
-        href="https://partners.kit.com/sf35s0p1xm0a"
-        target="_blank"
-        rel="nofollow sponsored noopener">
-        Start Kit Free →
-      </a>
-
-      <div class="affiliate-note">
-        Kit's Free plan is currently available for eligible creators.
-        Affiliate link — SaaS Real Cost may earn a commission if you purchase
-        through this link, at no additional cost to you.
-      </div>
-
-    </div>
-
-    <div class="score-card">
-
-      <div class="score-label">
-        Kit Real Cost Score
-      </div>
-
-      <div class="score-number">
-        9.0
-      </div>
-
-      <div class="score-description">
-        Strong starting value for creators who want to grow an audience
-        without immediately adding a recurring software cost.
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- =========================
-     QUICK DECISION
-     ========================= -->
-
-<section class="content-section">
-  <div class="container">
-
-    <div class="eyebrow">
-      QUICK DECISION
-    </div>
-
-    <h2>
-      Is Kit a good fit for you?
-    </h2>
-
-    <div class="two-column">
-
-      <div class="info-card">
-        <h3>Best for</h3>
-
-        <ul>
-          <li>Creators building an email audience</li>
-          <li>Newsletters that need a generous free starting point</li>
-          <li>Creators selling digital products or subscriptions</li>
-          <li>Businesses that need landing pages, forms and broadcasts</li>
-          <li>Users who want to delay monthly software costs while growing</li>
-        </ul>
-      </div>
-
-      <div class="info-card">
-        <h3>Not ideal for</h3>
-
-        <ul>
-          <li>Businesses that need highly complex enterprise automation</li>
-          <li>Teams choosing software purely on the lowest paid-plan price</li>
-          <li>Users who need features that are only available on higher plans</li>
-          <li>Businesses that do not monitor subscriber growth and inactive contacts</li>
-        </ul>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- =========================
-     WHY KIT
-     ========================= -->
-
-<section class="content-section alt">
-  <div class="container">
-
-    <div class="eyebrow">
-      WHY KIT'S PRICING IS DIFFERENT
-    </div>
-
-    <h2>
-      Kit's pricing is different from many email platforms
-    </h2>
-
-    <div class="section-intro">
-
-      <p>
-        Kit's current Free plan changes the normal email marketing cost
-        calculation. A creator can build a list of up to 10,000 subscribers
-        without immediately having a recurring software bill.
-      </p>
-
-      <p>
-        That makes the starting cost attractive. However, the real cost can
-        change when you need paid features or move into higher subscriber tiers.
-      </p>
-
-    </div>
-
-    <div class="info-card">
-
-      <h3>The key question</h3>
-
-      <p>
-        Will Kit's Free plan still cover the features you need as your business
-        becomes more sophisticated?
-      </p>
-
-      <p>
-        For many creators, the answer may be yes for quite a while. For others,
-        automation, sequences, analytics and other advanced capabilities can
-        make a paid plan necessary.
-      </p>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- =========================
-     PRICING
-     ========================= -->
-
-<section class="content-section">
-  <div class="container">
-
-    <div class="eyebrow">
-      PRICING STRUCTURE
-    </div>
-
-    <h2>
-      Kit plans at a glance
-    </h2>
-
-    <div class="table-wrap">
-
-      <table>
-
-        <thead>
-          <tr>
-            <th>Plan</th>
-            <th>Starting price</th>
-            <th>Best suited to</th>
-          </tr>
-        </thead>
-
-        <tbody>
-
-          <tr>
-            <td>Free</td>
-            <td>$0/month</td>
-            <td>Creators building an audience and sending broadcasts</td>
-          </tr>
-
-          <tr>
-            <td>Creator</td>
-            <td>From the displayed 1,000-subscriber tier</td>
-            <td>Creators who need automations and sequences</td>
-          </tr>
-
-          <tr>
-            <td>Pro</td>
-            <td>From the displayed 1,000-subscriber tier</td>
-            <td>Creators needing more advanced analytics and growth features</td>
-          </tr>
-
-        </tbody>
-
-      </table>
-
-    </div>
-
-    <p class="section-intro" style="margin-top:20px;">
-      Kit's paid pricing varies with subscriber count. Because pricing and
-      plan features can change, check Kit's current pricing before purchasing
-      or upgrading.
-    </p>
-
-  </div>
-</section>
-
-
-<!-- =========================
-     FREE PLAN
-     ========================= -->
-
-<section class="content-section alt">
-  <div class="container">
-
-    <h2>
-      What can you do before paying?
-    </h2>
-
-    <div class="section-intro">
-
-      <p>
-        The Free plan is one of Kit's strongest advantages for creators who
-        are still building their audience.
-      </p>
-
-    </div>
-
-    <div class="info-card">
-
-      <ul>
-        <li>Up to 10,000 subscribers on the current Free plan</li>
-        <li>Unlimited landing pages and forms</li>
-        <li>Unlimited email broadcasts</li>
-        <li>Audience tagging and segmentation</li>
-        <li>Digital products and subscriptions</li>
-        <li>API access</li>
-      </ul>
-
-      <p>
-        That combination means the free tier can be more than just a short
-        trial. For a creator whose main requirement is growing an audience
-        and sending broadcast emails, it can potentially remain useful for
-        a substantial period.
-      </p>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- =========================
-     REAL COST FACTORS
-     ========================= -->
-
-<section class="content-section">
-  <div class="container">
-
-    <div class="eyebrow">
-      REAL COST
-    </div>
-
-    <h2>
-      What actually drives Kit's real cost?
-    </h2>
-
-    <div class="factor-grid">
-
-      <div class="factor-card">
-        <div class="factor-number">1</div>
-
-        <h3>Subscriber growth</h3>
-
-        <p>
-          Kit's paid pricing is linked to your subscriber count. As your
-          audience grows into higher pricing tiers, your potential monthly
-          software cost can increase.
-        </p>
-      </div>
-
-      <div class="factor-card">
-        <div class="factor-number">2</div>
-
-        <h3>Features you need</h3>
-
-        <p>
-          The Free plan is attractive for newsletters and audience building,
-          but advanced automation and other capabilities can make a paid plan
-          more relevant.
-        </p>
-      </div>
-
-      <div class="factor-card">
-        <div class="factor-number">3</div>
-
-        <h3>Your business model</h3>
-
-        <p>
-          A creator sending a simple newsletter has different requirements
-          from a creator running automated funnels, product launches and
-          multiple subscriber journeys.
-        </p>
-      </div>
-
-      <div class="factor-card">
-        <div class="factor-number">4</div>
-
-        <h3>Inactive subscribers</h3>
-
-        <p>
-          On a subscriber-based pricing model, contacts who no longer engage
-          can become part of the cost calculation. Keeping your list clean can
-          therefore matter financially as well as from a marketing perspective.
-        </p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- =========================
-     GROWTH TEST
-     ========================= -->
-
-<section class="content-section alt">
-  <div class="container">
-
-    <div class="eyebrow">
-      GROWTH TEST
-    </div>
-
-    <h2>
-      What happens as your audience grows?
-    </h2>
-
-    <div class="growth-grid">
-
-      <div class="growth-card">
-        <h3>Starting out</h3>
-
-        <p>
-          If you are building your first audience, Kit can potentially keep
-          your email software cost at $0 while you focus on acquiring
-          subscribers.
-        </p>
-      </div>
-
-      <div class="growth-card">
-        <h3>Growing creator</h3>
-
-        <p>
-          Once you need visual automations, automated sequences or other paid
-          capabilities, the Creator plan becomes more relevant.
-        </p>
-      </div>
-
-      <div class="growth-card">
-        <h3>Scaling business</h3>
-
-        <p>
-          At higher subscriber counts, the software cost deserves more
-          attention. The value of Kit then depends on whether the additional
-          features and revenue opportunities justify the higher subscription
-          cost.
-        </p>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- =========================
-     PLAN DECISION
-     ========================= -->
-
-<section class="content-section">
-  <div class="container">
-
-    <h2>
-      Which Kit plan makes sense?
-    </h2>
-
-    <div class="plan-grid">
-
-      <div class="plan-card">
-        <h3>Stay Free if...</h3>
-
-        <ul>
-          <li>You mainly send newsletters</li>
-          <li>Your audience is still growing</li>
-          <li>You do not need advanced automations</li>
-          <li>You want to keep software costs close to zero</li>
-        </ul>
-      </div>
-
-      <div class="plan-card">
-        <h3>Consider Creator if...</h3>
-
-        <ul>
-          <li>You need visual automations</li>
-          <li>You want automated email sequences</li>
-          <li>You are building more structured funnels</li>
-          <li>Automation saves meaningful time</li>
-        </ul>
-      </div>
-
-      <div class="plan-card">
-        <h3>Consider Pro if...</h3>
-
-        <ul>
-          <li>You need more advanced subscriber insights</li>
-          <li>Advanced analytics matter to your business</li>
-          <li>You need additional growth and reporting capabilities</li>
-          <li>Your email operation has become a significant revenue channel</li>
-        </ul>
-      </div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- =========================
-     SCORE
-     ========================= -->
-
-<section class="score-section">
-
-  <div class="container">
-
-    <div class="eyebrow">
-      OUR SCORE
-    </div>
-
-    <h2>
-      Kit Real Cost Score: 9.0 / 10
-    </h2>
-
-    <div class="score-main">
-
-      <div class="big-score">
-
-        <div class="score-label">
-          Editorial Score
-        </div>
-
-        <div class="big-score-number">
-          9.0
-        </div>
-
-        <div class="score-label">
-          / 10
-        </div>
-
-      </div>
-
-      <div>
-
-        <p>
-          Kit scores highly because the current Free plan can support a large
-          subscriber base before a creator necessarily needs a paid
-          subscription. That gives creators considerable room to grow.
-        </p>
-
-        <div class="score-items">
-
-          <div class="score-item">
-            <strong>Price</strong>
-            <span>Excellent starting cost with a $0 Free plan.</span>
-          </div>
-
-          <div class="score-item">
-            <strong>Growth Cost</strong>
-            <span>Subscriber growth can eventually increase paid-plan costs.</span>
-          </div>
-
-          <div class="score-item">
-            <strong>Hidden Extras</strong>
-            <span>The main consideration is which features require an upgrade.</span>
-          </div>
-
-          <div class="score-item">
-            <strong>Transparency</strong>
-            <span>Plan differences and subscriber-based pricing can be evaluated before upgrading.</span>
-          </div>
-
-          <div class="score-item">
-            <strong>Exit</strong>
-            <span>Subscriber data and migration should be considered before making Kit central to your business.</span>
-          </div>
-
-        </div>
-
-        <p style="margin-top:22px;">
-          <strong>Our view:</strong>
-          Kit is particularly attractive for creators who want to build an
-          audience without immediately adding another fixed monthly software
-          expense.
-        </p>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<!-- =========================
-     LIST HYGIENE
-     ========================= -->
-
-<section class="content-section">
-  <div class="container">
-
-    <h2>
-      Don't ignore list hygiene
-    </h2>
-
-    <div class="section-intro">
-
-      <p>
-        Subscriber-based pricing makes list management more important than it
-        may appear at first.
-      </p>
-
-      <p>
-        If a significant part of your list is inactive, you may be paying for
-        contacts that generate little value. Regularly reviewing inactive
-        subscribers can therefore help keep both your audience and your
-        software cost under control.
-      </p>
-
-      <p>
-        This is especially important once your account moves into a paid tier.
-        The goal is not simply to have the largest possible list. It is to
-        maintain an audience that is valuable to your business.
-      </p>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- =========================
-     COMPARISON
-     ========================= -->
-
-<section class="content-section alt">
-  <div class="container">
-
-    <h2>
-      Kit compared with other email pricing models
-    </h2>
-
-    <div class="section-intro">
-
-      <p>
-        Email platforms do not all calculate cost in exactly the same way.
-        Some focus heavily on subscriber count, while others also use sending
-        volume, features or additional services.
-      </p>
-
-    </div>
-
-    <div class="table-wrap">
-
-      <table>
-
-        <thead>
-          <tr>
-            <th>Cost factor</th>
-            <th>Why it matters</th>
-          </tr>
-        </thead>
-
-        <tbody>
-
-          <tr>
-            <td>Subscribers</td>
-            <td>
-              A larger audience can move a paid account into a higher pricing tier.
-            </td>
-          </tr>
-
-          <tr>
-            <td>Email volume</td>
-            <td>
-              Some competing platforms use sending volume as an important cost factor.
-            </td>
-          </tr>
-
-          <tr>
-            <td>Automation</td>
-            <td>
-              Advanced workflows may require a paid plan.
-            </td>
-          </tr>
-
-          <tr>
-            <td>Analytics</td>
-            <td>
-              More advanced reporting can make higher plans more relevant.
-            </td>
-          </tr>
-
-          <tr>
-            <td>Inactive subscribers</td>
-            <td>
-              A poorly maintained list can increase costs without increasing revenue.
-            </td>
-          </tr>
-
-        </tbody>
-
-      </table>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- =========================
-     VERDICT
-     ========================= -->
-
-<section class="content-section">
-  <div class="container">
-
-    <div class="eyebrow">
-      OUR VERDICT
-    </div>
-
-    <h2>
-      Is Kit worth it?
-    </h2>
-
-    <div class="verdict-box">
-
-      <p>
-        For creators, Kit's biggest advantage is the amount of room provided
-        by its current Free plan. You can build a meaningful audience before
-        email software necessarily becomes a major monthly expense.
-      </p>
-
-      <p>
-        The decision becomes more complicated when you need advanced
-        automation, sequences, analytics or other paid capabilities. At that
-        point, the right question is no longer simply "Is Kit cheap?" but
-        whether the additional features create enough value to justify the
-        subscription.
-      </p>
-
-      <p>
-        Our conclusion: Kit is one of the stronger choices for creators who
-        want a generous free starting point and a platform that can grow with
-        an email-based business. Just keep an eye on subscriber tiers and the
-        features you actually need.
-      </p>
-
-    </div>
-
-    <a
-      class="cta-button"
-      href="https://partners.kit.com/sf35s0p1xm0a"
-      target="_blank"
-      rel="nofollow sponsored noopener">
-      Start Kit Free →
-    </a>
-
-  </div>
-</section>
-
-
-<!-- =========================
-     COMPARE BEFORE COMMIT
-     ========================= -->
-
-<section class="content-section alt">
-  <div class="container">
-
-    <h2>
-      Compare before you commit
-    </h2>
-
-    <div class="section-intro">
-
-      <p>
-        Kit may be a strong fit, but the cheapest starting point is not always
-        the best long-term choice. Compare the way different platforms handle
-        subscriber growth, automation and pricing before moving your entire
-        audience.
-      </p>
-
-    </div>
-
-    <div class="checklist">
-
-      <h3>
-        Before choosing Kit
-      </h3>
-
-      <ul>
-        <li>How many active subscribers do you have today?</li>
-        <li>How quickly do you expect your audience to grow?</li>
-        <li>Can the Free plan handle the features you actually need?</li>
-        <li>When would automation become important to your business?</li>
-        <li>What will your cost be at the next relevant subscriber tier?</li>
-        <li>Are you regularly removing or reviewing inactive subscribers?</li>
-        <li>Can you export your audience if you eventually decide to move?</li>
-      </ul>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- =========================
-     FINAL CTA
-     ========================= -->
-
-<section class="cta-section">
-
-  <div class="container">
-
-    <div class="cta-box">
-
-      <div class="eyebrow">
-        READY TO TEST KIT?
-      </div>
-
-      <h2>
-        Build your audience before your software costs grow
-      </h2>
-
-      <p>
-        If you want to build an email audience while keeping your initial
-        software cost low, Kit's current Free plan is worth considering.
-      </p>
-
-      <a
-        class="cta-button"
-        href="https://partners.kit.com/sf35s0p1xm0a"
-        target="_blank"
-        rel="nofollow sponsored noopener">
-        Start Kit Free →
-      </a>
-
-      <p class="affiliate-note">
-        Affiliate link. SaaS Real Cost may receive a commission from a
-        qualifying purchase at no additional cost to you.
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
+<header class="site-header"><div class="container bar">
+<a class="brand" href="/">SaaS<span>RealCost</span></a>
+<button class="menu-toggle" id="mt" type="button" aria-expanded="false" aria-controls="mm">☰ Menu</button>
+<nav id="mm" class="main-menu" aria-label="Main menu">
+<a href="/">Home</a><a href="/real-cost-scores">Real Cost Scores</a><a href="/guide-email-marketing">Email Marketing Guide</a><a href="/email-marketing-cost">Email Marketing Cost</a><a href="/kit-cancellation-hidden-fees">Kit Cancellation</a><a href="/guide-hosting">Web Hosting Guide</a><a href="/guide-crm">CRM Guide</a><a href="/real-cost-report">Live Pricing</a><a href="/about">About</a>
+</nav></div></header>
+<main>
+<div class="hero"><div class="container hero-grid">
+<div>
+<div class="crumbs"><a href="/">Home</a> / <a href="/guide-email-marketing">Email marketing guide</a> / Kit</div>
+<h1>Kit review: what it really costs as your email list grows</h1>
+<p>Kit (formerly ConvertKit) is built for creators, and its Free plan lets you start building a list without a monthly software bill. The real question is what happens when your audience and your needs grow.</p>
+<p>Here is who Kit suits, when you will need to pay, and how to estimate your own cost.</p>
+<div class="actions"><a class="btn" href="https://partners.kit.com/sf35s0p1xm0a" target="_blank" rel="nofollow sponsored noopener">Start with Kit</a><a class="btn alt" href="#calculator">Estimate my cost</a></div>
+<p class="disc">We may earn a commission if you buy through our link, at no extra cost to you. <a href="/affiliate-disclosure">Affiliate disclosure</a></p>
+<p class="byline" style="margin-top:12px">By the SaaSRealCost research team. <a href="/real-cost-methodology-v2">How we research</a></p>
+</div>
+<div class="score"><span>Real Cost Score</span><b>9.0</b><span>out of 10</span><a href="/real-cost-methodology-v2">How this score works</a></div>
+</div></div>
+
+<section><div class="container">
+<h2>Our verdict in 30 seconds</h2>
+<p class="sub">Kit scores high because you can start free and pay only when your needs justify it. The main thing to watch is how paid pricing follows your subscriber count.</p>
+<div class="grid2">
+<div class="card yes"><h3>Choose Kit if you want</h3><ul><li>To build a newsletter or creator audience</li><li>Landing pages, forms and broadcasts in one tool</li><li>To sell digital products or paid newsletters</li><li>To delay a recurring software cost while you grow</li></ul></div>
+<div class="card no"><h3>Look elsewhere if you need</h3><ul><li>Complex enterprise automation</li><li>The lowest paid-plan price at large list sizes</li><li>Features that only exist on higher plans</li><li>A tool for a list you never clean</li></ul></div>
+</div>
+<div class="actions"><a class="btn" href="https://partners.kit.com/sf35s0p1xm0a" target="_blank" rel="nofollow sponsored noopener">Check Kit's current plans</a></div>
+</div></section>
+
+<section class="alt"><div class="container">
+<h2>Why Kit's pricing works differently</h2>
+<p class="sub">Many email platforms charge from the first subscriber. Kit offers a Free plan for eligible creators, so the first stage of list building can cost nothing. Limits and included features change over time, so confirm them on Kit's pricing page.</p>
+<ol class="steps">
+<li><b>Free while you build</b><span>Broadcasts, forms and landing pages let you collect subscribers and send emails before you pay.</span></li>
+<li><b>Pay when you need more</b><span>Automations, sequences and deeper reporting sit on paid plans.</span></li>
+<li><b>Paid price follows your list</b><span>Paid plans are priced by subscriber tier, so growth raises the monthly cost.</span></li>
+<li><b>List quality becomes a cost lever</b><span>Inactive contacts can count toward your tier, so cleaning them lowers your bill.</span></li>
+</ol>
+<div class="actions"><a class="btn" href="https://partners.kit.com/sf35s0p1xm0a" target="_blank" rel="nofollow sponsored noopener">Try Kit free</a></div>
+</div></section>
+
+<section><div class="container">
+<h2>Which Kit plan fits your stage?</h2>
+<p class="sub">Names and features can change, so treat this as a way of thinking and check the plan details before you upgrade.</p>
+<div class="grid3">
+<div class="card"><h3>Stay on Free if</h3><ul><li>You mainly send newsletters</li><li>Your audience is still growing</li><li>You do not need automations yet</li></ul></div>
+<div class="card"><h3>Move to a paid plan if</h3><ul><li>Automated sequences would save you hours</li><li>You run structured funnels or launches</li><li>Your email now drives real revenue</li></ul></div>
+<div class="card"><h3>Look at higher tiers if</h3><ul><li>You need deeper analytics</li><li>Email is a core revenue channel</li><li>Several subscriber journeys run in parallel</li></ul></div>
+</div>
+</div></section>
+
+<section class="alt" id="calculator"><div class="container">
+<h2>Estimate your Kit cost as the list grows</h2>
+<p class="sub">Paid tiers move in steps, so this is a planning estimate. Take the price for your subscriber count from Kit's pricing page and see what a year of growth does to your bill, and how much of it goes to inactive contacts. The starting numbers are an example only.</p>
+<div class="calc">
+<div class="fields">
+<div class="f"><label for="s">Subscribers today</label><input id="s" type="number" min="0" step="1" value="2000"></div>
+<div class="f"><label for="g">Monthly list growth (%)</label><input id="g" type="number" min="0" max="100" step="0.1" value="8"></div>
+<div class="f"><label for="u">Inactive subscribers (%)</label><input id="u" type="number" min="0" max="100" step="0.1" value="25"></div>
+<div class="f"><label for="p">Paid price per 1,000 subscribers per month</label><input id="p" type="number" min="0" step="0.01" value="10"></div>
+<div class="f"><label for="mo">Months to project</label><input id="mo" type="number" min="1" max="36" step="1" value="12"></div>
+<div class="f"><label for="c">Currency symbol</label><input id="c" type="text" maxlength="4" value="$"></div>
+</div>
+<p class="err" id="err" role="alert"></p>
+<div class="out" id="out" aria-live="polite">
+<p class="big" id="big"></p><p id="txt"></p>
+<div class="tot"><div><strong id="t1"></strong><span>Subscribers at the end</span></div><div><strong id="t2"></strong><span>Estimated total paid</span></div><div><strong id="t3"></strong><span>Spent on inactive contacts</span></div></div>
+</div>
+</div>
+<div class="actions"><a class="btn" href="https://partners.kit.com/sf35s0p1xm0a" target="_blank" rel="nofollow sponsored noopener">See Kit's current pricing</a></div>
+</div></section>
+
+<section><div class="container">
+<h2>What drives your real Kit cost</h2>
+<div class="tw"><table>
+<thead><tr><th>Cost factor</th><th>Why it matters</th><th>What you can do</th></tr></thead>
+<tbody>
+<tr><td>Subscriber count</td><td>Paid pricing rises with your tier</td><td>Check the cost at the next tier before you promote a big list-growth push</td></tr>
+<tr><td>Features you need</td><td>Automations and analytics sit on paid plans</td><td>Upgrade when the time saved is worth the price</td></tr>
+<tr><td>Inactive contacts</td><td>They can count toward your tier</td><td>Review and remove them on a schedule</td></tr>
+<tr><td>Business model</td><td>Funnels and launches need more than a newsletter does</td><td>Match the plan to what you actually run</td></tr>
+<tr><td>Switching effort</td><td>Moving means rebuilding forms and automations</td><td>Export your list regularly</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="alt"><div class="container">
+<h2>How we arrive at 9.0 out of 10</h2>
+<p class="sub">Details are in our <a href="/real-cost-methodology-v2">methodology</a>.</p>
+<div class="grid3">
+<div class="card"><h3>Price: excellent</h3><p>A Free plan makes the starting cost very low.</p></div>
+<div class="card"><h3>Growth cost: average</h3><p>Paid pricing follows your subscriber count.</p></div>
+<div class="card"><h3>Hidden extras: good</h3><p>The main question is which features need an upgrade.</p></div>
+<div class="card"><h3>Transparency: good</h3><p>Plan differences and tiers can be checked before you upgrade.</p></div>
+<div class="card"><h3>Exit: good</h3><p>You can export your list, but you must rebuild automations elsewhere.</p></div>
+<div class="card"><h3>Fit for creators: strong</h3><p>Forms, pages, broadcasts and product sales in one tool.</p></div>
+</div>
+</div></section>
+
+<section><div class="container">
+<h2>Five checks before you commit</h2>
+<ul class="checks">
+<li>Check the current Free plan limits on Kit's pricing page.</li>
+<li>List the features you need in the next 12 months, and see which plan has them.</li>
+<li>Look up the price at your next subscriber tier.</li>
+<li>Plan a regular cleanup of inactive subscribers.</li>
+<li>Know how you would export your list if you ever left.</li>
+</ul>
+<div class="actions"><a class="btn" href="https://partners.kit.com/sf35s0p1xm0a" target="_blank" rel="nofollow sponsored noopener">Start with Kit</a></div>
+</div></section>
+
+<section class="alt"><div class="container">
+<h2>Kit questions</h2>
+<details><summary>Is Kit worth it?</summary><p>Kit is worth considering for creators who want to build an email audience with a low starting cost and add paid features only when they need them. It is a weaker choice if you need complex enterprise automation or choose purely on the lowest paid price.</p></details><details><summary>Is Kit really free?</summary><p>Kit offers a Free plan for eligible creators with real limits on subscribers and features. Check the current limits on Kit's pricing page, because they can change.</p></details><details><summary>When do I have to pay for Kit?</summary><p>Usually when you need features that sit on paid plans, such as automations and sequences, or when your audience grows past the free limit. Paid pricing is tied to subscriber count.</p></details><details><summary>Do inactive subscribers cost money?</summary><p>On subscriber-based pricing, contacts who never engage can still count toward your tier. Cleaning your list regularly keeps the cost tied to people who actually read your emails.</p></details><details><summary>Can I leave Kit later?</summary><p>Yes. You can generally export your subscribers and move to another platform, but you need to rebuild forms, automations and pages, so factor in that time before making Kit central to your business.</p></details>
+</div></section>
+
+<section><div class="container">
+<div class="cta">
+<h2>Build your audience before your software costs grow</h2>
+<p>Open Kit's current plans, put the numbers into the calculator above, and decide whether the Free plan or a paid plan fits you today.</p>
+<div class="actions"><a class="btn" href="https://partners.kit.com/sf35s0p1xm0a" target="_blank" rel="nofollow sponsored noopener">Start with Kit</a></div>
+<p class="disc">SaaSRealCost may earn a commission if you buy through our link. This does not affect our Real Cost Score.</p>
+</div>
+</div></section>
+
+<section class="alt"><div class="container">
+<h2>Continue your research</h2>
+<div class="links">
+<a href="/kit-cancellation-hidden-fees">Kit cancellation and fees<span>What to know before you leave.</span></a>
+<a href="/guide-email-marketing">Email marketing guide<span>Compare how platforms price growth.</span></a>
+<a href="/email-marketing-cost">Email marketing cost<span>Costs at different list sizes.</span></a>
+<a href="/real-cost-scores">Real Cost Scores<span>Compare providers side by side.</span></a>
+<a href="/saas-buying-commitment-checklist">SaaS buying checklist<span>Questions to ask before any subscription.</span></a>
+<a href="/real-cost-report">Live pricing reporter<span>Current prices and long-term totals.</span></a>
+</div>
+</div></section>
 </main>
-
-
-<!-- =========================
-     FOOTER
-     ========================= -->
-
-<footer class="site-footer">
-
-  <div class="container">
-
-    <div class="footer-small">
-      <strong>SaaS Real Cost</strong> — See the real price before you buy.
-    </div>
-
-    <div class="footer-small" style="margin-top:8px;">
-      Independent buyer information. Affiliate links may earn us a commission
-      at no additional cost to you.
-    </div>
-
-    <div class="footer-links">
-      <a href="/about.html">About</a>
-      <a href="/privacy">Privacy</a>
-      <a href="/affiliate-disclosure">Affiliate Disclosure</a>
-    </div>
-
-    <div class="footer-small" style="margin-top:18px;">
-      © 2026 SaaSRealCost. All rights reserved.
-    </div>
-
-  </div>
-
-</footer>
-
-
+<footer><div class="container">
+<p>SaaSRealCost. Independent software cost research.</p>
+<p><a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/affiliate-disclosure">Affiliate Disclosure</a></p>
+<p>Plans, prices and terms change. Confirm current details with the provider before buying.</p>
+</div></footer>
 <script>
-document.addEventListener("DOMContentLoaded", function () {
-
-  const button = document.querySelector(".menu-toggle");
-  const menu = document.querySelector("#main-menu");
-
-  if (button && menu) {
-
-    button.addEventListener("click", function () {
-
-      const isOpen = menu.classList.toggle("open");
-
-      button.setAttribute(
-        "aria-expanded",
-        isOpen ? "true" : "false"
-      );
-
-    });
-
-    document.addEventListener("click", function (event) {
-
-      if (
-        !button.contains(event.target) &&
-        !menu.contains(event.target)
-      ) {
-
-        menu.classList.remove("open");
-
-        button.setAttribute(
-          "aria-expanded",
-          "false"
-        );
-
-      }
-
-    });
-
-  }
-
-});
+(function(){
+var mt=document.getElementById("mt"),mm=document.getElementById("mm");
+mt.addEventListener("click",function(){var o=mm.classList.toggle("open");mt.setAttribute("aria-expanded",o)});
+document.addEventListener("click",function(e){if(!mm.contains(e.target)&&!mt.contains(e.target)){mm.classList.remove("open");mt.setAttribute("aria-expanded","false")}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){mm.classList.remove("open");mt.setAttribute("aria-expanded","false");mt.focus()}});
+function n(id){return Number(document.getElementById(id).value)}
+function calc(){
+var cur=document.getElementById("c").value.trim()||"$",err=document.getElementById("err"),out=document.getElementById("out");
+var v=["s","g","u","p","mo"].map(n);
+if(v.some(function(a){return !isFinite(a)||a<0})||v[1]>100||v[2]>100||v[4]<1||v[4]>36||v[4]%1){err.textContent="Enter amounts of 0 or more, percentages up to 100 and 1 to 36 whole months.";out.style.display="none";return}
+err.textContent="";out.style.display="block";
+var subs=v[0],total=0,waste=0,i;
+for(i=1;i<=v[4];i++){subs=subs*(1+v[1]/100);var c=subs/1000*v[3];total+=c;waste+=c*v[2]/100}
+function f(x){return cur+x.toFixed(2)}
+document.getElementById("big").textContent="About "+f(subs/1000*v[3])+" per month by month "+v[4];
+document.getElementById("txt").textContent="Estimate based on a straight price per 1,000 subscribers. Real tiers move in steps and exclude taxes.";
+document.getElementById("t1").textContent=Math.round(subs).toLocaleString("en-US");
+document.getElementById("t2").textContent=f(total);
+document.getElementById("t3").textContent=f(waste);
+}
+["s","g","u","p","mo","c"].forEach(function(id){document.getElementById(id).addEventListener("input",calc)});
+calc();
+})();
 </script>
-
-</body>
-</html>
+</body></html>
