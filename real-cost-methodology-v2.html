@@ -1,58 +1,121 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Real Cost Methodology v2 | SaaSRealCost</title><meta name="description" content="An auditable framework for measuring the real economic cost of SaaS beyond the headline price.">
-<link rel="canonical" href="https://saasrealcost.com/real-cost-methodology-v2">
-<meta property="og:title" content="Real Cost Methodology v2 | SaaSRealCost">
-<meta property="og:description" content="An auditable framework for measuring the real economic cost of SaaS beyond the headline price.">
-<meta property="og:url" content="https://saasrealcost.com/real-cost-methodology-v2">
-<meta property="og:type" content="article">
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>How We Score SaaS: The Real Cost Score Methodology | SaaSRealCost</title>
+<meta name="description" content="How SaaSRealCost measures the real cost of software: five equally weighted factors, a clear evidence hierarchy, fixed scenarios and a worked scoring example." />
+<link rel="canonical" href="https://saasrealcost.com/real-cost-methodology-v2" />
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+<meta property="og:title" content="How We Score SaaS: The Real Cost Score Methodology" />
+<meta property="og:description" content="Five factors, a clear evidence hierarchy, fixed scenarios and a worked example." />
+<meta property="og:url" content="https://saasrealcost.com/real-cost-methodology-v2" />
+<meta property="og:type" content="article" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://saasrealcost.com/#org","name":"SaaSRealCost","url":"https://saasrealcost.com/"},
+{"@type":"Article","headline":"How We Score SaaS: The Real Cost Score Methodology","description":"Five equally weighted factors, a clear evidence hierarchy, fixed scenarios and a worked scoring example.","author":{"@id":"https://saasrealcost.com/#org"},"publisher":{"@id":"https://saasrealcost.com/#org"},"mainEntityOfPage":"https://saasrealcost.com/real-cost-methodology-v2"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://saasrealcost.com/"},{"@type":"ListItem","position":2,"name":"Methodology","item":"https://saasrealcost.com/real-cost-methodology-v2"}]},
+{"@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "What is the Real Cost Score?", "acceptedAnswer": {"@type": "Answer", "text": "It is a score from 0 to 10 that measures the real economic cost of a SaaS product beyond its headline price. It is the average of five factors: starting price, growth cost, hidden extras, transparency and ease of exit."}},{"@type": "Question", "name": "Do affiliate links change the score?", "acceptedAnswer": {"@type": "Answer", "text": "No. Some links on the site are affiliate links, but scores are based on the published methodology and the evidence we collect, not on commission."}},{"@type": "Question", "name": "Does a high score mean a product is cheap?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. A high score means the real cost is predictable and fair relative to what you get. Transparency, for example, measures how clearly a provider discloses pricing, not how low the price is."}},{"@type": "Question", "name": "How do you handle uncertain information?", "acceptedAnswer": {"@type": "Answer", "text": "We separate observed facts, calculations, editorial interpretation and uncertainty. We do not turn an uncertain observation into a precise-looking number without saying so."}},{"@type": "Question", "name": "What evidence do you rely on?", "acceptedAnswer": {"@type": "Answer", "text": "Official pricing pages, legal terms and provider documentation come first. Help-centre documentation covers limits and features. Independent sources add context, and user reports are signals only."}}]}
+]}
+</script>
 <style>
-:root{--blue:#2864d7;--navy:#172033;--green:#198754;--bg:#f7f9fc;--card:#fff;--muted:#667085;--border:#e4e8ef}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--navy);line-height:1.65}
-.wrap{max-width:1080px;margin:auto;padding:28px 20px}.nav{background:#fff;border-bottom:1px solid var(--border)}.nav a{color:var(--navy);text-decoration:none;margin-right:22px;font-weight:700}
-h1{font-size:clamp(34px,6vw,56px);line-height:1.08;margin:28px 0 16px}h2{margin-top:42px;font-size:30px}h3{margin-top:28px}
-.lead{font-size:20px;color:#475467;max-width:850px}.hero{padding:52px 0}.eyebrow{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.08em}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px;box-shadow:0 3px 14px rgba(23,32,51,.04)}
-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden}th,td{padding:13px 14px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}th{background:#f0f4fa}
-.badge{display:inline-block;padding:5px 9px;border-radius:999px;background:#eaf1ff;color:#1749a8;font-weight:800;font-size:13px}.score{font-size:34px;font-weight:900;color:var(--blue)}
-.callout{border-left:5px solid var(--blue);background:#eef4ff;padding:18px 20px;border-radius:8px}.warn{border-left:5px solid #c77d00;background:#fff8e7;padding:18px 20px;border-radius:8px}
-a{color:#1858c7}.small{font-size:14px;color:var(--muted)}code{background:#eef1f5;padding:2px 5px;border-radius:5px}
-footer{margin-top:70px;padding:30px 0;border-top:1px solid var(--border);color:var(--muted)}
+:root{--blue:#2864d7;--navy:#172033;--bg:#f7f9fc;--card:#fff;--muted:#5b6678;--border:#e4e8ef}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--navy);line-height:1.65}
+a{color:#1858c7}a:focus-visible,summary:focus-visible{outline:3px solid #93b4f5;outline-offset:2px}
+.wrap{max-width:1000px;margin:auto;padding:0 20px}
+.nav{background:#fff;border-bottom:1px solid var(--border)}
+.nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;min-height:64px}
+.nav a{color:var(--navy);text-decoration:none;font-weight:700}.nav .brand{font-size:20px;font-weight:800;margin-right:auto}.nav .brand span{color:var(--blue)}
+.hero{padding:52px 0 18px}.crumbs{font-size:13px;color:var(--muted);margin-bottom:12px}.crumbs a{color:var(--muted)}
+h1{font-size:clamp(32px,5.5vw,50px);line-height:1.1;letter-spacing:-1.3px;margin:0 0 16px}
+.lead{font-size:19px;color:#475467;max-width:800px;margin:0 0 10px}.byline{font-size:14px;color:var(--muted)}
+h2{margin:44px 0 12px;font-size:28px;line-height:1.2;letter-spacing:-.5px}h3{margin:0 0 8px;font-size:18px}
+.callout{border-left:5px solid var(--blue);background:#eef4ff;padding:16px 20px;border-radius:8px;margin:20px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px}.card p{margin:0;color:#4b5563}
+.pct{display:inline-block;background:#eaf1ff;color:#1749a8;font-weight:800;font-size:13px;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--border);border-radius:12px}
+table{width:100%;border-collapse:collapse;min-width:560px}th,td{padding:13px 15px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top;font-size:15px}th{background:#f0f4fa}tr:last-child td{border-bottom:0}td:first-child{font-weight:700}
+.sum td{font-weight:800;background:#f8fafc}
+.small{font-size:14px;color:var(--muted)}code{background:#eef1f5;padding:2px 6px;border-radius:5px}
+details{background:#fff;border:1px solid var(--border);border-radius:12px;padding:15px 18px;margin-bottom:10px}summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:#4b5563;font-size:15px}
+.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.links a{display:block;background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;color:var(--navy);font-weight:700}.links a:hover{border-color:#bfdbfe;color:#1858c7}.links span{display:block;font-weight:400;font-size:14px;color:var(--muted);margin-top:3px}
+footer{margin-top:60px;padding:28px 0;border-top:1px solid var(--border);color:var(--muted);font-size:14px;background:#fff}
 </style></head><body>
-<header class="nav"><div class="wrap"><a href="https://saasrealcost.com/">SaaSRealCost</a>
-<a href="https://saasrealcost.com/real-cost-scores">Real Cost Scores</a>
-<a href="https://saasrealcost.com/guide-crm">Guides</a>
-<a href="https://saasrealcost.com/crm-cost-calculator">Calculator</a>
-<a href="https://saasrealcost.com/about">About</a></div></header>
-<main class="wrap"><section class="hero"><div class="eyebrow">RESEARCH STANDARD</div><h1>Real Cost Score™ Methodology v2.0</h1><p class="lead">An auditable framework for measuring the real economic cost of SaaS beyond the headline price.</p></section>
-<div class="callout"><strong>Purpose:</strong> This document turns Real Cost Score™ from a simple five-number score into an auditable research system. The public score stays simple; the evidence underneath becomes more rigorous.</div>
-<h2>1. The five factors</h2>
+<header class="nav"><div class="wrap"><a class="brand" href="/">SaaS<span>RealCost</span></a>
+<a href="/real-cost-scores">Real Cost Scores</a><a href="/guide-hosting">Hosting</a><a href="/guide-crm">CRM</a><a href="/guide-email-marketing">Email</a><a href="/about">About</a></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="crumbs"><a href="/">Home</a> / Methodology</div>
+<h1>How we score SaaS: the Real Cost Score methodology</h1>
+<p class="lead">A SaaS product costs more than its headline price. The Real Cost Score measures what you are likely to pay in practice, using five factors, a clear evidence hierarchy and fixed scenarios anyone can check.</p>
+<p class="byline">By the SaaSRealCost research team.</p>
+</section>
+<div class="callout"><strong>In short:</strong> the public score stays simple, a single number from 0 to 10. The evidence and reasoning underneath it are documented so the score can be checked and reproduced.</div>
+
+<h2>The five factors</h2>
+<p>Every factor carries the same weight. We rate each one separately, then average them.</p>
 <div class="grid">
-<div class="card"><h3>Starting price — 20%</h3><p>Measure the realistic entry cost for the use case being researched. Record billing period, seat minimums, introductory pricing and taxes separately.</p></div>
-<div class="card"><h3>Growth cost — 20%</h3><p>Measure what happens when seats, contacts, usage or required capabilities increase. Use fixed scenarios instead of vague impressions.</p></div>
-<div class="card"><h3>Hidden extras — 20%</h3><p>Record material costs outside the core subscription: onboarding, add-ons, credits, storage, usage charges and required paid components.</p></div>
-<div class="card"><h3>Transparency — 20%</h3><p>Measure how clearly the provider discloses pricing, limits, billing rules, minimums and important conditions. High transparency does not mean low price.</p></div>
-<div class="card"><h3>Ease of exit — 20%</h3><p>Assess cancellation, data export, contract commitments, refund rules and practical switching friction. Separate documented policy from inferred migration effort.</p></div>
+<div class="card"><span class="pct">20%</span><h3>Starting price</h3><p>The realistic entry cost for the use case we research. Billing period, seat minimums, introductory pricing and taxes are recorded separately.</p></div>
+<div class="card"><span class="pct">20%</span><h3>Growth cost</h3><p>What happens when seats, contacts, usage or needed capabilities increase. We use fixed scenarios, not impressions.</p></div>
+<div class="card"><span class="pct">20%</span><h3>Hidden extras</h3><p>Material costs outside the core subscription: onboarding, add-ons, credits, storage, usage charges and required paid components.</p></div>
+<div class="card"><span class="pct">20%</span><h3>Transparency</h3><p>How clearly the provider discloses pricing, limits, billing rules and minimums. High transparency does not mean a low price.</p></div>
+<div class="card"><span class="pct">20%</span><h3>Ease of exit</h3><p>Cancellation, data export, contract commitments, refund rules and switching friction. We keep documented policy apart from inferred migration effort.</p></div>
 </div>
-<h2>2. Evidence hierarchy</h2>
-<table><tr><th>Level</th><th>Evidence</th><th>Use</th></tr>
-<tr><td>A</td><td>Official pricing, legal terms, provider documentation</td><td>Primary evidence for price and contractual claims</td></tr>
-<tr><td>B</td><td>Official help centre/product documentation</td><td>Limits, features, exports, billing details</td></tr>
-<tr><td>C</td><td>Independent reputable sources</td><td>Context or corroboration</td></tr>
-<tr><td>D</td><td>User reports/forums</td><td>Signals only; never the sole basis for a material claim</td></tr>
-</table>
-<h2>3. Separate facts from interpretation</h2>
-<p>Every research record should distinguish <strong>observed fact</strong>, <strong>calculation</strong>, <strong>editorial interpretation</strong> and <strong>uncertainty</strong>. Never turn an uncertain observation into a precise-looking number without disclosure.</p>
-<h2>4. Prevent double counting</h2>
-<p>Growth cost is about the cost curve as requirements increase. Hidden extras are material costs outside the core plan. Transparency measures disclosure quality. Do not penalize the same event three times unless it genuinely affects three distinct criteria.</p>
-<h2>5. Score calculation</h2>
-<p><code>(Price + Growth + Extras + Transparency + Exit) / 5</code>. The final score is displayed to one decimal place. Internally, retain the underlying evidence and rationale.</p>
-<h2>6. Evidence confidence — internal field</h2>
-<p>Keep a separate internal field: <strong>High / Medium / Low</strong>. Confidence describes evidence quality, not provider quality. Do not add confidence points to the score.</p>
-<h2>7. Scenario protocol</h2>
-<p>For each provider, capture at least: entry case, small-team case, growth case and advanced-feature case. Record the exact assumptions so another researcher can reproduce the calculation.</p>
-<h2>8. Update rule</h2>
-<p>Trigger a review when a provider changes pricing, plan names, minimum seats, included limits, add-ons, billing terms or cancellation/export policy. Also perform a periodic full verification.</p>
+
+<h2>The evidence we rely on</h2>
+<div class="tw"><table>
+<thead><tr><th>Level</th><th>Source</th><th>How we use it</th></tr></thead>
+<tbody>
+<tr><td>A</td><td>Official pricing pages, legal terms, provider documentation</td><td>Primary evidence for price and contract claims</td></tr>
+<tr><td>B</td><td>Official help centre and product documentation</td><td>Limits, features, exports and billing details</td></tr>
+<tr><td>C</td><td>Independent, reputable sources</td><td>Context and corroboration</td></tr>
+<tr><td>D</td><td>User reports and forums</td><td>Signals only, never the sole basis for a material claim</td></tr>
+</tbody></table></div>
+
+<h2>Facts, calculations and opinion are kept apart</h2>
+<p>Each research record separates <strong>observed fact</strong>, <strong>calculation</strong>, <strong>editorial interpretation</strong> and <strong>uncertainty</strong>. We do not turn an uncertain observation into a precise-looking number without saying so.</p>
+
+<h2>No double counting</h2>
+<p>Growth cost is about the cost curve as your needs increase. Hidden extras are material costs outside the core plan. Transparency measures disclosure quality. We do not penalise the same event three times unless it genuinely affects three separate factors.</p>
+
+<h2>How the score is calculated</h2>
+<p><code>(Starting price + Growth cost + Hidden extras + Transparency + Ease of exit) ÷ 5</code>, shown to one decimal place.</p>
+<p>Worked example for an illustrative provider, not a real one:</p>
+<div class="tw"><table>
+<thead><tr><th>Factor</th><th>Rating</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Starting price</td><td>7</td><td>Low entry price for the researched use case</td></tr>
+<tr><td>Growth cost</td><td>5</td><td>The price steps up noticeably at the next tier</td></tr>
+<tr><td>Hidden extras</td><td>8</td><td>One commonly needed add-on is billed separately</td></tr>
+<tr><td>Transparency</td><td>6</td><td>Pricing is clear, but the renewal terms need a careful read</td></tr>
+<tr><td>Ease of exit</td><td>7</td><td>Export is possible, but switching takes work</td></tr>
+<tr class="sum"><td>Real Cost Score</td><td>6.6</td><td>(7 + 5 + 8 + 6 + 7) ÷ 5</td></tr>
+</tbody></table></div>
+<p class="small" style="margin-top:12px">We also keep an internal evidence-confidence level (high, medium or low). It describes how good our evidence is, not how good the provider is, and it is never added to the score.</p>
+
+<h2>Scenario protocol</h2>
+<p>For each provider we capture at least four cases: an <strong>entry case</strong>, a <strong>small-team case</strong>, a <strong>growth case</strong> and an <strong>advanced-feature case</strong>. We record the exact assumptions, so another researcher can reproduce the calculation.</p>
+
+<h2>When we review a provider</h2>
+<p>We review a provider when it changes pricing, plan names, minimum seats, included limits, add-ons, billing terms or its cancellation and export policy. We also run periodic full verifications.</p>
+
+<h2>Independence and affiliate links</h2>
+<p>Some links on this site are affiliate links, and we may earn a commission when you buy through them. Scores follow this methodology and the evidence, not commission. Details are on our <a href="/affiliate-disclosure">affiliate disclosure</a> page.</p>
+
+<h2>Where to see the scores applied</h2>
+<div class="links">
+<a href="/real-cost-scores">All Real Cost Scores<span>Compare providers side by side.</span></a>
+<a href="/bluehost-real-cost">Bluehost real cost<span>Hosting example.</span></a>
+<a href="/kit-real-cost">Kit real cost<span>Email marketing example.</span></a>
+<a href="/crm-real-cost-scenarios">CRM cost scenarios<span>The scenario protocol in practice.</span></a>
+<a href="/pricing-change-log">Pricing change log<span>What changed and when we reviewed it.</span></a>
+<a href="/saas-buying-commitment-checklist">SaaS buying checklist<span>Questions to ask before any subscription.</span></a>
+</div>
+
+<h2>Frequently asked questions</h2>
+<details><summary>What is the Real Cost Score?</summary><p>It is a score from 0 to 10 that measures the real economic cost of a SaaS product beyond its headline price. It is the average of five factors: starting price, growth cost, hidden extras, transparency and ease of exit.</p></details><details><summary>Do affiliate links change the score?</summary><p>No. Some links on the site are affiliate links, but scores are based on the published methodology and the evidence we collect, not on commission.</p></details><details><summary>Does a high score mean a product is cheap?</summary><p>Not necessarily. A high score means the real cost is predictable and fair relative to what you get. Transparency, for example, measures how clearly a provider discloses pricing, not how low the price is.</p></details><details><summary>How do you handle uncertain information?</summary><p>We separate observed facts, calculations, editorial interpretation and uncertainty. We do not turn an uncertain observation into a precise-looking number without saying so.</p></details><details><summary>What evidence do you rely on?</summary><p>Official pricing pages, legal terms and provider documentation come first. Help-centre documentation covers limits and features. Independent sources add context, and user reports are signals only.</p></details>
 </main>
-<footer><div class="wrap">SaaSRealCost provides independent research and calculators. Pricing changes. Verify current provider pricing before committing. Affiliate relationships may exist; editorial scoring is based on the published methodology.</div></footer>
+<footer><div class="wrap">SaaSRealCost provides independent research and calculators. Prices change, so verify current provider pricing before you commit.</div></footer>
 </body></html>
