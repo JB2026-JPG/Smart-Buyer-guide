@@ -1,1561 +1,204 @@
-
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>Business Software Guide — Compare the Real Cost Before You Commit</title>
-
-<meta name="description" content="Find the right business software for your needs. Compare CRM, email marketing and web hosting providers by real cost, growth pricing, hidden extras and flexibility.">
-
-<link rel="canonical" href="https://saasrealcost.com/guide-business-software">
-
-<meta property="og:type" content="website">
-<meta property="og:title" content="Business Software Guide — Compare the Real Cost">
-<meta property="og:description" content="Compare CRM, email marketing and web hosting providers based on their real long-term costs, not just advertised prices.">
-<meta property="og:url" content="https://saasrealcost.com/guide-business-software">
-
-<meta name="robots" content="index,follow">
-
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Business Software Compared: CRM, Email Marketing and Hosting by Real Cost | SaaSRealCost</title>
+<meta name="description" content="Compare CRM, email marketing and web hosting providers by real cost. See each provider's Real Cost Score, who it suits, and what drives the price as you grow." />
+<link rel="canonical" href="https://saasrealcost.com/guide-business-software" />
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Business Software Compared by Real Cost" />
+<meta property="og:description" content="CRM, email marketing and hosting providers compared by what you actually pay as you grow." />
+<meta property="og:url" content="https://saasrealcost.com/guide-business-software" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://saasrealcost.com/#org","name":"SaaSRealCost","url":"https://saasrealcost.com/"},
+{"@type":"Article","headline":"Business Software Compared: CRM, Email Marketing and Hosting by Real Cost","description":"CRM, email marketing and hosting providers compared by what you actually pay as you grow.","author":{"@id":"https://saasrealcost.com/#org"},"publisher":{"@id":"https://saasrealcost.com/#org"},"mainEntityOfPage":"https://saasrealcost.com/guide-business-software"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://saasrealcost.com/"},{"@type":"ListItem","position":2,"name":"Business software guide","item":"https://saasrealcost.com/guide-business-software"}]},
+{"@type":"ItemList","name":"Business software providers reviewed by SaaSRealCost","itemListElement":[{"@type": "ListItem", "position": 1, "name": "Pipedrive", "url": "https://saasrealcost.com/pipedrive-real-cost"},{"@type": "ListItem", "position": 2, "name": "Zoho CRM", "url": "https://saasrealcost.com/zoho-crm-real-cost"},{"@type": "ListItem", "position": 3, "name": "Freshsales", "url": "https://saasrealcost.com/freshsales-real-cost"},{"@type": "ListItem", "position": 4, "name": "monday CRM", "url": "https://saasrealcost.com/monday-crm-real-cost"},{"@type": "ListItem", "position": 5, "name": "HubSpot Sales Hub", "url": "https://saasrealcost.com/hubspot-real-cost"},{"@type": "ListItem", "position": 6, "name": "Kit", "url": "https://saasrealcost.com/kit-real-cost"},{"@type": "ListItem", "position": 7, "name": "Mailchimp", "url": "https://saasrealcost.com/mailchimp-real-cost"},{"@type": "ListItem", "position": 8, "name": "Bluehost", "url": "https://saasrealcost.com/bluehost-real-cost"},{"@type": "ListItem", "position": 9, "name": "Hostinger", "url": "https://saasrealcost.com/hostinger-real-cost"}]},
+{"@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "What is the Real Cost Score?", "acceptedAnswer": {"@type": "Answer", "text": "It is a score from 0 to 10 that averages five equally weighted factors: starting price, growth cost, hidden extras, transparency and ease of exit. It compares providers by what you are likely to pay in practice, not by the advertised price."}},{"@type": "Question", "name": "Why is the cheapest software not always the best value?", "acceptedAnswer": {"@type": "Answer", "text": "Prices change with seats, contacts, renewals and add-ons. A low starting price can become expensive as your business grows, so compare the cost at the size you expect to reach."}},{"@type": "Question", "name": "What drives the cost of CRM, email marketing and hosting?", "acceptedAnswer": {"@type": "Answer", "text": "CRM cost mostly follows the number of seats and the plan tier. Email marketing cost follows the number of contacts. Hosting cost follows the contract term, the renewal price and add-ons."}},{"@type": "Question", "name": "Do affiliate links affect which software you recommend?", "acceptedAnswer": {"@type": "Answer", "text": "No. Some links on the site are affiliate links, but inclusion and scores follow our published methodology and evidence, not commission."}},{"@type": "Question", "name": "How should I shortlist business software?", "acceptedAnswer": {"@type": "Answer", "text": "List the features you need, estimate your users or contacts a year from now, compare the total cost at that size, and check renewal, cancellation and export terms before you commit."}}]}
+]}
+</script>
 <style>
-:root{
-  --bg:#f5f7fb;
-  --surface:#ffffff;
-  --ink:#172033;
-  --muted:#667085;
-  --line:#e4e9f1;
-  --blue:#2457d6;
-  --blue-dark:#173fa8;
-  --blue-soft:#edf3ff;
-  --green:#137a52;
-  --shadow:0 8px 28px rgba(20,35,65,.06);
-  --radius:16px;
-  --max:1080px;
-}
-
-*{
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-  scroll-padding-top:25px;
-}
-
-body{
-  margin:0;
-  background:var(--bg);
-  color:var(--ink);
-  font-family:Arial,Helvetica,sans-serif;
-  line-height:1.65;
-}
-
-a{
-  color:var(--blue);
-}
-
-a:hover{
-  color:var(--blue-dark);
-}
-
-.container{
-  width:min(var(--max),calc(100% - 36px));
-  margin:0 auto;
-}
-
-/* HEADER AND MENU */
-
-header{
-  background:#fff;
-  border-bottom:1px solid var(--line);
-  position:relative;
-  z-index:100;
-}
-
-.header-inner{
-  min-height:72px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-
-.brand{
-  color:var(--ink);
-  text-decoration:none;
-  font-size:21px;
-  font-weight:800;
-  letter-spacing:-.7px;
-  white-space:nowrap;
-}
-
-.brand span{
-  color:var(--blue);
-}
-
-.menu-wrap{
-  position:relative;
-}
-
-.menu-button{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  gap:9px;
-  min-height:42px;
-  border:1px solid var(--line);
-  background:#fff;
-  color:var(--ink);
-  border-radius:9px;
-  padding:10px 15px;
-  font-family:inherit;
-  font-size:14px;
-  font-weight:700;
-  cursor:pointer;
-  transition:background .2s,border-color .2s,color .2s;
-}
-
-.menu-button:hover,
-.menu-button[aria-expanded="true"]{
-  border-color:var(--blue);
-  color:var(--blue);
-  background:var(--blue-soft);
-}
-
-.menu-icon{
-  display:inline-flex;
-  flex-direction:column;
-  gap:4px;
-  width:16px;
-}
-
-.menu-icon span{
-  display:block;
-  height:2px;
-  width:16px;
-  background:currentColor;
-  border-radius:2px;
-}
-
-.menu-panel{
-  display:none;
-  position:absolute;
-  right:0;
-  top:calc(100% + 10px);
-  width:255px;
-  max-height:calc(100vh - 100px);
-  overflow-y:auto;
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:12px;
-  box-shadow:0 12px 32px rgba(20,35,65,.13);
-  padding:8px;
-}
-
-.menu-panel.open{
-  display:block;
-}
-
-.menu-panel a{
-  display:block;
-  padding:10px 12px;
-  color:var(--ink);
-  text-decoration:none;
-  font-size:14px;
-  border-radius:7px;
-  transition:background .2s,color .2s;
-}
-
-.menu-panel a:hover{
-  background:var(--blue-soft);
-  color:var(--blue);
-}
-
-/* HERO */
-
-.hero{
-  padding:66px 0 52px;
-  background:linear-gradient(135deg,#edf3ff 0%,#f8faff 65%,#fff 100%);
-  border-bottom:1px solid var(--line);
-}
-
-.eyebrow{
-  display:inline-block;
-  color:var(--blue);
-  background:#e2ebff;
-  border-radius:30px;
-  padding:6px 12px;
-  font-size:12px;
-  font-weight:800;
-  letter-spacing:.5px;
-  text-transform:uppercase;
-  margin-bottom:16px;
-}
-
-h1{
-  font-size:clamp(34px,5vw,52px);
-  line-height:1.1;
-  letter-spacing:-1.7px;
-  max-width:790px;
-  margin:0 0 20px;
-}
-
-.hero p{
-  max-width:760px;
-  color:#4d5b70;
-  font-size:17px;
-  margin:0 0 15px;
-}
-
-.hero-actions{
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-  margin-top:27px;
-}
-
-.button{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  padding:12px 19px;
-  border-radius:9px;
-  font-family:inherit;
-  font-size:14px;
-  font-weight:700;
-  text-decoration:none;
-  transition:background .2s,border-color .2s,color .2s,transform .2s;
-}
-
-.button:hover{
-  transform:translateY(-1px);
-}
-
-.button-primary{
-  color:#fff;
-  background:var(--blue);
-  border:1px solid var(--blue);
-}
-
-.button-primary:hover{
-  color:#fff;
-  background:var(--blue-dark);
-  border-color:var(--blue-dark);
-}
-
-.button-secondary{
-  background:#fff;
-  color:var(--ink);
-  border:1px solid var(--line);
-}
-
-.button-secondary:hover{
-  border-color:var(--blue);
-  color:var(--blue);
-}
-
-/* GENERAL SECTIONS */
-
-section{
-  padding:52px 0;
-}
-
-.section-heading{
-  max-width:760px;
-  margin-bottom:27px;
-}
-
-.section-heading h2{
-  font-size:clamp(25px,3vw,34px);
-  line-height:1.2;
-  letter-spacing:-.7px;
-  margin:0 0 12px;
-}
-
-.section-heading p{
-  color:var(--muted);
-  margin:0;
-  font-size:15px;
-}
-
-.intro-grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:17px;
-}
-
-.info-card{
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:23px;
-  box-shadow:var(--shadow);
-}
-
-.info-card h3{
-  margin:0 0 9px;
-  font-size:17px;
-  letter-spacing:-.2px;
-}
-
-.info-card p{
-  margin:0;
-  color:var(--muted);
-  font-size:14px;
-}
-
-/* CATEGORY SECTIONS */
-
-.category-section{
-  padding-top:38px;
-}
-
-.category-section + .category-section{
-  margin-top:42px;
-  border-top:1px solid var(--line);
-  padding-top:45px;
-}
-
-.category-header{
-  display:flex;
-  align-items:flex-start;
-  justify-content:space-between;
-  gap:20px;
-  margin-bottom:22px;
-}
-
-.category-header h2{
-  font-size:29px;
-  letter-spacing:-.7px;
-  margin:0 0 8px;
-}
-
-.category-header p{
-  color:var(--muted);
-  margin:0;
-  max-width:700px;
-  font-size:15px;
-}
-
-.category-label{
-  flex-shrink:0;
-  background:var(--blue-soft);
-  color:var(--blue);
-  padding:7px 12px;
-  border-radius:20px;
-  font-size:12px;
-  font-weight:800;
-}
-
-/* PROVIDER CARDS */
-
-.provider-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:17px;
-}
-
-.provider-card{
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:24px;
-  box-shadow:var(--shadow);
-  display:flex;
-  flex-direction:column;
-}
-
-.provider-top{
-  display:flex;
-  align-items:flex-start;
-  justify-content:space-between;
-  gap:15px;
-  margin-bottom:12px;
-}
-
-.provider-card h3{
-  margin:0;
-  font-size:20px;
-  letter-spacing:-.3px;
-}
-
-.score{
-  flex-shrink:0;
-  color:var(--green);
-  background:#eaf7f0;
-  padding:6px 10px;
-  border-radius:8px;
-  font-size:14px;
-  font-weight:800;
-  white-space:nowrap;
-}
-
-.provider-summary{
-  color:var(--muted);
-  font-size:14px;
-  margin:0 0 15px;
-}
-
-.provider-card h4{
-  font-size:13px;
-  margin:13px 0 4px;
-  color:var(--ink);
-}
-
-.provider-card p.detail{
-  color:#526074;
-  font-size:14px;
-  margin:0;
-}
-
-.provider-card .card-link{
-  display:inline-block;
-  margin-top:auto;
-  padding-top:20px;
-  font-weight:700;
-  font-size:14px;
-  text-decoration:none;
-}
-
-.provider-card .card-link:after{
-  content:" →";
-}
-
-.wide-card{
-  grid-column:1/-1;
-}
-
-/* ADVICE BOXES */
-
-.advice-box{
-  background:#fff;
-  border:1px solid #dce5f7;
-  border-left:4px solid var(--blue);
-  border-radius:12px;
-  padding:21px 23px;
-  margin-top:22px;
-}
-
-.advice-box h3{
-  margin:0 0 8px;
-  font-size:17px;
-}
-
-.advice-box p{
-  color:#526074;
-  margin:0;
-  font-size:14px;
-}
-
-.advice-box a{
-  font-weight:700;
-  text-decoration:none;
-}
-
-.advice-box a:hover{
-  text-decoration:underline;
-}
-
-/* BUYING ADVICE */
-
-.choice-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:17px;
-}
-
-.choice-card{
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:23px;
-  box-shadow:var(--shadow);
-}
-
-.choice-card h3{
-  margin:0 0 10px;
-  font-size:18px;
-}
-
-.choice-card p{
-  color:var(--muted);
-  font-size:14px;
-  margin:0 0 10px;
-}
-
-.choice-card ul{
-  padding-left:19px;
-  margin:10px 0 0;
-  font-size:14px;
-}
-
-.choice-card li{
-  margin:7px 0;
-}
-
-/* METHODOLOGY */
-
-.method-grid{
-  display:grid;
-  grid-template-columns:repeat(5,minmax(0,1fr));
-  gap:13px;
-}
-
-.method-card{
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:12px;
-  padding:18px 16px;
-  box-shadow:var(--shadow);
-}
-
-.method-card strong{
-  display:block;
-  color:var(--blue);
-  font-size:23px;
-  margin-bottom:6px;
-}
-
-.method-card h3{
-  font-size:14px;
-  line-height:1.35;
-  margin:0 0 7px;
-}
-
-.method-card p{
-  color:var(--muted);
-  font-size:12px;
-  margin:0;
-}
-
-/* CHECKLIST */
-
-.checklist{
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:25px;
-  box-shadow:var(--shadow);
-}
-
-.checklist ul{
-  list-style:none;
-  padding:0;
-  margin:15px 0 0;
-}
-
-.checklist li{
-  padding:11px 0 11px 30px;
-  border-bottom:1px solid var(--line);
-  position:relative;
-  font-size:14px;
-}
-
-.checklist li:last-child{
-  border-bottom:0;
-}
-
-.checklist li:before{
-  content:"✓";
-  position:absolute;
-  left:0;
-  top:10px;
-  color:var(--green);
-  font-weight:800;
-}
-
-/* RELATED LINKS */
-
-.related-links{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:14px;
-}
-
-.related-links a{
-  display:block;
-  background:#fff;
-  border:1px solid var(--line);
-  border-radius:12px;
-  padding:18px;
-  text-decoration:none;
-  font-weight:700;
-  color:var(--ink);
-  box-shadow:var(--shadow);
-  transition:border-color .2s,transform .2s;
-}
-
-.related-links a:hover{
-  border-color:var(--blue);
-  color:var(--blue);
-  transform:translateY(-2px);
-}
-
-.related-links span{
-  display:block;
-  color:var(--muted);
-  font-weight:400;
-  font-size:13px;
-  margin-top:5px;
-}
-
-/* FINAL CTA */
-
-.final-cta{
-  background:#172c55;
-  color:#fff;
-  border-radius:18px;
-  padding:36px;
-  margin:12px 0 50px;
-}
-
-.final-cta h2{
-  font-size:27px;
-  line-height:1.2;
-  margin:0 0 11px;
-  letter-spacing:-.5px;
-}
-
-.final-cta p{
-  color:#d5def0;
-  margin:0 0 21px;
-  max-width:700px;
-  font-size:15px;
-}
-
-.final-cta .button{
-  background:#fff;
-  color:#173fa8;
-  border:1px solid #fff;
-}
-
-.final-cta .button:hover{
-  background:#edf3ff;
-}
-
-/* FOOTER */
-
-footer{
-  background:#fff;
-  border-top:1px solid var(--line);
-  padding:31px 0 27px;
-}
-
-.footer-links{
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px 19px;
-  margin-bottom:19px;
-}
-
-.footer-links a{
-  font-size:13px;
-  color:#536176;
-  text-decoration:none;
-}
-
-.footer-links a:hover{
-  color:var(--blue);
-}
-
-.disclosure{
-  color:#7a8494;
-  font-size:12px;
-  line-height:1.6;
-  max-width:850px;
-  margin:0 0 13px;
-}
-
-.copyright{
-  color:#929baa;
-  font-size:12px;
-  margin:0;
-}
-
-/* RESPONSIVE */
-
-@media(max-width:850px){
-  .method-grid{
-    grid-template-columns:repeat(3,minmax(0,1fr));
-  }
-
-  .related-links{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
-}
-
-@media(max-width:760px){
-  .hero{
-    padding:48px 0 40px;
-  }
-
-  .intro-grid,
-  .provider-grid,
-  .choice-grid{
-    grid-template-columns:1fr;
-  }
-
-  .method-grid{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
-
-  .category-header{
-    display:block;
-  }
-
-  .category-label{
-    display:inline-block;
-    margin-top:13px;
-  }
-
-  .wide-card{
-    grid-column:auto;
-  }
-
-  .final-cta{
-    padding:27px;
-  }
-
-  section{
-    padding:43px 0;
-  }
-}
-
-@media(max-width:480px){
-  .container{
-    width:calc(100% - 28px);
-  }
-
-  .header-inner{
-    min-height:66px;
-  }
-
-  .brand{
-    font-size:19px;
-  }
-
-  .menu-button{
-    padding:9px 12px;
-  }
-
-  .menu-panel{
-    width:min(270px,calc(100vw - 28px));
-  }
-
-  h1{
-    font-size:36px;
-  }
-
-  .hero p{
-    font-size:16px;
-  }
-
-  .hero-actions{
-    flex-direction:column;
-    align-items:stretch;
-  }
-
-  .hero-actions .button{
-    width:100%;
-  }
-
-  .provider-card{
-    padding:20px;
-  }
-
-  .method-grid{
-    grid-template-columns:repeat(2,minmax(0,1fr));
-  }
-
-  .related-links{
-    grid-template-columns:1fr;
-  }
-
-  .category-header h2{
-    font-size:26px;
-  }
-
-  .final-cta{
-    padding:23px;
-  }
-
-  .final-cta h2{
-    font-size:24px;
-  }
-
-  .footer-links{
-    gap:11px 15px;
-  }
-}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#172033;font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:#2563eb}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #93b4f5;outline-offset:2px}
+.container{width:min(1080px,calc(100% - 32px));margin:0 auto}
+.site-header{border-bottom:1px solid #e5e7eb;background:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:70px;position:relative}
+.brand{color:#172033;text-decoration:none;font-size:21px;font-weight:800;letter-spacing:-.6px}.brand span{color:#2563eb}
+.menu-toggle{background:#172033;color:#fff;border:0;border-radius:8px;padding:10px 16px;font:600 14px Arial,sans-serif;cursor:pointer}
+.main-menu{display:none;position:absolute;top:calc(100% - 1px);right:0;z-index:50;min-width:250px;padding:10px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.1)}
+.main-menu.open{display:block}
+.main-menu a{display:block;padding:10px 12px;color:#172033;text-decoration:none;font-size:14px;border-radius:6px}.main-menu a:hover{background:#eff6ff;color:#2563eb}
+.hero{padding:60px 0 52px;border-bottom:1px solid #eef0f3}
+.crumbs{font-size:13px;color:#64748b;margin-bottom:14px}.crumbs a{color:#64748b}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(240px,.7fr);gap:48px;align-items:center}
+h1{margin:0 0 18px;font-size:clamp(33px,5vw,50px);line-height:1.1;letter-spacing:-1.5px}
+.hero p{margin:0 0 14px;color:#4b5563;font-size:18px;max-width:720px}
+.byline{font-size:14px;color:#64748b}
+.btn{display:inline-block;background:#2563eb;color:#fff;text-decoration:none;border-radius:9px;padding:14px 24px;font-weight:700;font-size:16px;border:1px solid #2563eb}
+.btn:hover{background:#1d4ed8;color:#fff}
+.btn.alt{background:#fff;color:#2563eb}.btn.alt:hover{background:#eff6ff;color:#1d4ed8}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 10px}
+.disc{font-size:13px;color:#64748b;margin:0}
+.score{background:#f8fafc;border:1px solid #e5e7eb;border-radius:14px;padding:26px;text-align:center}
+.score b{display:block;font-size:54px;line-height:1;color:#2563eb;letter-spacing:-2px}
+.score span{color:#64748b;font-size:14px}
+.score a{display:block;margin-top:10px;font-size:14px}
+section{padding:56px 0}
+.alt{background:#f8fafc}
+h2{margin:0 0 10px;font-size:clamp(26px,4vw,34px);line-height:1.2;letter-spacing:-.7px}
+h3{margin:0 0 8px;font-size:19px}
+.sub{margin:0 0 26px;color:#4b5563;font-size:17px;max-width:760px}
+.grid2,.grid3{display:grid;gap:18px}
+.grid2{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:24px}
+.card p{margin:0;color:#4b5563}
+.card.yes{border-top:3px solid #2563eb}.card.no{border-top:3px solid #94a3b8}
+.card ul{margin:10px 0 0;padding-left:20px;color:#4b5563}
+.steps{display:grid;gap:14px;padding:0;margin:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px 18px 66px}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:18px;width:34px;height:34px;border-radius:50%;background:#eff6ff;color:#2563eb;font-weight:800;text-align:center;line-height:34px}
+.steps b{display:block}.steps span{color:#4b5563;font-size:15px}
+.tw{overflow-x:auto;background:#fff;border:1px solid #e2e8f0;border-radius:12px}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:15px 17px;text-align:left;border-bottom:1px solid #e5e7eb;font-size:15px;color:#374151;vertical-align:top}
+th{background:#f8fafc;color:#172033}tr:last-child td{border-bottom:0}td:first-child{font-weight:700;color:#172033}
+.calc{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:26px}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.f label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+.f input{width:100%;border:1px solid #ccd3de;border-radius:8px;padding:10px 11px;font-size:15px;color:#172033}
+.err{color:#b42318;font-size:14px;min-height:1.2em;margin:10px 0 0}
+.out{margin-top:16px;padding:20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px}
+.out .big{font-size:28px;font-weight:800;margin:0 0 4px}
+.out p{margin:0;color:#4b5563;font-size:15px}
+.tot{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.tot div{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px}.tot strong{display:block;font-size:19px}.tot span{font-size:13px;color:#64748b}
+.cta{background:#eff6ff;border:1px solid #bfdbfe;border-radius:16px;padding:40px;text-align:center}
+.cta p{max-width:660px;margin:0 auto 22px;color:#4b5563;font-size:17px}
+.cta .actions{justify-content:center}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.checks li{position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:9px;padding:14px 16px 14px 44px}
+.checks li::before{content:"✓";position:absolute;left:16px;color:#2563eb;font-weight:800}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.links a{display:block;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:16px;text-decoration:none;color:#172033;font-weight:700}.links a:hover{border-color:#bfdbfe;background:#eff6ff;color:#2563eb}
+.links span{display:block;font-weight:400;font-size:14px;color:#64748b;margin-top:3px}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:15px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:#4b5563;font-size:15px}
+.banner{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px}.banner img{display:block;width:100%;height:auto;border-radius:9px}
+footer{border-top:1px solid #e5e7eb;padding:34px 0;font-size:13px;color:#64748b}
+footer a{color:#4b5563;text-decoration:none}footer p{margin:0 0 8px}
+@media(max-width:860px){.hero-grid,.grid2,.grid3,.fields,.links,.tot{grid-template-columns:1fr}.hero{padding:40px 0 36px}section{padding:42px 0}.cta{padding:28px 20px}.btn{width:100%;text-align:center}.main-menu{left:0;min-width:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.rate{font-weight:800;color:#2563eb;white-space:nowrap}.sum td{font-weight:800;background:#f8fafc}table{min-width:760px}.sec-alt{background:#f8fafc}
+.pgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.pc{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:22px;display:flex;flex-direction:column}
+.pc .top{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;margin-bottom:6px}
+.pc h3{margin:0}.pc .sc{background:#eaf7f0;color:#137a52;font-weight:800;font-size:14px;padding:5px 10px;border-radius:8px;white-space:nowrap}
+.pc .sum{color:#4b5563;font-size:15px;margin:0 0 10px}
+.pc h4{margin:10px 0 2px;font-size:13px}.pc p.d{margin:0;color:#526074;font-size:14px}
+.pc a.go{margin-top:auto;padding-top:16px;font-weight:700;font-size:14px;text-decoration:none}
+.pc a.go::after{content:" →"}
+.note{background:#fff;border:1px solid #dce5f7;border-left:4px solid #2563eb;border-radius:12px;padding:18px 22px;margin-top:20px}
+.note h3{font-size:17px}.note p{margin:0;color:#526074;font-size:15px}
+.cat{margin-bottom:46px}.cat:last-child{margin-bottom:0}
+.cat h2{margin-bottom:6px}.cat>p{color:#4b5563;max-width:760px;margin:0 0 20px}
+.rate{font-weight:800;color:#137a52;white-space:nowrap}
+@media(max-width:860px){.pgrid{grid-template-columns:1fr}}
 </style>
 </head>
-
 <body>
-
-<header>
-  <div class="container header-inner">
-    <a class="brand" href="/">SaaS<span>RealCost</span></a>
-
-    <div class="menu-wrap">
-      <button class="menu-button" id="menuButton"
-        type="button" aria-expanded="false"
-        aria-controls="menuPanel">
-        <span class="menu-icon" aria-hidden="true">
-          <span></span>
-          <span></span>
-          <span></span>
-        </span>
-        Menu
-      </button>
-
-      <nav class="menu-panel" id="menuPanel" aria-label="Main menu">
-        <a href="/">Home</a>
-        <a href="/real-cost-scores">All Real Cost Scores</a>
-        <a href="/real-cost-scores-crm">CRM Scores</a>
-        <a href="/guide-crm">CRM Guide</a>
-        <a href="/guide-email-marketing">Email Marketing Guide</a>
-        <a href="/guide-hosting">Web Hosting Guide</a>
-        <a href="/crm-cost-calculator">CRM Cost Calculator</a>
-        <a href="/real-cost-methodology-v2">Our Methodology</a>
-        <a href="/about">About SaaSRealCost</a>
-        <a href="/contact">Contact</a>
-      </nav>
-    </div>
-  </div>
-</header>
-
+<header class="site-header"><div class="container bar">
+<a class="brand" href="/">SaaS<span>RealCost</span></a>
+<button class="menu-toggle" id="mt" type="button" aria-expanded="false" aria-controls="mm">☰ Menu</button>
+<nav id="mm" class="main-menu" aria-label="Main menu">
+<a href="/">Home</a><a href="/real-cost-scores">All Real Cost Scores</a><a href="/real-cost-scores-crm">CRM Scores</a><a href="/guide-crm">CRM Guide</a><a href="/guide-email-marketing">Email Marketing Guide</a><a href="/guide-hosting">Web Hosting Guide</a><a href="/crm-cost-calculator">CRM Cost Calculator</a><a href="/real-cost-methodology-v2">Our Methodology</a><a href="/about">About</a><a href="/contact">Contact</a>
+</nav></div></header>
 <main>
+<div class="hero"><div class="container">
+<div class="crumbs"><a href="/">Home</a> / Business software guide</div>
+<h1>Business software compared: CRM, email marketing and hosting by real cost</h1>
+<p class="lead" style="color:#4b5563;font-size:18px;max-width:760px">The cheapest advertised price is often not the cheapest option. This guide compares providers in three categories by what you are likely to pay as your business grows, and shows what drives the bill in each one.</p>
+<p class="byline">By the SaaSRealCost research team. <a href="/real-cost-methodology-v2">How we score providers</a></p>
+<div class="actions"><a class="btn" href="#scores">See all scores</a><a class="btn alt" href="#crm">Jump to a category</a></div>
+</div></div>
 
-<section class="hero">
-  <div class="container">
-    <span class="eyebrow">Independent Business Software Guide</span>
+<section><div class="container">
+<h2>What drives the cost in each category</h2>
+<p class="sub">Each software type is billed differently. Knowing the main cost driver tells you which number to check first.</p>
+<div class="tw"><table>
+<thead><tr><th>Category</th><th>Main cost driver</th><th>Check first</th><th>Common surprise</th></tr></thead>
+<tbody>
+<tr><td>CRM</td><td>Number of seats and plan tier</td><td>Price for your team size, on the plan with the features you need</td><td>Key features sit on higher plans, and onboarding can be a separate cost</td></tr>
+<tr><td>Email marketing</td><td>Number of contacts</td><td>Price at your list size a year from now</td><td>Contact-based pricing rises as the list grows, including inactive contacts</td></tr>
+<tr><td>Web hosting</td><td>Contract term and renewal price</td><td>The renewal price and the amount due upfront</td><td>The promotional price ends, and the full term is paid in advance</td></tr>
+</tbody></table></div>
+</div></section>
 
-    <h1>Choose Business Software by Its Real Cost</h1>
+<section class="sec-alt" id="scores"><div class="container">
+<h2>Real Cost Scores at a glance</h2>
+<p class="sub">Scores average five equally weighted factors and compare providers. They are not guarantees of future prices or of your own cost. <a href="/real-cost-methodology-v2">Read the methodology</a>.</p>
+<div class="tw"><table>
+<thead><tr><th>Provider</th><th>Category</th><th>Score</th></tr></thead>
+<tbody><tr><td>Pipedrive</td><td>CRM software</td><td class="rate">8.6</td></tr><tr><td>Zoho CRM</td><td>CRM software</td><td class="rate">8.6</td></tr><tr><td>Freshsales</td><td>CRM software</td><td class="rate">8.4</td></tr><tr><td>monday CRM</td><td>CRM software</td><td class="rate">8.0</td></tr><tr><td>HubSpot Sales Hub</td><td>CRM software</td><td class="rate">7.4</td></tr><tr><td>Kit</td><td>Email marketing software</td><td class="rate">9.0</td></tr><tr><td>Mailchimp</td><td>Email marketing software</td><td class="rate">6.8</td></tr><tr><td>Bluehost</td><td>Web hosting</td><td class="rate">6.8</td></tr><tr><td>Hostinger</td><td>Web hosting</td><td class="rate">6.2</td></tr></tbody></table></div>
+</div></section>
 
-    <p>
-      The cheapest advertised price is not always the cheapest option.
-      Compare CRM, email marketing and web hosting providers based on
-      what you may actually pay as your business grows.
-    </p>
+<section id="compare"><div class="container">
+<div class="cat" id="crm"><h2>CRM software</h2><p>CRM software manages leads, customer relationships and sales pipelines. Cost usually scales with the number of seats and with the features on higher plans.</p><div class="pgrid"><article class="pc"><div class="top"><h3>Pipedrive</h3><span class="sc">8.6 / 10</span></div><p class="sum">Strong overall value with straightforward pricing and good cost transparency.</p><h4>Best for</h4><p class="d">Sales-focused businesses that want a clear visual pipeline.</p><h4>Not ideal for</h4><p class="d">Businesses looking for a broad all-in-one marketing and service platform.</p><h4>Our advice</h4><p class="d">A strong option when pipeline management is your priority. Check which features need a higher plan.</p><a class="go" href="/pipedrive-real-cost">Read the Pipedrive review</a></article><article class="pc"><div class="top"><h3>Zoho CRM</h3><span class="sc">8.6 / 10</span></div><p class="sum">Broad value and flexibility, with competitive pricing across tiers.</p><h4>Best for</h4><p class="d">Businesses that want extensive CRM functionality without an expensive platform.</p><h4>Not ideal for</h4><p class="d">Users who want the simplest possible setup with little configuration.</p><h4>Our advice</h4><p class="d">Compare the features in each plan before committing.</p><a class="go" href="/zoho-crm-real-cost">Read the Zoho CRM review</a></article><article class="pc"><div class="top"><h3>Freshsales</h3><span class="sc">8.4 / 10</span></div><p class="sum">Strong value for growing teams with a relatively clear pricing structure.</p><h4>Best for</h4><p class="d">Growing sales teams that want customer data, communication and sales in one workspace.</p><h4>Not ideal for</h4><p class="d">Businesses that need a highly specialised workflow or heavy customisation.</p><h4>Our advice</h4><p class="d">A useful alternative to compare with Pipedrive and Zoho as your team expands.</p><a class="go" href="/freshsales-real-cost">Read the Freshsales review</a></article><article class="pc"><div class="top"><h3>monday CRM</h3><span class="sc">8.0 / 10</span></div><p class="sum">Flexible visual workflows, with a pricing structure that matters more as teams grow.</p><h4>Best for</h4><p class="d">Teams that prefer visual boards and customisable workflows.</p><h4>Not ideal for</h4><p class="d">Very small teams that need a simple CRM without workflow extras.</p><h4>Our advice</h4><p class="d">Check total seats and plan requirements. Team size changes the total cost.</p><a class="go" href="/monday-crm-real-cost">Read the monday CRM review</a></article><article class="pc"><div class="top"><h3>HubSpot Sales Hub</h3><span class="sc">7.4 / 10</span></div><p class="sum">Powerful ecosystem, but higher-tier costs and onboarding can raise the total.</p><h4>Best for</h4><p class="d">Businesses that want sales connected to marketing and customer service.</p><h4>Not ideal for</h4><p class="d">Businesses that only need basic contact management and a simple pipeline.</p><h4>Our advice</h4><p class="d">Do not choose it on the entry offer alone. Check features, onboarding and upgrade costs.</p><a class="go" href="/hubspot-real-cost">Read the HubSpot Sales Hub review</a></article></div><div class="note"><h3>Which CRM should you consider first?</h3><p>Start with Pipedrive if pipeline management is your priority. Compare Zoho CRM if flexibility matters more, Freshsales if your sales team is growing, and monday CRM if you prefer visual workflows. Choose HubSpot when you will use its wider ecosystem.</p><p style="margin-top:10px"><a href="/guide-crm">Complete CRM buying guide</a> · <a href="/real-cost-scores-crm">Compare CRM scores</a></p></div></div><div class="cat" id="email"><h2>Email marketing software</h2><p>Email platforms help you build an audience, send newsletters and automate messages. Cost usually scales with the number of contacts, so check pricing at your real list size.</p><div class="pgrid"><article class="pc"><div class="top"><h3>Kit</h3><span class="sc">9.0 / 10</span></div><p class="sum">Strong value for creators and growing lists, with a generous free entry point.</p><h4>Best for</h4><p class="d">Creators, authors and newsletter publishers building an audience.</p><h4>Not ideal for</h4><p class="d">Businesses that need a traditional all-in-one marketing platform.</p><h4>Our advice</h4><p class="d">A strong starting point for creators. Check subscriber limits and which features need a paid plan.</p><a class="go" href="/kit-real-cost">Read the Kit review</a></article><article class="pc"><div class="top"><h3>Mailchimp</h3><span class="sc">6.8 / 10</span></div><p class="sum">A mature platform, but contact-based pricing can make growth expensive.</p><h4>Best for</h4><p class="d">Businesses that want a familiar platform with broad integrations.</p><h4>Not ideal for</h4><p class="d">Users who mainly want a low-cost newsletter service as the list grows.</p><h4>Our advice</h4><p class="d">Compare the price at your actual contact level, not the starting price.</p><a class="go" href="/mailchimp-real-cost">Read the Mailchimp review</a></article></div><div class="note"><h3>Kit or Mailchimp: which should you choose?</h3><p>Kit suits creators, authors and newsletter publishers. Mailchimp may suit businesses that prefer its wider campaign environment and integrations. The right choice depends on your subscriber count, required features and expected growth.</p><p style="margin-top:10px"><a href="/kit-vs-mailchimp-real-cost">Kit vs Mailchimp comparison</a> · <a href="/guide-email-marketing">Email marketing guide</a></p></div></div><div class="cat" id="hosting"><h2>Web hosting</h2><p>Hosting providers advertise low introductory prices. The initial term, the renewal price, included features and contract length decide the real long-term cost.</p><div class="pgrid"><article class="pc"><div class="top"><h3>Bluehost</h3><span class="sc">6.8 / 10</span></div><p class="sum">Competitive introductory pricing, but renewal cost and long-term commitment matter.</p><h4>Best for</h4><p class="d">Beginners who want a familiar host and a guided way to start a website.</p><h4>Not ideal for</h4><p class="d">Buyers who want to pay month by month or avoid a long initial commitment.</p><h4>Our advice</h4><p class="d">Compare the initial payment with the renewal price and check what is included.</p><a class="go" href="/bluehost-real-cost">Read the Bluehost review</a></article><article class="pc"><div class="top"><h3>Hostinger</h3><span class="sc">6.2 / 10</span></div><p class="sum">Very low promotional pricing, but the long upfront term and renewal change the real cost.</p><h4>Best for</h4><p class="d">Budget-conscious owners who are comfortable with longer subscription periods.</p><h4>Not ideal for</h4><p class="d">Buyers who prioritise short commitments.</p><h4>Our advice</h4><p class="d">Calculate the full upfront payment and the renewal cost before deciding.</p><a class="go" href="/hostinger-real-cost">Read the Hostinger review</a></article></div><div class="note"><h3>What matters most when choosing hosting?</h3><p>Look beyond the promotional monthly price. Compare the amount due upfront, the renewal price, the term and the features included. A low advertised price does not mean the lowest long-term cost.</p><p style="margin-top:10px"><a href="/guide-hosting">Web hosting guide</a> · <a href="/web-hosting-costs-explained">Web hosting costs explained</a></p></div></div>
+</div></section>
 
-    <p>
-      SaaSRealCost looks beyond the starting price to help you understand
-      growth costs, additional charges, pricing transparency and how
-      difficult it may be to leave a provider.
-    </p>
+<section class="sec-alt"><div class="container">
+<h2>How to choose business software</h2>
+<div class="grid2">
+<div class="card"><h3>Start with your real needs</h3><ul><li>Which features will you use every week?</li><li>How many users or contacts do you need?</li><li>Do you need integrations or automation?</li><li>Which features can you do without?</li></ul></div>
+<div class="card"><h3>Think about the next stage</h3><ul><li>What happens to the price when you add users?</li><li>Will a bigger contact list raise the bill?</li><li>Are important features limited to higher plans?</li><li>Can you switch providers without major disruption?</li></ul></div>
+</div>
+</div></section>
 
-    <div class="hero-actions">
-      <a class="button button-primary" href="#compare">
-        Compare Software Providers
-      </a>
-      <a class="button button-secondary" href="/real-cost-scores">
-        View All Real Cost Scores
-      </a>
-    </div>
-  </div>
-</section>
+<section><div class="container">
+<h2>Buying checklist</h2>
+<ul class="checks">
+<li>Compare the plan that includes the features you actually need.</li>
+<li>Check the full payment required at checkout.</li>
+<li>Look at renewal prices, not only introductory offers.</li>
+<li>Calculate the effect of adding users, contacts or usage.</li>
+<li>Check whether essential features need a higher plan.</li>
+<li>Look for extra fees, limits and optional add-ons.</li>
+<li>Understand cancellation terms and commitments.</li>
+<li>Check how easily you can export your data and switch.</li>
+</ul>
+</div></section>
 
-<section>
-  <div class="container">
-    <div class="section-heading">
-      <h2>What Should You Compare Before Choosing?</h2>
-      <p>
-        A software subscription is a business commitment.
-        Look at the full cost and practical limitations before deciding.
-      </p>
-    </div>
+<section class="sec-alt"><div class="container">
+<h2>Questions about business software costs</h2>
+<details><summary>What is the Real Cost Score?</summary><p>It is a score from 0 to 10 that averages five equally weighted factors: starting price, growth cost, hidden extras, transparency and ease of exit. It compares providers by what you are likely to pay in practice, not by the advertised price.</p></details><details><summary>Why is the cheapest software not always the best value?</summary><p>Prices change with seats, contacts, renewals and add-ons. A low starting price can become expensive as your business grows, so compare the cost at the size you expect to reach.</p></details><details><summary>What drives the cost of CRM, email marketing and hosting?</summary><p>CRM cost mostly follows the number of seats and the plan tier. Email marketing cost follows the number of contacts. Hosting cost follows the contract term, the renewal price and add-ons.</p></details><details><summary>Do affiliate links affect which software you recommend?</summary><p>No. Some links on the site are affiliate links, but inclusion and scores follow our published methodology and evidence, not commission.</p></details><details><summary>How should I shortlist business software?</summary><p>List the features you need, estimate your users or contacts a year from now, compare the total cost at that size, and check renewal, cancellation and export terms before you commit.</p></details>
+</div></section>
 
-    <div class="intro-grid">
-      <div class="info-card">
-        <h3>Starting price</h3>
-        <p>
-          Understand the advertised entry price, what it includes
-          and which plan you actually need.
-        </p>
-      </div>
-
-      <div class="info-card">
-        <h3>Cost as you grow</h3>
-        <p>
-          Check how pricing changes when you add users, contacts,
-          customers, storage or usage.
-        </p>
-      </div>
-
-      <div class="info-card">
-        <h3>Long-term commitment</h3>
-        <p>
-          Consider renewals, paid add-ons, contract terms and
-          the practical effort involved in switching.
-        </p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="compare">
-  <div class="container">
-    <div class="section-heading">
-      <h2>Compare Business Software by Category</h2>
-      <p>
-        Start with the type of software you need. Then compare the
-        providers that may fit your business, budget and plans for growth.
-      </p>
-    </div>
-
-    <!-- CRM -->
-
-    <div class="category-section" id="crm">
-      <div class="category-header">
-        <div>
-          <h2>1. CRM Software</h2>
-          <p>
-            CRM software helps businesses manage leads, customer
-            relationships, sales pipelines and follow-up activities.
-            The right choice depends on how your team sells and how
-            much flexibility you need.
-          </p>
-        </div>
-        <span class="category-label">Customer Relationship Management</span>
-      </div>
-
-      <div class="provider-grid">
-
-        <article class="provider-card">
-          <div class="provider-top">
-            <h3>Pipedrive</h3>
-            <span class="score">8.6 / 10</span>
-          </div>
-          <p class="provider-summary">
-            Strong overall value with straightforward pricing
-            and good cost transparency.
-          </p>
-          <h4>Best for</h4>
-          <p class="detail">
-            Sales-focused businesses that want a clear visual pipeline
-            and practical tools for managing deals.
-          </p>
-          <h4>Not ideal for</h4>
-          <p class="detail">
-            Businesses looking for a broad all-in-one marketing,
-            service and operations platform.
-          </p>
-          <h4>Our advice</h4>
-          <p class="detail">
-            A strong option when sales pipeline management is your
-            main priority. Check which features require a higher plan.
-          </p>
-          <a class="card-link" href="/pipedrive-real-cost">
-            Read the Pipedrive Real Cost Review
-          </a>
-        </article>
-
-        <article class="provider-card">
-          <div class="provider-top">
-            <h3>Zoho CRM</h3>
-            <span class="score">8.6 / 10</span>
-          </div>
-          <p class="provider-summary">
-            Broad value and flexibility, with competitive pricing
-            across multiple tiers.
-          </p>
-          <h4>Best for</h4>
-          <p class="detail">
-            Businesses that want extensive CRM functionality and
-            flexibility without immediately moving to an expensive platform.
-          </p>
-          <h4>Not ideal for</h4>
-          <p class="detail">
-            Users who want the simplest possible setup with very little
-            configuration or learning.
-          </p>
-          <h4>Our advice</h4>
-          <p class="detail">
-            Worth considering if value and flexibility matter.
-            Compare the features included in each plan before committing.
-          </p>
-          <a class="card-link" href="/zoho-crm-real-cost">
-            Read the Zoho CRM Real Cost Review
-          </a>
-        </article>
-
-        <article class="provider-card">
-          <div class="provider-top">
-            <h3>Freshsales</h3>
-            <span class="score">8.4 / 10</span>
-          </div>
-          <p class="provider-summary">
-            Strong value for growing teams with a relatively clear
-            pricing structure.
-          </p>
-          <h4>Best for</h4>
-          <p class="detail">
-            Growing sales teams that want customer information,
-            communication and sales activities in one workspace.
-          </p>
-          <h4>Not ideal for</h4>
-          <p class="detail">
-            Businesses that need a highly specialized CRM workflow
-            or extensive customization.
-          </p>
-          <h4>Our advice</h4>
-          <p class="detail">
-            A useful alternative to compare with Pipedrive and Zoho,
-            especially when your sales team is expanding.
-          </p>
-          <a class="card-link" href="/freshsales-real-cost">
-            Read the Freshsales Real Cost Review
-          </a>
-        </article>
-
-        <article class="provider-card">
-          <div class="provider-top">
-            <h3>monday CRM</h3>
-            <span class="score">8.0 / 10</span>
-          </div>
-          <p class="provider-summary">
-            Flexible visual workflows with a pricing structure that
-            becomes more relevant as teams grow.
-          </p>
-          <h4>Best for</h4>
-          <p class="detail">
-            Teams that prefer visual boards, customizable workflows
-            and a flexible way to organize sales activities.
-          </p>
-          <h4>Not ideal for</h4>
-          <p class="detail">
-            Very small teams that need a simple CRM without
-            additional workflow features.
-          </p>
-          <h4>Our advice</h4>
-          <p class="detail">
-            Consider the total number of seats and the plan requirements.
-            Team size can have a meaningful effect on the total cost.
-          </p>
-          <a class="card-link" href="/monday-crm-real-cost">
-            Read the monday CRM Real Cost Review
-          </a>
-        </article>
-
-        <article class="provider-card wide-card">
-          <div class="provider-top">
-            <h3>HubSpot Sales Hub</h3>
-            <span class="score">7.4 / 10</span>
-          </div>
-          <p class="provider-summary">
-            Powerful ecosystem, but higher-tier costs and onboarding
-            requirements can materially increase total cost.
-          </p>
-          <h4>Best for</h4>
-          <p class="detail">
-            Businesses that want to connect sales activities with a
-            broader marketing, customer service and CRM ecosystem.
-          </p>
-          <h4>Not ideal for</h4>
-          <p class="detail">
-            Businesses that only need basic contact management and
-            a straightforward sales pipeline.
-          </p>
-          <h4>Our advice</h4>
-          <p class="detail">
-            HubSpot can be valuable when you will use its wider ecosystem.
-            Do not choose it based on the entry-level offer alone.
-            Check the features, onboarding requirements and upgrade costs
-            that apply to your intended setup.
-          </p>
-          <a class="card-link" href="/hubspot-real-cost">
-            Read the HubSpot Real Cost Review
-          </a>
-        </article>
-
-      </div>
-
-      <div class="advice-box">
-        <h3>Which CRM should you consider first?</h3>
-        <p>
-          Start with Pipedrive if sales pipeline management is your main
-          priority. Compare Zoho CRM if flexibility and broad functionality
-          matter more. Freshsales is another option for growing sales teams.
-          If you prefer visual workflows, consider monday CRM. Choose
-          HubSpot when you expect to use its broader ecosystem.
-          Read the detailed reviews before making a final decision.
-        </p>
-        <p style="margin-top:12px">
-          <a href="/guide-crm">Read our complete CRM Buying Guide →</a>
-          &nbsp;|&nbsp;
-          <a href="/real-cost-scores-crm">Compare CRM Scores →</a>
-        </p>
-      </div>
-    </div>
-
-    <!-- EMAIL MARKETING -->
-
-    <div class="category-section" id="email">
-      <div class="category-header">
-        <div>
-          <h2>2. Email Marketing Software</h2>
-          <p>
-            Email marketing platforms help you build an audience,
-            send newsletters and automate communication.
-            Pay particular attention to contact-based pricing and
-            how costs change as your list grows.
-          </p>
-        </div>
-        <span class="category-label">Email Marketing</span>
-      </div>
-
-      <div class="provider-grid">
-
-        <article class="provider-card">
-          <div class="provider-top">
-            <h3>Kit</h3>
-            <span class="score">9.0 / 10</span>
-          </div>
-          <p class="provider-summary">
-            Strong value for creators and growing email lists,
-            with a generous free entry point.
-          </p>
-          <h4>Best for</h4>
-          <p class="detail">
-            Creators, authors, newsletter publishers and businesses
-            that want to build an audience through email.
-          </p>
-          <h4>Not ideal for</h4>
-          <p class="detail">
-            Businesses that need a traditional all-in-one marketing
-            platform with a wide range of campaign types and tools.
-          </p>
-          <h4>Our advice</h4>
-          <p class="detail">
-            A strong starting point for creators. Check subscriber limits,
-            automation requirements and paid-plan features as your
-            audience grows.
-          </p>
-          <a class="card-link" href="/kit-real-cost">
-            Read the Kit Real Cost Review
-          </a>
-        </article>
-
-        <article class="provider-card">
-          <div class="provider-top">
-            <h3>Mailchimp</h3>
-            <span class="score">6.8 / 10</span>
-          </div>
-          <p class="provider-summary">
-            A mature platform, but contact-based pricing can make
-            growth increasingly expensive.
-          </p>
-          <h4>Best for</h4>
-          <p class="detail">
-            Businesses that want a familiar email marketing platform
-            with campaign tools and a broad range of integrations.
-          </p>
-          <h4>Not ideal for</h4>
-          <p class="detail">
-            Users who mainly want a low-cost newsletter service
-            as their subscriber list expands.
-          </p>
-          <h4>Our advice</h4>
-          <p class="detail">
-            Compare the price at your actual contact level, not just
-            the advertised starting price. Also check contact limits,
-            sending allowances and plan restrictions.
-          </p>
-          <a class="card-link" href="/mailchimp-real-cost">
-            Read the Mailchimp Real Cost Review
-          </a>
-        </article>
-
-      </div>
-
-      <div class="advice-box">
-        <h3>Kit or Mailchimp: which should you choose?</h3>
-        <p>
-          Kit is worth considering if you are a creator, author or
-          newsletter publisher. Mailchimp may suit businesses that
-          prefer its wider campaign environment and integrations.
-          The right choice depends on your actual subscriber count,
-          required features and expected growth.
-        </p>
-        <p style="margin-top:12px">
-          <a href="/kit-vs-mailchimp-real-cost">
-            Read our Kit vs Mailchimp Real Cost Comparison →
-          </a>
-          &nbsp;|&nbsp;
-          <a href="/guide-email-marketing">
-            Read the Email Marketing Guide →
-          </a>
-        </p>
-      </div>
-    </div>
-
-    <!-- WEB HOSTING -->
-
-    <div class="category-section" id="hosting">
-      <div class="category-header">
-        <div>
-          <h2>3. Web Hosting</h2>
-          <p>
-            Hosting providers often advertise attractive introductory
-            prices. However, the initial subscription period, renewal
-            pricing, included features and contract length can change
-            the real long-term cost.
-          </p>
-        </div>
-        <span class="category-label">Web Hosting</span>
-      </div>
-
-      <div class="provider-grid">
-
-        <article class="provider-card">
-          <div class="provider-top">
-            <h3>Bluehost</h3>
-            <span class="score">6.8 / 10</span>
-          </div>
-          <p class="provider-summary">
-            Competitive introductory pricing, but renewal cost and
-            long-term commitment matter.
-          </p>
-          <h4>Best for</h4>
-          <p class="detail">
-            Beginners and website owners who want a familiar hosting
-            provider and a guided route to starting a website.
-          </p>
-          <h4>Not ideal for</h4>
-          <p class="detail">
-            Buyers who want to pay month by month or avoid a longer
-            initial subscription commitment.
-          </p>
-          <h4>Our advice</h4>
-          <p class="detail">
-            Compare the initial payment with the renewal price.
-            Check the full subscription term and whether the extras
-            you need are included.
-          </p>
-          <a class="card-link" href="/bluehost-real-cost">
-            Read the Bluehost Real Cost Review
-          </a>
-        </article>
-
-        <article class="provider-card">
-          <div class="provider-top">
-            <h3>Hostinger</h3>
-            <span class="score">6.2 / 10</span>
-          </div>
-          <p class="provider-summary">
-            Very low promotional pricing, but the long upfront term
-            and renewal price change the real cost.
-          </p>
-          <h4>Best for</h4>
-          <p class="detail">
-            Budget-conscious website owners who are comfortable
-            comparing longer subscription periods.
-          </p>
-          <h4>Not ideal for</h4>
-          <p class="detail">
-            Buyers who prioritize short commitments or want to avoid
-            paying for an extended period upfront.
-          </p>
-          <h4>Our advice</h4>
-          <p class="detail">
-            Do not compare only the monthly promotional equivalent.
-            Calculate the full upfront payment and the renewal cost
-            before deciding.
-          </p>
-          <a class="card-link" href="/hostinger-real-cost">
-            Read the Hostinger Real Cost Review
-          </a>
-        </article>
-
-      </div>
-
-      <div class="advice-box">
-        <h3>What matters most when choosing web hosting?</h3>
-        <p>
-          Look beyond the promotional monthly price. Compare the
-          total amount due upfront, the renewal price, the subscription
-          period and the features included. A low advertised price
-          does not automatically mean the lowest long-term cost.
-        </p>
-        <p style="margin-top:12px">
-          <a href="/guide-hosting">Read our Web Hosting Guide →</a>
-          &nbsp;|&nbsp;
-          <a href="/web-hosting-costs-explained">
-            Understand Web Hosting Costs →
-          </a>
-        </p>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- HOW TO CHOOSE -->
-
-<section>
-  <div class="container">
-    <div class="section-heading">
-      <h2>How to Choose the Right Business Software</h2>
-      <p>
-        The best provider is not necessarily the one with the lowest
-        starting price. It is the one that fits your needs without
-        creating unnecessary costs as your business develops.
-      </p>
-    </div>
-
-    <div class="choice-grid">
-      <div class="choice-card">
-        <h3>Start with your actual needs</h3>
-        <p>
-          Identify what you need the software to do before comparing plans.
-        </p>
-        <ul>
-          <li>Which features will you use regularly?</li>
-          <li>How many users or contacts do you need?</li>
-          <li>Do you need integrations or automation?</li>
-          <li>Which features can you realistically do without?</li>
-        </ul>
-      </div>
-
-      <div class="choice-card">
-        <h3>Think about the next stage</h3>
-        <p>
-          Consider how your subscription may change over time.
-        </p>
-        <ul>
-          <li>What happens when you add more users?</li>
-          <li>Will a larger contact list increase your bill?</li>
-          <li>Are important features limited to higher plans?</li>
-          <li>Can you switch providers without major disruption?</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- METHODOLOGY -->
-
-<section>
-  <div class="container">
-    <div class="section-heading">
-      <h2>How SaaSRealCost Evaluates Providers</h2>
-      <p>
-        We use five equally weighted criteria to look beyond the
-        advertised price and assess the potential cost of using
-        a software provider over time.
-      </p>
-    </div>
-
-    <div class="method-grid">
-      <div class="method-card">
-        <strong>20%</strong>
-        <h3>Starting Price</h3>
-        <p>How accessible is the initial plan?</p>
-      </div>
-
-      <div class="method-card">
-        <strong>20%</strong>
-        <h3>Growth Cost</h3>
-        <p>How can costs change as usage increases?</p>
-      </div>
-
-      <div class="method-card">
-        <strong>20%</strong>
-        <h3>Hidden Extras</h3>
-        <p>Are additional costs or paid features important?</p>
-      </div>
-
-      <div class="method-card">
-        <strong>20%</strong>
-        <h3>Cost Transparency</h3>
-        <p>How clearly are prices and conditions presented?</p>
-      </div>
-
-      <div class="method-card">
-        <strong>20%</strong>
-        <h3>Ease of Exit</h3>
-        <p>How practical is it to cancel or switch?</p>
-      </div>
-    </div>
-
-    <div class="advice-box">
-      <h3>Why does this matter?</h3>
-      <p>
-        Two providers can look similar at first but produce very
-        different costs over time. Our scoring framework is designed
-        to make those differences easier to understand.
-        Scores are comparative assessments, not guarantees of future
-        prices or individual customer costs.
-      </p>
-      <p style="margin-top:12px">
-        <a href="/real-cost-methodology-v2">
-          Read the Full Real Cost Methodology →
-        </a>
-        &nbsp;|&nbsp;
-        <a href="/real-cost-scores">
-          See All Provider Scores →
-        </a>
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- BUYING CHECKLIST -->
-
-<section>
-  <div class="container">
-    <div class="section-heading">
-      <h2>Business Software Buying Checklist</h2>
-      <p>
-        Before subscribing, use this checklist to avoid comparing
-        providers on incomplete pricing information.
-      </p>
-    </div>
-
-    <div class="checklist">
-      <ul>
-        <li>Compare the plan that includes the features you actually need.</li>
-        <li>Check the full payment required at checkout.</li>
-        <li>Look at renewal prices, not only introductory offers.</li>
-        <li>Calculate the effect of adding users, contacts or usage.</li>
-        <li>Check whether essential features require a higher plan.</li>
-        <li>Look for additional fees, limits and optional extras.</li>
-        <li>Understand cancellation terms and subscription commitments.</li>
-        <li>Consider how easily you can export your data and switch providers.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- RELATED GUIDES -->
-
-<section>
-  <div class="container">
-    <div class="section-heading">
-      <h2>Explore More Buying Guides and Tools</h2>
-      <p>
-        Continue with a more detailed guide or compare providers
-        using our research and tools.
-      </p>
-    </div>
-
-    <div class="related-links">
-      <a href="/guide-crm">
-        CRM Buying Guide
-        <span>Compare CRM options and understand their costs.</span>
-      </a>
-
-      <a href="/guide-email-marketing">
-        Email Marketing Guide
-        <span>Compare email platforms and subscriber pricing.</span>
-      </a>
-
-      <a href="/guide-hosting">
-        Web Hosting Guide
-        <span>Understand hosting plans, renewals and commitments.</span>
-      </a>
-
-      <a href="/real-cost-scores">
-        All Real Cost Scores
-        <span>See how providers compare across categories.</span>
-      </a>
-
-      <a href="/crm-cost-calculator">
-        CRM Cost Calculator
-        <span>Explore how CRM costs can change with team size.</span>
-      </a>
-
-      <a href="/saas-buying-commitment-checklist">
-        SaaS Buying Checklist
-        <span>Review important points before committing to software.</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="final-cta">
-      <h2>Don't Choose Software by Starting Price Alone</h2>
-      <p>
-        Compare the providers, understand the long-term costs and
-        choose a subscription that makes sense for your business.
-        Start with the complete Real Cost Score overview.
-      </p>
-      <a class="button" href="/real-cost-scores">
-        Explore All Real Cost Scores →
-      </a>
-    </div>
-  </div>
-</section>
-
+<section><div class="container">
+<h2>Explore more guides and tools</h2>
+<div class="links">
+<a href="/guide-crm">CRM buying guide<span>Compare CRM options and their costs.</span></a>
+<a href="/guide-email-marketing">Email marketing guide<span>Subscriber pricing explained.</span></a>
+<a href="/guide-hosting">Web hosting guide<span>Plans, renewals and commitments.</span></a>
+<a href="/real-cost-scores">All Real Cost Scores<span>Every provider side by side.</span></a>
+<a href="/crm-cost-calculator">CRM cost calculator<span>How CRM cost changes with team size.</span></a>
+<a href="/saas-buying-commitment-checklist">SaaS buying checklist<span>Questions to ask before any subscription.</span></a>
+</div>
+</div></section>
 </main>
-
-<footer>
-  <div class="container">
-
-    <nav class="footer-links" aria-label="Footer navigation">
-      <a href="/">Home</a>
-      <a href="/about">About</a>
-      <a href="/how-it-works">How It Works</a>
-      <a href="/real-cost-methodology-v2">Methodology</a>
-      <a href="/real-cost-scores">Real Cost Scores</a>
-      <a href="/privacy">Privacy Policy</a>
-      <a href="/affiliate-disclosure">Affiliate Disclosure</a>
-    </nav>
-
-    <p class="disclosure">
-      Affiliate disclosure: SaaSRealCost may earn a commission when
-      you purchase through certain links on this website. This does
-      not increase your price. Affiliate relationships do not determine
-      whether a provider is included or how its Real Cost Score is assessed.
-      Our goal is to provide independent, useful information to help
-      visitors make informed software decisions.
-    </p>
-
-    <p class="copyright">
-      © 2026 SaaSRealCost. All rights reserved.
-    </p>
-
-  </div>
-</footer>
-
+<footer><div class="container">
+<p><a href="/">Home</a> · <a href="/about">About</a> · <a href="/how-it-works">How it works</a> · <a href="/real-cost-methodology-v2">Methodology</a> · <a href="/real-cost-scores">Real Cost Scores</a> · <a href="/privacy">Privacy</a> · <a href="/affiliate-disclosure">Affiliate disclosure</a></p>
+<p>Affiliate disclosure: SaaSRealCost may earn a commission when you buy through certain links on this site, at no extra cost to you. Affiliate relationships do not decide whether a provider is included or how its Real Cost Score is assessed.</p>
+</div></footer>
 <script>
 (function(){
-  const button = document.getElementById("menuButton");
-  const panel = document.getElementById("menuPanel");
-
-  if(!button || !panel) return;
-
-  function closeMenu(){
-    panel.classList.remove("open");
-    button.setAttribute("aria-expanded","false");
-  }
-
-  button.addEventListener("click",function(){
-    const isOpen = panel.classList.toggle("open");
-    button.setAttribute("aria-expanded",String(isOpen));
-  });
-
-  document.addEventListener("click",function(event){
-    if(!button.contains(event.target) && !panel.contains(event.target)){
-      closeMenu();
-    }
-  });
-
-  document.addEventListener("keydown",function(event){
-    if(event.key === "Escape"){
-      closeMenu();
-      button.focus();
-    }
-  });
-
-  panel.querySelectorAll("a").forEach(function(link){
-    link.addEventListener("click",closeMenu);
-  });
+var mt=document.getElementById("mt"),mm=document.getElementById("mm");
+mt.addEventListener("click",function(){var o=mm.classList.toggle("open");mt.setAttribute("aria-expanded",o)});
+document.addEventListener("click",function(e){if(!mm.contains(e.target)&&!mt.contains(e.target)){mm.classList.remove("open");mt.setAttribute("aria-expanded","false")}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){mm.classList.remove("open");mt.setAttribute("aria-expanded","false");mt.focus()}});
 })();
 </script>
-
-</body>
-</html>
+</body></html>
