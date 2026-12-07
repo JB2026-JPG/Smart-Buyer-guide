@@ -1,1635 +1,489 @@
-<!doctype html>
-<html lang="en">
-<head>
+<!DOCTYPE html>
+<html lang="en"><head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-89RYYZGH1F"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-89RYYZGH1F');
+</script>
 
 <title>Real Cost Scores™ — Which CRM Is Right for You? | SaaSRealCost</title>
 
-<meta name="description" content="Compare CRM providers by Real Cost Score and find the option that best fits your team, budget, growth plans and business needs.">
+<meta name="description" content="Compare CRM providers by Real Cost Score and find the option that best fits your team, budget, growth plans and business needs." />
 
-<link rel="canonical" href="https://saasrealcost.com/real-cost-scores">
+<link rel="canonical" href="https://saasrealcost.com/real-cost-scores" />
 
-<meta property="og:type" content="website">
-<meta property="og:title" content="Real Cost Scores™ — Which CRM Is Right for You?">
-<meta property="og:description" content="Compare CRM providers by real cost and find the option that best fits your business.">
-<meta property="og:url" content="https://saasrealcost.com/real-cost-scores">
-<meta property="og:site_name" content="SaaSRealCost">
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Real Cost Scores™ — Which CRM Is Right for You?" />
+<meta property="og:description" content="Compare CRM providers by real cost and find the option that best fits your business." />
+<meta property="og:url" content="https://saasrealcost.com/real-cost-scores" />
+<meta property="og:site_name" content="SaaSRealCost" />
 
 <style>
-
-:root{
-  --blue:#2864d7;
-  --blue-dark:#174aa8;
-  --navy:#172033;
-  --green:#198754;
-  --green-dark:#146c43;
-  --bg:#f7f9fc;
-  --muted:#667289;
-  --border:#e2e7ef;
-  --white:#fff;
-  --soft-blue:#eef4ff;
-  --soft-green:#eef8f2;
-}
-
-*{
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
-body{
-  margin:0;
-  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-  background:var(--bg);
-  color:var(--navy);
-  line-height:1.65;
-}
-
-a{
-  color:inherit;
-  text-decoration:none;
-}
-
-.container{
-  width:min(1160px,92%);
-  margin:auto;
-}
+:root{--blue:#2864d7;--blue-dark:#174aa8;--navy:#172033;--green:#198754;--green-dark:#146c43;--bg:#f7f9fc;--muted:#667289;--border:#e2e7ef;--white:#fff;--soft-blue:#eef4ff;--soft-green:#eef8f2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--navy);line-height:1.65}
+a{color:inherit;text-decoration:none}
+.container{width:min(1160px,92%);margin:auto}
 
 /* HEADER */
-
-header{
-  background:rgba(255,255,255,.97);
-  border-bottom:1px solid var(--border);
-  position:sticky;
-  top:0;
-  z-index:20;
-  backdrop-filter:blur(10px);
-}
-
-.nav{
-  min-height:72px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-
-.logo{
-  font-size:1.25rem;
-  font-weight:800;
-}
-
-.logo span{
-  color:var(--blue);
-}
-
-nav{
-  display:flex;
-  gap:20px;
-  font-size:.93rem;
-  font-weight:700;
-  color:#536078;
-}
-
-nav a:hover{
-  color:var(--blue);
-}
+header{background:rgba(255,255,255,.97);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20;backdrop-filter:blur(10px)}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-size:1.25rem;font-weight:800}
+.logo span{color:var(--blue)}
+nav{display:flex;gap:20px;font-size:.93rem;font-weight:700;color:#536078}
+nav a:hover{color:var(--blue)}
 
 /* HERO */
-
-.hero{
-  padding:82px 0 70px;
-  background:linear-gradient(180deg,#fff 0%,var(--bg) 100%);
-}
-
-.hero-grid{
-  display:grid;
-  grid-template-columns:1.08fr .92fr;
-  gap:52px;
-  align-items:center;
-}
-
-.eyebrow,
-.kicker{
-  display:inline-block;
-  color:var(--blue);
-  font-size:.78rem;
-  font-weight:900;
-  letter-spacing:.7px;
-  text-transform:uppercase;
-  margin-bottom:14px;
-}
-
-h1{
-  font-size:clamp(2.5rem,5vw,4.2rem);
-  line-height:1.04;
-  letter-spacing:-2.4px;
-  margin:0 0 22px;
-}
-
-h2{
-  font-size:clamp(1.9rem,3.5vw,2.8rem);
-  line-height:1.12;
-  letter-spacing:-1px;
-  margin:0 0 14px;
-}
-
-h3{
-  margin:0 0 9px;
-}
-
-.lead{
-  font-size:1.15rem;
-  color:#59657a;
-  max-width:760px;
-}
-
-.buttons{
-  display:flex;
-  flex-wrap:wrap;
-  gap:12px;
-  margin-top:26px;
-}
-
-.btn{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  min-height:46px;
-  padding:0 19px;
-  border-radius:10px;
-  font-weight:800;
-}
-
-.primary{
-  background:var(--blue);
-  color:#fff;
-  box-shadow:0 8px 22px rgba(40,100,215,.18);
-}
-
-.action{
-  background:var(--green);
-  color:#fff;
-  box-shadow:0 8px 22px rgba(25,135,84,.18);
-}
-
-.secondary{
-  background:#fff;
-  border:1px solid #d8dfe9;
-}
+.hero{padding:82px 0 70px;background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
+.eyebrow,.kicker{display:inline-block;color:var(--blue);font-size:.78rem;font-weight:900;letter-spacing:.7px;text-transform:uppercase;margin-bottom:14px}
+h1{font-size:clamp(2.5rem,5vw,4.2rem);line-height:1.04;letter-spacing:-2.4px;margin:0 0 22px}
+h2{font-size:clamp(1.9rem,3.5vw,2.8rem);line-height:1.12;letter-spacing:-1px;margin:0 0 14px}
+h3{margin:0 0 9px}
+.lead{font-size:1.15rem;color:#59657a;max-width:760px}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 19px;border-radius:10px;font-weight:800}
+.primary{background:var(--blue);color:#fff;box-shadow:0 8px 22px rgba(40,100,215,.18)}
+.action{background:var(--green);color:#fff;box-shadow:0 8px 22px rgba(25,135,84,.18)}
+.secondary{background:#fff;border:1px solid #d8dfe9}
 
 /* CARDS */
-
-.card{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:18px;
-  padding:28px;
-  box-shadow:0 10px 32px rgba(30,45,70,.05);
-}
-
-section{
-  padding:72px 0;
-}
-
-.section-head{
-  max-width:820px;
-  margin-bottom:32px;
-}
-
-.muted{
-  color:var(--muted);
-}
+.card{background:#fff;border:1px solid var(--border);border-radius:18px;padding:28px;box-shadow:0 10px 32px rgba(30,45,70,.05)}
+section{padding:72px 0}
+.section-head{max-width:820px;margin-bottom:32px}
+.muted{color:var(--muted)}
 
 /* HERO SIDE CARD */
-
-.question-card{
-  background:var(--navy);
-  color:#fff;
-  border-radius:20px;
-  padding:30px;
-  box-shadow:0 15px 40px rgba(23,32,51,.12);
-}
-
-.question-card .kicker{
-  color:#9fc0ff;
-}
-
-.question-card h2{
-  color:#fff;
-}
-
-.question-card p{
-  color:#c2ccdb;
-}
-
-.question-list{
-  display:grid;
-  gap:12px;
-  margin-top:22px;
-}
-
-.question-item{
-  display:flex;
-  align-items:center;
-  gap:12px;
-  padding:13px 15px;
-  background:rgba(255,255,255,.07);
-  border:1px solid rgba(255,255,255,.09);
-  border-radius:10px;
-}
-
-.question-item strong{
-  color:#fff;
-}
+.question-card{background:var(--navy);color:#fff;border-radius:20px;padding:30px;box-shadow:0 15px 40px rgba(23,32,51,.12)}
+.question-card .kicker{color:#9fc0ff}
+.question-card h2{color:#fff}
+.question-card p{color:#c2ccdb}
+.question-list{display:grid;gap:12px;margin-top:22px}
+.question-item{display:flex;align-items:center;gap:12px;padding:13px 15px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.09);border-radius:10px}
+.question-item strong{color:#fff}
 
 /* PROVIDER ADVICE */
-
-.provider-grid{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:20px;
-}
-
-.provider-card{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:18px;
-  padding:26px;
-  box-shadow:0 8px 28px rgba(30,45,70,.04);
-  display:flex;
-  flex-direction:column;
-}
-
-.provider-top{
-  display:flex;
-  align-items:flex-start;
-  justify-content:space-between;
-  gap:18px;
-  margin-bottom:18px;
-}
-
-.provider-name{
-  font-size:1.35rem;
-  font-weight:900;
-}
-
-.score{
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  padding:7px 11px;
-  border-radius:999px;
-  background:var(--soft-blue);
-  color:var(--blue-dark);
-  font-weight:900;
-  white-space:nowrap;
-}
-
-.advice-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:14px;
-  margin:6px 0 18px;
-}
-
-.advice-box{
-  border-radius:12px;
-  padding:15px;
-}
-
-.advice-box strong{
-  display:block;
-  margin-bottom:5px;
-  font-size:.86rem;
-  text-transform:uppercase;
-  letter-spacing:.4px;
-}
-
-.advice-box span{
-  color:#59657a;
-  font-size:.93rem;
-  line-height:1.5;
-}
-
-.best{
-  background:var(--soft-green);
-  border:1px solid #d8ebdf;
-}
-
-.best strong{
-  color:var(--green-dark);
-}
-
-.not-ideal{
-  background:#f7f8fa;
-  border:1px solid var(--border);
-}
-
-.not-ideal strong{
-  color:#59657a;
-}
-
-.verdict{
-  background:#f5f8fc;
-  border-left:4px solid var(--blue);
-  border-radius:8px;
-  padding:16px 17px;
-  margin-top:2px;
-  flex:1;
-}
-
-.verdict strong{
-  display:block;
-  margin-bottom:5px;
-}
-
-.verdict span{
-  color:#4f5c72;
-  font-size:.94rem;
-}
-
-.provider-button{
-  margin-top:20px;
-}
-
-.provider-button .btn{
-  width:100%;
-}
+.provider-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.provider-card{background:#fff;border:1px solid var(--border);border-radius:18px;padding:26px;box-shadow:0 8px 28px rgba(30,45,70,.04);display:flex;flex-direction:column}
+.provider-top{display:flex;align-items:flex-start;justify-content:space-between;gap:18px;margin-bottom:18px}
+.provider-name{font-size:1.35rem;font-weight:900}
+.score{display:inline-flex;align-items:center;justify-content:center;padding:7px 11px;border-radius:999px;background:var(--soft-blue);color:var(--blue-dark);font-weight:900;white-space:nowrap}
+.advice-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 18px}
+.advice-box{border-radius:12px;padding:15px}
+.advice-box strong{display:block;margin-bottom:5px;font-size:.86rem;text-transform:uppercase;letter-spacing:.4px}
+.advice-box span{color:#59657a;font-size:.93rem;line-height:1.5}
+.best{background:var(--soft-green);border:1px solid #d8ebdf}
+.best strong{color:var(--green-dark)}
+.not-ideal{background:#f7f8fa;border:1px solid var(--border)}
+.not-ideal strong{color:#59657a}
+.verdict{background:#f5f8fc;border-left:4px solid var(--blue);border-radius:8px;padding:16px 17px;margin-top:2px;flex:1}
+.verdict strong{display:block;margin-bottom:5px}
+.verdict span{color:#4f5c72;font-size:.94rem}
+.provider-button{margin-top:20px}
+.provider-button .btn{width:100%}
 
 /* SCORE TABLE */
-
-.score-table-wrap{
-  overflow:auto;
-  background:var(--navy);
-  border-radius:18px;
-}
-
-.score-table{
-  width:100%;
-  border-collapse:collapse;
-  min-width:720px;
-}
-
-.score-table th,
-.score-table td{
-  padding:16px 18px;
-  text-align:left;
-  border-bottom:1px solid rgba(255,255,255,.1);
-}
-
-.score-table th{
-  font-size:.75rem;
-  text-transform:uppercase;
-  letter-spacing:.6px;
-  color:#aeb9cc;
-}
-
-.score-table td{
-  color:#dfe6f0;
-}
-
-.score-table td:first-child{
-  color:#fff;
-  font-weight:800;
-}
-
-.score-table a{
-  color:#fff;
-  text-decoration:underline;
-  text-underline-offset:3px;
-}
-
-.score-table a:hover{
-  color:#dce8ff;
-}
-
-.badge{
-  display:inline-flex;
-  padding:6px 10px;
-  border-radius:999px;
-  background:#fff;
-  color:var(--blue-dark);
-  font-weight:900;
-  white-space:nowrap;
-}
+.score-table-wrap{overflow:auto;background:var(--navy);border-radius:18px}
+.score-table{width:100%;border-collapse:collapse;min-width:720px}
+.score-table th,.score-table td{padding:16px 18px;text-align:left;border-bottom:1px solid rgba(255,255,255,.1)}
+.score-table th{font-size:.75rem;text-transform:uppercase;letter-spacing:.6px;color:#aeb9cc}
+.score-table td{color:#dfe6f0}
+.score-table td:first-child{color:#fff;font-weight:800}
+.score-table a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.score-table a:hover{color:#dce8ff}
+.badge{display:inline-flex;padding:6px 10px;border-radius:999px;background:#fff;color:var(--blue-dark);font-weight:900;white-space:nowrap}
 
 /* DECISION SECTION */
-
-.decision-section{
-  background:#f0f4fa;
-}
-
-.decision-grid{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:18px;
-}
-
-.decision-card{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:16px;
-  padding:23px;
-}
-
-.decision-card h3{
-  font-size:1.12rem;
-}
-
-.decision-card p{
-  color:var(--muted);
-  margin:0 0 14px;
-}
-
-.decision-card a{
-  color:var(--blue-dark);
-  font-weight:800;
-}
+.decision-section{background:#f0f4fa}
+.decision-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.decision-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:23px}
+.decision-card h3{font-size:1.12rem}
+.decision-card p{color:var(--muted);margin:0 0 14px}
+.decision-card a{color:var(--blue-dark);font-weight:800}
 
 /* METHODOLOGY */
-
-.methodology{
-  background:#fff;
-}
-
-.methodology-box{
-  background:#eef4ff;
-  border:1px solid #d7e3f7;
-  border-radius:16px;
-  padding:25px 28px;
-}
-
-.methodology-box p{
-  color:#526078;
-  margin:0 0 15px;
-}
-
-.factor-inline{
-  display:flex;
-  flex-wrap:wrap;
-  gap:9px;
-  margin:16px 0 20px;
-}
-
-.factor-pill{
-  background:#fff;
-  border:1px solid #d9e2f0;
-  border-radius:999px;
-  padding:7px 11px;
-  font-size:.84rem;
-  font-weight:800;
-}
+.methodology{background:#fff}
+.methodology-box{background:#eef4ff;border:1px solid #d7e3f7;border-radius:16px;padding:25px 28px}
+.methodology-box p{color:#526078;margin:0 0 15px}
+.factor-inline{display:flex;flex-wrap:wrap;gap:9px;margin:16px 0 20px}
+.factor-pill{background:#fff;border:1px solid #d9e2f0;border-radius:999px;padding:7px 11px;font-size:.84rem;font-weight:800}
 
 /* EXIT */
-
-.exit-grid{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:14px;
-}
-
-.exit-card{
-  display:block;
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:14px;
-  padding:18px;
-}
-
-.exit-card:hover{
-  border-color:#c8d6ed;
-  box-shadow:0 7px 22px rgba(30,45,70,.06);
-}
-
-.exit-card strong{
-  display:block;
-  margin-bottom:6px;
-}
-
-.exit-card span{
-  color:var(--muted);
-  font-size:.88rem;
-  line-height:1.5;
-}
+.exit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.exit-card{display:block;background:#fff;border:1px solid var(--border);border-radius:14px;padding:18px}
+.exit-card:hover{border-color:#c8d6ed;box-shadow:0 7px 22px rgba(30,45,70,.06)}
+.exit-card strong{display:block;margin-bottom:6px}
+.exit-card span{color:var(--muted);font-size:.88rem;line-height:1.5}
 
 /* CALCULATOR */
-
-.calc-link{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:22px;
-  background:#eef8f2;
-  border:1px solid #d4eadc;
-  border-radius:16px;
-  padding:25px 28px;
-}
-
-.calc-link h3{
-  margin-bottom:5px;
-}
-
-.calc-link p{
-  margin:0;
-  color:var(--muted);
-}
+.calc-link{display:flex;align-items:center;justify-content:space-between;gap:22px;background:#eef8f2;border:1px solid #d4eadc;border-radius:16px;padding:25px 28px}
+.calc-link h3{margin-bottom:5px}
+.calc-link p{margin:0;color:var(--muted)}
 
 /* FOOTER */
-
-.footer{
-  background:#111927;
-  color:#aeb9cc;
-  padding:34px 0;
-  font-size:.86rem;
-}
-
-.footer a{
-  color:#e0e7f0;
-}
-
-.small{
-  font-size:.82rem;
-}
+.footer{background:#111927;color:#aeb9cc;padding:34px 0;font-size:.86rem}
+.footer a{color:#e0e7f0}
+.footer-links{margin:14px 0}
+.footer-links a{display:inline-block;margin:0 14px 6px 0}
+.small{font-size:.82rem}
 
 /* RESPONSIVE */
-
 @media(max-width:900px){
-
-  .hero-grid{
-    grid-template-columns:1fr;
-  }
-
-  .provider-grid{
-    grid-template-columns:1fr;
-  }
-
-  .exit-grid{
-    grid-template-columns:1fr 1fr;
-  }
-
+.hero-grid{grid-template-columns:1fr}
+.provider-grid{grid-template-columns:1fr}
+.exit-grid{grid-template-columns:1fr 1fr}
 }
-
 @media(max-width:620px){
-
-  nav{
-    display:none;
-  }
-
-  .hero{
-    padding:60px 0 45px;
-  }
-
-  .advice-grid,
-  .decision-grid,
-  .exit-grid{
-    grid-template-columns:1fr;
-  }
-
-  .calc-link{
-    flex-direction:column;
-    align-items:flex-start;
-  }
-
-  section{
-    padding:58px 0;
-  }
-
-  h1{
-    letter-spacing:-1.5px;
-  }
-
-  .provider-top{
-    flex-direction:column;
-    gap:10px;
-  }
-
+nav{display:none}
+.hero{padding:60px 0 45px}
+.advice-grid,.decision-grid,.exit-grid{grid-template-columns:1fr}
+.calc-link{flex-direction:column;align-items:flex-start}
+section{padding:58px 0}
+h1{letter-spacing:-1.5px}
+.provider-top{flex-direction:column;gap:10px}
 }
-
 </style>
 </head>
 
 <body>
 
 <header>
-
   <div class="container nav">
-
-    <a class="logo" href="/">
-      SaaS <span>Real Cost</span>
-    </a>
-
+    <a class="logo" href="/">SaaS <span>Real Cost</span></a>
     <nav>
       <a href="/real-cost-scores">Real Cost Scores</a>
       <a href="/#providers">Providers</a>
       <a href="/#guides">Buyer Guides</a>
-      <a href="/#calculator">Calculator</a>
+      <a href="/crm-cost-calculator1">Calculator</a>
       <a href="/about">About</a>
     </nav>
-
   </div>
-
 </header>
-
 
 <main>
 
-
 <!-- HERO -->
-
 <section class="hero">
-
   <div class="container hero-grid">
 
     <div>
-
-      <span class="eyebrow">
-        REAL COST SCORES™
-      </span>
-
-      <h1>
-        Which CRM is right for you?
-      </h1>
-
-      <p class="lead">
-        Compare leading CRM providers by real-world cost — then see
-        which option best fits the way your business sells, grows and works.
-      </p>
-
+      <span class="eyebrow">REAL COST SCORES™</span>
+      <h1>Which CRM is right for you?</h1>
+      <p class="lead">Compare leading CRM providers by real-world cost — then see which option best fits the way your business sells, grows and works.</p>
       <div class="buttons">
-
-        <a class="btn primary" href="#crm-options">
-          Compare CRM options →
-        </a>
-
-        <a class="btn action" href="/crm-cost-calculator1.html">
-          Calculate your cost →
-        </a>
-
+        <a class="btn primary" href="#crm-options">Compare CRM options →</a>
+        <a class="btn action" href="/crm-cost-calculator1">Calculate your cost →</a>
       </div>
-
     </div>
 
-
     <div class="question-card">
-
-      <span class="kicker">
-        DON'T JUST ASK WHAT IT COSTS
-      </span>
-
-      <h2>
-        Ask what fits.
-      </h2>
-
-      <p>
-        The cheapest starting price is not always the best choice.
-        Your CRM can become more expensive as your team grows,
-        your needs change or you decide to leave.
-      </p>
-
+      <span class="kicker">DON&#39;T JUST ASK WHAT IT COSTS</span>
+      <h2>Ask what fits.</h2>
+      <p>The cheapest starting price is not always the best choice. Your CRM can become more expensive as your team grows, your needs change or you decide to leave.</p>
       <div class="question-list">
-
-        <div class="question-item">
-          <strong>Price</strong>
-          <span>What are you really paying?</span>
-        </div>
-
-        <div class="question-item">
-          <strong>Growth</strong>
-          <span>What happens as you expand?</span>
-        </div>
-
-        <div class="question-item">
-          <strong>Extras</strong>
-          <span>What can increase the bill?</span>
-        </div>
-
-        <div class="question-item">
-          <strong>Exit</strong>
-          <span>How easy is it to move away?</span>
-        </div>
-
+        <div class="question-item"><strong>Price</strong><span>What are you really paying?</span></div>
+        <div class="question-item"><strong>Growth</strong><span>What happens as you expand?</span></div>
+        <div class="question-item"><strong>Extras</strong><span>What can increase the bill?</span></div>
+        <div class="question-item"><strong>Exit</strong><span>How easy is it to move away?</span></div>
       </div>
-
     </div>
 
   </div>
-
 </section>
 
-
 <!-- PROVIDER ADVICE -->
-
 <section id="crm-options">
-
   <div class="container">
 
     <div class="section-head">
-
-      <span class="kicker">
-        CRM REAL COST SCORES™
-      </span>
-
-      <h2>
-        Five CRM options. Five different strengths.
-      </h2>
-
-      <p class="lead">
-        Start with the situation that sounds most like yours.
-        Then open the full provider analysis before making your decision.
-      </p>
-
+      <span class="kicker">CRM REAL COST SCORES™</span>
+      <h2>Five CRM options. Five different strengths.</h2>
+      <p class="lead">Start with the situation that sounds most like yours. Then open the full provider analysis before making your decision.</p>
     </div>
-
 
     <div class="provider-grid">
 
-
       <!-- PIPEDRIVE -->
-
       <article class="provider-card">
-
         <div class="provider-top">
-
-          <div class="provider-name">
-            Pipedrive
-          </div>
-
-          <span class="score">
-            8.6 / 10
-          </span>
-
+          <div class="provider-name">Pipedrive</div>
+          <span class="score">8.6 / 10</span>
         </div>
-
         <div class="advice-grid">
-
-          <div class="advice-box best">
-
-            <strong>Best for</strong>
-
-            <span>
-              Sales-focused teams that want a straightforward CRM.
-            </span>
-
-          </div>
-
-          <div class="advice-box not-ideal">
-
-            <strong>Not ideal for</strong>
-
-            <span>
-              Businesses looking for a broad all-in-one platform.
-            </span>
-
-          </div>
-
+          <div class="advice-box best"><strong>Best for</strong><span>Sales-focused teams that want a straightforward CRM.</span></div>
+          <div class="advice-box not-ideal"><strong>Not ideal for</strong><span>Businesses looking for a broad all-in-one platform.</span></div>
         </div>
-
-        <div class="verdict">
-
-          <strong>Our advice</strong>
-
-          <span>
-            Choose Pipedrive if your priority is focused pipeline
-            and sales management without unnecessary complexity.
-          </span>
-
-        </div>
-
-        <div class="provider-button">
-
-          <a class="btn primary" href="/pipedrive-real-cost">
-            Read the Pipedrive analysis →
-          </a>
-
-        </div>
-
+        <div class="verdict"><strong>Our advice</strong><span>Choose Pipedrive if your priority is focused pipeline and sales management without unnecessary complexity.</span></div>
+        <div class="provider-button"><a class="btn primary" href="/pipedrive-real-cost">Read the Pipedrive analysis →</a></div>
       </article>
-
 
       <!-- ZOHO -->
-
       <article class="provider-card">
-
         <div class="provider-top">
-
-          <div class="provider-name">
-            Zoho CRM
-          </div>
-
-          <span class="score">
-            8.6 / 10
-          </span>
-
+          <div class="provider-name">Zoho CRM</div>
+          <span class="score">8.6 / 10</span>
         </div>
-
         <div class="advice-grid">
-
-          <div class="advice-box best">
-
-            <strong>Best for</strong>
-
-            <span>
-              Businesses wanting broad CRM functionality for the money.
-            </span>
-
-          </div>
-
-          <div class="advice-box not-ideal">
-
-            <strong>Not ideal for</strong>
-
-            <span>
-              Teams that want the simplest possible CRM experience.
-            </span>
-
-          </div>
-
+          <div class="advice-box best"><strong>Best for</strong><span>Businesses wanting broad CRM functionality for the money.</span></div>
+          <div class="advice-box not-ideal"><strong>Not ideal for</strong><span>Teams that want the simplest possible CRM experience.</span></div>
         </div>
-
-        <div class="verdict">
-
-          <strong>Our advice</strong>
-
-          <span>
-            Choose Zoho if value and breadth matter more to you
-            than having the most streamlined interface.
-          </span>
-
-        </div>
-
-        <div class="provider-button">
-
-          <a class="btn primary" href="/zoho-crm-real-cost">
-            Read the Zoho CRM analysis →
-          </a>
-
-        </div>
-
+        <div class="verdict"><strong>Our advice</strong><span>Choose Zoho if value and breadth matter more to you than having the most streamlined interface.</span></div>
+        <div class="provider-button"><a class="btn primary" href="/zoho-crm-real-cost">Read the Zoho CRM analysis →</a></div>
       </article>
-
 
       <!-- FRESHSALES -->
-
       <article class="provider-card">
-
         <div class="provider-top">
-
-          <div class="provider-name">
-            Freshsales
-          </div>
-
-          <span class="score">
-            8.4 / 10
-          </span>
-
+          <div class="provider-name">Freshsales</div>
+          <span class="score">8.4 / 10</span>
         </div>
-
         <div class="advice-grid">
-
-          <div class="advice-box best">
-
-            <strong>Best for</strong>
-
-            <span>
-              Startups and smaller sales teams looking for strong value.
-            </span>
-
-          </div>
-
-          <div class="advice-box not-ideal">
-
-            <strong>Not ideal for</strong>
-
-            <span>
-              Businesses that need the broadest possible ecosystem.
-            </span>
-
-          </div>
-
+          <div class="advice-box best"><strong>Best for</strong><span>Startups and smaller sales teams looking for strong value.</span></div>
+          <div class="advice-box not-ideal"><strong>Not ideal for</strong><span>Businesses that need the broadest possible ecosystem.</span></div>
         </div>
-
-        <div class="verdict">
-
-          <strong>Our advice</strong>
-
-          <span>
-            Choose Freshsales if you want a capable sales CRM
-            without immediately moving into a more complex platform.
-          </span>
-
-        </div>
-
-        <div class="provider-button">
-
-          <a class="btn primary" href="/freshsales-real-cost">
-            Read the Freshsales analysis →
-          </a>
-
-        </div>
-
+        <div class="verdict"><strong>Our advice</strong><span>Choose Freshsales if you want a capable sales CRM without immediately moving into a more complex platform.</span></div>
+        <div class="provider-button"><a class="btn primary" href="/freshsales-real-cost">Read the Freshsales analysis →</a></div>
       </article>
-
 
       <!-- MONDAY -->
-
       <article class="provider-card">
-
         <div class="provider-top">
-
-          <div class="provider-name">
-            monday CRM
-          </div>
-
-          <span class="score">
-            8.0 / 10
-          </span>
-
+          <div class="provider-name">monday CRM</div>
+          <span class="score">8.0 / 10</span>
         </div>
-
         <div class="advice-grid">
-
-          <div class="advice-box best">
-
-            <strong>Best for</strong>
-
-            <span>
-              Teams that value flexible workflows and customization.
-            </span>
-
-          </div>
-
-          <div class="advice-box not-ideal">
-
-            <strong>Not ideal for</strong>
-
-            <span>
-              Buyers who prefer a traditional sales-only CRM structure.
-            </span>
-
-          </div>
-
+          <div class="advice-box best"><strong>Best for</strong><span>Teams that value flexible workflows and customization.</span></div>
+          <div class="advice-box not-ideal"><strong>Not ideal for</strong><span>Buyers who prefer a traditional sales-only CRM structure.</span></div>
         </div>
-
-        <div class="verdict">
-
-          <strong>Our advice</strong>
-
-          <span>
-            Choose monday CRM if you want your CRM to adapt closely
-            to the way your team already works.
-          </span>
-
-        </div>
-
-        <div class="provider-button">
-
-          <a class="btn primary" href="/monday-crm-real-cost">
-            Read the monday CRM analysis →
-          </a>
-
-        </div>
-
+        <div class="verdict"><strong>Our advice</strong><span>Choose monday CRM if you want your CRM to adapt closely to the way your team already works.</span></div>
+        <div class="provider-button"><a class="btn primary" href="/monday-crm-real-cost">Read the monday CRM analysis →</a></div>
       </article>
-
 
       <!-- HUBSPOT -->
-
       <article class="provider-card">
-
         <div class="provider-top">
-
-          <div class="provider-name">
-            HubSpot Sales Hub
-          </div>
-
-          <span class="score">
-            7.4 / 10
-          </span>
-
+          <div class="provider-name">HubSpot Sales Hub</div>
+          <span class="score">7.4 / 10</span>
         </div>
-
         <div class="advice-grid">
-
-          <div class="advice-box best">
-
-            <strong>Best for</strong>
-
-            <span>
-              Businesses wanting a broader connected sales ecosystem.
-            </span>
-
-          </div>
-
-          <div class="advice-box not-ideal">
-
-            <strong>Not ideal for</strong>
-
-            <span>
-              Buyers whose main priority is keeping long-term costs low.
-            </span>
-
-          </div>
-
+          <div class="advice-box best"><strong>Best for</strong><span>Businesses wanting a broader connected sales ecosystem.</span></div>
+          <div class="advice-box not-ideal"><strong>Not ideal for</strong><span>Buyers whose main priority is keeping long-term costs low.</span></div>
         </div>
-
-        <div class="verdict">
-
-          <strong>Our advice</strong>
-
-          <span>
-            Choose HubSpot when the wider ecosystem justifies the
-            additional cost and complexity for your business.
-          </span>
-
-        </div>
-
-        <div class="provider-button">
-
-          <a class="btn primary" href="/hubspot-real-cost">
-            Read the HubSpot analysis →
-          </a>
-
-        </div>
-
+        <div class="verdict"><strong>Our advice</strong><span>Choose HubSpot when the wider ecosystem justifies the additional cost and complexity for your business.</span></div>
+        <div class="provider-button"><a class="btn primary" href="/hubspot-real-cost">Read the HubSpot analysis →</a></div>
       </article>
 
-
     </div>
-
   </div>
-
 </section>
-
 
 <!-- QUICK COMPARISON -->
-
 <section style="background:#f0f4fa">
-
   <div class="container">
 
     <div class="section-head">
-
-      <span class="kicker">
-        QUICK COMPARISON
-      </span>
-
-      <h2>
-        See the scores at a glance.
-      </h2>
-
-      <p class="lead">
-        A higher score means the provider performs better overall
-        across the five Real Cost Score factors.
-      </p>
-
+      <span class="kicker">QUICK COMPARISON</span>
+      <h2>See the scores at a glance.</h2>
+      <p class="lead">A higher score means the provider performs better overall across the five Real Cost Score factors.</p>
     </div>
 
-
     <div class="score-table-wrap">
-
       <table class="score-table">
-
         <thead>
-
-          <tr>
-            <th>Provider</th>
-            <th>Real Cost Score</th>
-            <th>Best for</th>
-          </tr>
-
+          <tr><th>Provider</th><th>Real Cost Score</th><th>Best for</th></tr>
         </thead>
-
         <tbody>
-
-          <tr>
-            <td>
-              <a href="/pipedrive-real-cost">
-                Pipedrive
-              </a>
-            </td>
-
-            <td>
-              <span class="badge">
-                8.6 / 10
-              </span>
-            </td>
-
-            <td>
-              Sales-focused teams
-            </td>
-          </tr>
-
-
-          <tr>
-
-            <td>
-              <a href="/zoho-crm-real-cost">
-                Zoho CRM
-              </a>
-            </td>
-
-            <td>
-              <span class="badge">
-                8.6 / 10
-              </span>
-            </td>
-
-            <td>
-              Broad CRM value
-            </td>
-
-          </tr>
-
-
-          <tr>
-
-            <td>
-              <a href="/freshsales-real-cost">
-                Freshsales
-              </a>
-            </td>
-
-            <td>
-              <span class="badge">
-                8.4 / 10
-              </span>
-            </td>
-
-            <td>
-              Startups &amp; SMB sales
-            </td>
-
-          </tr>
-
-
-          <tr>
-
-            <td>
-              <a href="/monday-crm-real-cost">
-                monday CRM
-              </a>
-            </td>
-
-            <td>
-              <span class="badge">
-                8.0 / 10
-              </span>
-            </td>
-
-            <td>
-              Flexible workflows
-            </td>
-
-          </tr>
-
-
-          <tr>
-
-            <td>
-              <a href="/hubspot-real-cost">
-                HubSpot Sales Hub
-              </a>
-            </td>
-
-            <td>
-              <span class="badge">
-                7.4 / 10
-              </span>
-            </td>
-
-            <td>
-              Broader sales ecosystem
-            </td>
-
-          </tr>
-
+          <tr><td><a href="/pipedrive-real-cost">Pipedrive</a></td><td><span class="badge">8.6 / 10</span></td><td>Sales-focused teams</td></tr>
+          <tr><td><a href="/zoho-crm-real-cost">Zoho CRM</a></td><td><span class="badge">8.6 / 10</span></td><td>Broad CRM value</td></tr>
+          <tr><td><a href="/freshsales-real-cost">Freshsales</a></td><td><span class="badge">8.4 / 10</span></td><td>Startups &amp; SMB sales</td></tr>
+          <tr><td><a href="/monday-crm-real-cost">monday CRM</a></td><td><span class="badge">8.0 / 10</span></td><td>Flexible workflows</td></tr>
+          <tr><td><a href="/hubspot-real-cost">HubSpot Sales Hub</a></td><td><span class="badge">7.4 / 10</span></td><td>Broader sales ecosystem</td></tr>
         </tbody>
-
       </table>
-
     </div>
 
   </div>
-
 </section>
 
-
 <!-- DECISION ADVICE -->
-
 <section class="decision-section">
-
   <div class="container">
 
     <div class="section-head">
-
-      <span class="kicker">
-        OUR BUYING ADVICE
-      </span>
-
-      <h2>
-        Which one should you choose?
-      </h2>
-
-      <p class="lead">
-        There is no single best CRM for every business.
-        The right choice depends on what you value most.
-      </p>
-
+      <span class="kicker">OUR BUYING ADVICE</span>
+      <h2>Which one should you choose?</h2>
+      <p class="lead">There is no single best CRM for every business. The right choice depends on what you value most.</p>
     </div>
-
 
     <div class="decision-grid">
 
-
       <div class="decision-card">
-
-        <h3>
-          Choose Pipedrive if…
-        </h3>
-
-        <p>
-          Your main priority is a focused sales pipeline and
-          straightforward CRM workflow.
-        </p>
-
-        <a href="/pipedrive-real-cost">
-          See why →
-        </a>
-
+        <h3>Choose Pipedrive if…</h3>
+        <p>Your main priority is a focused sales pipeline and straightforward CRM workflow.</p>
+        <a href="/pipedrive-real-cost">See why →</a>
       </div>
 
-
       <div class="decision-card">
-
-        <h3>
-          Choose Zoho CRM if…
-        </h3>
-
-        <p>
-          You want broad functionality and strong overall value
-          as your business grows.
-        </p>
-
-        <a href="/zoho-crm-real-cost">
-          See why →
-        </a>
-
+        <h3>Choose Zoho CRM if…</h3>
+        <p>You want broad functionality and strong overall value as your business grows.</p>
+        <a href="/zoho-crm-real-cost">See why →</a>
       </div>
 
-
       <div class="decision-card">
-
-        <h3>
-          Choose Freshsales if…
-        </h3>
-
-        <p>
-          You are a startup or smaller sales team looking for
-          a capable CRM without excessive complexity.
-        </p>
-
-        <a href="/freshsales-real-cost">
-          See why →
-        </a>
-
+        <h3>Choose Freshsales if…</h3>
+        <p>You are a startup or smaller sales team looking for a capable CRM without excessive complexity.</p>
+        <a href="/freshsales-real-cost">See why →</a>
       </div>
 
-
       <div class="decision-card">
-
-        <h3>
-          Choose monday CRM if…
-        </h3>
-
-        <p>
-          Your team wants flexibility and a CRM that can adapt
-          to your existing workflows.
-        </p>
-
-        <a href="/monday-crm-real-cost">
-          See why →
-        </a>
-
+        <h3>Choose monday CRM if…</h3>
+        <p>Your team wants flexibility and a CRM that can adapt to your existing workflows.</p>
+        <a href="/monday-crm-real-cost">See why →</a>
       </div>
 
-
       <div class="decision-card">
-
-        <h3>
-          Choose HubSpot if…
-        </h3>
-
-        <p>
-          You want a broader connected sales ecosystem and are
-          prepared for potentially higher long-term costs.
-        </p>
-
-        <a href="/hubspot-real-cost">
-          See why →
-        </a>
-
+        <h3>Choose HubSpot if…</h3>
+        <p>You want a broader connected sales ecosystem and are prepared for potentially higher long-term costs.</p>
+        <a href="/hubspot-real-cost">See why →</a>
       </div>
 
-
       <div class="decision-card">
-
-        <h3>
-          Still unsure?
-        </h3>
-
-        <p>
-          Compare your expected team size and usage before deciding
-          which pricing structure fits you best.
-        </p>
-
-        <a href="/crm-cost-calculator1.html">
-          Use the CRM Cost Calculator →
-        </a>
-
+        <h3>Still unsure?</h3>
+        <p>Compare your expected team size and usage before deciding which pricing structure fits you best.</p>
+        <a href="/crm-cost-calculator1">Use the CRM Cost Calculator →</a>
+        <p style="margin:14px 0 0">Also see the <a href="/crm-cost-calculator">CRM comparison calculator</a>, <a href="/crm-cost-by-team-size">CRM cost by team size</a> and the <a href="/guide-crm">CRM buying guide</a>.</p>
       </div>
-
 
     </div>
 
   </div>
-
 </section>
-
 
 <!-- METHODOLOGY -->
-
 <section class="methodology">
-
   <div class="container">
-
     <div class="methodology-box">
 
-      <span class="kicker">
-        HOW THE SCORE WORKS
-      </span>
-
-      <h2>
-        A simple score backed by a consistent framework.
-      </h2>
-
-      <p>
-        Each provider is evaluated using the same five equally weighted
-        factors. The score is a SaaSRealCost editorial assessment,
-        not a provider rating.
-      </p>
+      <span class="kicker">HOW THE SCORE WORKS</span>
+      <h2>A simple score backed by a consistent framework.</h2>
+      <p>Each provider is evaluated using the same five equally weighted factors. The score is a SaaSRealCost editorial assessment, not a provider rating.</p>
 
       <div class="factor-inline">
-
-        <span class="factor-pill">
-          Price — 20%
-        </span>
-
-        <span class="factor-pill">
-          Growth cost — 20%
-        </span>
-
-        <span class="factor-pill">
-          Hidden extras — 20%
-        </span>
-
-        <span class="factor-pill">
-          Cost transparency — 20%
-        </span>
-
-        <span class="factor-pill">
-          Ease of exit — 20%
-        </span>
-
+        <span class="factor-pill">Price — 20%</span>
+        <span class="factor-pill">Growth cost — 20%</span>
+        <span class="factor-pill">Hidden extras — 20%</span>
+        <span class="factor-pill">Cost transparency — 20%</span>
+        <span class="factor-pill">Ease of exit — 20%</span>
       </div>
 
-      <a class="btn secondary" href="/real-cost-methodology-v2">
-        Read the full methodology →
-      </a>
+      <a class="btn secondary" href="/real-cost-methodology-v2">Read the full methodology →</a>
 
     </div>
-
   </div>
-
 </section>
 
-
 <!-- BEFORE YOU LEAVE -->
-
 <section style="background:#f0f4fa">
-
   <div class="container">
 
     <div class="section-head">
-
-      <span class="kicker">
-        BEFORE YOU COMMIT
-      </span>
-
-      <h2>
-        Check the cost of leaving too.
-      </h2>
-
-      <p class="lead">
-        Cancellation, renewal and migration can affect the real cost
-        of a CRM decision. Check the relevant details before committing.
-      </p>
-
+      <span class="kicker">BEFORE YOU COMMIT</span>
+      <h2>Check the cost of leaving too.</h2>
+      <p class="lead">Cancellation, renewal and migration can affect the real cost of a CRM decision. Check the relevant details before committing.</p>
     </div>
-
 
     <div class="exit-grid">
 
-      <a class="exit-card"
-         href="/hubspot-cancellation-hidden-fees">
-
-        <strong>
-          HubSpot cancellation &amp; hidden fees
-        </strong>
-
-        <span>
-          What to consider before cancelling or moving away.
-        </span>
-
+      <a class="exit-card" href="/hubspot-cancellation-hidden-fees">
+        <strong>HubSpot cancellation &amp; hidden fees</strong>
+        <span>What to consider before cancelling or moving away.</span>
       </a>
 
-
-      <a class="exit-card"
-         href="/pipedrive-cancellation-hidden-fees">
-
-        <strong>
-          Pipedrive cancellation &amp; hidden fees
-        </strong>
-
-        <span>
-          Cancellation, renewal and account-exit considerations.
-        </span>
-
+      <a class="exit-card" href="/pipedrive-cancellation-hidden-fees">
+        <strong>Pipedrive cancellation &amp; hidden fees</strong>
+        <span>Cancellation, renewal and account-exit considerations.</span>
       </a>
 
-
-      <a class="exit-card"
-         href="/zoho-crm-cancellation-hidden-fees">
-
-        <strong>
-          Zoho CRM cancellation &amp; hidden fees
-        </strong>
-
-        <span>
-          What to check before changing or ending your plan.
-        </span>
-
+      <a class="exit-card" href="/zoho-crm-cancellation-hidden-fees">
+        <strong>Zoho CRM cancellation &amp; hidden fees</strong>
+        <span>What to check before changing or ending your plan.</span>
       </a>
 
-
-      <a class="exit-card"
-         href="/freshsales-cancellation-hidden-fees">
-
-        <strong>
-          Freshsales cancellation &amp; hidden fees
-        </strong>
-
-        <span>
-          Key cancellation and account-exit considerations.
-        </span>
-
+      <a class="exit-card" href="/freshsales-cancellation-hidden-fees">
+        <strong>Freshsales cancellation &amp; hidden fees</strong>
+        <span>Key cancellation and account-exit considerations.</span>
       </a>
 
-
-      <a class="exit-card"
-         href="/monday-cancellation-hidden-fees">
-
-        <strong>
-          monday CRM cancellation &amp; hidden fees
-        </strong>
-
-        <span>
-          Key renewal and account-exit issues to review.
-        </span>
-
+      <a class="exit-card" href="/monday-cancellation-hidden-fees">
+        <strong>monday CRM cancellation &amp; hidden fees</strong>
+        <span>Key renewal and account-exit issues to review.</span>
       </a>
 
-
-      <a class="exit-card"
-         href="/bluehost-renewal-hidden-fees">
-
-        <strong>
-          Bluehost renewal &amp; hidden fees
-        </strong>
-
-        <span>
-          Look beyond the introductory price and renewal cost.
-        </span>
-
+      <a class="exit-card" href="/bluehost-renewal-hidden-fees">
+        <strong>Bluehost renewal &amp; hidden fees</strong>
+        <span>Look beyond the introductory price and renewal cost.</span>
       </a>
-
 
     </div>
 
   </div>
-
 </section>
-
 
 <!-- CALCULATOR -->
-
 <section id="calculator">
-
   <div class="container">
-
     <div class="calc-link">
-
       <div>
-
-        <span class="kicker">
-          CRM COST CALCULATOR
-        </span>
-
-        <h3>
-          Want to compare your expected cost?
-        </h3>
-
-        <p>
-          Estimate how CRM costs can change as your number of users grows.
-        </p>
-
+        <span class="kicker">CRM COST CALCULATOR</span>
+        <h3>Want to compare your expected cost?</h3>
+        <p>Estimate how CRM costs can change as your number of users grows.</p>
       </div>
-
-      <a class="btn action"
-         href="/crm-cost-calculator1.html">
-
-        Open CRM Cost Calculator →
-
-      </a>
-
+      <a class="btn action" href="/crm-cost-calculator1">Open CRM Cost Calculator →</a>
     </div>
-
   </div>
-
 </section>
-
 
 <!-- DISCLAIMER -->
-
 <section style="padding-top:25px;padding-bottom:45px">
-
   <div class="container">
-
     <div class="muted small">
-
-      <strong>
-        Important:
-      </strong>
-
-      Pricing, plans, limits, taxes, discounts and fees can change.
-      Always verify current provider pricing and terms before committing.
-
-      Real Cost Scores are independent SaaSRealCost editorial assessments
-      and are not official provider ratings.
-
+      <strong>Important:</strong>
+      Pricing, plans, limits, taxes, discounts and fees can change. Always verify current provider pricing and terms before committing.
+      Real Cost Scores are independent SaaSRealCost editorial assessments and are not official provider ratings.
     </div>
-
   </div>
-
 </section>
-
 
 </main>
 
-
 <footer class="footer">
-
   <div class="container">
 
     SaaSRealCost ·
+    <a href="/about">About</a> ·
+    <a href="/privacy">Privacy</a> ·
+    <a href="/affiliate-disclosure">Affiliate Disclosure</a>
 
-    <a href="/about">
-      About
-    </a>
-    ·
+    <div class="footer-links">
+      <a href="/guide-crm">CRM Guide</a>
+      <a href="/guide-email-marketing">Email Marketing Guide</a>
+      <a href="/guide-hosting">Hosting Guide</a>
+      <a href="/crm-cost-calculator">CRM Comparison</a>
+      <a href="/crm-cost-calculator1">CRM Growth Costs</a>
+      <a href="/crm-cost-by-team-size">CRM Cost by Team Size</a>
+      <a href="/email-marketing-cost">Email Marketing Cost</a>
+    </div>
 
-    <a href="/privacy">
-      Privacy
-    </a>
-    ·
-
-    <a href="/affiliate-disclosure">
-      Affiliate Disclosure
-    </a>
-
-    <br>
-
-    <span class="small">
-      Independent SaaS cost research focused on real-world pricing,
-      growth costs, hidden extras, transparency and ease of exit.
-    </span>
+    <span class="small">Independent SaaS cost research focused on real-world pricing, growth costs, hidden extras, transparency and ease of exit.</span>
 
   </div>
-
 </footer>
 
-</body>
-</html>
+</body></html>
