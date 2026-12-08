@@ -1,1549 +1,253 @@
-
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-
-<title>SaaS Pricing Change Log — Historical Price Tracking | SaaSRealCost</title>
-
-<meta name="description" content="Track SaaS pricing, plan and usage-limit changes. Explore CRM pricing references, calculate the impact of price increases and understand how changes affect real software costs.">
-
-<link rel="canonical" href="https://saasrealcost.com/pricing-change-log">
-
-<meta name="robots" content="index,follow">
-
-<meta property="og:title" content="SaaS Pricing Change Log | SaaSRealCost">
-<meta property="og:description" content="Explore SaaS pricing references, plan changes and their impact on real software costs.">
-<meta property="og:url" content="https://saasrealcost.com/pricing-change-log">
-<meta property="og:type" content="article">
-
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>SaaS Price Increases: How to Calculate the Impact and What to Do | SaaSRealCost</title>
+<meta name="description" content="A SaaS price increase hits harder than it looks. Calculate the impact over several years, learn the four kinds of pricing change and what to do when a vendor raises prices." />
+<link rel="canonical" href="https://saasrealcost.com/pricing-change-log" />
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+<meta property="og:title" content="SaaS Price Increases: How to Calculate the Impact and What to Do" />
+<meta property="og:description" content="Calculate what a price increase costs over several years and learn how to respond." />
+<meta property="og:url" content="https://saasrealcost.com/pricing-change-log" />
+<meta property="og:type" content="article" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://saasrealcost.com/#org","name":"SaaSRealCost","url":"https://saasrealcost.com/"},
+{"@type":"Article","headline":"SaaS Price Increases: How to Calculate the Impact and What to Do","description":"Calculate what a price increase costs over several years and learn how to respond.","author":{"@id":"https://saasrealcost.com/#org"},"publisher":{"@id":"https://saasrealcost.com/#org"},"mainEntityOfPage":"https://saasrealcost.com/pricing-change-log"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://saasrealcost.com/"},{"@type":"ListItem","position":2,"name":"Pricing changes","item":"https://saasrealcost.com/pricing-change-log"}]},
+{"@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Do you publish a running list of SaaS prices?", "acceptedAnswer": {"@type": "Answer", "text": "No. Prices change often and a stale list misleads buyers. Use the provider's official pricing page for the current price and use our reviews and scores to understand the structure behind it."}},{"@type": "Question", "name": "How much can a small price increase cost a team?", "acceptedAnswer": {"@type": "Answer", "text": "Per-seat pricing multiplies. A small monthly increase per seat becomes a larger annual cost as seats and years add up, which the calculator above shows."}},{"@type": "Question", "name": "Does every price increase change a Real Cost Score?", "acceptedAnswer": {"@type": "Answer", "text": "No. We review a score when a change materially affects the cost or commitment a buyer faces, such as a higher per-seat price, a new minimum or a feature moving to a higher tier."}},{"@type": "Question", "name": "What should I do when a vendor announces a price increase?", "acceptedAnswer": {"@type": "Answer", "text": "Check the notice period and your contract, calculate the annual impact, compare your plan with alternatives, and ask the vendor about a price lock or a discount before you renew."}},{"@type": "Question", "name": "Can I lock in a price?", "acceptedAnswer": {"@type": "Answer", "text": "Sometimes. Longer terms or annual billing can fix the price for that term, but they also commit you for longer. Read the renewal terms before you agree."}}]}
+]}
+</script>
 <style>
-:root{
-  --blue:#2864d7;
-  --blue-dark:#1d4fae;
-  --navy:#172033;
-  --green:#198754;
-  --bg:#f7f9fc;
-  --card:#fff;
-  --muted:#667085;
-  --border:#e2e7ef;
-  --soft-blue:#eef4ff;
-  --soft-green:#eef9f3;
-  --soft-yellow:#fff8e8;
-}
-
-*{
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
-body{
-  margin:0;
-  font-family:Inter,Arial,sans-serif;
-  background:var(--bg);
-  color:var(--navy);
-  line-height:1.7;
-}
-
-.wrap{
-  max-width:1120px;
-  width:92%;
-  margin:auto;
-}
-
-a{
-  color:#1858c7;
-}
-
-a:hover{
-  color:var(--blue-dark);
-}
-
-/* NAVIGATION */
-
-.nav{
-  background:#fff;
-  border-bottom:1px solid var(--border);
-  position:relative;
-  z-index:10;
-}
-
-.nav-inner{
-  min-height:70px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-}
-
-.brand{
-  color:var(--blue);
-  text-decoration:none;
-  font-size:21px;
-  font-weight:900;
-  letter-spacing:-.5px;
-}
-
-.menu{
-  position:relative;
-}
-
-.menu-button{
-  background:#fff;
-  color:var(--navy);
-  border:1px solid var(--border);
-  border-radius:9px;
-  padding:10px 15px;
-  font-size:14px;
-  font-weight:800;
-  cursor:pointer;
-}
-
-.menu-button:hover{
-  background:var(--soft-blue);
-  border-color:#c8d8f8;
-}
-
-.menu-panel{
-  display:none;
-  position:absolute;
-  right:0;
-  top:calc(100% + 10px);
-  width:250px;
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:12px;
-  box-shadow:0 12px 30px rgba(23,32,51,.13);
-  padding:9px;
-}
-
-.menu-panel.open{
-  display:block;
-}
-
-.menu-panel a{
-  display:block;
-  padding:10px 12px;
-  color:var(--navy);
-  text-decoration:none;
-  font-size:14px;
-  font-weight:700;
-  border-radius:7px;
-}
-
-.menu-panel a:hover{
-  background:var(--soft-blue);
-  color:var(--blue-dark);
-}
-
-/* TYPOGRAPHY */
-
-.hero{
-  padding:62px 0 32px;
-}
-
-.eyebrow{
-  color:var(--blue);
-  font-weight:900;
-  text-transform:uppercase;
-  letter-spacing:.09em;
-  font-size:13px;
-}
-
-h1{
-  font-size:clamp(36px,6vw,57px);
-  line-height:1.1;
-  letter-spacing:-1.5px;
-  margin:12px 0 18px;
-}
-
-h2{
-  font-size:clamp(25px,4vw,32px);
-  line-height:1.2;
-  letter-spacing:-.5px;
-  margin:54px 0 16px;
-}
-
-h3{
-  font-size:20px;
-  line-height:1.3;
-  margin:0 0 10px;
-}
-
-p{
-  margin:12px 0;
-}
-
-.lead{
-  font-size:20px;
-  color:#475467;
-  max-width:850px;
-}
-
-.section-intro{
-  max-width:850px;
-  color:#475467;
-  margin-bottom:22px;
-}
-
-.small{
-  font-size:13px;
-  color:var(--muted);
-}
-
-.muted{
-  color:var(--muted);
-}
-
-/* CONTENT BLOCKS */
-
-.intro-note{
-  margin-top:25px;
-  padding:19px 21px;
-  background:var(--soft-blue);
-  border-left:5px solid var(--blue);
-  border-radius:9px;
-}
-
-.warning{
-  margin:20px 0;
-  padding:17px 19px;
-  background:var(--soft-yellow);
-  border-left:5px solid #e2a32a;
-  border-radius:9px;
-}
-
-.card{
-  background:var(--card);
-  border:1px solid var(--border);
-  border-radius:14px;
-  padding:23px;
-  box-shadow:0 3px 14px rgba(23,32,51,.04);
-}
-
-.grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:18px;
-}
-
-.two-col{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:18px;
-}
-
-.tag{
-  display:inline-block;
-  padding:5px 10px;
-  border-radius:999px;
-  background:var(--soft-blue);
-  color:var(--blue-dark);
-  font-size:12px;
-  font-weight:900;
-  letter-spacing:.03em;
-}
-
-.tag-green{
-  background:var(--soft-green);
-  color:#176b43;
-}
-
-.tag-yellow{
-  background:var(--soft-yellow);
-  color:#8a5900;
-}
-
-/* TABLES */
-
-.table-wrap{
-  width:100%;
-  overflow-x:auto;
-  border:1px solid var(--border);
-  border-radius:12px;
-  background:#fff;
-}
-
-table{
-  width:100%;
-  border-collapse:collapse;
-  min-width:760px;
-}
-
-th,td{
-  padding:14px;
-  border-bottom:1px solid var(--border);
-  text-align:left;
-  vertical-align:top;
-}
-
-th{
-  background:#f0f4fa;
-  font-size:13px;
-  white-space:nowrap;
-}
-
-td{
-  font-size:14px;
-}
-
-tr:last-child td{
-  border-bottom:0;
-}
-
-.price{
-  font-weight:900;
-  color:var(--blue-dark);
-  white-space:nowrap;
-}
-
-.provider{
-  font-weight:900;
-  color:var(--navy);
-}
-
-/* CHANGE REGISTER */
-
-.change-entry{
-  border:1px solid var(--border);
-  background:#fff;
-  border-radius:13px;
-  padding:21px;
-  margin:16px 0;
-}
-
-.change-entry h3{
-  margin-top:8px;
-}
-
-.empty-state{
-  text-align:center;
-  padding:30px 22px;
-  border:1px dashed #bdc9dc;
-  border-radius:13px;
-  background:#fff;
-}
-
-.empty-state strong{
-  display:block;
-  font-size:18px;
-  margin-bottom:8px;
-}
-
-/* RESEARCH PROCESS */
-
-.steps{
-  display:grid;
-  gap:13px;
-}
-
-.step{
-  display:flex;
-  align-items:flex-start;
-  gap:14px;
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:11px;
-  padding:17px;
-}
-
-.step-number{
-  flex:0 0 32px;
-  width:32px;
-  height:32px;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  background:var(--soft-blue);
-  color:var(--blue-dark);
-  border-radius:50%;
-  font-weight:900;
-}
-
-/* CALCULATOR */
-
-.calculator{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:15px;
-  padding:25px;
-  margin-top:20px;
-}
-
-.calculator-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:16px;
-}
-
-.field label{
-  display:block;
-  font-size:14px;
-  font-weight:800;
-  margin-bottom:6px;
-}
-
-.field input,
-.field select{
-  width:100%;
-  padding:12px;
-  border:1px solid #cfd7e3;
-  border-radius:8px;
-  font:inherit;
-  background:#fff;
-  color:var(--navy);
-}
-
-.field input:focus,
-.field select:focus{
-  outline:2px solid #b8cdf9;
-  border-color:var(--blue);
-}
-
-.result{
-  margin-top:22px;
-  padding:20px;
-  background:var(--soft-blue);
-  border-radius:11px;
-}
-
-.result-main{
-  font-size:30px;
-  font-weight:900;
-  color:var(--blue-dark);
-  line-height:1.2;
-}
-
-.result-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:12px;
-  margin-top:15px;
-}
-
-.result-box{
-  background:#fff;
-  border:1px solid #dce6f8;
-  padding:13px;
-  border-radius:9px;
-}
-
-.result-box strong{
-  display:block;
-  font-size:19px;
-}
-
-/* LINKS AND FAQ */
-
-.checklist{
-  padding-left:20px;
-}
-
-.checklist li{
-  margin:9px 0;
-}
-
-.source-list{
-  padding-left:21px;
-}
-
-.source-list li{
-  margin:9px 0;
-}
-
-.internal-links{
-  display:flex;
-  flex-wrap:wrap;
-  gap:10px;
-  margin-top:18px;
-}
-
-.internal-links a{
-  display:inline-block;
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:8px;
-  padding:10px 13px;
-  text-decoration:none;
-  font-size:14px;
-  font-weight:800;
-}
-
-.internal-links a:hover{
-  background:var(--soft-blue);
-}
-
-details.faq{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:10px;
-  padding:16px 18px;
-  margin:11px 0;
-}
-
-details.faq summary{
-  cursor:pointer;
-  font-weight:800;
-}
-
-details.faq p{
-  color:#475467;
-  margin-bottom:0;
-}
-
-/* FOOTER */
-
-footer{
-  margin-top:70px;
-  padding:30px 0;
-  border-top:1px solid var(--border);
-  color:var(--muted);
-  font-size:13px;
-}
-
-footer a{
-  color:var(--muted);
-}
-
-/* MOBILE */
-
-@media(max-width:700px){
-
-  .hero{
-    padding:42px 0 25px;
-  }
-
-  .lead{
-    font-size:18px;
-  }
-
-  .two-col,
-  .calculator-grid,
-  .result-grid{
-    grid-template-columns:1fr;
-  }
-
-  .card,
-  .calculator{
-    padding:19px;
-  }
-
-  h2{
-    margin-top:42px;
-  }
-
-}
-</style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#172033;font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:#2563eb}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #93b4f5;outline-offset:2px}
+.container{width:min(1080px,calc(100% - 32px));margin:0 auto}
+.site-header{border-bottom:1px solid #e5e7eb;background:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:70px;position:relative}
+.brand{color:#172033;text-decoration:none;font-size:21px;font-weight:800;letter-spacing:-.6px}.brand span{color:#2563eb}
+.menu-toggle{background:#172033;color:#fff;border:0;border-radius:8px;padding:10px 16px;font:600 14px Arial,sans-serif;cursor:pointer}
+.main-menu{display:none;position:absolute;top:calc(100% - 1px);right:0;z-index:50;min-width:250px;padding:10px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.1)}
+.main-menu.open{display:block}
+.main-menu a{display:block;padding:10px 12px;color:#172033;text-decoration:none;font-size:14px;border-radius:6px}.main-menu a:hover{background:#eff6ff;color:#2563eb}
+.hero{padding:60px 0 52px;border-bottom:1px solid #eef0f3}
+.crumbs{font-size:13px;color:#64748b;margin-bottom:14px}.crumbs a{color:#64748b}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(240px,.7fr);gap:48px;align-items:center}
+h1{margin:0 0 18px;font-size:clamp(33px,5vw,50px);line-height:1.1;letter-spacing:-1.5px}
+.hero p{margin:0 0 14px;color:#4b5563;font-size:18px;max-width:720px}
+.byline{font-size:14px;color:#64748b}
+.btn{display:inline-block;background:#2563eb;color:#fff;text-decoration:none;border-radius:9px;padding:14px 24px;font-weight:700;font-size:16px;border:1px solid #2563eb}
+.btn:hover{background:#1d4ed8;color:#fff}
+.btn.alt{background:#fff;color:#2563eb}.btn.alt:hover{background:#eff6ff;color:#1d4ed8}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 10px}
+.disc{font-size:13px;color:#64748b;margin:0}
+.score{background:#f8fafc;border:1px solid #e5e7eb;border-radius:14px;padding:26px;text-align:center}
+.score b{display:block;font-size:54px;line-height:1;color:#2563eb;letter-spacing:-2px}
+.score span{color:#64748b;font-size:14px}
+.score a{display:block;margin-top:10px;font-size:14px}
+section{padding:56px 0}
+.alt{background:#f8fafc}
+h2{margin:0 0 10px;font-size:clamp(26px,4vw,34px);line-height:1.2;letter-spacing:-.7px}
+h3{margin:0 0 8px;font-size:19px}
+.sub{margin:0 0 26px;color:#4b5563;font-size:17px;max-width:760px}
+.grid2,.grid3{display:grid;gap:18px}
+.grid2{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:24px}
+.card p{margin:0;color:#4b5563}
+.card.yes{border-top:3px solid #2563eb}.card.no{border-top:3px solid #94a3b8}
+.card ul{margin:10px 0 0;padding-left:20px;color:#4b5563}
+.steps{display:grid;gap:14px;padding:0;margin:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px 18px 66px}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:18px;width:34px;height:34px;border-radius:50%;background:#eff6ff;color:#2563eb;font-weight:800;text-align:center;line-height:34px}
+.steps b{display:block}.steps span{color:#4b5563;font-size:15px}
+.tw{overflow-x:auto;background:#fff;border:1px solid #e2e8f0;border-radius:12px}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:15px 17px;text-align:left;border-bottom:1px solid #e5e7eb;font-size:15px;color:#374151;vertical-align:top}
+th{background:#f8fafc;color:#172033}tr:last-child td{border-bottom:0}td:first-child{font-weight:700;color:#172033}
+.calc{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:26px}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.f label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+.f input{width:100%;border:1px solid #ccd3de;border-radius:8px;padding:10px 11px;font-size:15px;color:#172033}
+.err{color:#b42318;font-size:14px;min-height:1.2em;margin:10px 0 0}
+.out{margin-top:16px;padding:20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px}
+.out .big{font-size:28px;font-weight:800;margin:0 0 4px}
+.out p{margin:0;color:#4b5563;font-size:15px}
+.tot{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.tot div{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px}.tot strong{display:block;font-size:19px}.tot span{font-size:13px;color:#64748b}
+.cta{background:#eff6ff;border:1px solid #bfdbfe;border-radius:16px;padding:40px;text-align:center}
+.cta p{max-width:660px;margin:0 auto 22px;color:#4b5563;font-size:17px}
+.cta .actions{justify-content:center}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.checks li{position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:9px;padding:14px 16px 14px 44px}
+.checks li::before{content:"✓";position:absolute;left:16px;color:#2563eb;font-weight:800}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.links a{display:block;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:16px;text-decoration:none;color:#172033;font-weight:700}.links a:hover{border-color:#bfdbfe;background:#eff6ff;color:#2563eb}
+.links span{display:block;font-weight:400;font-size:14px;color:#64748b;margin-top:3px}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:15px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:#4b5563;font-size:15px}
+.banner{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px}.banner img{display:block;width:100%;height:auto;border-radius:9px}
+footer{border-top:1px solid #e5e7eb;padding:34px 0;font-size:13px;color:#64748b}
+footer a{color:#4b5563;text-decoration:none}footer p{margin:0 0 8px}
+@media(max-width:860px){.hero-grid,.grid2,.grid3,.fields,.links,.tot{grid-template-columns:1fr}.hero{padding:40px 0 36px}section{padding:42px 0}.cta{padding:28px 20px}.btn{width:100%;text-align:center}.main-menu{left:0;min-width:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.rate{font-weight:800;color:#2563eb;white-space:nowrap}.sum td{font-weight:800;background:#f8fafc}table{min-width:760px}.sec-alt{background:#f8fafc}.rate{font-weight:800;color:#2563eb}.fields.f4{grid-template-columns:repeat(3,1fr)}table{min-width:620px}</style>
 </head>
-
 <body>
-
-<header class="nav">
-  <div class="wrap nav-inner">
-
-    <a class="brand" href="https://saasrealcost.com/">
-      SaaSRealCost
-    </a>
-
-    <div class="menu">
-
-      <button
-        class="menu-button"
-        id="menuButton"
-        type="button"
-        aria-expanded="false"
-        aria-controls="menuPanel">
-        ☰ Menu
-      </button>
-
-      <nav class="menu-panel" id="menuPanel" aria-label="Main navigation">
-        <a href="https://saasrealcost.com/">Home</a>
-        <a href="https://saasrealcost.com/real-cost-scores-crm">CRM Real Cost Scores</a>
-        <a href="https://saasrealcost.com/guide-crm">CRM Buying Guide</a>
-        <a href="https://saasrealcost.com/guide-hosting">Web Hosting Guide</a>
-        <a href="https://saasrealcost.com/crm-cost-calculator">CRM Cost Calculator</a>
-        <a href="https://saasrealcost.com/real-cost-methodology-v2">Our Methodology</a>
-        <a href="https://saasrealcost.com/about">About SaaSRealCost</a>
-      </nav>
-
-    </div>
-
-  </div>
-</header>
-
-
-<main class="wrap">
-
-<section class="hero">
-
-  <div class="eyebrow">
-    Pricing intelligence and historical research
-  </div>
-
-  <h1>SaaS Pricing Change Log</h1>
-
-  <p class="lead">
-    Software prices are only part of the story. Plan changes, usage limits,
-    extra fees and billing conditions can change what a business actually pays.
-    This page tracks documented pricing information and explains what those
-    changes mean for real-world buyers.
-  </p>
-
-  <div class="intro-note">
-    <strong>What makes this page useful?</strong>
-    Compare pricing reference data, understand the financial impact
-    of a price increase and see when a change could affect a provider's
-    Real Cost Score.
-  </div>
-
-</section>
-
-
-<section id="how-to-use">
-
-  <h2>How to Use This Pricing Change Log</h2>
-
-  <div class="grid">
-
-    <div class="card">
-      <span class="tag">01 · HISTORY</span>
-      <h3>Check pricing references</h3>
-      <p>
-        Review pricing information recorded by SaaSRealCost and distinguish
-        reference data from verified current provider offers.
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="tag">02 · IMPACT</span>
-      <h3>Calculate your cost increase</h3>
-      <p>
-        Estimate how a monthly price increase affects your annual software
-        budget based on the number of seats you need.
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="tag">03 · EVIDENCE</span>
-      <h3>Check the supporting evidence</h3>
-      <p>
-        Use provider pricing pages and documentation to verify the relevant
-        price, plan, billing term and usage conditions.
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="tag">04 · DECISION</span>
-      <h3>Understand the buyer impact</h3>
-      <p>
-        See whether a change is minor, increases the cost of growth or
-        changes which plan makes financial sense.
-      </p>
-    </div>
-
-  </div>
-
-</section>
-
-
-<section id="baseline">
-
-  <h2>CRM Pricing Reference Data</h2>
-
-  <p class="section-intro">
-    The following CRM pricing figures are reference data carried over from
-    previous SaaSRealCost research. They are provided for comparison and
-    should not be treated as verified current prices. Always check the
-    provider's official pricing page before making a purchase.
-  </p>
-
-  <div class="warning">
-    <strong>Pricing data notice:</strong>
-    These figures are reference prices from earlier SaaSRealCost research.
-    Pricing, plan names and conditions may have changed. Historical figures
-    should only be treated as confirmed when supported by dated evidence.
-  </div>
-
-  <div class="table-wrap">
-
-    <table>
-
-      <thead>
-        <tr>
-          <th>Provider</th>
-          <th>Free / entry option</th>
-          <th>Paid plan reference</th>
-          <th>Pricing basis</th>
-          <th>Data status</th>
-        </tr>
-      </thead>
-
-      <tbody>
-
-        <tr>
-          <td class="provider">Pipedrive</td>
-          <td>No permanent free CRM plan listed in this reference data</td>
-          <td>
-            Lite <span class="price">$14</span><br>
-            Growth <span class="price">$39</span><br>
-            Premium <span class="price">$59</span><br>
-            Ultimate <span class="price">$79</span>
-          </td>
-          <td>Per seat/month, billed annually</td>
-          <td>Reference data</td>
-        </tr>
-
-        <tr>
-          <td class="provider">Zoho CRM</td>
-          <td>Free for up to 3 users</td>
-          <td>
-            Standard <span class="price">$14</span><br>
-            Professional <span class="price">$23</span><br>
-            Enterprise <span class="price">$40</span><br>
-            Ultimate <span class="price">$52</span>
-          </td>
-          <td>Per user/month, billed annually</td>
-          <td>Reference data</td>
-        </tr>
-
-        <tr>
-          <td class="provider">Freshsales</td>
-          <td>Free for up to 3 users</td>
-          <td>
-            Growth <span class="price">$9</span><br>
-            Pro <span class="price">$39</span><br>
-            Enterprise <span class="price">$59</span>
-          </td>
-          <td>Per user/month, billed annually</td>
-          <td>Reference data</td>
-        </tr>
-
-        <tr>
-          <td class="provider">monday CRM</td>
-          <td>No permanent free CRM tier listed in this reference data</td>
-          <td>
-            Basic <span class="price">$12</span><br>
-            Standard <span class="price">$17</span><br>
-            Pro <span class="price">$28</span><br>
-            Enterprise: quote
-          </td>
-          <td>Per seat/month, billed annually; team-size conditions may apply</td>
-          <td>Reference data</td>
-        </tr>
-
-        <tr>
-          <td class="provider">HubSpot Sales Hub</td>
-          <td>Free up to 2 users</td>
-          <td>
-            Starter <span class="price">$20</span><br>
-            Professional <span class="price">$100</span><br>
-            Enterprise <span class="price">$150</span>
-          </td>
-          <td>Per seat/month in the original reference; billing terms and onboarding may affect total cost</td>
-          <td>Reference data</td>
-        </tr>
-
-      </tbody>
-
-    </table>
-
-  </div>
-
-  <p class="small">
-    Prices are shown in USD as reference figures. They are not directly
-    comparable with every regional price list. Local currency, VAT, billing
-    frequency, promotions, minimum seats and onboarding charges can change
-    the amount a buyer pays.
-  </p>
-
-</section>
-
-
-<section id="change-register">
-
-  <h2>Verified Pricing Change Register</h2>
-
-  <p class="section-intro">
-    This is the historical record of documented changes. A change should
-    only appear here when the previous and new values can be supported
-    by dated evidence. A current pricing page alone does not prove what
-    a provider charged in the past.
-  </p>
-
-  <div class="empty-state">
-
-    <span class="tag tag-yellow">EVIDENCE STANDARD</span>
-
-    <strong>No independently verified change entries published yet</strong>
-
-    <p class="muted">
-      The reference pricing information is recorded above. Specific
-      historical price, plan and limit changes will be added when
-      SaaSRealCost has sufficient evidence to document both sides
-      of the change.
-    </p>
-
-    <p class="small">
-      This avoids presenting estimated, incomplete or unverified historical
-      prices as confirmed facts.
-    </p>
-
-  </div>
-
-  <div class="card" style="margin-top:20px">
-
-    <h3>What a published change entry will contain</h3>
-
-    <div class="table-wrap">
-
-      <table>
-
-        <thead>
-          <tr>
-            <th>Field</th>
-            <th>What readers will see</th>
-          </tr>
-        </thead>
-
-        <tbody>
-
-          <tr>
-            <td><strong>Provider and plan</strong></td>
-            <td>The affected software product and subscription tier.</td>
-          </tr>
-
-          <tr>
-            <td><strong>Change type</strong></td>
-            <td>Price increase, price decrease, plan change, limit change or new fee.</td>
-          </tr>
-
-          <tr>
-            <td><strong>Previous value</strong></td>
-            <td>The documented price, limit or condition before the change.</td>
-          </tr>
-
-          <tr>
-            <td><strong>New value</strong></td>
-            <td>The documented price, limit or condition after the change.</td>
-          </tr>
-
-          <tr>
-            <td><strong>Effective date</strong></td>
-            <td>When the provider says the change takes effect, if disclosed.</td>
-          </tr>
-
-          <tr>
-            <td><strong>Observed date</strong></td>
-            <td>When SaaSRealCost checked and recorded the evidence.</td>
-          </tr>
-
-          <tr>
-            <td><strong>Buyer impact</strong></td>
-            <td>Which customers are affected and what the financial or practical consequence may be.</td>
-          </tr>
-
-          <tr>
-            <td><strong>Evidence</strong></td>
-            <td>A provider announcement, dated pricing record or relevant documentation.</td>
-          </tr>
-
-          <tr>
-            <td><strong>Score review</strong></td>
-            <td>Whether the change warrants a reassessment of the Real Cost Score.</td>
-          </tr>
-
-        </tbody>
-
-      </table>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section id="calculator">
-
-  <h2>Price Increase Impact Calculator</h2>
-
-  <p class="section-intro">
-    A small monthly increase can become a significant annual expense when
-    a business pays for multiple seats. Use this calculator to estimate
-    the direct subscription impact of a price change.
-  </p>
-
-  <div class="calculator">
-
-    <div class="calculator-grid">
-
-      <div class="field">
-        <label for="currency">Currency</label>
-        <select id="currency">
-          <option value="USD">USD ($)</option>
-          <option value="EUR">EUR (€)</option>
-          <option value="GBP">GBP (£)</option>
-        </select>
-      </div>
-
-      <div class="field">
-        <label for="seats">Number of seats</label>
-        <input id="seats" type="number" min="1" max="100000" value="5">
-      </div>
-
-      <div class="field">
-        <label for="oldPrice">Previous monthly price per seat</label>
-        <input id="oldPrice" type="number" min="0" step="0.01" value="20">
-      </div>
-
-      <div class="field">
-        <label for="newPrice">New monthly price per seat</label>
-        <input id="newPrice" type="number" min="0" step="0.01" value="25">
-      </div>
-
-    </div>
-
-    <div class="result" aria-live="polite">
-
-      <div class="small">Additional annual subscription cost</div>
-
-      <div class="result-main" id="annualIncrease">$300.00</div>
-
-      <div class="result-grid">
-
-        <div class="result-box">
-          <span class="small">Previous annual cost</span>
-          <strong id="oldAnnual">$1,200.00</strong>
-        </div>
-
-        <div class="result-box">
-          <span class="small">New annual cost</span>
-          <strong id="newAnnual">$1,500.00</strong>
-        </div>
-
-        <div class="result-box">
-          <span class="small">Monthly increase for the team</span>
-          <strong id="monthlyIncrease">$25.00</strong>
-        </div>
-
-        <div class="result-box">
-          <span class="small">Percentage price increase</span>
-          <strong id="percentageIncrease">25%</strong>
-        </div>
-
-      </div>
-
-      <p class="small" id="calculatorMessage">
-        This calculation assumes the same number of seats for 12 months.
-        Taxes, add-ons and other charges are excluded.
-      </p>
-
-    </div>
-
-  </div>
-
-</section>
-
-
-<section id="what-changes">
-
-  <h2>What Counts as a SaaS Pricing Change?</h2>
-
-  <p class="section-intro">
-    A subscription can become more expensive even when its headline price
-    stays the same. SaaSRealCost distinguishes between four types of change.
-  </p>
-
-  <div class="grid">
-
-    <div class="card">
-      <span class="tag">PRICE</span>
-      <h3>Subscription price change</h3>
-      <p>
-        The published monthly or annual subscription price increases
-        or decreases. The effect depends on the number of seats and
-        the billing arrangement.
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="tag">PLAN</span>
-      <h3>Plan structure change</h3>
-      <p>
-        A provider introduces a new tier, removes a plan, renames a tier
-        or moves important features between subscription levels.
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="tag">LIMIT</span>
-      <h3>Usage or feature limit change</h3>
-      <p>
-        Contact limits, automation allowances, storage, API access,
-        seats or other restrictions change the amount of software
-        a customer can use.
-      </p>
-    </div>
-
-    <div class="card">
-      <span class="tag">EXTRA COST</span>
-      <h3>Add-on or service change</h3>
-      <p>
-        A feature becomes a paid add-on, an existing add-on becomes
-        more expensive or implementation and support services
-        introduce additional costs.
-      </p>
-    </div>
-
-  </div>
-
-</section>
-
-
-<section id="buyer-impact">
-
-  <h2>How Pricing Changes Affect Real Buyers</h2>
-
-  <p class="section-intro">
-    The same provider change can affect two businesses very differently.
-    The number of users, required features and expected growth determine
-    the real financial impact.
-  </p>
-
-  <div class="two-col">
-
-    <div class="card">
-      <h3>Small team with stable usage</h3>
-      <p>
-        A small business with three users may experience a modest direct
-        cost increase. However, a plan change can still matter if a feature
-        it depends on moves to a more expensive tier.
-      </p>
-      <p class="small">
-        Check: minimum seats, required features and the new annual commitment.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Growing team</h3>
-      <p>
-        A business adding users can experience a much larger cost increase
-        when a per-seat price rises. A new minimum seat requirement can
-        also increase the bill before the team actually needs more users.
-      </p>
-      <p class="small">
-        Check: per-seat pricing, minimum seats and the cost at your expected team size.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Business relying on automation</h3>
-      <p>
-        A change in automation limits can force a customer to upgrade
-        even when the advertised entry price has not changed.
-      </p>
-      <p class="small">
-        Check: automation limits, workflow restrictions and add-on requirements.
-      </p>
-    </div>
-
-    <div class="card">
-      <h3>Business planning to switch</h3>
-      <p>
-        A change to export options, cancellation conditions or access
-        to customer data can affect the cost and difficulty of leaving
-        a provider.
-      </p>
-      <p class="small">
-        Check: data export, cancellation terms and migration requirements.
-      </p>
-    </div>
-
-  </div>
-
-</section>
-
-
-<section id="score-impact">
-
-  <h2>When Should a Pricing Change Affect a Real Cost Score?</h2>
-
-  <p class="section-intro">
-    Not every price adjustment should automatically change a provider's
-    score. SaaSRealCost evaluates whether the change materially affects
-    the cost or commitment a buyer faces.
-  </p>
-
-  <div class="card">
-
-    <h3>The five areas we review</h3>
-
-    <div class="table-wrap">
-
-      <table>
-
-        <thead>
-          <tr>
-            <th>Score factor</th>
-            <th>What could trigger a review?</th>
-          </tr>
-        </thead>
-
-        <tbody>
-
-          <tr>
-            <td><strong>Starting price</strong></td>
-            <td>A material change in the entry price or the cost of accessing a usable plan.</td>
-          </tr>
-
-          <tr>
-            <td><strong>Growth cost</strong></td>
-            <td>Higher per-seat costs, new minimums or more expensive tiers as usage grows.</td>
-          </tr>
-
-          <tr>
-            <td><strong>Hidden extras</strong></td>
-            <td>New add-on charges, implementation costs or previously included features becoming paid extras.</td>
-          </tr>
-
-          <tr>
-            <td><strong>Cost transparency</strong></td>
-            <td>Less clear pricing, undisclosed conditions or more complicated pricing structures.</td>
-          </tr>
-
-          <tr>
-            <td><strong>Ease of exit</strong></td>
-            <td>Changes to cancellation, renewal, data export or migration conditions.</td>
-          </tr>
-
-        </tbody>
-
-      </table>
-
-    </div>
-
-    <p>
-      A score review is based on the material effect of a documented change.
-      A small price adjustment may not change the overall score, while a
-      feature restriction that forces customers onto a higher tier could
-      have a larger impact.
-    </p>
-
-    <p class="small">
-      The five factors are equally weighted under the SaaSRealCost scoring
-      framework. See the full methodology for the scoring approach.
-    </p>
-
-    <a href="https://saasrealcost.com/real-cost-methodology-v2">
-      Read the full Real Cost methodology →
-    </a>
-
-  </div>
-
-</section>
-
-
-<section id="research-process">
-
-  <h2>How SaaSRealCost Verifies Pricing Changes</h2>
-
-  <p class="section-intro">
-    Historical pricing is only useful when readers can understand where
-    the information came from and how reliable it is.
-  </p>
-
-  <div class="steps">
-
-    <div class="step">
-      <div class="step-number">1</div>
-      <div>
-        <strong>Identify the affected product and plan</strong>
-        <p class="small">
-          Record the exact provider, product, subscription tier,
-          currency and billing period.
-        </p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-number">2</div>
-      <div>
-        <strong>Find evidence for the previous value</strong>
-        <p class="small">
-          Use dated provider announcements, archived pricing pages,
-          saved screenshots or other reliable historical records.
-        </p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-number">3</div>
-      <div>
-        <strong>Verify the new value</strong>
-        <p class="small">
-          Compare the previous information with the provider's new
-          pricing page, documentation or announcement.
-        </p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-number">4</div>
-      <div>
-        <strong>Calculate the buyer impact</strong>
-        <p class="small">
-          Where possible, calculate the effect for a defined number
-          of seats, usage level or business scenario.
-        </p>
-      </div>
-    </div>
-
-    <div class="step">
-      <div class="step-number">5</div>
-      <div>
-        <strong>Review the relevant provider analysis</strong>
-        <p class="small">
-          Decide whether the change affects the provider's cost analysis,
-          buyer advice or Real Cost Score.
-        </p>
-      </div>
-    </div>
-
-  </div>
-
-</section>
-
-
-<section id="sources">
-
-  <h2>Official Provider Pricing Sources</h2>
-
-  <p class="section-intro">
-    These links are starting points for checking current provider
-    information. They do not, by themselves, establish historical prices.
-    For a historical change entry, SaaSRealCost also needs evidence
-    of the previous value.
-  </p>
-
-  <div class="card">
-
-    <ul class="source-list">
-
-      <li>
-        <a href="https://www.pipedrive.com/en/pricing"
-           target="_blank"
-           rel="noopener">
-          Pipedrive official pricing
-        </a>
-      </li>
-
-      <li>
-        <a href="https://www.zoho.com/crm/zohocrm-pricing.html"
-           target="_blank"
-           rel="noopener">
-          Zoho CRM official pricing
-        </a>
-      </li>
-
-      <li>
-        <a href="https://www.freshworks.com/crm/pricing/"
-           target="_blank"
-           rel="noopener">
-          Freshsales official pricing
-        </a>
-      </li>
-
-      <li>
-        <a href="https://monday.com/crm/pricing"
-           target="_blank"
-           rel="noopener">
-          monday CRM official pricing
-        </a>
-      </li>
-
-      <li>
-        <a href="https://www.hubspot.com/pricing/sales"
-           target="_blank"
-           rel="noopener">
-          HubSpot Sales Hub official pricing
-        </a>
-      </li>
-
-    </ul>
-
-    <p class="small">
-      Always check the selected country, currency, billing frequency,
-      taxes, minimum seats, included features and additional charges.
-    </p>
-
-  </div>
-
-</section>
-
-
-<section id="related">
-
-  <h2>Explore Related SaaSRealCost Research</h2>
-
-  <p>
-    Use the related pages to move from pricing information
-    to provider comparisons and practical buying decisions.
-  </p>
-
-  <div class="internal-links">
-
-    <a href="https://saasrealcost.com/real-cost-scores-crm">
-      Compare CRM Real Cost Scores
-    </a>
-
-    <a href="https://saasrealcost.com/guide-crm">
-      Read the CRM Buying Guide
-    </a>
-
-    <a href="https://saasrealcost.com/real-cost-methodology-v2">
-      Understand the Methodology
-    </a>
-
-    <a href="https://saasrealcost.com/crm-cost-calculator">
-      Use the CRM Cost Calculator
-    </a>
-
-    <a href="https://saasrealcost.com/">
-      Explore SaaSRealCost
-    </a>
-
-  </div>
-
-</section>
-
-
-<section id="faq">
-
-  <h2>Frequently Asked Questions</h2>
-
-  <details class="faq">
-    <summary>Are the prices on this page current?</summary>
-    <p>
-      Not necessarily. The figures are reference prices from previous
-      SaaSRealCost research. Providers can change prices, plans and billing
-      conditions. Always check the provider's official pricing page before
-      making a purchase.
-    </p>
-  </details>
-
-  <details class="faq">
-    <summary>Why does SaaSRealCost keep a pricing change log?</summary>
-    <p>
-      A subscription's real cost can change when prices, plan features,
-      usage limits, minimum seats or add-on conditions change.
-      A historical record helps buyers understand how those changes
-      affect long-term software costs.
-    </p>
-  </details>
-
-  <details class="faq">
-    <summary>Does every price increase change a provider's Real Cost Score?</summary>
-    <p>
-      No. A score review depends on the size and practical significance
-      of the change. A price increase may affect starting price or growth
-      cost, while a new restriction or extra fee may affect other factors.
-    </p>
-  </details>
-
-  <details class="faq">
-    <summary>Why are some historical changes not listed?</summary>
-    <p>
-      SaaSRealCost does not publish an estimated historical price as a
-      confirmed change. A previous value and a new value must be supported
-      by sufficient evidence before a change is added to the register.
-    </p>
-  </details>
-
-  <details class="faq">
-    <summary>Do the listed prices include VAT?</summary>
-    <p>
-      Not necessarily. The reference figures use USD. Regional prices,
-      VAT, taxes and billing conditions can differ. Check the final price
-      shown by the provider for your billing country.
-    </p>
-  </details>
-
-  <details class="faq">
-    <summary>How often is this page updated?</summary>
-    <p>
-      The page should be updated when SaaSRealCost verifies a material
-      pricing, plan, limit or billing change. The observed date should
-      be recorded for every new entry.
-    </p>
-  </details>
-
-</section>
-
+<header class="site-header"><div class="container bar">
+<a class="brand" href="/">SaaS<span>RealCost</span></a>
+<button class="menu-toggle" id="mt" type="button" aria-expanded="false" aria-controls="mm">☰ Menu</button>
+<nav id="mm" class="main-menu" aria-label="Main menu">
+<a href="/">Home</a><a href="/real-cost-scores">Real Cost Scores</a><a href="/real-cost-scores-crm">CRM Real Cost Scores</a><a href="/guide-crm">CRM Buying Guide</a><a href="/guide-hosting">Web Hosting Guide</a><a href="/crm-cost-calculator">CRM Cost Calculator</a><a href="/saas-buying-commitment-checklist">SaaS Buying Checklist</a><a href="/real-cost-methodology-v2">Our Methodology</a><a href="/about">About</a>
+</nav></div></header>
+<main>
+<div class="hero"><div class="container">
+<div class="crumbs"><a href="/">Home</a> / Pricing changes</div>
+<h1>SaaS pricing changes: how they hit your budget and what to do</h1>
+<p class="lead" style="color:#4b5563;font-size:18px;max-width:780px">A small monthly increase can become a large annual cost once seats and years add up. Plan changes, new limits and extra fees can raise your bill even when the headline price stays the same. Here is how to measure the impact and respond.</p>
+<p class="byline">By the SaaSRealCost research team. <a href="/real-cost-methodology-v2">How we research</a></p>
+<div class="actions"><a class="btn alt" href="#calculator">Calculate the impact</a></div>
+</div></div>
+
+<section><div class="container">
+<h2>Four kinds of pricing change</h2>
+<p class="sub">A subscription can get more expensive in four ways. Only the first one is a price change in the usual sense.</p>
+<div class="tw"><table>
+<thead><tr><th>Type</th><th>What happens</th><th>What to check</th></tr></thead>
+<tbody>
+<tr><td>Price</td><td>The monthly or annual price per seat or plan rises or falls</td><td>New price × your seats × 12, and the date it applies to you</td></tr>
+<tr><td>Plan structure</td><td>A tier is added, removed, renamed, or features move between tiers</td><td>Whether a feature you use moved to a more expensive plan</td></tr>
+<tr><td>Limits</td><td>Contacts, automations, storage, API calls or seats change</td><td>Your usage against the new limits</td></tr>
+<tr><td>Extra costs</td><td>A feature becomes an add-on, or onboarding and support cost more</td><td>Add-ons you already rely on</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="sec-alt" id="calculator"><div class="container">
+<h2>Price increase impact calculator</h2>
+<p class="sub">Enter your seats, the old and new monthly price per seat, and how much you expect the price to rise each year after that. The starting values are an example.</p>
+<div class="calc">
+<div class="fields">
+<div class="f"><label for="s">Number of seats</label><input id="s" type="number" min="1" max="100000" step="1" value="5"></div>
+<div class="f"><label for="o">Previous price per seat per month</label><input id="o" type="number" min="0" step="0.01" value="20"></div>
+<div class="f"><label for="n">New price per seat per month</label><input id="n" type="number" min="0" step="0.01" value="25"></div>
+<div class="f"><label for="g">Further yearly increase (%)</label><input id="g" type="number" min="0" max="100" step="0.1" value="5"></div>
+<div class="f"><label for="y">Years to project</label><input id="y" type="number" min="1" max="10" step="1" value="3"></div>
+<div class="f"><label for="c">Currency symbol</label><input id="c" type="text" maxlength="4" value="$"></div>
+</div>
+<p class="err" id="err" role="alert"></p>
+<div class="out" id="out" aria-live="polite">
+<p class="big" id="big"></p><p id="txt"></p>
+<div class="tot"><div><strong id="t1"></strong><span>Previous annual cost</span></div><div><strong id="t2"></strong><span>New annual cost</span></div><div><strong id="t3"></strong><span>Extra cost over the period</span></div></div>
+</div>
+</div>
+</div></section>
+
+<section><div class="container">
+<h2>Why the same change hits buyers differently</h2>
+<div class="grid2">
+<div class="card"><h3>Small team, stable usage</h3><p>The direct increase may be modest. A feature moving to a higher tier can matter more than the price itself.</p></div>
+<div class="card"><h3>Growing team</h3><p>Per-seat increases multiply as you add people, and a new minimum seat count can raise the bill before you need more users.</p></div>
+<div class="card"><h3>Automation-heavy business</h3><p>A lower automation allowance can force an upgrade even when the entry price has not changed.</p></div>
+<div class="card"><h3>Business planning to switch</h3><p>Changes to export, cancellation or data access affect how hard and costly it is to leave.</p></div>
+</div>
+</div></section>
+
+<section class="sec-alt"><div class="container">
+<h2>When a vendor announces a price increase</h2>
+<ol class="steps">
+<li><b>Read the notice and your contract</b><span>Find the effective date, the notice period you are owed and whether the new price applies at your next renewal.</span></li>
+<li><b>Calculate the annual and multi-year impact</b><span>Use the calculator above with your real seats.</span></li>
+<li><b>Check what you actually use</b><span>Remove unused seats and add-ons before the increase takes effect.</span></li>
+<li><b>Compare alternatives</b><span>Check the cost of your current plan against two other providers at your size. Our <a href="/real-cost-scores">Real Cost Scores</a> are a starting point.</span></li>
+<li><b>Ask the vendor</b><span>Ask about a price lock, an annual discount or a lower plan that still covers your needs.</span></li>
+<li><b>Decide before the renewal date</b><span>Cancellation and export terms matter most close to renewal.</span></li>
+</ol>
+</div></section>
+
+<section><div class="container">
+<h2>Contract terms that limit price surprises</h2>
+<ul class="checks">
+<li>Is the price fixed for the current term, and for how long?</li>
+<li>How much notice must the vendor give before a change?</li>
+<li>Does the contract renew automatically, and at what price?</li>
+<li>Are there minimum seats or minimum commitments?</li>
+<li>Does annual billing lower the price, and what does it commit you to?</li>
+<li>Can you export your data and cancel without penalty if the price rises?</li>
+</ul>
+<div class="actions"><a class="btn alt" href="/saas-buying-commitment-checklist">Read the SaaS buying checklist</a></div>
+</div></section>
+
+<section class="sec-alt"><div class="container">
+<h2>When a pricing change affects a Real Cost Score</h2>
+<p class="sub">Not every change moves a score. We review a provider when a change materially affects the cost or commitment a buyer faces. The five factors carry equal weight. See the <a href="/real-cost-methodology-v2">methodology</a>.</p>
+<div class="tw"><table>
+<thead><tr><th>Score factor</th><th>What could trigger a review</th></tr></thead>
+<tbody>
+<tr><td>Starting price</td><td>A material change in the entry price or the cost of a usable plan</td></tr>
+<tr><td>Growth cost</td><td>Higher per-seat costs, new minimums or more expensive tiers as usage grows</td></tr>
+<tr><td>Hidden extras</td><td>New add-on charges, or included features becoming paid extras</td></tr>
+<tr><td>Transparency</td><td>Less clear pricing or conditions that are harder to find</td></tr>
+<tr><td>Ease of exit</td><td>Changes to cancellation, renewal, export or migration terms</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section><div class="container">
+<h2>Check current prices at the source</h2>
+<p class="sub">We do not publish a list of prices, because prices change. These official pages show the current price, plan and terms for the providers we review in CRM. Check the country, currency, billing period, taxes, minimum seats and add-ons.</p>
+<div class="links">
+<a href="https://www.pipedrive.com/en/pricing" target="_blank" rel="noopener">Pipedrive pricing<span>Official page</span></a>
+<a href="https://www.zoho.com/crm/zohocrm-pricing.html" target="_blank" rel="noopener">Zoho CRM pricing<span>Official page</span></a>
+<a href="https://www.freshworks.com/crm/pricing/" target="_blank" rel="noopener">Freshsales pricing<span>Official page</span></a>
+<a href="https://monday.com/crm/pricing" target="_blank" rel="noopener">monday CRM pricing<span>Official page</span></a>
+<a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noopener">HubSpot Sales Hub pricing<span>Official page</span></a>
+</div>
+</div></section>
+
+<section class="sec-alt"><div class="container">
+<h2>Pricing change questions</h2>
+<details><summary>Do you publish a running list of SaaS prices?</summary><p>No. Prices change often and a stale list misleads buyers. Use the provider's official pricing page for the current price and use our reviews and scores to understand the structure behind it.</p></details><details><summary>How much can a small price increase cost a team?</summary><p>Per-seat pricing multiplies. A small monthly increase per seat becomes a larger annual cost as seats and years add up, which the calculator above shows.</p></details><details><summary>Does every price increase change a Real Cost Score?</summary><p>No. We review a score when a change materially affects the cost or commitment a buyer faces, such as a higher per-seat price, a new minimum or a feature moving to a higher tier.</p></details><details><summary>What should I do when a vendor announces a price increase?</summary><p>Check the notice period and your contract, calculate the annual impact, compare your plan with alternatives, and ask the vendor about a price lock or a discount before you renew.</p></details><details><summary>Can I lock in a price?</summary><p>Sometimes. Longer terms or annual billing can fix the price for that term, but they also commit you for longer. Read the renewal terms before you agree.</p></details>
+</div></section>
+
+<section><div class="container">
+<h2>Continue your research</h2>
+<div class="links">
+<a href="/real-cost-scores-crm">CRM Real Cost Scores<span>Compare CRM providers.</span></a>
+<a href="/guide-crm">CRM buying guide<span>Costs by team size and plan.</span></a>
+<a href="/crm-cost-calculator">CRM cost calculator<span>Estimate your own CRM cost.</span></a>
+<a href="/real-cost-methodology-v2">Methodology<span>How we score providers.</span></a>
+<a href="/saas-buying-commitment-checklist">SaaS buying checklist<span>Questions before any subscription.</span></a>
+<a href="/guide-business-software">Business software guide<span>CRM, email and hosting compared.</span></a>
+</div>
+</div></section>
 </main>
-
-
-<footer>
-  <div class="wrap">
-
-    <p>
-      <strong>SaaSRealCost</strong> provides independent software cost
-      research, comparison tools and buyer guidance.
-    </p>
-
-    <p>
-      Pricing and plan conditions can change. Reference information is
-      provided for comparison and should not be treated as a current offer.
-      Always verify details with the provider before committing.
-    </p>
-
-    <p>
-      Some pages on SaaSRealCost may contain affiliate links. If a reader
-      purchases through one of these links, SaaSRealCost may earn a
-      commission at no additional cost to the buyer. Affiliate relationships
-      do not determine the scoring methodology or editorial conclusions.
-    </p>
-
-    <p>
-      © 2026 SaaSRealCost. All rights reserved.
-    </p>
-
-  </div>
-</footer>
-
-
+<footer><div class="container">
+<p>SaaSRealCost. Independent software cost research.</p>
+<p><a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/affiliate-disclosure">Affiliate Disclosure</a></p>
+<p>Prices and plan conditions change. Verify current details with the provider before you commit. Some links on this site are affiliate links, and affiliate relationships do not determine our scoring or conclusions.</p>
+</div></footer>
 <script>
 (function(){
-
-  const menuButton = document.getElementById("menuButton");
-  const menuPanel = document.getElementById("menuPanel");
-
-  menuButton.addEventListener("click", function(){
-
-    const isOpen = menuPanel.classList.toggle("open");
-
-    menuButton.setAttribute("aria-expanded", String(isOpen));
-
-  });
-
-  document.addEventListener("click", function(event){
-
-    if(
-      !menuPanel.contains(event.target) &&
-      !menuButton.contains(event.target)
-    ){
-
-      menuPanel.classList.remove("open");
-      menuButton.setAttribute("aria-expanded", "false");
-
-    }
-
-  });
-
-  document.addEventListener("keydown", function(event){
-
-    if(event.key === "Escape"){
-
-      menuPanel.classList.remove("open");
-      menuButton.setAttribute("aria-expanded", "false");
-      menuButton.focus();
-
-    }
-
-  });
-
-
-  const currency = document.getElementById("currency");
-  const seats = document.getElementById("seats");
-  const oldPrice = document.getElementById("oldPrice");
-  const newPrice = document.getElementById("newPrice");
-
-  const annualIncrease = document.getElementById("annualIncrease");
-  const oldAnnual = document.getElementById("oldAnnual");
-  const newAnnual = document.getElementById("newAnnual");
-  const monthlyIncrease = document.getElementById("monthlyIncrease");
-  const percentageIncrease = document.getElementById("percentageIncrease");
-  const calculatorMessage = document.getElementById("calculatorMessage");
-
-
-  function formatMoney(value){
-
-    return new Intl.NumberFormat("en-US",{
-      style:"currency",
-      currency:currency.value,
-      minimumFractionDigits:2,
-      maximumFractionDigits:2
-    }).format(value);
-
-  }
-
-
-  function calculate(){
-
-    const seatCount = Math.max(0, Number(seats.value) || 0);
-    const previous = Math.max(0, Number(oldPrice.value) || 0);
-    const current = Math.max(0, Number(newPrice.value) || 0);
-
-    const previousTotal = previous * seatCount * 12;
-    const currentTotal = current * seatCount * 12;
-
-    const difference = currentTotal - previousTotal;
-    const monthlyDifference = (current - previous) * seatCount;
-
-    const percentage = previous > 0
-      ? ((current - previous) / previous) * 100
-      : (current > 0 ? 100 : 0);
-
-    oldAnnual.textContent = formatMoney(previousTotal);
-    newAnnual.textContent = formatMoney(currentTotal);
-    annualIncrease.textContent = formatMoney(difference);
-    monthlyIncrease.textContent = formatMoney(monthlyDifference);
-
-    percentageIncrease.textContent =
-      (previous === 0 && current > 0)
-        ? "New price"
-        : percentage.toFixed(1) + "%";
-
-    if(difference > 0){
-
-      calculatorMessage.textContent =
-        "Your subscription cost increases by " +
-        formatMoney(difference) +
-        " per year for " + seatCount +
-        " seats, assuming 12 months at the new price.";
-
-    }else if(difference < 0){
-
-      calculatorMessage.textContent =
-        "Your subscription cost decreases by " +
-        formatMoney(Math.abs(difference)) +
-        " per year for " + seatCount +
-        " seats, assuming 12 months at the new price.";
-
-    }else{
-
-      calculatorMessage.textContent =
-        "There is no difference in the calculated annual subscription cost.";
-
-    }
-
-  }
-
-
-  [currency,seats,oldPrice,newPrice].forEach(function(element){
-
-    element.addEventListener("input",calculate);
-    element.addEventListener("change",calculate);
-
-  });
-
-  calculate();
-
+var mt=document.getElementById("mt"),mm=document.getElementById("mm");
+mt.addEventListener("click",function(){var o=mm.classList.toggle("open");mt.setAttribute("aria-expanded",o)});
+document.addEventListener("click",function(e){if(!mm.contains(e.target)&&!mt.contains(e.target)){mm.classList.remove("open");mt.setAttribute("aria-expanded","false")}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){mm.classList.remove("open");mt.setAttribute("aria-expanded","false");mt.focus()}});
+function n(id){return Number(document.getElementById(id).value)}
+function calc(){
+var cur=document.getElementById("c").value.trim()||"$",err=document.getElementById("err"),out=document.getElementById("out");
+var v=["s","o","n","g","y"].map(n);
+if(v.some(function(a){return !isFinite(a)||a<0})||v[0]<1||v[0]%1||v[3]>100||v[4]<1||v[4]>10||v[4]%1){err.textContent="Enter amounts of 0 or more, at least 1 seat, a yearly increase up to 100% and 1 to 10 whole years.";out.style.display="none";return}
+err.textContent="";out.style.display="block";
+function f(x){return cur+x.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2})}
+var oldA=v[0]*v[1]*12,newA=v[0]*v[2]*12,oldT=oldA*v[4],newT=0,i,p=newA;
+for(i=0;i<v[4];i++){newT+=p;p*=1+v[3]/100}
+var pct=v[1]>0?((v[2]-v[1])/v[1]*100):0;
+document.getElementById("big").textContent=(newT>=oldT?"Extra cost: ":"Saving: ")+f(Math.abs(newT-oldT))+" over "+v[4]+(v[4]===1?" year":" years");
+document.getElementById("txt").textContent="The first-year price change is "+(v[1]>0?pct.toFixed(1)+"%":"from zero")+", and later years rise "+v[3]+"% a year. Taxes are not included.";
+document.getElementById("t1").textContent=f(oldA);document.getElementById("t2").textContent=f(newA);document.getElementById("t3").textContent=f(newT-oldT);
+}
+["s","o","n","g","y","c"].forEach(function(id){document.getElementById(id).addEventListener("input",calc)});
+calc();
 })();
 </script>
-
-</body>
-</html>
+</body></html>
