@@ -1,1238 +1,231 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-
-<title>Web Hosting Costs Explained: What Beginners Really Pay in 2026</title>
-
-<meta name="description" content="What does web hosting really cost in 2026? Learn about introductory prices, renewal costs, hidden extras, WordPress hosting, long-term costs and how to calculate your real hosting cost.">
-
-<link rel="canonical" href="https://saasrealcost.com/web-hosting-costs-explained">
-
-<meta property="og:type" content="article">
-<meta property="og:title" content="Web Hosting Costs Explained: What Beginners Really Pay in 2026">
-<meta property="og:description" content="Web hosting can cost more than the advertised monthly price. See what beginners may actually pay for hosting, renewals, extras and long-term website costs.">
-<meta property="og:url" content="https://saasrealcost.com/web-hosting-costs-explained">
-
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Web Hosting Costs Explained: What Beginners Really Pay in 2026">
-<meta name="twitter:description" content="Understand the real cost of web hosting, including introductory pricing, renewals, extras and long-term website costs.">
-
-<style>
-:root{
-  --blue:#2864d7;
-  --blue-dark:#1d4fae;
-  --navy:#172033;
-  --text:#263247;
-  --muted:#667085;
-  --green:#198754;
-  --green-dark:#146c43;
-  --bg:#f7f9fc;
-  --border:#e2e7ef;
-  --soft-blue:#eef4ff;
-  --soft-green:#eef9f3;
-  --white:#ffffff;
-}
-
-*{
-  box-sizing:border-box;
-}
-
-html{
-  scroll-behavior:smooth;
-}
-
-body{
-  margin:0;
-  background:var(--bg);
-  color:var(--text);
-  font-family:Inter,Arial,sans-serif;
-  line-height:1.7;
-}
-
-a{
-  color:var(--blue);
-  text-decoration:none;
-}
-
-a:hover{
-  text-decoration:underline;
-}
-
-.container{
-  width:min(1120px,92%);
-  margin:auto;
-}
-
-header{
-  position:sticky;
-  top:0;
-  z-index:20;
-  background:rgba(255,255,255,.96);
-  border-bottom:1px solid var(--border);
-  backdrop-filter:blur(8px);
-}
-
-.nav{
-  min-height:70px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:25px;
-}
-
-.logo{
-  font-weight:800;
-  font-size:20px;
-  color:var(--navy);
-  white-space:nowrap;
-}
-
-.logo span{
-  color:var(--blue);
-}
-
-nav{
-  display:flex;
-  flex-wrap:wrap;
-  gap:20px;
-  align-items:center;
-}
-
-nav a{
-  color:var(--text);
-  font-weight:600;
-  font-size:14px;
-}
-
-nav a:hover{
-  color:var(--blue);
-  text-decoration:none;
-}
-
-.hero{
-  background:linear-gradient(180deg,#ffffff 0%,#f7f9fc 100%);
-  padding:75px 0 60px;
-  border-bottom:1px solid var(--border);
-}
-
-.eyebrow{
-  display:inline-block;
-  padding:7px 12px;
-  border-radius:999px;
-  background:var(--soft-blue);
-  color:var(--blue-dark);
-  font-size:13px;
-  font-weight:800;
-  margin-bottom:18px;
-}
-
-h1{
-  color:var(--navy);
-  font-size:clamp(36px,5vw,58px);
-  line-height:1.08;
-  letter-spacing:-1.5px;
-  max-width:850px;
-  margin:0 0 22px;
-}
-
-.hero p{
-  max-width:820px;
-  font-size:20px;
-  color:var(--muted);
-  margin:0;
-}
-
-.article{
-  padding:55px 0 80px;
-}
-
-.article-layout{
-  display:grid;
-  grid-template-columns:minmax(0,1fr) 290px;
-  gap:45px;
-  align-items:start;
-}
-
-.content{
-  min-width:0;
-}
-
-.content h2{
-  color:var(--navy);
-  font-size:31px;
-  line-height:1.2;
-  margin:55px 0 18px;
-  letter-spacing:-.5px;
-}
-
-.content h3{
-  color:var(--navy);
-  font-size:22px;
-  line-height:1.3;
-  margin:35px 0 12px;
-}
-
-.content p{
-  margin:0 0 18px;
-}
-
-.content ul,
-.content ol{
-  padding-left:25px;
-  margin:0 0 22px;
-}
-
-.content li{
-  margin-bottom:9px;
-}
-
-.lead{
-  font-size:19px;
-  color:#3b4658;
-}
-
-.note{
-  background:var(--soft-blue);
-  border-left:4px solid var(--blue);
-  padding:22px 24px;
-  border-radius:10px;
-  margin:28px 0;
-}
-
-.action-note{
-  background:var(--soft-green);
-  border-left:4px solid var(--green);
-  padding:22px 24px;
-  border-radius:10px;
-  margin:28px 0;
-}
-
-.card{
-  background:var(--white);
-  border:1px solid var(--border);
-  border-radius:14px;
-  padding:25px;
-  margin:28px 0;
-  box-shadow:0 5px 20px rgba(23,32,51,.04);
-}
-
-.card h3{
-  margin-top:0;
-}
-
-.sidebar{
-  position:sticky;
-  top:95px;
-}
-
-.toc{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:14px;
-  padding:22px;
-}
-
-.toc strong{
-  display:block;
-  color:var(--navy);
-  margin-bottom:12px;
-}
-
-.toc a{
-  display:block;
-  padding:6px 0;
-  font-size:14px;
-}
-
-table{
-  width:100%;
-  border-collapse:collapse;
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:12px;
-  overflow:hidden;
-  margin:28px 0;
-}
-
-th,
-td{
-  padding:14px 15px;
-  border-bottom:1px solid var(--border);
-  text-align:left;
-  vertical-align:top;
-}
-
-th{
-  background:var(--soft-blue);
-  color:var(--navy);
-  font-size:14px;
-}
-
-tr:last-child td{
-  border-bottom:0;
-}
-
-.provider-grid{
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:18px;
-  margin:28px 0;
-}
-
-.provider{
-  background:#fff;
-  border:1px solid var(--border);
-  border-radius:14px;
-  padding:23px;
-}
-
-.provider h3{
-  margin:0 0 8px;
-}
-
-.provider p{
-  font-size:15px;
-}
-
-.score{
-  display:inline-block;
-  background:var(--soft-blue);
-  color:var(--blue-dark);
-  padding:5px 9px;
-  border-radius:8px;
-  font-size:13px;
-  font-weight:800;
-  margin-bottom:12px;
-}
-
-.cta{
-  background:var(--navy);
-  color:#fff;
-  border-radius:16px;
-  padding:34px;
-  margin:55px 0 35px;
-}
-
-.cta h2{
-  color:#fff;
-  margin:0 0 14px;
-}
-
-.cta p{
-  color:#d9dfeb;
-}
-
-.button{
-  display:inline-block;
-  background:var(--green);
-  color:#fff;
-  padding:12px 19px;
-  border-radius:9px;
-  font-weight:800;
-  margin-top:7px;
-}
-
-.button:hover{
-  background:var(--green-dark);
-  text-decoration:none;
-}
-
-.disclosure{
-  font-size:13px;
-  color:var(--muted);
-  margin-top:16px;
-}
-
-.source-list{
-  font-size:14px;
-}
-
-.source-list li{
-  margin-bottom:8px;
-}
-
-.faq{
-  border-top:1px solid var(--border);
-  padding:20px 0;
-}
-
-.faq h3{
-  margin:0 0 8px;
-  font-size:19px;
-}
-
-footer{
-  background:#fff;
-  border-top:1px solid var(--border);
-  padding:35px 0;
-  color:var(--muted);
-  font-size:14px;
-}
-
-.footer-links{
-  display:flex;
-  flex-wrap:wrap;
-  gap:18px;
-  margin-bottom:15px;
-}
-
-@media(max-width:850px){
-  .article-layout{
-    grid-template-columns:1fr;
-  }
-
-  .sidebar{
-    position:static;
-    order:-1;
-  }
-
-  .provider-grid{
-    grid-template-columns:1fr;
-  }
-
-  nav{
-    display:none;
-  }
-
-  .hero{
-    padding:55px 0 45px;
-  }
-}
-
-@media(max-width:600px){
-  h1{
-    font-size:38px;
-  }
-
-  .hero p{
-    font-size:18px;
-  }
-
-  .content h2{
-    font-size:27px;
-  }
-
-  table{
-    display:block;
-    overflow-x:auto;
-  }
-
-  .cta{
-    padding:25px;
-  }
-}
-</style>
-
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>How Much Does a WordPress Website Cost? Total Cost Calculator | SaaSRealCost</title>
+<meta name="description" content="How much does a WordPress website cost? Calculate hosting, domain, email, backups and plugins over 1 to 10 years, and see where the money goes." />
+<link rel="canonical" href="https://saasrealcost.com/web-hosting-costs-explained" />
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="How Much Does a WordPress Website Cost? Total Cost Calculator" />
+<meta property="og:description" content="How much does a WordPress website cost? Calculate hosting, domain, email, backups and plugins over 1 to 10 years, and see where the money goes." />
+<meta property="og:url" content="https://saasrealcost.com/web-hosting-costs-explained" />
 <script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Article",
-  "headline":"Web Hosting Costs Explained: What Beginners Really Pay in 2026",
-  "description":"What does web hosting really cost in 2026? Learn about introductory prices, renewal costs, hidden extras, WordPress hosting, long-term costs and how to calculate your real hosting cost.",
-  "mainEntityOfPage":{
-    "@type":"WebPage",
-    "@id":"https://saasrealcost.com/web-hosting-costs-explained"
-  },
-  "publisher":{
-    "@type":"Organization",
-    "name":"SaaSRealCost",
-    "url":"https://saasrealcost.com/"
-  },
-  "author":{
-    "@type":"Organization",
-    "name":"SaaSRealCost Team"
-  }
-}
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://saasrealcost.com/#org","name":"SaaSRealCost","url":"https://saasrealcost.com/"},
+{"@type":"Article","headline":"How Much Does a WordPress Website Cost? Total Cost Calculator","description":"How much does a WordPress website cost? Calculate hosting, domain, email, backups and plugins over 1 to 10 years, and see where the money goes.","author":{"@id":"https://saasrealcost.com/#org"},"publisher":{"@id":"https://saasrealcost.com/#org"},"mainEntityOfPage":"https://saasrealcost.com/web-hosting-costs-explained"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://saasrealcost.com/"},{"@type":"ListItem","position":2,"name":"Web hosting guide","item":"https://saasrealcost.com/guide-hosting"},{"@type":"ListItem","position":3,"name":"How much does a WordPress website cost?","item":"https://saasrealcost.com/web-hosting-costs-explained"}]},
+{"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How much does web hosting really cost?", "acceptedAnswer": {"@type": "Answer", "text": "There is no single price. The total depends on the billing term, the renewal price, the domain, email, backups and any extras. Use the calculator with the numbers from the plan you are considering."}}, {"@type": "Question", "name": "Why is hosting advertised so cheaply?", "acceptedAnswer": {"@type": "Answer", "text": "Providers discount the first term to attract customers. The promotional price may apply only to that term, so the renewal price matters for any site you keep."}}, {"@type": "Question", "name": "Is WordPress hosting more expensive?", "acceptedAnswer": {"@type": "Answer", "text": "WordPress is free software, but a WordPress site can include hosting, a domain and optional themes, plugins, security, backups and professional help."}}, {"@type": "Question", "name": "Should I look at the renewal price before buying?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It is one of the most useful numbers for estimating the cost of a site you keep for years."}}]}
+]}
 </script>
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#172033;font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:#2563eb}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #93b4f5;outline-offset:2px}
+.container{width:min(1080px,calc(100% - 32px));margin:0 auto}
+.site-header{border-bottom:1px solid #e5e7eb;background:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:70px;position:relative}
+.brand{color:#172033;text-decoration:none;font-size:21px;font-weight:800;letter-spacing:-.6px}.brand span{color:#2563eb}
+.menu-toggle{background:#172033;color:#fff;border:0;border-radius:8px;padding:10px 16px;font:600 14px Arial,sans-serif;cursor:pointer}
+.main-menu{display:none;position:absolute;top:calc(100% - 1px);right:0;z-index:50;min-width:250px;padding:10px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.1)}
+.main-menu.open{display:block}
+.main-menu a{display:block;padding:10px 12px;color:#172033;text-decoration:none;font-size:14px;border-radius:6px}.main-menu a:hover{background:#eff6ff;color:#2563eb}
+.hero{padding:60px 0 52px;border-bottom:1px solid #eef0f3}
+.crumbs{font-size:13px;color:#64748b;margin-bottom:14px}.crumbs a{color:#64748b}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(240px,.7fr);gap:48px;align-items:center}
+h1{margin:0 0 18px;font-size:clamp(33px,5vw,50px);line-height:1.1;letter-spacing:-1.5px}
+.hero p{margin:0 0 14px;color:#4b5563;font-size:18px;max-width:720px}
+.byline{font-size:14px;color:#64748b}
+.btn{display:inline-block;background:#2563eb;color:#fff;text-decoration:none;border-radius:9px;padding:14px 24px;font-weight:700;font-size:16px;border:1px solid #2563eb}
+.btn:hover{background:#1d4ed8;color:#fff}
+.btn.alt{background:#fff;color:#2563eb}.btn.alt:hover{background:#eff6ff;color:#1d4ed8}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 10px}
+.disc{font-size:13px;color:#64748b;margin:0}
+.score{background:#f8fafc;border:1px solid #e5e7eb;border-radius:14px;padding:26px;text-align:center}
+.score b{display:block;font-size:54px;line-height:1;color:#2563eb;letter-spacing:-2px}
+.score span{color:#64748b;font-size:14px}
+.score a{display:block;margin-top:10px;font-size:14px}
+section{padding:56px 0}
+.alt{background:#f8fafc}
+h2{margin:0 0 10px;font-size:clamp(26px,4vw,34px);line-height:1.2;letter-spacing:-.7px}
+h3{margin:0 0 8px;font-size:19px}
+.sub{margin:0 0 26px;color:#4b5563;font-size:17px;max-width:760px}
+.grid2,.grid3{display:grid;gap:18px}
+.grid2{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:24px}
+.card p{margin:0;color:#4b5563}
+.card.yes{border-top:3px solid #2563eb}.card.no{border-top:3px solid #94a3b8}
+.card ul{margin:10px 0 0;padding-left:20px;color:#4b5563}
+.steps{display:grid;gap:14px;padding:0;margin:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px 18px 66px}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:18px;width:34px;height:34px;border-radius:50%;background:#eff6ff;color:#2563eb;font-weight:800;text-align:center;line-height:34px}
+.steps b{display:block}.steps span{color:#4b5563;font-size:15px}
+.tw{overflow-x:auto;background:#fff;border:1px solid #e2e8f0;border-radius:12px}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:15px 17px;text-align:left;border-bottom:1px solid #e5e7eb;font-size:15px;color:#374151;vertical-align:top}
+th{background:#f8fafc;color:#172033}tr:last-child td{border-bottom:0}td:first-child{font-weight:700;color:#172033}
+.calc{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:26px}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.f label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+.f input{width:100%;border:1px solid #ccd3de;border-radius:8px;padding:10px 11px;font-size:15px;color:#172033}
+.err{color:#b42318;font-size:14px;min-height:1.2em;margin:10px 0 0}
+.out{margin-top:16px;padding:20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px}
+.out .big{font-size:28px;font-weight:800;margin:0 0 4px}
+.out p{margin:0;color:#4b5563;font-size:15px}
+.tot{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.tot div{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px}.tot strong{display:block;font-size:19px}.tot span{font-size:13px;color:#64748b}
+.cta{background:#eff6ff;border:1px solid #bfdbfe;border-radius:16px;padding:40px;text-align:center}
+.cta p{max-width:660px;margin:0 auto 22px;color:#4b5563;font-size:17px}
+.cta .actions{justify-content:center}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.checks li{position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:9px;padding:14px 16px 14px 44px}
+.checks li::before{content:"✓";position:absolute;left:16px;color:#2563eb;font-weight:800}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.links a{display:block;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:16px;text-decoration:none;color:#172033;font-weight:700}.links a:hover{border-color:#bfdbfe;background:#eff6ff;color:#2563eb}
+.links span{display:block;font-weight:400;font-size:14px;color:#64748b;margin-top:3px}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:15px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:#4b5563;font-size:15px}
+.banner{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px}.banner img{display:block;width:100%;height:auto;border-radius:9px}
+footer{border-top:1px solid #e5e7eb;padding:34px 0;font-size:13px;color:#64748b}
+footer a{color:#4b5563;text-decoration:none}footer p{margin:0 0 8px}
+@media(max-width:860px){.hero-grid,.grid2,.grid3,.fields,.links,.tot{grid-template-columns:1fr}.hero{padding:40px 0 36px}section{padding:42px 0}.cta{padding:28px 20px}.btn{width:100%;text-align:center}.main-menu{left:0;min-width:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.rate{font-weight:800;color:#2563eb;white-space:nowrap}.sum td{font-weight:800;background:#f8fafc}table{min-width:760px}.sec-alt{background:#f8fafc}.rate{font-weight:800;color:#2563eb}table{min-width:600px}.fields.f4{grid-template-columns:repeat(3,1fr)}.presets{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}.presets button{border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;border-radius:999px;padding:9px 16px;font:700 14px Arial,sans-serif;cursor:pointer}.presets button:hover{background:#dbeafe}.tips{margin:12px 0 0;padding-left:20px;color:#374151}.tips li{margin-bottom:8px}.how{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:16px 0}.how div{background:#fff;border:1px solid #bfdbfe;border-radius:12px;padding:16px}.how b{display:block;color:#2563eb}.lever{font-size:13px;color:#2563eb;font-weight:700}@media(max-width:860px){.how{grid-template-columns:1fr}}</style>
 </head>
-
 <body>
-
-<header>
-  <div class="container nav">
-    <a class="logo" href="/">SaaS<span>RealCost</span></a>
-
-    <nav>
-      <a href="/real-cost-scores">Real Cost Score</a>
-      <a href="/guide-crm">CRM Guide</a>
-      <a href="/guide-hosting">Hosting Guide</a>
-      <a href="/about">About</a>
-    </nav>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="container">
-    <div class="eyebrow">Web Hosting Costs · 2026</div>
-
-    <h1>Web Hosting Costs Explained: What Beginners Really Pay in 2026</h1>
-
-    <p>
-      The price you see on a hosting page is not always the price your website
-      will actually cost. Learn how introductory pricing, renewals, extras,
-      WordPress requirements and long-term growth can change the real cost of hosting.
-    </p>
-  </div>
-</section>
-
-<main class="article">
-  <div class="container article-layout">
-
-    <article class="content">
-
-      <p class="lead">
-        If you are building your first website, web hosting can look surprisingly
-        cheap. A hosting company may advertise a plan for only a few dollars or
-        euros per month. That can make it appear that getting a website online
-        will cost almost nothing.
-      </p>
-
-      <p>
-        The problem is that the advertised monthly price is often only one part
-        of the calculation. The price may apply to an introductory term, require
-        a longer billing commitment, or change when the plan renews. Some features
-        may also cost extra, while other costs only become relevant when your
-        website starts growing.
-      </p>
-
-      <p>
-        That is why looking at the <strong>real cost</strong> can be more useful
-        than simply comparing the largest number on a hosting company's pricing page.
-      </p>
-
-      <div class="note">
-        <strong>The basic idea:</strong> don't compare hosting only by the
-        advertised monthly price. Look at what you pay initially, what you pay
-        when the introductory period ends, what is included, what costs extra,
-        and how easy it is to leave.
-      </div>
-
-      <h2 id="contents">What You Will Learn</h2>
-
-      <ul>
-        <li>How much web hosting can cost in 2026</li>
-        <li>Why introductory prices can be misleading</li>
-        <li>How renewal pricing changes the calculation</li>
-        <li>Which hosting extras can increase the total cost</li>
-        <li>What WordPress hosting can really require</li>
-        <li>How cheap hosting compares with long-term cost</li>
-        <li>How hosting costs can change as a website grows</li>
-        <li>What to check before committing to a hosting provider</li>
-        <li>How SaaSRealCost approaches the real cost of hosting</li>
-      </ul>
-
-      <h2 id="how-much">How Much Does Web Hosting Cost?</h2>
-
-      <p>
-        There is no single price for web hosting because hosting plans are built
-        for different types of websites. A basic personal website can require
-        very little server capacity, while a growing business website may need
-        more storage, better performance, additional backups, stronger security
-        or more resources.
-      </p>
-
-      <p>
-        For a beginner, the advertised entry price may be only a few dollars or
-        euros per month. But the number that matters is not necessarily the
-        advertised monthly rate. The billing period, renewal price and included
-        features all affect what you actually spend.
-      </p>
-
-      <p>
-        A useful way to think about hosting costs is:
-      </p>
-
-      <div class="card">
-        <h3>Real hosting cost</h3>
-        <p>
-          <strong>Initial hosting cost + renewal cost + necessary extras +
-          growth-related costs − genuine included value</strong>
-        </p>
-        <p>
-          This is not a universal accounting formula. It is a practical way to
-          compare hosting plans beyond their headline price.
-        </p>
-      </div>
-
-      <h2 id="advertised">Why the Advertised Hosting Price Can Be Misleading</h2>
-
-      <p>
-        Hosting companies compete in a crowded market. A low starting price is
-        easy for a visitor to understand and easy to compare with another provider.
-        But the starting price does not necessarily represent the cost you will
-        pay throughout the life of your website.
-      </p>
-
-      <p>
-        Several things can create a difference between the advertised price and
-        your eventual cost:
-      </p>
-
-      <ul>
-        <li>The advertised price may require a long initial subscription.</li>
-        <li>The price may be an introductory rate.</li>
-        <li>The renewal price may be substantially different.</li>
-        <li>Some features may be optional add-ons.</li>
-        <li>A domain may be included only for a limited period.</li>
-        <li>Backups, security or advanced tools may have separate conditions.</li>
-        <li>Your requirements may increase as your website grows.</li>
-      </ul>
-
-      <p>
-        None of these things automatically make a hosting provider bad. The
-        important question is whether the pricing is clear enough for you to
-        understand what you are committing to.
-      </p>
-
-      <h2 id="renewal">Introductory Price vs Renewal Price</h2>
-
-      <p>
-        Renewal pricing is one of the most important numbers to check before
-        purchasing hosting.
-      </p>
-
-      <p>
-        Suppose a provider advertises a very low monthly price. If that rate
-        applies only during the initial term and the plan renews at a higher
-        rate, your long-term cost can look very different.
-      </p>
-
-      <table>
-        <thead>
-          <tr>
-            <th>Price to check</th>
-            <th>Why it matters</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Advertised price</td>
-            <td>Shows the promotional entry point.</td>
-          </tr>
-          <tr>
-            <td>Initial billing term</td>
-            <td>Shows how long you must commit to receive that rate.</td>
-          </tr>
-          <tr>
-            <td>Renewal price</td>
-            <td>Shows what the service may cost after the introductory period.</td>
-          </tr>
-          <tr>
-            <td>Renewal frequency</td>
-            <td>Shows how often the recurring charge occurs.</td>
-          </tr>
-          <tr>
-            <td>Included features</td>
-            <td>Helps determine whether additional purchases are necessary.</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <p>
-        Always check the provider's current pricing and renewal terms before
-        purchasing. Hosting prices and promotions can change.
-      </p>
-
-      <h2 id="included">What Is Included in a Hosting Plan?</h2>
-
-      <p>
-        Two hosting plans can have similar headline prices while providing very
-        different packages. That makes the feature list important when comparing
-        real cost.
-      </p>
-
-      <p>Depending on the provider and plan, you may encounter:</p>
-
-      <ul>
-        <li>Website storage</li>
-        <li>Bandwidth or traffic allowances</li>
-        <li>SSL certificates</li>
-        <li>Domain registration or a temporary free domain offer</li>
-        <li>Website migration</li>
-        <li>Backups</li>
-        <li>Malware scanning or security features</li>
-        <li>Email accounts</li>
-        <li>WordPress installation tools</li>
-        <li>Customer support</li>
-        <li>Website-building tools</li>
-      </ul>
-
-      <p>
-        The fact that a feature exists somewhere in a provider's ecosystem does
-        not necessarily mean it is included in the plan you are considering.
-        Always check the specific plan.
-      </p>
-
-      <h2 id="hidden">Hidden Web Hosting Costs to Watch</h2>
-
-      <p>
-        "Hidden cost" does not necessarily mean a secret fee. Often it means a
-        cost that is easy to overlook because it is not the first number you see.
-      </p>
-
-      <h3>1. Renewal pricing</h3>
-
-      <p>
-        The biggest overlooked cost is often the difference between the
-        introductory price and the recurring renewal price.
-      </p>
-
-      <h3>2. Domain costs</h3>
-
-      <p>
-        A domain may be included for an initial period and then become a recurring
-        annual expense. Different domain extensions can also have different prices.
-      </p>
-
-      <h3>3. Optional security products</h3>
-
-      <p>
-        Some hosting providers offer additional security products or upgraded
-        protection. Whether you need them depends on your website and technical
-        setup.
-      </p>
-
-      <h3>4. Backup options</h3>
-
-      <p>
-        Backups are important, but the exact backup system matters. Check how
-        frequently backups are made, how long they are retained and whether
-        restoration is included.
-      </p>
-
-      <h3>5. Website migrations</h3>
-
-      <p>
-        A provider may advertise migration assistance, but the conditions can
-        differ by plan or website type.
-      </p>
-
-      <h3>6. Growth-related upgrades</h3>
-
-      <p>
-        A plan that is perfectly adequate for a small website may eventually
-        become restrictive. Higher traffic, additional websites, more storage
-        or greater performance requirements can change your costs.
-      </p>
-
-      <div class="action-note">
-        <strong>Practical check:</strong> before buying, ask yourself not only
-        "What does this cost today?" but also "What will this cost when I renew?"
-        and "What might I need to pay for later?"
-      </div>
-
-      <h2 id="wordpress">WordPress Hosting Costs</h2>
-
-      <p>
-        WordPress itself is open-source software, but running a WordPress website
-        still requires hosting and usually a domain.
-      </p>
-
-      <p>
-        The hosting cost is therefore only one part of the overall website
-        budget. Depending on the project, you may also spend money on a premium
-        theme, plugins, professional services, email, backups or additional
-        security.
-      </p>
-
-      <p>
-        Beginners do not necessarily need every paid WordPress product they see.
-        A simple website can often start with a relatively straightforward
-        hosting setup. The important thing is to understand which features are
-        genuinely necessary for your website.
-      </p>
-
-      <h2 id="cheap">Cheap Hosting vs Real Long-Term Cost</h2>
-
-      <p>
-        Cheap hosting is not automatically a bad choice. In fact, a low-cost
-        plan can be perfectly reasonable for a small website.
-      </p>
-
-      <p>
-        The problem comes when "cheap" is defined only by the introductory
-        monthly price.
-      </p>
-
-      <p>
-        Consider two hypothetical plans:
-      </p>
-
-      <table>
-        <thead>
-          <tr>
-            <th></th>
-            <th>Plan A</th>
-            <th>Plan B</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Initial advertised rate</td>
-            <td>Lower</td>
-            <td>Higher</td>
-          </tr>
-          <tr>
-            <td>Renewal rate</td>
-            <td>Higher</td>
-            <td>Lower</td>
-          </tr>
-          <tr>
-            <td>Backups</td>
-            <td>Limited</td>
-            <td>Included</td>
-          </tr>
-          <tr>
-            <td>Migration</td>
-            <td>Extra or limited</td>
-            <td>Included</td>
-          </tr>
-          <tr>
-            <td>Long-term cost</td>
-            <td>Needs calculation</td>
-            <td>Needs calculation</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <p>
-        The lesson is simple: you cannot determine which plan costs less over
-        several years by looking at the first monthly price alone.
-      </p>
-
-      <h2 id="providers">Bluehost vs Hostinger vs SiteGround vs HostArmada</h2>
-
-      <p>
-        These providers illustrate why it is useful to compare more than the
-        headline price. Their plans, promotional periods, renewal rates,
-        included features and terms are not identical.
-      </p>
-
-      <div class="provider-grid">
-
-        <div class="provider">
-          <h3>Bluehost</h3>
-          <p>
-            Bluehost offers beginner-oriented web hosting and WordPress hosting.
-            When comparing a Bluehost plan, look at the introductory term,
-            renewal pricing and exactly which features are included.
-          </p>
-        </div>
-
-        <div class="provider">
-          <h3>Hostinger</h3>
-          <p>
-            Hostinger competes strongly on entry-level pricing. The important
-            comparison is the full billing commitment and what happens when
-            promotional pricing ends.
-          </p>
-        </div>
-
-        <div class="provider">
-          <h3>SiteGround</h3>
-          <p>
-            SiteGround offers hosting plans with different feature and resource
-            configurations. Renewal pricing and plan limits are important parts
-            of a longer-term comparison.
-          </p>
-        </div>
-
-        <div class="provider">
-          <h3>HostArmada</h3>
-          <p>
-            HostArmada is another hosting provider worth comparing when looking
-            beyond the introductory rate and examining renewal pricing,
-            resources and included services.
-          </p>
-        </div>
-
-      </div>
-
-      <p>
-        These examples are not intended to suggest that one provider is universally
-        suitable for every website. Your requirements, budget, technical needs
-        and willingness to commit for a longer billing term all matter.
-      </p>
-
-      <h2 id="growth">How Hosting Costs Change as Your Website Grows</h2>
-
-      <p>
-        Your hosting requirements can change over time.
-      </p>
-
-      <p>
-        A new website may receive only a small amount of traffic and use very
-        little storage. Later, you might add more pages, images, products,
-        plugins, visitors or functionality.
-      </p>
-
-      <p>
-        Growth can introduce new requirements such as:
-      </p>
-
-      <ul>
-        <li>More storage</li>
-        <li>More server resources</li>
-        <li>Better performance</li>
-        <li>Additional websites</li>
-        <li>More frequent backups</li>
-        <li>Stronger security</li>
-        <li>Higher traffic capacity</li>
-        <li>Managed WordPress services</li>
-      </ul>
-
-      <p>
-        This is why the cheapest plan today is not necessarily the cheapest
-        solution for the next three years.
-      </p>
-
-      <h2 id="leave">What Happens When You Want to Leave?</h2>
-
-      <p>
-        Switching hosting providers is possible, but the process can be more
-        complicated than signing up.
-      </p>
-
-      <p>
-        Before committing to a provider, check:
-      </p>
-
-      <ul>
-        <li>Whether your website can be migrated elsewhere</li>
-        <li>Whether migration assistance is included</li>
-        <li>How backups can be downloaded or restored</li>
-        <li>Whether you control your domain</li>
-        <li>How cancellation works</li>
-        <li>Whether unused prepaid time is refundable</li>
-        <li>When automatic renewal occurs</li>
-      </ul>
-
-      <p>
-        Ease of exit matters because a low initial price is less attractive if
-        moving away later is unnecessarily difficult or expensive.
-      </p>
-
-      <h2 id="saasrealcost">How SaaSRealCost Looks at Hosting</h2>
-
-      <p>
-        SaaSRealCost does not look at a provider's starting price in isolation.
-        The site's <strong>Real Cost Score™</strong> uses the same five criteria
-        when comparing providers:
-      </p>
-
-      <table>
-        <thead>
-          <tr>
-            <th>Criterion</th>
-            <th>What it looks at</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td>Starting price</td>
-            <td>What you pay to get started and under what conditions.</td>
-          </tr>
-          <tr>
-            <td>Growth cost</td>
-            <td>How costs can change as your website or requirements grow.</td>
-          </tr>
-          <tr>
-            <td>Hidden extras</td>
-            <td>Additional costs or limitations that can affect the total.</td>
-          </tr>
-          <tr>
-            <td>Cost transparency</td>
-            <td>How clearly pricing and important terms are presented.</td>
-          </tr>
-          <tr>
-            <td>Ease of exit</td>
-            <td>How straightforward it is to cancel, migrate or move away.</td>
-          </tr>
-        </tbody>
-      </table>
-
-      <p>
-        Each criterion represents 20% of the overall score. The purpose is to
-        make different providers easier to compare using the same framework.
-      </p>
-
-      <p>
-        You can see the broader provider comparison on the
-        <a href="/real-cost-scores">Real Cost Scores</a> page.
-      </p>
-
-      <h2 id="saastruecost">What About SaaSTrueCost?</h2>
-
-      <p>
-        There are other projects that focus on the true cost of software.
-        SaaSTrueCost, for example, focuses on SaaS pricing information and
-        price changes across business software.
-      </p>
-
-      <p>
-        SaaSRealCost approaches the subject from a slightly different angle:
-        instead of only asking what a product costs, the site looks at the
-        broader commitment, including growth, extras, transparency and ease of
-        leaving.
-      </p>
-
-      <p>
-        The distinction is useful because pricing research and purchasing
-        decisions are related, but they are not exactly the same thing.
-      </p>
-
-      <h2 id="calculate">How to Calculate Your Real Hosting Cost</h2>
-
-      <p>
-        You do not need complicated financial modelling to compare hosting plans.
-        A simple calculation can already reveal large differences.
-      </p>
-
-      <h3>Step 1: Calculate the initial cost</h3>
-
-      <p>
-        Take the actual amount charged for the initial hosting term rather than
-        simply multiplying the promotional monthly price by twelve.
-      </p>
-
-      <h3>Step 2: Calculate the renewal cost</h3>
-
-      <p>
-        Find the provider's current renewal price and calculate what the recurring
-        cost would be after the introductory period.
-      </p>
-
-      <h3>Step 3: Add necessary extras</h3>
-
-      <p>
-        Add anything you genuinely need but that is not included in the plan.
-      </p>
-
-      <h3>Step 4: Consider growth</h3>
-
-      <p>
-        Ask whether the plan will still be suitable if traffic, storage or the
-        number of websites increases.
-      </p>
-
-      <h3>Step 5: Consider your exit</h3>
-
-      <p>
-        Check cancellation, renewal and migration conditions before committing.
-      </p>
-
-      <div class="card">
-        <h3>A simple three-year comparison</h3>
-
-        <p>
-          For a longer-term comparison, calculate:
-        </p>
-
-        <p>
-          <strong>
-            Year 1 cost + Year 2 cost + Year 3 cost + necessary extras
-          </strong>
-        </p>
-
-        <p>
-          This gives you a much more useful comparison than simply sorting plans
-          by their introductory monthly price.
-        </p>
-      </div>
-
-      <h2 id="decision">Questions to Ask Before Buying Hosting</h2>
-
-      <ol>
-        <li>What is the actual amount charged today?</li>
-        <li>How long does the introductory price last?</li>
-        <li>What is the renewal price?</li>
-        <li>How frequently will I be charged?</li>
-        <li>Do I need to pay for a domain separately?</li>
-        <li>Are backups included?</li>
-        <li>Is SSL included?</li>
-        <li>Is website migration included?</li>
-        <li>What happens if my website grows?</li>
-        <li>Can I cancel easily?</li>
-        <li>What happens when the plan automatically renews?</li>
-      </ol>
-
-      <p>
-        If you can answer these questions before purchasing, you are much less
-        likely to judge a hosting plan solely by its headline price.
-      </p>
-
-      <div class="cta">
-        <h2>Ready to check Bluehost?</h2>
-
-        <p>
-          If you are considering Bluehost for a new website, you can look at its
-          pricing and the potential long-term cost before deciding.
-        </p>
-
-        <a
-          class="button"
-          href="https://bluehost.sjv.io/c/7706622/1376228/11352"
-          target="_blank"
-          rel="noopener"
-        >
-          Check Bluehost
-        </a>
-
-        <p class="disclosure">
-          This page contains affiliate links. If you purchase through one of
-          these links, we may earn a commission at no additional cost to you.
-          This does not affect our editorial recommendations.
-        </p>
-      </div>
-
-      <h2 id="start">Want a Simpler Hosting Guide?</h2>
-
-      <p>
-        If all of this feels like a lot of information, start with our
-        <a href="/guide-hosting-beginners">Web Hosting for Beginners guide</a>.
-        It explains the basic concepts without assuming technical knowledge.
-      </p>
-
-      <p>
-        You can also read the main
-        <a href="/guide-hosting">SaaSRealCost hosting guide</a>
-        for a broader checklist of things to consider before choosing a provider.
-      </p>
-
-      <p>
-        If you are specifically researching Bluehost, see the
-        <a href="/bluehost-real-cost">Bluehost Real Cost</a> analysis.
-      </p>
-
-      <h2 id="faq">Frequently Asked Questions</h2>
-
-      <div class="faq">
-        <h3>How much does web hosting cost for a beginner?</h3>
-        <p>
-          Beginner hosting can start at a relatively low promotional price,
-          but the actual cost depends on the billing term, renewal price,
-          included features and any extras you need.
-        </p>
-      </div>
-
-      <div class="faq">
-        <h3>Why is hosting advertised so cheaply?</h3>
-        <p>
-          Hosting providers often use introductory pricing to attract new
-          customers. The promotional price may apply only for a particular
-          initial term, so renewal pricing should also be checked.
-        </p>
-      </div>
-
-      <div class="faq">
-        <h3>Is cheap web hosting bad?</h3>
-        <p>
-          Not necessarily. A low-cost plan can be suitable for a small website.
-          The important question is what you receive for the price and what
-          the service will cost over time.
-        </p>
-      </div>
-
-      <div class="faq">
-        <h3>Is WordPress hosting more expensive?</h3>
-        <p>
-          WordPress itself is open-source, but your total website cost can
-          include hosting, a domain and optional themes, plugins, security,
-          backups or professional services.
-        </p>
-      </div>
-
-      <div class="faq">
-        <h3>Should I look at the renewal price before buying hosting?</h3>
-        <p>
-          Yes. Renewal pricing is one of the most useful numbers for estimating
-          the longer-term cost of a hosting plan.
-        </p>
-      </div>
-
-      <div class="faq">
-        <h3>What is the real cost of web hosting?</h3>
-        <p>
-          The real cost is the broader amount you are likely to spend over the
-          period you expect to use the service, including the initial price,
-          renewals, necessary extras and potential growth-related costs.
-        </p>
-      </div>
-
-      <h2 id="sources">Research & Price Verification</h2>
-
-      <p>
-        Hosting prices, promotions and renewal terms can change. When making a
-        purchase decision, always verify the current terms directly with the
-        provider.
-      </p>
-
-      <ul class="source-list">
-        <li>
-          Bluehost — current hosting pricing and plan information.
-        </li>
-        <li>
-          Hostinger — current hosting pricing and renewal information.
-        </li>
-        <li>
-          SiteGround — current hosting plans and renewal information.
-        </li>
-        <li>
-          HostArmada — current hosting plans and pricing information.
-        </li>
-      </ul>
-
-      <p>
-        SaaSRealCost uses provider information as part of its research and
-        comparison process. Prices shown on this page should be treated as
-        time-sensitive rather than permanent.
-      </p>
-
-    </article>
-
-    <aside class="sidebar">
-      <div class="toc">
-        <strong>On this page</strong>
-
-        <a href="#how-much">How much does hosting cost?</a>
-        <a href="#advertised">Why advertised prices can mislead</a>
-        <a href="#renewal">Intro vs renewal pricing</a>
-        <a href="#included">What is included?</a>
-        <a href="#hidden">Hidden hosting costs</a>
-        <a href="#wordpress">WordPress hosting</a>
-        <a href="#cheap">Cheap vs long-term cost</a>
-        <a href="#providers">Provider comparison</a>
-        <a href="#growth">Growing website costs</a>
-        <a href="#leave">Leaving a provider</a>
-        <a href="#saasrealcost">SaaSRealCost methodology</a>
-        <a href="#calculate">Calculate real cost</a>
-        <a href="#faq">FAQ</a>
-      </div>
-    </aside>
-
-  </div>
+<header class="site-header"><div class="container bar">
+<a class="brand" href="/">SaaS<span>RealCost</span></a>
+<button class="menu-toggle" id="mt" type="button" aria-expanded="false" aria-controls="mm">☰ Menu</button>
+<nav id="mm" class="main-menu" aria-label="Main menu">
+<a href="/">Home</a><a href="/guide-hosting">Web Hosting Guide</a><a href="/guide-hosting-beginners">Hosting for Beginners</a><a href="/guide-hosting-cheap">Cheap Hosting Guide</a><a href="/guide-hosting-small-business">Hosting for Small Business</a><a href="/bluehost-real-cost">Bluehost Real Cost</a><a href="/real-cost-scores">Real Cost Scores</a><a href="/about">About</a>
+</nav></div></header>
+<main>
+<div class="hero"><div class="container">
+<div class="crumbs"><a href="/">Home</a> / <a href="/guide-hosting">Web hosting guide</a> / WordPress website cost</div>
+<h1>How much does a WordPress website cost? Total cost calculator</h1>
+<p class="lead" style="color:#4b5563;font-size:18px;max-width:760px">WordPress is free, but a website is not. Calculate hosting, domain, email, backups and plugins over the years you will keep the site, then see where the money goes.</p>
+<p class="byline">By the SaaSRealCost research team. <a href="/real-cost-methodology-v2">How we research</a></p>
+<div class="actions"><a class="btn" href="#calculator">Calculate my total</a></div>
+</div></div>
+
+<section><div class="container">
+<h2>The cost layers of a first website</h2>
+<p class="sub">Every website budget has the same four layers. Only the first is the price you see on the hosting page.</p>
+<div class="tw"><table>
+<thead><tr><th>Layer</th><th>What is in it</th><th>Usually</th></tr></thead>
+<tbody>
+<tr><td>Essentials</td><td>Hosting, domain, SSL</td><td>Required for every site</td></tr>
+<tr><td>Normally needed</td><td>Professional email, automatic backups</td><td>Included on some plans, an add-on on others</td></tr>
+<tr><td>Optional</td><td>Premium theme, plugins, extra security, additional sites</td><td>Depends on what the site must do</td></tr>
+<tr><td>Your time</td><td>Setup, updates, fixing problems, moving the site</td><td>Free in money, not in hours</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="sec-alt" id="calculator"><div class="container">
+<h2>Total website cost calculator</h2>
+<p class="sub">Pick an example, then replace the numbers with the offer you are considering. Example numbers are not provider prices.</p>
+<div class="calc">
+<div class="presets" role="group" aria-label="Example websites"><button type="button" data-p="blog">Personal blog</button><button type="button" data-p="biz">Small business site</button><button type="button" data-p="shop">Small online shop</button></div>
+<div class="fields">
+<div class="f"><label for="i">Hosting introductory price per month</label><input id="i" type="number" min="0" step="0.01" value="3.99"></div>
+<div class="f"><label for="im">Introductory term (months)</label><input id="im" type="number" min="0" step="1" value="36"></div>
+<div class="f"><label for="r">Hosting renewal price per month</label><input id="r" type="number" min="0" step="0.01" value="9.99"></div>
+<div class="f"><label for="d">Domain renewal per year (from year 2)</label><input id="d" type="number" min="0" step="0.01" value="15"></div>
+<div class="f"><label for="e">Email per month (all accounts)</label><input id="e" type="number" min="0" step="0.01" value="4"></div>
+<div class="f"><label for="bk">Backups per month</label><input id="bk" type="number" min="0" step="0.01" value="2"></div>
+<div class="f"><label for="sc">Security per month</label><input id="sc" type="number" min="0" step="0.01" value="0"></div>
+<div class="f"><label for="pl">Theme and plugins per year</label><input id="pl" type="number" min="0" step="0.01" value="60"></div>
+<div class="f"><label for="y">Years you will keep the site</label><input id="y" type="number" min="1" max="10" step="1" value="3"></div>
+<div class="f"><label for="c">Currency symbol</label><input id="c" type="text" maxlength="4" value="$"></div>
+</div>
+<p class="err" id="err" role="alert"></p>
+<div class="out" id="out" aria-live="polite">
+<p class="big" id="big"></p><p id="txt"></p><ul class="tips" id="tips"></ul>
+<div class="tw" style="margin-top:14px"><table><thead><tr><th>Cost layer</th><th>Total</th><th>Share</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div>
+</div>
+<p class="sub" style="margin-top:22px">Need the real numbers? Open the offer and note the introductory price, term, renewal price and domain renewal.</p>
+<div class="actions"><a class="btn" href="https://bluehost.sjv.io/c/7706622/1376228/11352" target="_blank" rel="nofollow sponsored noopener">Check the current Bluehost offer</a></div>
+<p class="disc">We may earn a commission if you buy through our link, at no extra cost to you. <a href="/bluehost-real-cost">Read our Bluehost review</a> first if you want the full picture.</p>
+</div></section>
+
+<section><div class="container">
+<h2>Five ways to lower your total</h2>
+<p class="sub">Each tip changes one cost layer. Try them in the calculator.</p>
+<div class="tw"><table>
+<thead><tr><th>What to do</th><th>Layer it changes</th><th>Watch out for</th></tr></thead>
+<tbody>
+<tr><td>Pick a term you are sure to keep</td><td class="lever">Hosting</td><td>A longer term lowers the monthly price but raises the upfront payment</td></tr>
+<tr><td>Price the renewal, not the offer</td><td class="lever">Hosting</td><td>The renewal rate applies for every year after the first term</td></tr>
+<tr><td>Skip add-ons you do not need at checkout</td><td class="lever">Security, backups</td><td>Check first what the plan already includes</td></tr>
+<tr><td>Use the plan's included SSL</td><td class="lever">Security</td><td>Confirm SSL is included for every domain</td></tr>
+<tr><td>Do not buy room for sites you will not build</td><td class="lever">Hosting</td><td>A multi-site plan only pays off if you use the sites</td></tr>
+<tr><td>Check domain renewal before you register</td><td class="lever">Domain</td><td>A free first year can renew at a much higher price</td></tr>
+<tr><td>Start with free themes and plugins</td><td class="lever">Theme and plugins</td><td>Buy premium only for a feature you need</td></tr>
+<tr><td>Add professional email only for the accounts you use</td><td class="lever">Email</td><td>Email is often billed per account</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="sec-alt"><div class="container">
+<h2>Is Bluehost the right fit for your budget?</h2>
+<p class="sub">A common first choice for WordPress sites, but not for everyone.</p>
+<div class="grid2">
+<div class="card yes"><h3>It tends to fit if you</h3><ul><li>Want a guided start for a personal or small business WordPress site</li><li>Prefer to have the essentials included rather than assemble them</li><li>Are comfortable with the renewal price once you have calculated it</li></ul></div>
+<div class="card no"><h3>Look elsewhere if you</h3><ul><li>Need the lowest possible price for many years</li><li>Want to pay month by month with no long commitment</li><li>Need full server control or managed premium WordPress</li></ul></div>
+</div>
+<div class="actions"><a class="btn" href="https://bluehost.sjv.io/c/7706622/1376228/11352" target="_blank" rel="nofollow sponsored noopener">Check Bluehost pricing</a><a class="btn alt" href="/bluehost-real-cost">Read the full review</a></div>
+<p class="disc">Affiliate link. We may earn a commission at no extra cost to you. It does not affect our scores.</p>
+</div></section>
+
+<section><div class="container"><p class="sub" style="margin:0">Related: <a href="/guide-hosting-cheap">cheap hosting price traps</a> · <a href="/guide-hosting-beginners">hosting for beginners</a> · <a href="/guide-hosting">hosting guide</a> · <a href="/bluehost-renewal-hidden-fees">Bluehost renewal and cancellation</a></p></div></section>
+
+<section class="sec-alt"><div class="container">
+<h2>Hosting cost questions</h2>
+<details><summary>How much does web hosting really cost?</summary><p>There is no single price. The total depends on the billing term, the renewal price, the domain, email, backups and any extras. Use the calculator with the numbers from the plan you are considering.</p></details><details><summary>Why is hosting advertised so cheaply?</summary><p>Providers discount the first term to attract customers. The promotional price may apply only to that term, so the renewal price matters for any site you keep.</p></details><details><summary>Is WordPress hosting more expensive?</summary><p>WordPress is free software, but a WordPress site can include hosting, a domain and optional themes, plugins, security, backups and professional help.</p></details><details><summary>Should I look at the renewal price before buying?</summary><p>Yes. It is one of the most useful numbers for estimating the cost of a site you keep for years.</p></details>
+</div></section>
 </main>
-
-<footer>
-  <div class="container">
-
-    <div class="footer-links">
-      <a href="/">Home</a>
-      <a href="/real-cost-scores">Real Cost Scores</a>
-      <a href="/guide-hosting">Hosting Guide</a>
-      <a href="/guide-hosting-beginners">Hosting for Beginners</a>
-      <a href="/guide-business-software">Business Software Guide</a>
-      <a href="/about">About</a>
-    </div>
-
-    <div>
-      © 2026 SaaSRealCost. Independent research into the real cost of software.
-    </div>
-
-  </div>
-</footer>
-
-</body>
-</html>
+<footer><div class="container">
+<p>SaaSRealCost. Independent software cost research.</p>
+<p><a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/affiliate-disclosure">Affiliate Disclosure</a></p>
+<p>Affiliate disclosure: some links on this page are affiliate links. If you buy through one, we may earn a commission at no extra cost to you. Prices and terms change, so confirm current details with the provider.</p>
+</div></footer>
+<script>
+(function(){
+var mt=document.getElementById("mt"),mm=document.getElementById("mm");
+mt.addEventListener("click",function(){var o=mm.classList.toggle("open");mt.setAttribute("aria-expanded",o)});
+document.addEventListener("click",function(e){if(!mm.contains(e.target)&&!mt.contains(e.target)){mm.classList.remove("open");mt.setAttribute("aria-expanded","false")}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){mm.classList.remove("open");mt.setAttribute("aria-expanded","false");mt.focus()}});
+var ids=["i","im","r","d","e","bk","sc","pl","y"];
+function n(id){return Number(document.getElementById(id).value)}
+function calc(){
+var cur=document.getElementById("c").value.trim()||"$",err=document.getElementById("err"),out=document.getElementById("out");
+var v=ids.map(n);
+if(v.some(function(a){return !isFinite(a)||a<0})||v[8]<1||v[8]>10||v[8]%1||v[1]%1){err.textContent="Enter amounts of 0 or more, a whole introductory term and 1 to 10 whole years.";out.style.display="none";return}
+err.textContent="";out.style.display="block";
+var y=v[8],m=y*12,a=Math.min(v[1],m);
+var parts=[["Hosting",v[0]*a+v[2]*(m-a)],["Domain renewals",v[3]*Math.max(y-1,0)],["Email",v[4]*m],["Backups",v[5]*m],["Security",v[6]*m],["Theme and plugins",v[7]*y]];
+var t=parts.reduce(function(s,p){return s+p[1]},0);
+function f(x){return cur+x.toFixed(2)}
+var body=document.getElementById("rows");body.textContent="";
+parts.forEach(function(p){var tr=document.createElement("tr");[p[0],f(p[1]),(t>0?(p[1]/t*100).toFixed(0):"0")+"%"].forEach(function(s){var td=document.createElement("td");td.textContent=s;tr.appendChild(td)});body.appendChild(tr)});
+var tips=document.getElementById("tips");tips.textContent="";var L=[];
+var big=parts.slice().sort(function(a,b){return b[1]-a[1]})[0];
+if(t>0)L.push("Your biggest cost layer is "+big[0].toLowerCase()+" ("+(big[1]/t*100).toFixed(0)+"% of the total).");
+if(v[2]>v[0]&&m>a&&v[0]>0)L.push("Your renewal rate is "+(v[2]/v[0]).toFixed(1)+" times your introductory rate, so hosting costs "+f(v[2]-v[0])+" more per month once the first term ends.");
+var ex=parts[2][1]+parts[3][1]+parts[4][1];
+if(parts[0][1]>0&&ex/parts[0][1]>0.3)L.push("Email, backups and security add "+f(ex)+", about "+(ex/parts[0][1]*100).toFixed(0)+"% of your hosting cost. Check whether a plan that includes them costs less overall.");
+if(v[3]>0)L.push("Your domain adds "+f(v[3])+" a year from year two. Check its renewal price before you register.");
+if(!L.length)L.push("Your costs are concentrated in the hosting plan. Compare its renewal price with one alternative.");
+L.forEach(function(x){var li=document.createElement("li");li.textContent=x;tips.appendChild(li)});
+document.getElementById("big").textContent=f(t)+" over "+y+(y===1?" year":" years");
+document.getElementById("txt").textContent="That is about "+f(t/m)+" per month on average, including the renewal rate. Hosting is "+(t>0?(parts[0][1]/t*100).toFixed(0):"0")+"% of the total. Taxes are not included.";
+}
+var P={blog:[3.99,36,9.99,15,0,0,0,0,3],biz:[3.99,36,9.99,15,6,2,0,60,3],shop:[6.99,36,14.99,15,6,4,5,240,3]};
+document.querySelectorAll(".presets button").forEach(function(b){b.addEventListener("click",function(){var p=P[b.getAttribute("data-p")];ids.forEach(function(id,k){document.getElementById(id).value=p[k]});calc()})});
+ids.concat(["c"]).forEach(function(id){document.getElementById(id).addEventListener("input",calc)});
+calc();
+})();
+</script>
+</body></html>
