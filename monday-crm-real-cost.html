@@ -1,1549 +1,234 @@
-<!doctype html>
-<html lang="en">
-<head>
-
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-
-<title>monday CRM Real Cost: Pricing, Growth Costs & Our Verdict | SaaSRealCost</title>
-
-<meta name="description"
-content="What does monday CRM really cost? See pricing structure, minimum users, growth costs, plan differences, extras and whether monday CRM is the right fit for your team.">
-
-<link rel="canonical" href="https://saasrealcost.com/monday-crm-real-cost">
-
-<style>
-:root{
---blue:#2864d7;
---blue-dark:#174aa8;
---navy:#172033;
---green:#198754;
---bg:#f7f9fc;
---muted:#667289;
---border:#e2e7ef;
---white:#fff
-}
-
-*{box-sizing:border-box}
-
-html{scroll-behavior:smooth}
-
-body{
-margin:0;
-font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-background:var(--bg);
-color:var(--navy);
-line-height:1.65
-}
-
-a{
-color:inherit;
-text-decoration:none
-}
-
-.container{
-width:min(1160px,92%);
-margin:auto
-}
-
-header{
-background:rgba(255,255,255,.97);
-border-bottom:1px solid var(--border);
-position:sticky;
-top:0;
-z-index:20;
-backdrop-filter:blur(10px)
-}
-
-.nav{
-min-height:72px;
-display:flex;
-align-items:center;
-justify-content:space-between;
-gap:20px
-}
-
-.logo{
-font-size:1.25rem;
-font-weight:800
-}
-
-.logo span{
-color:var(--blue)
-}
-
-nav{
-display:flex;
-gap:20px;
-font-size:.93rem;
-font-weight:700;
-color:#536078
-}
-
-nav a:hover{
-color:var(--blue)
-}
-
-.hero{
-padding:82px 0 62px;
-background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)
-}
-
-.hero-grid{
-display:grid;
-grid-template-columns:1.1fr .9fr;
-gap:50px;
-align-items:center
-}
-
-.eyebrow,
-.kicker{
-display:inline-block;
-color:var(--blue);
-font-size:.78rem;
-font-weight:900;
-letter-spacing:.7px;
-text-transform:uppercase;
-margin-bottom:14px
-}
-
-h1{
-font-size:clamp(2.45rem,5vw,4.2rem);
-line-height:1.05;
-letter-spacing:-2.4px;
-margin:0 0 22px
-}
-
-h2{
-font-size:clamp(1.9rem,3.5vw,2.8rem);
-line-height:1.12;
-letter-spacing:-1px;
-margin:0 0 14px
-}
-
-h3{
-margin:0 0 9px
-}
-
-.lead{
-font-size:1.15rem;
-color:#59657a;
-max-width:760px
-}
-
-.buttons{
-display:flex;
-flex-wrap:wrap;
-gap:12px;
-margin-top:26px
-}
-
-.btn{
-display:inline-flex;
-align-items:center;
-justify-content:center;
-min-height:46px;
-padding:0 19px;
-border-radius:10px;
-font-weight:800
-}
-
-.primary{
-background:var(--blue);
-color:#fff;
-box-shadow:0 8px 22px rgba(40,100,215,.18)
-}
-
-.secondary{
-background:#fff;
-border:1px solid #d8dfe9
-}
-
-.card{
-background:#fff;
-border:1px solid var(--border);
-border-radius:18px;
-padding:28px;
-box-shadow:0 10px 32px rgba(30,45,70,.05)
-}
-
-section{
-padding:72px 0
-}
-
-.section-head{
-max-width:800px;
-margin-bottom:32px
-}
-
-.muted{
-color:var(--muted)
-}
-
-.grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:18px
-}
-
-.decision-grid{
-display:grid;
-grid-template-columns:repeat(2,1fr);
-gap:18px
-}
-
-.decision-card{
-background:#fff;
-border:1px solid var(--border);
-border-radius:16px;
-padding:24px
-}
-
-.decision-card ul{
-margin-bottom:0
-}
-
-.dark{
-background:var(--navy);
-color:#fff
-}
-
-.dark .muted{
-color:#b9c4d5
-}
-
-.price-box{
-background:#fff;
-border:1px solid var(--border);
-border-radius:16px;
-padding:22px
-}
-
-.price-list{
-display:grid;
-gap:10px;
-margin-top:15px
-}
-
-.price-row{
-display:flex;
-justify-content:space-between;
-gap:15px;
-padding:12px 0;
-border-bottom:1px solid #e5eaf1
-}
-
-.price-row:last-child{
-border:0
-}
-
-.notice{
-padding:18px 20px;
-background:#edf3ff;
-border-left:4px solid var(--blue);
-border-radius:8px;
-color:#40506b
-}
-
-.factor-grid{
-display:grid;
-grid-template-columns:repeat(5,1fr);
-gap:14px
-}
-
-.factor{
-background:#fff;
-border:1px solid var(--border);
-border-radius:14px;
-padding:18px
-}
-
-.factor strong{
-display:block;
-margin-bottom:7px
-}
-
-.score-box{
-display:inline-flex;
-flex-direction:column;
-padding:18px 22px;
-background:var(--navy);
-color:#fff;
-border-radius:14px;
-margin:22px 0 8px
-}
-
-.score-box small{
-color:#aeb9cc;
-text-transform:uppercase;
-font-weight:800;
-font-size:.7rem;
-letter-spacing:.6px
-}
-
-.score-box strong{
-font-size:2rem;
-line-height:1.2
-}
-
-.growth-grid{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:18px
-}
-
-.growth-card{
-background:#fff;
-border:1px solid var(--border);
-border-radius:16px;
-padding:24px
-}
-
-.verdict{
-background:#eef8f2;
-border:1px solid #d4eadc;
-border-radius:16px;
-padding:28px
-}
-
-.related-links{
-display:grid;
-gap:12px;
-margin-top:22px
-}
-
-.related-links a{
-color:var(--blue);
-font-weight:800
-}
-
-.related-links a:hover{
-text-decoration:underline
-}
-
-.table-wrapper{
-overflow:auto;
-border:1px solid var(--border);
-border-radius:14px;
-background:#fff
-}
-
-table{
-width:100%;
-border-collapse:collapse;
-min-width:650px
-}
-
-th,
-td{
-padding:15px 17px;
-text-align:left;
-border-bottom:1px solid var(--border)
-}
-
-th{
-background:#f4f7fb;
-font-size:.78rem;
-text-transform:uppercase;
-letter-spacing:.5px
-}
-
-tr:last-child td{
-border-bottom:0
-}
-
-.small{
-font-size:.82rem
-}
-
-.footer{
-background:#111927;
-color:#aeb9cc;
-padding:34px 0;
-font-size:.86rem
-}
-
-.footer a{
-color:#e0e7f0
-}
-
-.footer a:hover{
-text-decoration:underline
-}
-
-@media(max-width:900px){
-
-.hero-grid,
-.grid,
-.growth-grid{
-grid-template-columns:1fr 1fr
-}
-
-.factor-grid{
-grid-template-columns:repeat(2,1fr)
-}
-
-}
-
-@media(max-width:620px){
-
-nav{
-display:none
-}
-
-.hero{
-padding:60px 0 45px
-}
-
-.grid,
-.growth-grid,
-.factor-grid,
-.decision-grid{
-grid-template-columns:1fr
-}
-
-section{
-padding:58px 0
-}
-
-h1{
-letter-spacing:-1.5px
-}
-
-.price-row{
-flex-direction:column;
-gap:3px
-}
-
-}
-</style>
-
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>monday CRM Pricing: How Minimum Seats Change Your Real Cost | SaaSRealCost</title>
+<meta name="description" content="monday CRM Real Cost Score 8.0/10. See how the minimum seat rule affects small teams, calculate Basic, Standard and Pro cost for your team size, and who monday CRM suits." />
+<link rel="canonical" href="https://saasrealcost.com/monday-crm-real-cost" />
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="monday CRM Pricing: How Minimum Seats Change Your Real Cost" />
+<meta property="og:description" content="monday CRM Real Cost Score 8.0/10. See how the minimum seat rule affects small teams, calculate Basic, Standard and Pro cost for your team size, and who monday CRM suits." />
+<meta property="og:url" content="https://saasrealcost.com/monday-crm-real-cost" />
 <script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Article",
-  "headline":"monday CRM Real Cost: Pricing, Growth Costs & Our Verdict",
-  "description":"An independent SaaSRealCost assessment of monday CRM pricing, growth costs, plan differences, extras and buyer fit.",
-  "publisher":{
-    "@type":"Organization",
-    "name":"SaaSRealCost"
-  },
-  "mainEntityOfPage":{
-    "@type":"WebPage",
-    "@id":"https://saasrealcost.com/monday-crm-real-cost"
-  }
-}
+{"@context":"https://schema.org","@graph":[
+{"@type":"Organization","@id":"https://saasrealcost.com/#org","name":"SaaSRealCost","url":"https://saasrealcost.com/"},
+{"@type":"Article","headline":"monday CRM Pricing: How Minimum Seats Change Your Real Cost","description":"monday CRM Real Cost Score 8.0/10. See how the minimum seat rule affects small teams, calculate Basic, Standard and Pro cost for your team size, and who monday CRM suits.","author":{"@id":"https://saasrealcost.com/#org"},"publisher":{"@id":"https://saasrealcost.com/#org"},"mainEntityOfPage":"https://saasrealcost.com/monday-crm-real-cost"},
+{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://saasrealcost.com/"},{"@type":"ListItem","position":2,"name":"CRM Real Cost Scores","item":"https://saasrealcost.com/real-cost-scores"},{"@type":"ListItem","position":3,"name":"monday CRM real cost","item":"https://saasrealcost.com/monday-crm-real-cost"}]},
+{"@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "Is monday CRM worth the cost?", "acceptedAnswer": {"@type": "Answer", "text": "It is a strong option for growing teams that value flexible workflows and want CRM connected to a broader work-management environment. It is a weaker fit for very small teams that want the lowest possible bill."}},{"@type": "Question", "name": "What is the minimum seat requirement?", "acceptedAnswer": {"@type": "Answer", "text": "monday plans can require a minimum number of seats, so a very small team may pay for more seats than it uses. Check the current minimum on the pricing page and use the calculator to see the effect."}},{"@type": "Question", "name": "When does monday CRM get more expensive?", "acceptedAnswer": {"@type": "Answer", "text": "When you add users, when you need automation, reporting or customisation that sit on higher plans, and when you move to a custom-priced plan."}},{"@type": "Question", "name": "Do I pay for unused seats?", "acceptedAnswer": {"@type": "Answer", "text": "Paid seats are billed whether or not each person is active, so review who needs CRM access before you add users."}},{"@type": "Question", "name": "Is annual billing cheaper?", "acceptedAnswer": {"@type": "Answer", "text": "monday lists lower per-seat prices when billed annually and higher prices for monthly billing. Annual billing is paid upfront, so check the cancellation terms first."}}]}
+]}
 </script>
-
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#fff;color:#172033;font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+a{color:#2563eb}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #93b4f5;outline-offset:2px}
+.container{width:min(1080px,calc(100% - 32px));margin:0 auto}
+.site-header{border-bottom:1px solid #e5e7eb;background:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;min-height:70px;position:relative}
+.brand{color:#172033;text-decoration:none;font-size:21px;font-weight:800;letter-spacing:-.6px}.brand span{color:#2563eb}
+.menu-toggle{background:#172033;color:#fff;border:0;border-radius:8px;padding:10px 16px;font:600 14px Arial,sans-serif;cursor:pointer}
+.main-menu{display:none;position:absolute;top:calc(100% - 1px);right:0;z-index:50;min-width:250px;padding:10px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.1)}
+.main-menu.open{display:block}
+.main-menu a{display:block;padding:10px 12px;color:#172033;text-decoration:none;font-size:14px;border-radius:6px}.main-menu a:hover{background:#eff6ff;color:#2563eb}
+.hero{padding:60px 0 52px;border-bottom:1px solid #eef0f3}
+.crumbs{font-size:13px;color:#64748b;margin-bottom:14px}.crumbs a{color:#64748b}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(240px,.7fr);gap:48px;align-items:center}
+h1{margin:0 0 18px;font-size:clamp(33px,5vw,50px);line-height:1.1;letter-spacing:-1.5px}
+.hero p{margin:0 0 14px;color:#4b5563;font-size:18px;max-width:720px}
+.byline{font-size:14px;color:#64748b}
+.btn{display:inline-block;background:#2563eb;color:#fff;text-decoration:none;border-radius:9px;padding:14px 24px;font-weight:700;font-size:16px;border:1px solid #2563eb}
+.btn:hover{background:#1d4ed8;color:#fff}
+.btn.alt{background:#fff;color:#2563eb}.btn.alt:hover{background:#eff6ff;color:#1d4ed8}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0 10px}
+.disc{font-size:13px;color:#64748b;margin:0}
+.score{background:#f8fafc;border:1px solid #e5e7eb;border-radius:14px;padding:26px;text-align:center}
+.score b{display:block;font-size:54px;line-height:1;color:#2563eb;letter-spacing:-2px}
+.score span{color:#64748b;font-size:14px}
+.score a{display:block;margin-top:10px;font-size:14px}
+section{padding:56px 0}
+.alt{background:#f8fafc}
+h2{margin:0 0 10px;font-size:clamp(26px,4vw,34px);line-height:1.2;letter-spacing:-.7px}
+h3{margin:0 0 8px;font-size:19px}
+.sub{margin:0 0 26px;color:#4b5563;font-size:17px;max-width:760px}
+.grid2,.grid3{display:grid;gap:18px}
+.grid2{grid-template-columns:repeat(2,1fr)}.grid3{grid-template-columns:repeat(3,1fr)}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:24px}
+.card p{margin:0;color:#4b5563}
+.card.yes{border-top:3px solid #2563eb}.card.no{border-top:3px solid #94a3b8}
+.card ul{margin:10px 0 0;padding-left:20px;color:#4b5563}
+.steps{display:grid;gap:14px;padding:0;margin:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:18px 20px 18px 66px}
+.steps li::before{content:counter(s);position:absolute;left:20px;top:18px;width:34px;height:34px;border-radius:50%;background:#eff6ff;color:#2563eb;font-weight:800;text-align:center;line-height:34px}
+.steps b{display:block}.steps span{color:#4b5563;font-size:15px}
+.tw{overflow-x:auto;background:#fff;border:1px solid #e2e8f0;border-radius:12px}
+table{width:100%;border-collapse:collapse;min-width:620px}
+th,td{padding:15px 17px;text-align:left;border-bottom:1px solid #e5e7eb;font-size:15px;color:#374151;vertical-align:top}
+th{background:#f8fafc;color:#172033}tr:last-child td{border-bottom:0}td:first-child{font-weight:700;color:#172033}
+.calc{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:26px}
+.fields{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.f label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
+.f input{width:100%;border:1px solid #ccd3de;border-radius:8px;padding:10px 11px;font-size:15px;color:#172033}
+.err{color:#b42318;font-size:14px;min-height:1.2em;margin:10px 0 0}
+.out{margin-top:16px;padding:20px;background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px}
+.out .big{font-size:28px;font-weight:800;margin:0 0 4px}
+.out p{margin:0;color:#4b5563;font-size:15px}
+.tot{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.tot div{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px}.tot strong{display:block;font-size:19px}.tot span{font-size:13px;color:#64748b}
+.cta{background:#eff6ff;border:1px solid #bfdbfe;border-radius:16px;padding:40px;text-align:center}
+.cta p{max-width:660px;margin:0 auto 22px;color:#4b5563;font-size:17px}
+.cta .actions{justify-content:center}
+.checks{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.checks li{position:relative;background:#fff;border:1px solid #e2e8f0;border-radius:9px;padding:14px 16px 14px 44px}
+.checks li::before{content:"✓";position:absolute;left:16px;color:#2563eb;font-weight:800}
+.links{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.links a{display:block;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:16px;text-decoration:none;color:#172033;font-weight:700}.links a:hover{border-color:#bfdbfe;background:#eff6ff;color:#2563eb}
+.links span{display:block;font-weight:400;font-size:14px;color:#64748b;margin-top:3px}
+details{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:15px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:#4b5563;font-size:15px}
+.banner{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:18px}.banner img{display:block;width:100%;height:auto;border-radius:9px}
+footer{border-top:1px solid #e5e7eb;padding:34px 0;font-size:13px;color:#64748b}
+footer a{color:#4b5563;text-decoration:none}footer p{margin:0 0 8px}
+@media(max-width:860px){.hero-grid,.grid2,.grid3,.fields,.links,.tot{grid-template-columns:1fr}.hero{padding:40px 0 36px}section{padding:42px 0}.cta{padding:28px 20px}.btn{width:100%;text-align:center}.main-menu{left:0;min-width:0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.rate{font-weight:800;color:#2563eb;white-space:nowrap}.sum td{font-weight:800;background:#f8fafc}table{min-width:760px}.sec-alt{background:#f8fafc}.rate{font-weight:800;color:#2563eb;white-space:nowrap}table{min-width:620px}.presets{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px}.presets button{border:1px solid #bfdbfe;background:#eff6ff;color:#1d4ed8;border-radius:999px;padding:9px 16px;font:700 14px Arial,sans-serif;cursor:pointer}.presets button:hover{background:#dbeafe}</style>
 </head>
-
 <body>
-
-<header>
-
-<div class="container nav">
-
-<a class="logo" href="/">
-SaaS <span>Real Cost</span>
-</a>
-
-<nav>
-
-<a href="/real-cost-scores.html">
-Real Cost Scores
-</a>
-
-<a href="/guide-crm.html">
-CRM Guide
-</a>
-
-<a href="/crm-real-cost-scenarios">
-CRM Scenarios
-</a>
-
-<a href="/real-cost-report">
-Live Pricing
-</a>
-
-<a href="/about.html">
-About
-</a>
-
-</nav>
-
-</div>
-
-</header>
-
-
+<header class="site-header"><div class="container bar">
+<a class="brand" href="/">SaaS<span>RealCost</span></a>
+<button class="menu-toggle" id="mt" type="button" aria-expanded="false" aria-controls="mm">☰ Menu</button>
+<nav id="mm" class="main-menu" aria-label="Main menu">
+<a href="/">Home</a><a href="/real-cost-scores">Real Cost Scores</a><a href="/real-cost-scores-crm">CRM Scores</a><a href="/guide-crm">CRM Guide</a><a href="/crm-cost-by-team-size">CRM Cost by Team Size</a><a href="/crm-real-cost-scenarios">CRM Scenarios</a><a href="/monday-cancellation-hidden-fees">monday Cancellation</a><a href="/about">About</a>
+</nav></div></header>
 <main>
-
-
-<!-- HERO -->
-
-<section class="hero">
-
-<div class="container">
-
-<span class="eyebrow">
-CRM REAL COST RESEARCH
-</span>
-
-<h1>
-monday CRM Real Cost
-</h1>
-
-<p class="lead">
-monday CRM combines CRM features with flexible workflows and the wider
-monday work-management environment. Its real cost depends on team size,
-plan limits and how much advanced functionality your business needs.
-</p>
-
-<div class="score-box">
-
-<small>
-SaaSREALCOST EDITORIAL SCORE™
-</small>
-
-<strong>
-8.0 / 10
-</strong>
-
-</div>
-
-<div class="buttons">
-
-<a
-class="btn primary"
-href="https://monday.com/crm/pricing"
-target="_blank"
-rel="noopener"
->
-Check current monday CRM pricing →
-</a>
-
-<a
-class="btn secondary"
-href="/real-cost-scores.html"
->
-Compare CRM Scores
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- QUICK DECISION -->
-
-<section>
-
-<div class="container">
-
-<div class="section-head">
-
-<span class="kicker">
-QUICK DECISION
-</span>
-
-<h2>
-Is monday CRM a good fit?
-</h2>
-
-<p class="muted">
-The strongest reason to choose monday CRM is not simply its starting price.
-It is the combination of CRM functionality, flexible workflows and the
-broader monday ecosystem.
-</p>
-
-</div>
-
-
-<div class="decision-grid">
-
-<div class="decision-card">
-
-<h3>
-Best for
-</h3>
-
-<ul>
-
-<li>
-Teams that want CRM and work management in one environment
-</li>
-
-<li>
-Businesses that value flexible workflows
-</li>
-
-<li>
-Teams that want to customize processes around their sales operation
-</li>
-
-<li>
-Organizations already using monday products
-</li>
-
-<li>
-Businesses willing to compare plan limits rather than choosing on price alone
-</li>
-
-</ul>
-
-</div>
-
-
-<div class="decision-card">
-
-<h3>
-Not ideal for
-</h3>
-
-<ul>
-
-<li>
-Very small teams that want the absolute lowest possible total bill
-</li>
-
-<li>
-Businesses that need highly specialized enterprise CRM functionality
-</li>
-
-<li>
-Teams that do not want to manage plan and seat requirements
-</li>
-
-<li>
-Buyers who prefer a simple per-user price with minimal feature differences
-</li>
-
-</ul>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- PRICING -->
-
-<section style="background:#f0f4fa">
-
-<div class="container">
-
-<div class="section-head">
-
-<span class="kicker">
-PRICING STRUCTURE
-</span>
-
-<h2>
-What does monday CRM cost?
-</h2>
-
-<p class="muted">
-monday's CRM pricing is structured around plans and users. The exact amount
-you pay depends on the plan, billing cycle, team size and any applicable
-taxes or commercial terms.
-</p>
-
-</div>
-
-
-<div class="price-box">
-
-<div class="price-row">
-
-<span>
-Basic
-</span>
-
-<strong>
-From $12/seat/month annually
-</strong>
-
-</div>
-
-
-<div class="price-row">
-
-<span>
-Standard
-</span>
-
-<strong>
-From $17/seat/month annually
-</strong>
-
-</div>
-
-
-<div class="price-row">
-
-<span>
-Pro
-</span>
-
-<strong>
-From $28/seat/month annually
-</strong>
-
-</div>
-
-
-<div class="price-row">
-
-<span>
-Ultimate
-</span>
-
-<strong>
-Custom pricing
-</strong>
-
-</div>
-
-
-<div class="price-row">
-
-<span>
-Billing
-</span>
-
-<strong>
-Monthly or annual options
-</strong>
-
-</div>
-
-
-<div class="price-row">
-
-<span>
-Minimum team size
-</span>
-
-<strong>
-Plans can start from 3 users
-</strong>
-
-</div>
-
-
-<div class="price-row">
-
-<span>
-Larger teams
-</span>
-
-<strong>
-Volume pricing may be available
-</strong>
-
-</div>
-
-
-<div class="price-row">
-
-<span>
-Taxes
-</span>
-
-<strong>
-May be additional depending on location
-</strong>
-
-</div>
-
-</div>
-
-
-<p class="small muted" style="margin-top:15px;">
-Pricing and plan structures can change. Verify the current monday CRM
-pricing, taxes, billing terms and plan limits before committing.
-</p>
-
-</div>
-
-</section>
-
-
-<!-- REAL COST -->
-
-<section>
-
-<div class="container">
-
-<div class="section-head">
-
-<span class="kicker">
-REAL COST
-</span>
-
-<h2>
-The advertised price is only part of the calculation
-</h2>
-
-</div>
-
-
-<div class="grid">
-
-<div class="card">
-
-<h3>
-Team size
-</h3>
-
-<p class="muted">
-A price stated per seat does not automatically equal your minimum monthly
-bill. Small teams should check how monday applies minimum user requirements.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<h3>
-Plan limits
-</h3>
-
-<p class="muted">
-Moving from one plan to another can become necessary when your sales process
-needs more automation, reporting, customization or other advanced features.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<h3>
-Long-term growth
-</h3>
-
-<p class="muted">
-The right comparison is what your CRM costs when your team is larger and
-your sales operation is more complex—not only what it costs on day one.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- GROWTH -->
-
-<section style="background:#f0f4fa">
-
-<div class="container">
-
-<div class="section-head">
-
-<span class="kicker">
-GROWTH TEST
-</span>
-
-<h2>
-What happens as your team grows?
-</h2>
-
-<p class="muted">
-A CRM can look inexpensive at a small scale and become materially more
-expensive once more people need access or advanced features become necessary.
-</p>
-
-</div>
-
-
-<div class="growth-grid">
-
-<div class="growth-card">
-
-<h3>
-Small team
-</h3>
-
-<p>
-For a small sales team, the main question is whether the minimum user
-requirement makes the starting plan economical for your actual team size.
-</p>
-
-</div>
-
-
-<div class="growth-card">
-
-<h3>
-Growing team
-</h3>
-
-<p>
-As more salespeople, managers or other users need access, the number of
-paid seats becomes a more important part of the total CRM cost.
-</p>
-
-</div>
-
-
-<div class="growth-card">
-
-<h3>
-Scaling operation
-</h3>
-
-<p>
-At larger scale, the decision becomes less about the entry price and more
-about whether the higher plan provides enough productivity and reporting
-value to justify the additional cost.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- PLAN DECISION -->
-
-<section>
-
-<div class="container">
-
-<div class="section-head">
-
-<span class="kicker">
-PLAN DECISION
-</span>
-
-<h2>
-Which monday CRM level makes sense?
-</h2>
-
-</div>
-
-
-<div class="decision-grid">
-
-<div class="decision-card">
-
-<h3>
-Basic may be enough if...
-</h3>
-
-<ul>
-
-<li>
-Your CRM requirements are relatively straightforward
-</li>
-
-<li>
-You need core CRM organization rather than advanced automation
-</li>
-
-<li>
-You want to keep the initial plan cost lower
-</li>
-
-</ul>
-
-</div>
-
-
-<div class="decision-card">
-
-<h3>
-Standard becomes more relevant if...
-</h3>
-
-<ul>
-
-<li>
-Your sales workflow needs more capability
-</li>
-
-<li>
-Your team needs additional collaboration and automation features
-</li>
-
-<li>
-You are moving beyond basic CRM organization
-</li>
-
-</ul>
-
-</div>
-
-
-<div class="decision-card">
-
-<h3>
-Pro becomes more relevant if...
-</h3>
-
-<ul>
-
-<li>
-Advanced CRM functionality becomes important
-</li>
-
-<li>
-Your sales operation needs more sophisticated workflows
-</li>
-
-<li>
-The additional productivity value outweighs the higher subscription cost
-</li>
-
-</ul>
-
-</div>
-
-
-<div class="decision-card">
-
-<h3>
-Ultimate may make sense if...
-</h3>
-
-<ul>
-
-<li>
-Your organization has more complex requirements
-</li>
-
-<li>
-Enterprise-level controls or capabilities are important
-</li>
-
-<li>
-You need a commercial plan tailored to your organization
-</li>
-
-</ul>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- FIVE FACTORS -->
-
-<section style="background:#f0f4fa">
-
-<div class="container">
-
-<div class="section-head">
-
-<span class="kicker">
-THE FIVE FACTORS
-</span>
-
-<h2>
-Why monday CRM scores 8.0/10
-</h2>
-
-<p class="muted">
-SaaSRealCost evaluates providers using five equally weighted factors.
-</p>
-
-</div>
-
-
-<div class="factor-grid">
-
-<div class="factor">
-
-<strong>
-Price — 8/10
-</strong>
-
-<span class="muted small">
-Entry pricing can be attractive, but minimum-user requirements affect the
-real starting cost for small teams.
-</span>
-
-</div>
-
-
-<div class="factor">
-
-<strong>
-Growth Cost — 8/10
-</strong>
-
-<span class="muted small">
-Multiple plans provide room to grow, although advanced requirements can
-push a team toward more expensive tiers.
-</span>
-
-</div>
-
-
-<div class="factor">
-
-<strong>
-Hidden Extras — 7/10
-</strong>
-
-<span class="muted small">
-The main cost risks are plan limits, seat requirements and higher-tier
-features rather than unexpected mystery charges.
-</span>
-
-</div>
-
-
-<div class="factor">
-
-<strong>
-Transparency — 8/10
-</strong>
-
-<span class="muted small">
-Pricing is published, but buyers need to consider team size, feature limits,
-billing cycle and taxes.
-</span>
-
-</div>
-
-
-<div class="factor">
-
-<strong>
-Ease of Exit — 9/10
-</strong>
-
-<span class="muted small">
-Cancellation terms should be checked before commitment, particularly for
-annual subscriptions.
-</span>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- WHAT WE LIKE -->
-
-<section>
-
-<div class="container">
-
-<div class="section-head">
-
-<span class="kicker">
-BUYER VIEW
-</span>
-
-<h2>
-What we like about monday CRM
-</h2>
-
-</div>
-
-
-<div class="grid">
-
-<div class="card">
-
-<h3>
-Flexible workflows
-</h3>
-
-<p class="muted">
-monday CRM can appeal to businesses that want their sales process to fit
-their workflow instead of forcing the entire organization into a rigid CRM
-structure.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<h3>
-Broader ecosystem
-</h3>
-
-<p class="muted">
-For organizations already using monday products, having CRM functionality
-within the same broader environment can reduce the need to manage completely
-separate systems.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<h3>
-Room to scale
-</h3>
-
-<p class="muted">
-The multiple plan structure gives teams a path from simpler CRM use toward
-more advanced requirements.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- WATCH CAREFULLY -->
-
-<section style="background:#f0f4fa">
-
-<div class="container">
-
-<div class="section-head">
-
-<span class="kicker">
-WATCH CAREFULLY
-</span>
-
-<h2>
-Where the real cost can increase
-</h2>
-
-</div>
-
-
-<div class="grid">
-
-<div class="card">
-
-<h3>
-Minimum users
-</h3>
-
-<p class="muted">
-If your team is very small, a minimum-user requirement can make the actual
-bill higher than a simple per-seat calculation suggests.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<h3>
-Advanced requirements
-</h3>
-
-<p class="muted">
-A team can start comfortably on a lower plan and later need a more expensive
-tier when reporting, automation or other advanced requirements become
-important.
-</p>
-
-</div>
-
-
-<div class="card">
-
-<h3>
-Unused seats
-</h3>
-
-<p class="muted">
-Paying for seats that are not actively needed reduces the value of the
-subscription. Review who genuinely needs CRM access before adding users.
-</p>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- VERDICT -->
-
-<section>
-
-<div class="container">
-
-<div class="verdict">
-
-<span class="kicker">
-OUR VERDICT
-</span>
-
-<h2>
-monday CRM is a strong option when flexibility matters
-</h2>
-
-<p>
-monday CRM makes the most sense for teams that value flexible workflows and
-want CRM functionality connected to a broader work-management environment.
-</p>
-
-<p>
-Its <strong>8.0/10 Real Cost Score</strong> reflects a good balance between
-pricing, scalability and functionality, while recognizing that minimum
-users, plan limits and upgrades can affect the real cost.
-</p>
-
-<p>
-<strong>
-Best overall fit:
-</strong>
-Growing teams that value flexibility and want their CRM to work alongside
-broader business workflows.
-</p>
-
-<p>
-<strong>
-Not the strongest fit:
-</strong>
-Very small teams looking only for the lowest possible CRM bill or buyers
-who want a highly specialized CRM with minimal configuration decisions.
-</p>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- ALTERNATIVES -->
-
-<section style="background:#f0f4fa">
-
-<div class="container">
-
-<div class="section-head">
-
-<span class="kicker">
-COMPARE
-</span>
-
-<h2>
-Consider another CRM if...
-</h2>
-
-<p class="muted">
-The best CRM depends on how your team works, not simply on the headline
-subscription price.
-</p>
-
-</div>
-
-
-<div class="grid">
-
-<div class="card">
-
-<h3>
-Consider Pipedrive
-</h3>
-
-<p class="muted">
-If your priority is a focused sales CRM with a strong pipeline-oriented
-workflow.
-</p>
-
-<a
-href="/pipedrive-real-cost.html"
-style="color:var(--blue);font-weight:800"
->
-See Pipedrive Real Cost →
-</a>
-
-</div>
-
-
-<div class="card">
-
-<h3>
-Consider Zoho CRM
-</h3>
-
-<p class="muted">
-If you want a broad CRM platform and are willing to compare a larger range
-of features and plan levels.
-</p>
-
-<a
-href="/zoho-crm-real-cost.html"
-style="color:var(--blue);font-weight:800"
->
-See Zoho CRM Real Cost →
-</a>
-
-</div>
-
-
-<div class="card">
-
-<h3>
-Compare all CRM scores
-</h3>
-
-<p class="muted">
-See how monday CRM compares with the other CRM providers evaluated by
-SaaSRealCost.
-</p>
-
-<a
-href="/real-cost-scores.html"
-style="color:var(--blue);font-weight:800"
->
-Compare CRM Real Cost Scores →
-</a>
-
-</div>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- DEEPER RESEARCH -->
-
-<section>
-
-<div class="container card">
-
-<span class="kicker">
-DEEPER RESEARCH
-</span>
-
-<h2>
-Understand the cost before you commit
-</h2>
-
-<p class="muted">
-Our CRM research looks beyond the advertised subscription price and
-examines what happens as teams grow and requirements change.
-</p>
-
-<div class="related-links">
-
-<a href="/crm-real-cost-scenarios">
-Explore CRM Real Cost Scenarios →
-</a>
-
-<a href="/real-cost-methodology-v2">
-Read the Real Cost Score methodology →
-</a>
-
-<a href="/pricing-change-log">
-View the SaaS Pricing Change Log →
-</a>
-
-<a href="/real-cost-report">
-Check current SaaS pricing and estimated long-term costs →
-</a>
-
-</div>
-
-</div>
-
-</section>
-
-
-<!-- EDITORIAL NOTE -->
-
-<section>
-
-<div class="container">
-
-<div class="notice">
-
-<strong>
-Editorial note:
-</strong>
-
-This is a SaaSRealCost editorial assessment using five equally weighted
-factors. It is independent and is not supplied, approved or endorsed by
-monday.com.
-
-<br><br>
-
-<span class="small">
-Pricing, plans, limits, taxes, discounts and cancellation terms can change.
-Always verify the provider's current information before committing.
-</span>
-
-</div>
-
-</div>
-
-</section>
-
-
+<div class="hero"><div class="container hero-grid">
+<div>
+<div class="crumbs"><a href="/">Home</a> / <a href="/real-cost-scores">CRM Real Cost Scores</a> / monday CRM</div>
+<h1>monday CRM pricing: how minimum seats change your real cost</h1>
+<p>monday CRM combines CRM features with flexible workflows. Its real cost depends on team size, the minimum seat rule, plan limits and how much advanced functionality you need.</p>
+<div class="actions"><a class="btn" href="#calculator">Calculate my cost</a><a class="btn alt" href="https://monday.com/crm/pricing" target="_blank" rel="nofollow noopener">Official monday CRM pricing</a></div>
+<p class="byline" style="margin-top:12px">By the SaaSRealCost research team. <a href="/real-cost-methodology-v2">How we research</a></p>
+</div>
+<div class="score"><span>Real Cost Score</span><b>8.0</b><span>out of 10</span><a href="/real-cost-methodology-v2">How this score works</a></div>
+</div></div>
+
+<section><div class="container">
+<h2>Is monday CRM a good fit?</h2>
+<div class="grid2">
+<div class="card yes"><h3>Choose monday CRM if you want</h3><ul><li>CRM and work management in one environment</li><li>Flexible workflows built around your sales process</li><li>To stay in the monday ecosystem you already use</li><li>A path from simple CRM use to advanced needs</li></ul></div>
+<div class="card no"><h3>Think twice if</h3><ul><li>Your team is very small and you want the lowest bill</li><li>You need highly specialised enterprise CRM features</li><li>You prefer one simple per-user price</li><li>You do not want to manage plan and seat requirements</li></ul></div>
+</div>
+</div></section>
+
+<section class="sec-alt" id="calculator"><div class="container">
+<h2>What does monday CRM cost your team?</h2>
+<p class="sub">Enter the monthly price per seat for each plan and the minimum number of seats, both from the pricing page. The calculator bills at least the minimum, so you can see what a small team really pays. The starting values are an example only.</p>
+<div class="calc">
+<div class="presets" role="group" aria-label="Team size"><button type="button" data-s="2">2 people</button><button type="button" data-s="5">5 people</button><button type="button" data-s="15">15 people</button></div>
+<div class="fields">
+<div class="f"><label for="s">People who need access</label><input id="s" type="number" min="1" max="10000" step="1" value="2"></div>
+<div class="f"><label for="m">Minimum seats billed</label><input id="m" type="number" min="1" max="1000" step="1" value="3"></div>
+<div class="f"><label for="a">Basic, per seat per month</label><input id="a" type="number" min="0" step="0.01" value="12"></div>
+<div class="f"><label for="b">Standard, per seat per month</label><input id="b" type="number" min="0" step="0.01" value="17"></div>
+<div class="f"><label for="d">Pro, per seat per month</label><input id="d" type="number" min="0" step="0.01" value="28"></div>
+<div class="f"><label for="y">Years to project</label><input id="y" type="number" min="1" max="10" step="1" value="3"></div>
+<div class="f"><label for="c">Currency symbol</label><input id="c" type="text" maxlength="4" value="$"></div>
+</div>
+<p class="err" id="err" role="alert"></p>
+<div class="out" id="out" aria-live="polite">
+<p class="big" id="big"></p><p id="txt"></p>
+<div class="tw" style="margin-top:14px"><table><thead><tr><th>Plan</th><th>Per month</th><th>Per year</th><th id="hy">Over the period</th></tr></thead><tbody id="rows"></tbody></table></div>
+</div>
+</div>
+<div class="actions"><a class="btn" href="https://monday.com/crm/pricing" target="_blank" rel="nofollow noopener">Check current monday CRM pricing</a><a class="btn alt" href="/crm-cost-by-team-size">See CRM cost by team size</a></div>
+</div></section>
+
+<section><div class="container">
+<h2>Where the real cost can rise</h2>
+<div class="tw"><table>
+<thead><tr><th>Driver</th><th>Why it matters</th></tr></thead>
+<tbody>
+<tr><td>Minimum seats</td><td>A very small team can pay for more seats than it uses</td></tr>
+<tr><td>Plan limits</td><td>Automation, reporting and customisation sit on higher plans</td></tr>
+<tr><td>Unused seats</td><td>Paid seats are billed whether or not each person is active</td></tr>
+<tr><td>Custom pricing</td><td>The top plan is priced to your organisation, so the cost is not published</td></tr>
+<tr><td>Billing and taxes</td><td>Annual billing lowers the price but is paid upfront, and taxes may be added</td></tr>
+</tbody></table></div>
+<p class="sub" style="margin-top:14px">Check current plans and prices on <a href="https://monday.com/crm/pricing" target="_blank" rel="nofollow noopener">monday's pricing page</a>. We do not print prices here because they change.</p>
+</div></section>
+
+<section class="sec-alt"><div class="container">
+<h2>Which monday CRM level makes sense?</h2>
+<div class="tw"><table>
+<thead><tr><th>Plan</th><th>Makes sense if</th></tr></thead>
+<tbody>
+<tr><td>Basic</td><td>Your needs are straightforward and you want core CRM organisation at a lower plan cost</td></tr>
+<tr><td>Standard</td><td>Your workflow needs more capability, collaboration and automation</td></tr>
+<tr><td>Pro</td><td>Advanced CRM functionality and more sophisticated workflows are important</td></tr>
+<tr><td>Ultimate</td><td>You have complex requirements or need enterprise controls and a tailored plan</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section><div class="container">
+<h2>How we arrive at 8.0 out of 10</h2>
+<p class="sub">Five equally weighted factors, each rated 0 to 10. See the <a href="/real-cost-methodology-v2">methodology</a>. Check the evidence on <a href="https://monday.com/crm/pricing" target="_blank" rel="nofollow noopener">monday's pricing page</a>.</p>
+<div class="tw"><table>
+<thead><tr><th>Factor</th><th>Rating</th><th>Why</th></tr></thead>
+<tbody>
+<tr><td>Starting price</td><td class="rate">8 / 10</td><td>Entry pricing is attractive, but minimum seats raise the real starting cost for small teams</td></tr>
+<tr><td>Growth cost</td><td class="rate">8 / 10</td><td>Several plans give room to grow, though advanced needs push a team to costlier tiers</td></tr>
+<tr><td>Hidden extras</td><td class="rate">7 / 10</td><td>The risks are plan limits, seat requirements and higher-tier features</td></tr>
+<tr><td>Transparency</td><td class="rate">8 / 10</td><td>Pricing is published, but team size, limits, billing cycle and taxes all matter</td></tr>
+<tr><td>Ease of exit</td><td class="rate">9 / 10</td><td>No unusual lock-in assumed, though annual terms should be checked before you commit</td></tr>
+<tr class="sum"><td>Real Cost Score</td><td class="rate">8.0</td><td>(8 + 8 + 7 + 8 + 9) ÷ 5 = 8.0</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="sec-alt"><div class="container">
+<h2>Verdict and alternatives</h2>
+<p class="sub"><strong>A strong option when flexibility matters.</strong> Best for growing teams that want their CRM to work alongside broader business workflows. Not the strongest fit for very small teams that want only the lowest CRM bill.</p>
+<div class="links">
+<a href="/pipedrive-real-cost">Pipedrive<span>A focused pipeline CRM.</span></a>
+<a href="/zoho-crm-real-cost">Zoho CRM<span>Broad functionality, several editions.</span></a>
+<a href="/monday-cancellation-hidden-fees">monday cancellation<span>Renewal and exit considerations.</span></a>
+</div>
+</div></section>
+
+<section><div class="container">
+<h2>monday CRM pricing questions</h2>
+<details><summary>Is monday CRM worth the cost?</summary><p>It is a strong option for growing teams that value flexible workflows and want CRM connected to a broader work-management environment. It is a weaker fit for very small teams that want the lowest possible bill.</p></details><details><summary>What is the minimum seat requirement?</summary><p>monday plans can require a minimum number of seats, so a very small team may pay for more seats than it uses. Check the current minimum on the pricing page and use the calculator to see the effect.</p></details><details><summary>When does monday CRM get more expensive?</summary><p>When you add users, when you need automation, reporting or customisation that sit on higher plans, and when you move to a custom-priced plan.</p></details><details><summary>Do I pay for unused seats?</summary><p>Paid seats are billed whether or not each person is active, so review who needs CRM access before you add users.</p></details><details><summary>Is annual billing cheaper?</summary><p>monday lists lower per-seat prices when billed annually and higher prices for monthly billing. Annual billing is paid upfront, so check the cancellation terms first.</p></details>
+</div></section>
 </main>
-
-
-<footer class="footer">
-
-<div class="container">
-
-<strong>
-SaaSRealCost
-</strong>
-— See the real price before you buy.
-
-<br><br>
-
-<a href="/about.html">
-About
-</a>
-&nbsp; · &nbsp;
-
-<a href="/privacy.html">
-Privacy
-</a>
-&nbsp; · &nbsp;
-
-<a href="/affiliate-disclosure.html">
-Affiliate Disclosure
-</a>
-
-<br><br>
-
-<span class="small">
-SaaSRealCost provides independent buyer information. Pricing and provider
-terms can change, so verify current information before making a purchase.
-</span>
-
-</div>
-
-</footer>
-
-</body>
-</html>
+<footer><div class="container">
+<p>SaaSRealCost. Independent software cost research.</p>
+<p><a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/affiliate-disclosure">Affiliate Disclosure</a></p>
+<p>This is an independent SaaSRealCost assessment and is not supplied, approved or endorsed by monday.com. Plans and prices change, so verify current details with the provider before you commit.</p>
+</div></footer>
+<script>
+(function(){
+var mt=document.getElementById("mt"),mm=document.getElementById("mm");
+mt.addEventListener("click",function(){var o=mm.classList.toggle("open");mt.setAttribute("aria-expanded",o)});
+document.addEventListener("click",function(e){if(!mm.contains(e.target)&&!mt.contains(e.target)){mm.classList.remove("open");mt.setAttribute("aria-expanded","false")}});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"){mm.classList.remove("open");mt.setAttribute("aria-expanded","false");mt.focus()}});
+function n(id){return Number(document.getElementById(id).value)}
+function calc(){
+var cur=document.getElementById("c").value.trim()||"$",err=document.getElementById("err"),out=document.getElementById("out");
+var v=["s","m","a","b","d","y"].map(n);
+if(v.some(function(q){return !isFinite(q)||q<0})||v[0]<1||v[0]%1||v[1]<1||v[1]%1||v[5]<1||v[5]>10||v[5]%1){err.textContent="Enter amounts of 0 or more, whole seat numbers of at least 1 and 1 to 10 whole years.";out.style.display="none";return}
+err.textContent="";out.style.display="block";
+function f(x){return cur+x.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2})}
+var billed=Math.max(v[0],v[1]),names=["Basic","Standard","Pro"],pr=[v[2],v[3],v[4]],body=document.getElementById("rows");
+body.textContent="";
+pr.forEach(function(p,i){var mo=billed*p,tr=document.createElement("tr");[names[i],f(mo),f(mo*12),f(mo*12*v[5])].forEach(function(s){var td=document.createElement("td");td.textContent=s;tr.appendChild(td)});body.appendChild(tr)});
+document.getElementById("hy").textContent="Over "+v[5]+(v[5]===1?" year":" years");
+var extra=(billed-v[0])*v[2]*12*v[5];
+document.getElementById("big").textContent=billed>v[0]?"You pay for "+billed+" seats but need "+v[0]:"You pay for "+billed+" seats, the same as you need";
+document.getElementById("txt").textContent=billed>v[0]?("On the Basic plan the minimum adds "+f(extra)+" over "+v[5]+(v[5]===1?" year":" years")+" for seats you do not use. Prices assume annual billing. Taxes are not included."):("Your team is at or above the minimum, so there is no extra seat cost. Prices assume annual billing. Taxes are not included.");
+}
+document.querySelectorAll(".presets button").forEach(function(b){b.addEventListener("click",function(){document.getElementById("s").value=b.getAttribute("data-s");calc()})});
+["s","m","a","b","d","y","c"].forEach(function(id){document.getElementById(id).addEventListener("input",calc)});
+calc();
+})();
+</script>
+</body></html>
