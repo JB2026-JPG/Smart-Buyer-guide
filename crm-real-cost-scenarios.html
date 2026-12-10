@@ -1,62 +1,107 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CRM Real Cost Scenarios | SaaSRealCost</title><meta name="description" content="A scenario layer showing why a SaaS price should be examined across growth, minimum seats, add-ons and advanced requirements.">
+<title>CRM Price Jump Calculator: Why Your CRM Bill Grows | SaaSRealCost</title>
+<meta name="description" content="Enter your own CRM quote and see why the bill grows: more users, a higher plan or add-ons. Includes empty paid seats and questions to ask the vendor.">
 <link rel="canonical" href="https://saasrealcost.com/crm-real-cost-scenarios">
-<meta property="og:title" content="CRM Real Cost Scenarios | SaaSRealCost">
-<meta property="og:description" content="A scenario layer showing why a SaaS price should be examined across growth, minimum seats, add-ons and advanced requirements.">
+<meta property="og:type" content="website"><meta property="og:title" content="CRM Price Jump Calculator">
+<meta property="og:description" content="See what makes your CRM bill grow, using your own numbers.">
 <meta property="og:url" content="https://saasrealcost.com/crm-real-cost-scenarios">
-<meta property="og:type" content="article">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-89RYYZGH1F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-89RYYZGH1F');</script>
 <style>
-:root{--blue:#2864d7;--navy:#172033;--green:#198754;--bg:#f7f9fc;--card:#fff;--muted:#667085;--border:#e4e8ef}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--navy);line-height:1.65}
-.wrap{max-width:1080px;margin:auto;padding:28px 20px}.nav{background:#fff;border-bottom:1px solid var(--border)}.nav a{color:var(--navy);text-decoration:none;margin-right:22px;font-weight:700}
-h1{font-size:clamp(34px,6vw,56px);line-height:1.08;margin:28px 0 16px}h2{margin-top:42px;font-size:30px}h3{margin-top:28px}
-.lead{font-size:20px;color:#475467;max-width:850px}.hero{padding:52px 0}.eyebrow{color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.08em}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px;box-shadow:0 3px 14px rgba(23,32,51,.04)}
-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--border);border-radius:12px;overflow:hidden}th,td{padding:13px 14px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}th{background:#f0f4fa}
-.badge{display:inline-block;padding:5px 9px;border-radius:999px;background:#eaf1ff;color:#1749a8;font-weight:800;font-size:13px}.score{font-size:34px;font-weight:900;color:var(--blue)}
-.callout{border-left:5px solid var(--blue);background:#eef4ff;padding:18px 20px;border-radius:8px}.warn{border-left:5px solid #c77d00;background:#fff8e7;padding:18px 20px;border-radius:8px}
-a{color:#1858c7}.small{font-size:14px;color:var(--muted)}code{background:#eef1f5;padding:2px 5px;border-radius:5px}
-footer{margin-top:70px;padding:30px 0;border-top:1px solid var(--border);color:var(--muted)}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:#172033;background:#fff;line-height:1.6}
+a{color:#2563eb}.w{width:min(820px,calc(100% - 32px));margin:auto}
+header{border-bottom:1px solid #e5e7eb}.bar{display:flex;justify-content:space-between;align-items:center;min-height:68px;position:relative}
+.brand{font-weight:800;font-size:21px;color:#172033;text-decoration:none}.brand span{color:#2563eb}
+button{font:700 14px Arial,sans-serif;border:0;border-radius:8px;padding:11px 16px;background:#172033;color:#fff;cursor:pointer}
+nav{display:none;position:absolute;right:0;top:100%;width:260px;background:#fff;border:1px solid #e5e7eb;border-radius:10px;padding:8px;z-index:9}
+nav.open{display:block}nav a{display:block;padding:9px 10px;color:#172033;text-decoration:none}
+h1{font-size:clamp(31px,6vw,46px);line-height:1.12;margin:38px 0 12px}h2{margin:44px 0 10px;line-height:1.25}
+fieldset{border:1px solid #dbe2ec;border-radius:10px;margin:16px 0;padding:14px 16px}legend{font-weight:800;padding:0 6px}
+.f{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;align-items:end}
+label{font-size:13px;font-weight:700}input{display:block;width:100%;margin-top:4px;padding:10px;font-size:16px;border:1px solid #c7d0dd;border-radius:7px}
+.out{background:#172033;color:#fff;border-radius:12px;padding:22px}.big{font-size:30px;font-weight:800;line-height:1.25;margin:0 0 8px}
+.row{margin-top:12px;font-size:14px}.track{height:9px;background:#33415c;border-radius:5px}.fill{height:9px;background:#7fa8ff;border-radius:5px;width:0}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:15px}th,td{text-align:left;padding:10px;border-bottom:1px solid #e5e7eb}
+li{margin-bottom:8px}footer{border-top:1px solid #e5e7eb;margin-top:48px;padding:24px 0;font-size:13px;color:#64748b}
 </style></head><body>
-<header class="nav"><div class="wrap"><a href="https://saasrealcost.com/">SaaSRealCost</a>
-<a href="https://saasrealcost.com/real-cost-scores">Real Cost Scores</a>
-<a href="https://saasrealcost.com/guide-crm">Guides</a>
-<a href="https://saasrealcost.com/crm-cost-calculator">Calculator</a>
-<a href="https://saasrealcost.com/about">About</a></div></header>
-<main class="wrap"><section class="hero"><div class="eyebrow">CRM RESEARCH</div><h1>CRM Real Cost: From Starting Price to Growth Cost</h1><p class="lead">A scenario layer showing why a SaaS price should be examined across growth, minimum seats, add-ons and advanced requirements.</p></section>
-<div class="callout"><strong>What this page adds:</strong> a scenario layer beneath the Real Cost Score. The score summarizes research; scenarios show how the economics change as a buyer grows.</div>
-<h2>Current CRM research snapshot</h2>
-<table><tr><th>Provider</th><th>Score</th><th>Current published entry evidence</th><th>Important cost driver</th></tr>
-<tr><td>Pipedrive</td><td class="score">8.6</td><td>Lite $14/seat/month billed annually</td><td>Add-ons such as LeadBooster, Projects, Campaigns, Web Visitors and Smart Docs</td></tr>
-<tr><td>Zoho CRM</td><td class="score">8.6</td><td>Free for 3 users; Standard $14/user/month annually</td><td>Higher editions, team users, storage/support and other requirements</td></tr>
-<tr><td>Freshsales</td><td class="score">8.4</td><td>Free for up to 3 users; Growth $9/user/month annually</td><td>Higher tiers and AI/document add-ons</td></tr>
-<tr><tr><td>monday CRM</td><td class="score">8.0</td><td>Basic $12/seat/month, Standard $17 and Pro $28, billed annually; plans start from 3 users</td><td>Minimum team size, plan limits and higher-tier features</td></tr>
-<tr><td>HubSpot Sales Hub</td><td class="score">7.4</td><td>Free up to 2 users; paid tiers from $7/$20 Starter depending billing display</td><td>Professional/Enterprise onboarding, credits and higher tiers</td></tr>
-</table>
-<p class="small">Research snapshot compiled September 2026 from current provider pages and SaaSRealCost research. Prices can change; regional currency, taxes and promotions can differ.</p>
-<h2>Scenario model</h2>
-<table><tr><th>Scenario</th><th>Question</th><th>Why it matters</th></tr>
-<tr><td>Entry</td><td>What is the realistic minimum for the intended use?</td><td>Headline price can hide seat minimums or conditions.</td></tr>
-<tr><td>Small team</td><td>What would a 3–5 person team actually pay?</td><td>Minimums can change the effective per-user cost.</td></tr>
-<tr><td>Growth</td><td>What changes at 10–25 users or higher usage?</td><td>Growth thresholds often matter more than entry price.</td></tr>
-<tr><td>Advanced</td><td>What happens when automation, reporting, AI or other advanced needs appear?</td><td>The required plan may change the economics dramatically.</td></tr>
-</table>
-<h2>The new metric to add: Cost Shock</h2>
-<p><strong>Cost Shock</strong> is an analytical metric, not a provider rating. It measures the percentage increase in effective recurring cost between two defined scenarios.</p>
-<p><code>Cost Shock % = (Growth scenario annual cost − Entry scenario annual cost) ÷ Entry scenario annual cost × 100</code></p>
-<p>Always publish the assumptions next to the percentage. A high Cost Shock is not automatically bad; it may reflect a buyer deliberately adding valuable capabilities.</p>
-<h2>The second metric: Commitment Cost</h2>
-<p><strong>Commitment Cost</strong> is the estimated total subscription and material known extras over a defined period. It should never pretend to include unknown migration or implementation costs unless they are explicitly estimated.</p>
-<p><code>Commitment Cost = subscription + known recurring extras + known one-time fees</code></p>
-<h2>What the visitor should see</h2>
-<div class="grid">
-<div class="card"><span class="badge">1. ANSWER</span><h3>Likely cost</h3><p>Show the scenario result immediately.</p></div>
-<div class="card"><span class="badge">2. EXPLAIN</span><h3>Why it changes</h3><p>Show the exact threshold, add-on or plan change.</p></div>
-<div class="card"><span class="badge">3. VERIFY</span><h3>Evidence</h3><p>Link the current official source and verification date.</p></div>
-</div>
-<h2>Source policy</h2>
-<p>Provider pricing is primary evidence. Use official pricing pages and official documentation for current prices, then use independent sources for corroboration. The live provider pages used for this snapshot include Pipedrive, Zoho CRM, Freshsales, monday CRM and HubSpot.</p>
+<header><div class="w bar"><a class="brand" href="/">SaaS<span>RealCost</span></a>
+<button id="mb" type="button" aria-expanded="false" aria-controls="mn">☰ Menu</button>
+<nav id="mn"><a href="/">Home</a><a href="/real-cost-scores">Real Cost Scores</a><a href="/guide-crm">CRM Guide</a><a href="/crm-cost-calculator">CRM Comparison</a><a href="/crm-cost-calculator1">CRM Cost Calculator</a><a href="/crm-cost-by-team-size">CRM Cost by Team Size</a><a href="/about">About</a></nav></div></header>
+<main class="w">
+<h1>Why will your CRM bill grow?</h1>
+<p>A bigger bill has three possible causes: more users, a higher plan or extra add-ons. Enter your own quote to see which one costs you most, so you know what to negotiate or avoid.</p>
+<p>The starting numbers are only an example, not any provider’s price.</p>
+
+<fieldset><legend>Today</legend><div class="f">
+<label>Users<input id="u1" type="number" min="1" step="1" value="2"></label>
+<label>Price per user per month<input id="p1" type="number" min="0" step="0.01" value="15"></label>
+<label>Minimum seats on this plan<input id="m1" type="number" min="1" step="1" value="3"></label>
+<label>Add-ons per month, total<input id="e1" type="number" min="0" step="0.01" value="0"></label></div></fieldset>
+<fieldset><legend>After you grow</legend><div class="f">
+<label>Users<input id="u2" type="number" min="1" step="1" value="8"></label>
+<label>Price per user per month<input id="p2" type="number" min="0" step="0.01" value="35"></label>
+<label>Minimum seats on this plan<input id="m2" type="number" min="1" step="1" value="3"></label>
+<label>Add-ons per month, total<input id="e2" type="number" min="0" step="0.01" value="40"></label>
+<label>One-time fees (setup, migration)<input id="o" type="number" min="0" step="0.01" value="500"></label></div></fieldset>
+
+<div class="out" aria-live="polite"><p class="big" id="big"></p><p id="sum"></p><div id="bars"></div></div>
+
+<h2>Your numbers at a glance</h2>
+<div class="tw"><table><tbody id="tb"></tbody></table></div>
+
+<h2>Questions to send the vendor</h2>
+<p>These follow from your numbers. Copy them into an email before you sign.</p>
+<ul id="q"></ul>
+<button id="cp" type="button">Copy questions</button> <span id="ok" role="status"></span>
+
+<h2>Compare CRM providers</h2>
+<p>Our editorial Real Cost Scores, with the full analysis behind each one:</p>
+<div class="tw"><table>
+<tr><th>Provider</th><th>Score</th><th>Often suits</th></tr>
+<tr><td><a href="/pipedrive-real-cost">Pipedrive</a></td><td>8.6</td><td>Focused sales teams</td></tr>
+<tr><td><a href="/zoho-crm-real-cost">Zoho CRM</a></td><td>8.6</td><td>Broad features for the money</td></tr>
+<tr><td><a href="/freshsales-real-cost">Freshsales</a></td><td>8.4</td><td>Startups and small teams</td></tr>
+<tr><td><a href="/monday-crm-real-cost">monday CRM</a></td><td>8.0</td><td>Flexible workflows</td></tr>
+<tr><td><a href="/hubspot-real-cost">HubSpot Sales Hub</a></td><td>7.4</td><td>A wider connected ecosystem</td></tr>
+</table></div>
+<p><a href="/real-cost-methodology-v2">How the scores work</a></p>
 </main>
-<footer><div class="wrap">SaaSRealCost provides independent research and calculators. Pricing changes. Verify current provider pricing before committing. Affiliate relationships may exist; editorial scoring is based on the published methodology.</div></footer>
+<footer><div class="w">SaaSRealCost. Results are estimates based on what you enter, before taxes and discounts. Confirm prices and terms with the provider. <a href="/privacy">Privacy</a> · <a href="/affiliate-disclosure">Affiliate Disclosure</a></div></footer>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},ids=['u1','p1','m1','e1','u2','p2','m2','e2','o'],qs=[];
+$('mb').onclick=function(){$('mb').setAttribute('aria-expanded',$('mn').classList.toggle('open'))};
+function m(x){return x.toLocaleString('en',{maximumFractionDigits:0})}
+function el(t,s,p){var e=document.createElement(t);e.textContent=s;p.appendChild(e);return e}
+function calc(){
+['bars','tb','q'].forEach(function(i){$(i).textContent=''});qs=[];
+var v={},bad=false;
+ids.forEach(function(i){v[i]=Number($(i).value);if($(i).value===''||v[i]<0)bad=true});
+['u1','m1','u2','m2'].forEach(function(i){if(v[i]<1||v[i]%1)bad=true});
+if(bad){$('big').textContent='Fill in every field';$('sum').textContent='Use 0 or more for amounts and whole numbers of at least 1 for users and seats.';return}
+var b1=Math.max(v.u1,v.m1),b2=Math.max(v.u2,v.m2),a=(b1*v.p1+v.e1)*12,b=(b2*v.p2+v.e2)*12,d=b-a;
+$('big').textContent='Yearly cost goes from '+m(a)+' to '+m(b);
+$('sum').textContent=Math.round(d)===0?'No change per year.':(d>=0?'That is '+m(d)+' more per year':'That is '+m(-d)+' less per year')+(a>0?' ('+(d>=0?'+':'')+m(d/a*100)+'%).':'.');
+var parts=[['Change in paid seats',(b2-b1)*v.p1*12],['Change in plan price',b2*(v.p2-v.p1)*12],['Change in add-ons',(v.e2-v.e1)*12]];
+var max=Math.max.apply(null,parts.map(function(x){return Math.abs(x[1])}))||1;
+parts.forEach(function(x){var r=el('div','',$('bars'));r.className='row';el('div',x[0]+': '+(x[1]>0?'+':'')+m(x[1])+' per year',r);var t=el('div','',r);t.className='track';var f=el('div','',t);f.className='fill';f.style.width=Math.abs(x[1])/max*100+'%'});
+[['Real cost per user per month, today',(a/12/v.u1).toFixed(2)],['Real cost per user per month, after growth',(b/12/v.u2).toFixed(2)],['Paid seats nobody uses, per year, today',m((b1-v.u1)*v.p1*12)],['Paid seats nobody uses, per year, after growth',m((b2-v.u2)*v.p2*12)],['Three years: 1 year as today, then 2 years grown, plus one-time fees',m(a+2*b+v.o)]].forEach(function(x){var r=el('tr','',$('tb'));el('td',x[0],r);el('td',x[1],r)});
+if(b1>v.u1||b2>v.u2)qs.push('We have fewer users than your minimum seats. Can you lower the minimum?');
+if(v.p2>v.p1)qs.push('Which exact feature forces the higher plan, and can we get it separately?');
+if(v.u2>v.u1)qs.push('What price per user can you guarantee when we grow to '+v.u2+' users, and for how long?');
+if(v.e2>v.e1)qs.push('Which of these add-ons are included in a higher plan, and can we cancel each one separately?');
+if(v.o>0)qs.push('What do the one-time fees cover, and are any of them optional?');
+qs.push('Can we remove users or downgrade before renewal, and what notice is required?');
+qs.push('How do we export all our data if we leave, and does it cost anything?');
+qs.forEach(function(s){el('li',s,$('q'))});
+}
+ids.forEach(function(i){$(i).addEventListener('input',function(){$('ok').textContent='';calc()})});
+$('cp').onclick=function(){var fail=function(){$('ok').textContent='Copying failed. Select the questions and copy them.'};
+if(!qs.length){$('ok').textContent='Fill in every field first.';return}
+if(!navigator.clipboard){fail();return}
+navigator.clipboard.writeText(qs.join('\n')).then(function(){$('ok').textContent='Copied'},fail)};
+calc();
+})();
+</script>
 </body></html>
