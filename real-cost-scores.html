@@ -40,6 +40,9 @@ header{background:rgba(255,255,255,.97);border-bottom:1px solid var(--border);po
 nav{display:flex;gap:20px;font-size:.93rem;font-weight:700;color:#536078}
 nav a:hover{color:var(--blue)}
 
+.menu-button{display:none;border:1px solid #dfe4eb;background:#fff;color:var(--navy);border-radius:8px;padding:9px 14px;font:700 14px inherit;font-family:inherit;cursor:pointer}
+nav .mobile-only{display:none}
+
 /* HERO */
 .hero{padding:82px 0 70px;background:linear-gradient(180deg,#fff 0%,var(--bg) 100%)}
 .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:52px;align-items:center}
@@ -141,7 +144,10 @@ section{padding:72px 0}
 .exit-grid{grid-template-columns:1fr 1fr}
 }
 @media(max-width:620px){
-nav{display:none}
+.menu-button{display:block}
+nav{display:none;position:absolute;right:4%;top:calc(100% + 8px);width:260px;max-width:92%;max-height:70vh;overflow-y:auto;flex-direction:column;gap:0;padding:8px;background:#fff;border:1px solid var(--border);border-radius:10px;box-shadow:0 12px 30px rgba(20,35,60,.12)}
+nav.open{display:flex}
+nav a,nav .mobile-only{display:block;padding:10px}
 .hero{padding:60px 0 45px}
 .advice-grid,.decision-grid,.exit-grid{grid-template-columns:1fr}
 .calc-link{flex-direction:column;align-items:flex-start}
@@ -157,12 +163,16 @@ h1{letter-spacing:-1.5px}
 <header>
   <div class="container nav">
     <a class="logo" href="/">SaaS <span>Real Cost</span></a>
-    <nav>
+    <button class="menu-button" id="menuButton" type="button" aria-expanded="false" aria-controls="siteMenu">☰ Menu</button>
+    <nav id="siteMenu">
       <a href="/real-cost-scores">Real Cost Scores</a>
       <a href="/#providers">Providers</a>
       <a href="/#guides">Buyer Guides</a>
       <a href="/crm-cost-calculator1">Calculator</a>
       <a href="/about">About</a>
+      <a class="mobile-only" href="/guide-crm">CRM Guide</a>
+      <a class="mobile-only" href="/guide-email-marketing">Email Marketing Guide</a>
+      <a class="mobile-only" href="/guide-hosting">Hosting Guide</a>
     </nav>
   </div>
 </header>
@@ -485,5 +495,15 @@ h1{letter-spacing:-1.5px}
 
   </div>
 </footer>
+
+<script>
+(function(){
+  var b=document.getElementById('menuButton'),m=document.getElementById('siteMenu');
+  function set(o){m.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false')}
+  b.addEventListener('click',function(){set(!m.classList.contains('open'))});
+  document.addEventListener('click',function(e){if(!b.contains(e.target))set(false)});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});
+})();
+</script>
 
 </body></html>
