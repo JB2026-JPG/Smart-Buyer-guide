@@ -1,590 +1,1045 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About SaaSRealCost — Independent SaaS Cost Research</title>
+  <meta name="description" content="Learn why SaaSRealCost exists, who is behind the research, how editorial independence is protected, and how affiliate relationships are disclosed.">
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-89RYYZGH1F"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-89RYYZGH1F');
-</script>
+  <link rel="canonical" href="https://saasrealcost.com/about">
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
 
-<title>About & Methodology — SaaSRealCost</title>
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About SaaSRealCost — Independent SaaS Cost Research">
+  <meta property="og:description" content="Meet the person behind SaaSRealCost and learn about its research principles, editorial independence and affiliate disclosures.">
+  <meta property="og:url" content="https://saasrealcost.com/about">
+  <meta property="og:image" content="https://saasrealcost.com/og-image.png">
 
-<meta name="description"
-content="How SaaSRealCost researches SaaS pricing, calculates the Real Cost Score, and discloses affiliate relationships. Independent, transparent methodology.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
 
-<meta property="og:title"
-content="About & Methodology — SaaSRealCost">
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-89RYYZGH1F"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-89RYYZGH1F');
+  </script>
 
-<meta property="og:description"
-content="How SaaSRealCost researches SaaS pricing, calculates the Real Cost Score, and discloses affiliate relationships.">
-
-<meta property="og:type" content="website">
-
-<meta property="og:url"
-content="https://saasrealcost.com/about">
-
-<meta property="og:image"
-content="https://saasrealcost.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-
-<link rel="canonical"
-href="https://saasrealcost.com/about">
-
-<link rel="stylesheet"
-href="style.css">
-
-<link rel="icon"
-href="favicon.svg"
-type="image/svg+xml">
-
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"AboutPage",
-  "name":"About & Methodology — SaaSRealCost",
-  "url":"https://saasrealcost.com/about",
-  "mainEntity":{
-    "@type":"Organization",
-    "@id":"https://saasrealcost.com/#org",
-    "name":"SaaSRealCost",
-    "url":"https://saasrealcost.com/",
-    "description":"Independent SaaS cost research focused on real-world pricing, growth costs, hidden extras, transparency and ease of exit.",
-    "founder":{
-      "@type":"Person",
-      "name":"Jamal Bouch",
-      "sameAs":["https://www.linkedin.com/in/jamal-bouch-42a08a434"]
+  <!-- Structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "@id": "https://saasrealcost.com/about#about",
+    "url": "https://saasrealcost.com/about",
+    "name": "About SaaSRealCost",
+    "description": "Information about SaaSRealCost, its purpose, founder, editorial independence and affiliate disclosures.",
+    "isPartOf": {
+      "@id": "https://saasrealcost.com/#website"
+    },
+    "about": {
+      "@id": "https://saasrealcost.com/#organization"
+    },
+    "mainEntity": {
+      "@id": "https://saasrealcost.com/#organization"
     }
   }
-}
-</script>
+  </script>
 
-<style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://saasrealcost.com/#organization",
+    "name": "SaaSRealCost",
+    "url": "https://saasrealcost.com/",
+    "description": "Independent research and comparisons focused on the total cost of SaaS software.",
+    "email": "contact@saasrealcost.com",
+    "founder": {
+      "@type": "Person",
+      "name": "Jamal Bouch",
+      "sameAs": [
+        "https://www.linkedin.com/in/jamal-bouch-42a08a434"
+      ]
+    }
+  }
+  </script>
 
-/* =========================================================
-   SaaSRealCost About & Methodology
-   ========================================================= */
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://saasrealcost.com/#website",
+    "name": "SaaSRealCost",
+    "url": "https://saasrealcost.com/"
+  }
+  </script>
 
-:root{
-  --src-ink:#172033;
-  --src-muted:#667085;
-  --src-blue:#1769e0;
-  --src-blue-dark:#1257bb;
-  --src-border:#e4e8ef;
-  --src-soft:#f7f9fc;
-  --src-white:#ffffff;
-  --src-green:#16803c;
-}
+  <style>
+    :root {
+      --src-blue: #1769d2;
+      --src-blue-dark: #1054ad;
+      --src-navy: #142b48;
+      --src-text: #263445;
+      --src-muted: #64748b;
+      --src-border: #e2e8f0;
+      --src-soft: #f5f8fc;
+      --src-white: #ffffff;
+    }
 
-body{
-  margin:0;
-  background:#ffffff !important;
-  color:var(--src-ink) !important;
-  font-family:Arial,Helvetica,sans-serif;
-  line-height:1.6;
-}
+    * {
+      box-sizing: border-box;
+    }
 
-.src-page{max-width:1080px;margin:0 auto;padding:0 24px 64px}
+    html {
+      scroll-behavior: smooth;
+    }
 
-/* HEADER */
-.src-header{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--src-border)}
-.src-brand{color:var(--src-ink) !important;text-decoration:none;font-size:1.15rem;font-weight:700;letter-spacing:-0.02em}
-.src-brand span{color:var(--src-blue)}
-.src-nav{display:flex;align-items:center;gap:22px}
-.src-nav > a{color:var(--src-muted) !important;text-decoration:none;font-size:0.92rem;font-weight:500}
-.src-nav > a:hover{color:var(--src-blue) !important}
+    body {
+      margin: 0;
+      background: var(--src-white);
+      color: var(--src-text);
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.7;
+    }
 
-/* Menu */
-.src-menu{position:relative}
-.src-menu summary{list-style:none;cursor:pointer;border:1px solid var(--src-border);border-radius:8px;padding:8px 13px;background:#ffffff;color:var(--src-ink);font-size:0.88rem;font-weight:600}
-.src-menu summary::-webkit-details-marker{display:none}
-.src-menu summary:hover{border-color:#cbd5e1;color:var(--src-blue)}
-.src-menu-box{position:absolute;right:0;top:44px;z-index:50;min-width:220px;padding:8px;background:#ffffff;border:1px solid var(--src-border);border-radius:10px;box-shadow:0 12px 30px rgba(15,23,42,0.10)}
-.src-menu-box a{display:block;padding:9px 10px;border-radius:7px;color:var(--src-ink) !important;text-decoration:none;font-size:0.9rem}
-.src-menu-box a:hover{background:var(--src-soft);color:var(--src-blue) !important}
+    a {
+      color: var(--src-blue);
+      text-decoration: none;
+    }
 
-/* HERO */
-.src-hero{max-width:860px;margin:0 auto;padding:62px 0 42px;text-align:center}
-.src-eyebrow{margin:0 0 12px;color:var(--src-blue);font-size:0.78rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase}
-.src-hero h1{margin:0;color:var(--src-ink);font-size:clamp(34px,5vw,48px);line-height:1.08;letter-spacing:-0.035em}
-.src-hero .lead{max-width:760px;margin:20px auto 0;color:var(--src-muted);font-size:1.08rem;line-height:1.7}
+    a:hover {
+      color: var(--src-blue-dark);
+      text-decoration: underline;
+    }
 
-/* CONTENT CARDS */
-.src-card{margin:0 0 22px;padding:30px;background:#ffffff;border:1px solid var(--src-border);border-radius:14px;box-shadow:0 6px 24px rgba(15,23,42,0.035)}
-.src-card h2{margin:0 0 12px;color:var(--src-ink);font-size:1.45rem;line-height:1.25;letter-spacing:-0.015em}
-.src-card p{margin:0 0 14px;color:var(--src-muted)}
-.src-card p:last-child{margin-bottom:0}
-.src-card a{color:var(--src-blue);text-decoration:none;font-weight:600}
-.src-card a:hover{text-decoration:underline}
+    .src-header {
+      background: #fff;
+      border-bottom: 1px solid var(--src-border);
+      position: relative;
+      z-index: 20;
+    }
 
-/* AUTHOR */
-.author-row{display:flex;align-items:center;gap:15px;margin:22px 0 20px}
-.author-avatar{width:58px;height:58px;border-radius:50%;background:var(--src-ink);color:#ffffff;display:flex;align-items:center;justify-content:center;font-size:1.05rem;font-weight:800;flex-shrink:0}
-.author-name{margin:0 !important;color:var(--src-ink) !important;font-size:1.05rem}
-.author-meta{margin:3px 0 0 !important;color:var(--src-muted) !important;font-size:0.88rem}
-.author-meta a{color:var(--src-blue);font-weight:600}
+    .src-header-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
 
-/* CALLOUT */
-.callout{margin-top:20px;padding:18px 20px;background:var(--src-soft);border:1px solid var(--src-border);border-left:4px solid var(--src-blue);border-radius:9px}
-.callout p{margin:0}
-.callout.success{border-left-color:var(--src-green);background:#f5fbf7}
+    .src-logo {
+      color: var(--src-navy);
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: -0.7px;
+      white-space: nowrap;
+    }
 
-/* SCORE CRITERIA */
-.criteria-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:22px}
-.criteria-card{padding:20px 17px;background:#ffffff;border:1px solid var(--src-border);border-radius:11px}
-.criteria-card .weight{display:inline-block;margin-bottom:10px;padding:4px 9px;border-radius:999px;background:rgba(23,105,224,0.08);color:var(--src-blue);font-size:0.72rem;font-weight:700}
-.criteria-card h4{margin:0 0 8px;color:var(--src-ink);font-size:0.96rem;line-height:1.3}
-.criteria-card p{margin:0;color:var(--src-muted);font-size:0.84rem;line-height:1.55}
+    .src-logo span {
+      color: var(--src-blue);
+    }
 
-/* METHODOLOGY STEPS */
-.steps{counter-reset:step;list-style:none;margin:24px 0 0;padding:0}
-.steps li{counter-increment:step;position:relative;min-height:40px;padding:0 0 22px 58px;margin:0 0 20px;border-bottom:1px solid var(--src-border)}
-.steps li:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
-.steps li::before{content:counter(step);position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--src-blue);color:#ffffff;display:flex;align-items:center;justify-content:center;font-size:0.85rem;font-weight:700}
-.steps li strong{display:block;margin-bottom:5px;color:var(--src-ink);font-size:0.98rem}
-.steps li span{color:var(--src-muted);font-size:0.92rem}
+    .src-nav {
+      display: flex;
+      align-items: center;
+      gap: 23px;
+      font-size: 14px;
+      font-weight: 600;
+    }
 
-/* TRUST */
-.trust-row{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
-.trust-item{padding:20px 15px;text-align:center;background:var(--src-soft);border:1px solid var(--src-border);border-radius:11px}
-.trust-item .num{display:block;margin-bottom:8px;color:#dc2626;font-size:1.5rem;font-weight:800}
-.trust-item .label{display:block;color:var(--src-muted);font-size:0.82rem;line-height:1.45}
+    .src-nav a,
+    .src-menu summary {
+      color: var(--src-navy);
+    }
 
-/* CONTACT */
-.contact-box{margin-top:28px;padding:34px 30px;background:var(--src-ink);border-radius:14px;text-align:center}
-.contact-box h2{margin:0 0 10px;color:#ffffff;font-size:1.45rem}
-.contact-box p{margin:0;color:#cbd5e1}
-.contact-box a{display:inline-block;margin-top:20px;padding:11px 20px;border-radius:8px;background:#ffffff;color:var(--src-ink) !important;font-size:0.92rem;font-weight:700;text-decoration:none}
-.contact-box a:hover{background:#eef2f7}
+    .src-menu {
+      position: relative;
+    }
 
-/* FOOTER */
-.src-footer{max-width:1080px;margin:0 auto;padding:30px 24px 38px;border-top:1px solid var(--src-border);color:var(--src-muted);font-size:0.82rem;line-height:1.7}
-.src-footer a{color:var(--src-muted) !important;text-decoration:none}
-.src-footer a:hover{color:var(--src-blue) !important}
-.src-footer-links{margin:12px 0}
-.src-footer-links a{display:inline-block;margin:0 16px 6px 0}
+    .src-menu summary {
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
 
-/* RESPONSIVE */
-@media(max-width:900px){
-.criteria-grid{grid-template-columns:repeat(2,1fr)}
-.trust-row{grid-template-columns:repeat(2,1fr)}
-}
-@media(max-width:700px){
-.src-page{padding:0 18px 50px}
-.src-header{min-height:64px}
-.src-nav{gap:10px}
-.src-nav > a{display:none}
-.src-hero{padding:48px 0 32px}
-.src-hero h1{font-size:34px}
-.src-hero .lead{font-size:1rem}
-.src-card{padding:24px 20px}
-.criteria-grid{grid-template-columns:1fr}
-.trust-row{grid-template-columns:1fr}
-.contact-box{padding:28px 20px}
-.src-footer{padding-left:18px;padding-right:18px}
-}
+    .src-menu summary::-webkit-details-marker {
+      display: none;
+    }
 
-</style>
+    .src-menu summary::after {
+      content: "⌄";
+      margin-left: 7px;
+      color: var(--src-blue);
+    }
+
+    .src-menu[open] summary::after {
+      content: "⌃";
+    }
+
+    .src-menu-panel {
+      position: absolute;
+      right: 0;
+      top: calc(100% + 15px);
+      width: 245px;
+      padding: 10px;
+      background: #fff;
+      border: 1px solid var(--src-border);
+      border-radius: 12px;
+      box-shadow: 0 12px 30px rgba(20, 43, 72, 0.12);
+      display: grid;
+      gap: 2px;
+    }
+
+    .src-menu-panel a {
+      display: block;
+      padding: 9px 11px;
+      border-radius: 7px;
+      font-size: 14px;
+      color: var(--src-text);
+    }
+
+    .src-menu-panel a:hover {
+      background: var(--src-soft);
+      text-decoration: none;
+      color: var(--src-blue);
+    }
+
+    .src-container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .src-hero {
+      background: linear-gradient(135deg, #f3f8ff 0%, #ffffff 75%);
+      border-bottom: 1px solid var(--src-border);
+      padding: 76px 0 68px;
+    }
+
+    .src-eyebrow {
+      display: inline-block;
+      margin-bottom: 15px;
+      color: var(--src-blue);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .src-hero h1 {
+      max-width: 760px;
+      margin: 0 0 20px;
+      color: var(--src-navy);
+      font-size: clamp(34px, 5vw, 48px);
+      line-height: 1.14;
+      letter-spacing: -1.5px;
+    }
+
+    .src-hero p {
+      max-width: 720px;
+      margin: 0;
+      color: #52657b;
+      font-size: 18px;
+      line-height: 1.75;
+    }
+
+    .src-section {
+      padding: 54px 0;
+      border-bottom: 1px solid var(--src-border);
+    }
+
+    .src-section h2 {
+      margin: 0 0 17px;
+      color: var(--src-navy);
+      font-size: 28px;
+      line-height: 1.3;
+      letter-spacing: -0.5px;
+    }
+
+    .src-section h3 {
+      margin: 26px 0 9px;
+      color: var(--src-navy);
+      font-size: 19px;
+      line-height: 1.4;
+    }
+
+    .src-section p {
+      margin: 0 0 16px;
+      color: #45566b;
+    }
+
+    .src-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .src-callout {
+      margin: 25px 0 0;
+      padding: 22px 24px;
+      background: var(--src-soft);
+      border: 1px solid #dce8f8;
+      border-left: 4px solid var(--src-blue);
+      border-radius: 9px;
+    }
+
+    .src-callout p {
+      margin: 0;
+    }
+
+    .src-callout a {
+      font-weight: 700;
+    }
+
+    .src-principles {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      margin-top: 26px;
+    }
+
+    .src-principle {
+      padding: 22px;
+      background: #fff;
+      border: 1px solid var(--src-border);
+      border-radius: 11px;
+    }
+
+    .src-principle h3 {
+      margin: 0 0 8px;
+      font-size: 17px;
+    }
+
+    .src-principle p {
+      margin: 0;
+      font-size: 15px;
+    }
+
+    .src-founder {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+      padding: 26px;
+      background: var(--src-soft);
+      border: 1px solid var(--src-border);
+      border-radius: 12px;
+    }
+
+    .src-founder h3 {
+      margin: 0 0 7px;
+    }
+
+    .src-founder p {
+      margin-bottom: 10px;
+    }
+
+    .src-founder .src-founder-link {
+      font-weight: 700;
+    }
+
+    .src-list {
+      padding-left: 22px;
+      margin: 16px 0;
+      color: #45566b;
+    }
+
+    .src-list li {
+      margin: 8px 0;
+      padding-left: 3px;
+    }
+
+    .src-contact {
+      padding: 27px;
+      background: #f3f8ff;
+      border: 1px solid #dce8f8;
+      border-radius: 12px;
+    }
+
+    .src-contact h2 {
+      margin-top: 0;
+    }
+
+    .src-contact a {
+      font-weight: 700;
+    }
+
+    .src-footer {
+      background: #f8fafc;
+      border-top: 1px solid var(--src-border);
+      padding: 38px 0 24px;
+    }
+
+    .src-footer-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .src-footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr 1fr;
+      gap: 30px;
+    }
+
+    .src-footer h3 {
+      margin: 0 0 12px;
+      color: var(--src-navy);
+      font-size: 15px;
+    }
+
+    .src-footer p {
+      margin: 0;
+      color: var(--src-muted);
+      font-size: 13px;
+    }
+
+    .src-footer-links {
+      display: grid;
+      gap: 8px;
+    }
+
+    .src-footer-links a {
+      color: #53657a;
+      font-size: 13px;
+    }
+
+    .src-footer-bottom {
+      margin-top: 30px;
+      padding-top: 18px;
+      border-top: 1px solid var(--src-border);
+      color: var(--src-muted);
+      font-size: 12px;
+    }
+
+    @media (max-width: 760px) {
+      .src-header-inner {
+        padding: 14px 18px;
+        flex-wrap: wrap;
+      }
+
+      .src-nav {
+        gap: 16px;
+        font-size: 13px;
+      }
+
+      .src-hero {
+        padding: 55px 0 48px;
+      }
+
+      .src-container {
+        padding: 0 19px;
+      }
+
+      .src-section {
+        padding: 42px 0;
+      }
+
+      .src-principles {
+        grid-template-columns: 1fr;
+      }
+
+      .src-footer-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 460px) {
+      .src-header-inner {
+        align-items: flex-start;
+      }
+
+      .src-logo {
+        font-size: 21px;
+      }
+
+      .src-nav {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .src-menu-panel {
+        right: 0;
+        width: min(270px, calc(100vw - 38px));
+      }
+
+      .src-hero h1 {
+        font-size: 35px;
+      }
+
+      .src-hero p {
+        font-size: 16px;
+      }
+
+      .src-footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 24px 16px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<main class="src-page">
+  <!-- HEADER -->
+  <header class="src-header">
+    <div class="src-header-inner">
 
-<!-- HEADER -->
+      <a class="src-logo" href="/" aria-label="SaaSRealCost homepage">
+        SaaS<span>RealCost</span>
+      </a>
 
-<header class="src-header">
-
-  <a class="src-brand" href="/">SaaS<span>RealCost</span></a>
-
-  <nav class="src-nav">
-
-    <a href="/">Home</a>
-
-    <a href="/how-it-works">How it works</a>
-
-    <details class="src-menu">
-
-      <summary>Menu</summary>
-
-      <div class="src-menu-box">
-
-        <a href="/guide-business-software">Business Software Guide</a>
-        <a href="/guide-crm">CRM Guide</a>
-        <a href="/guide-email-marketing">Email Marketing Guide</a>
-        <a href="/guide-hosting">Hosting Guide</a>
-        <a href="/real-cost-scores">Real Cost Scores</a>
-        <a href="/real-cost-report">Real Cost Report</a>
-        <a href="/about">About &amp; Methodology</a>
+      <nav class="src-nav" aria-label="Main navigation">
+        <a href="/">Home</a>
         <a href="/how-it-works">How It Works</a>
-        <a href="/affiliate-disclosure">Affiliate Disclosure</a>
-        <a href="/privacy">Privacy</a>
+
+        <details class="src-menu">
+          <summary>Menu</summary>
+
+          <div class="src-menu-panel">
+            <a href="/real-cost-scores">Real Cost Scores</a>
+            <a href="/real-cost-methodology-v2">Scoring Methodology</a>
+            <a href="/real-cost-report">Real Cost Report</a>
+
+            <a href="/guide-business-software">Business Software Guide</a>
+            <a href="/guide-crm.html">CRM Guide</a>
+            <a href="/guide-email-marketing.html">Email Marketing Guide</a>
+            <a href="/guide-hosting.html">Hosting Guide</a>
+
+            <a href="/affiliate-disclosure">Affiliate Disclosure</a>
+            <a href="/privacy">Privacy</a>
+            <a href="/about" aria-current="page">About SaaSRealCost</a>
+          </div>
+        </details>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <main>
+
+    <!-- HERO -->
+    <section class="src-hero">
+      <div class="src-container">
+
+        <span class="src-eyebrow">Independent SaaS Cost Research</span>
+
+        <h1>Independent research. Clearer software decisions.</h1>
+
+        <p>
+          SaaSRealCost helps people understand what software may really cost
+          beyond its advertised starting price. Our goal is to make software
+          pricing, long-term costs and important buying considerations easier
+          to understand before you commit.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- WHY THE WEBSITE EXISTS -->
+    <section class="src-section">
+      <div class="src-container">
+
+        <h2>Why SaaSRealCost exists</h2>
+
+        <p>
+          Software prices can look straightforward at first. A provider may
+          advertise a low monthly price, but the amount a customer eventually
+          pays can depend on the number of users, selected plan, billing
+          frequency, add-ons, usage limits and contract conditions.
+        </p>
+
+        <p>
+          This can make it difficult to compare providers fairly. Two products
+          with similar starting prices may have very different costs as a
+          business grows or needs additional features.
+        </p>
+
+        <p>
+          SaaSRealCost was created to help make those differences easier to
+          identify. We focus on the financial side of software decisions:
+          what is included, what may cost extra, how costs can develop and
+          what buyers should examine before choosing a provider.
+        </p>
+
+        <p>
+          The aim is not simply to recommend the cheapest product. It is to
+          help readers understand the trade-offs and decide which option makes
+          sense for their own situation.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- WHO IS BEHIND THE WEBSITE -->
+    <section class="src-section">
+      <div class="src-container">
+
+        <h2>Who's behind SaaSRealCost?</h2>
+
+        <div class="src-founder">
+
+          <div>
+            <h3>Jamal Bouch</h3>
+
+            <p>
+              SaaSRealCost was founded by Jamal Bouch in the Netherlands.
+              The project brings together an interest in mathematics,
+              business administration and management, and applied psychology.
+            </p>
+
+            <p>
+              These areas provide different perspectives on software
+              decisions: numerical comparison, business costs and the way
+              people evaluate information when choosing a product or service.
+            </p>
+
+            <p>
+              SaaSRealCost applies these perspectives to practical questions
+              about software pricing, value and long-term commitments.
+            </p>
+
+            <a
+              class="src-founder-link"
+              href="https://www.linkedin.com/in/jamal-bouch-42a08a434"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View LinkedIn profile
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- WHAT THE WEBSITE DOES -->
+    <section class="src-section">
+      <div class="src-container">
+
+        <h2>What SaaSRealCost focuses on</h2>
+
+        <p>
+          Our research is organised around the financial and practical
+          considerations that can affect a software purchase.
+        </p>
+
+        <div class="src-principles">
+
+          <div class="src-principle">
+            <h3>Starting price</h3>
+            <p>
+              The advertised price is only one part of the decision.
+              Buyers should also understand the plan, billing terms
+              and conditions attached to that price.
+            </p>
+          </div>
+
+          <div class="src-principle">
+            <h3>Growth and changing needs</h3>
+            <p>
+              A product that works for a small team may become more
+              expensive when additional users, capacity or functionality
+              are required.
+            </p>
+          </div>
+
+          <div class="src-principle">
+            <h3>Additional costs</h3>
+            <p>
+              Add-ons, integrations, implementation and other extras
+              can affect the total amount a customer eventually pays.
+            </p>
+          </div>
+
+          <div class="src-principle">
+            <h3>Buying and leaving with clarity</h3>
+            <p>
+              Pricing transparency, billing conditions and the practical
+              process of leaving a provider can all matter when evaluating
+              a long-term software commitment.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SHORT FRAMEWORK EXPLANATION -->
+    <section class="src-section">
+      <div class="src-container">
+
+        <h2>The Real Cost Score framework</h2>
+
+        <p>
+          SaaSRealCost uses the Real Cost Score™ to organise its comparisons.
+          The framework considers five equally weighted areas:
+        </p>
+
+        <ul class="src-list">
+          <li><strong>Starting Price:</strong> how accessible the initial price is.</li>
+          <li><strong>Growth Cost:</strong> how costs may develop as requirements increase.</li>
+          <li><strong>Hidden Extras:</strong> the impact of additional costs and paid features.</li>
+          <li><strong>Transparency:</strong> how clearly pricing, limits and conditions are explained.</li>
+          <li><strong>Ease of Exit:</strong> how straightforward it may be to leave or change providers.</li>
+        </ul>
+
+        <p>
+          Each area represents 20% of the overall framework. The purpose
+          is to give readers a consistent way to understand the different
+          cost-related considerations behind a software comparison.
+        </p>
+
+        <div class="src-callout">
+          <p>
+            <strong>Want to see exactly how the scores are calculated?</strong>
+            The separate
+            <a href="/real-cost-methodology-v2">Real Cost Score Methodology</a>
+            explains the five factors, the scoring criteria, reference
+            comparison scenarios, evidence standards and calculation examples
+            in detail.
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- EDITORIAL INDEPENDENCE -->
+    <section class="src-section">
+      <div class="src-container">
+
+        <h2>Editorial independence</h2>
+
+        <p>
+          The purpose of SaaSRealCost is to provide useful information
+          for people comparing software. Commercial relationships should
+          not determine the conclusions of our research.
+        </p>
+
+        <p>
+          A provider cannot buy a higher score, a more favourable assessment
+          or a better position in a comparison. The same general research
+          principles apply whether or not a commercial relationship exists.
+        </p>
+
+        <div class="src-principles">
+
+          <div class="src-principle">
+            <h3>No paid scores</h3>
+            <p>
+              Providers cannot pay to receive a higher Real Cost Score
+              or to influence the outcome of an assessment.
+            </p>
+          </div>
+
+          <div class="src-principle">
+            <h3>Clear commercial disclosures</h3>
+            <p>
+              Where affiliate links are used, the commercial relationship
+              is disclosed so readers can take it into account.
+            </p>
+          </div>
+
+          <div class="src-principle">
+            <h3>Balanced information</h3>
+            <p>
+              Comparisons should explain relevant advantages,
+              limitations and possible cost risks.
+            </p>
+          </div>
+
+          <div class="src-principle">
+            <h3>No guaranteed outcomes</h3>
+            <p>
+              Our research is intended to inform decisions, not to
+              guarantee that a particular product will suit every buyer.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- AFFILIATE DISCLOSURE -->
+    <section class="src-section">
+      <div class="src-container">
+
+        <h2>How SaaSRealCost earns revenue</h2>
+
+        <p>
+          Some links on SaaSRealCost may be affiliate links. This means
+          that we may receive a commission if a reader visits a provider
+          through one of these links and makes a qualifying purchase or
+          completes another qualifying action.
+        </p>
+
+        <p>
+          The reader does not normally pay more because of an affiliate
+          link. The commission, where applicable, is paid by the provider
+          or its affiliate programme.
+        </p>
+
+        <p>
+          Affiliate relationships do not determine the Real Cost Score,
+          the assessment of a provider or the conclusions presented in
+          our research. Commercial links are not a substitute for
+          independent evaluation.
+        </p>
+
+        <p>
+          For more information, read our
+          <a href="/affiliate-disclosure">Affiliate Disclosure</a>.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- RESEARCH AND LIMITATIONS -->
+    <section class="src-section">
+      <div class="src-container">
+
+        <h2>Research, accuracy and limitations</h2>
+
+        <p>
+          Software pricing and product terms can change. A price shown
+          in an article or comparison should therefore be treated as
+          research information, not as a personal quotation or a guarantee
+          of the price available to every customer.
+        </p>
+
+        <p>
+          Our research uses provider information and other relevant
+          sources where appropriate. We aim to distinguish verified
+          provider information from estimates, assumptions and editorial
+          interpretation.
+        </p>
+
+        <p>
+          Research is reviewed when material changes are identified
+          or reported. However, we cannot promise that every price,
+          feature or contract detail is updated immediately after a
+          provider makes a change.
+        </p>
+
+        <p>
+          Before purchasing, readers should always check the provider's
+          official website and confirm the applicable plan, billing
+          frequency, taxes, eligibility conditions and contract terms.
+        </p>
+
+        <p>
+          SaaSRealCost does not replace professional financial, legal
+          or procurement advice. The best choice depends on the needs,
+          budget and circumstances of the individual buyer or organisation.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- CORRECTIONS -->
+    <section class="src-section">
+      <div class="src-container">
+
+        <h2>Corrections and feedback</h2>
+
+        <p>
+          Accurate information matters. If you find a possible error,
+          an outdated price, an incorrect feature description or a
+          relevant change in a provider's terms, you can contact us.
+        </p>
+
+        <p>
+          Please include the page concerned and, where possible,
+          a link to the relevant official provider information.
+          This helps us assess the information and determine whether
+          a correction or update is appropriate.
+        </p>
+
+        <p>
+          Reader feedback can help identify information that may need
+          another look, but submitted information is not automatically
+          treated as verified.
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="src-section">
+      <div class="src-container">
+
+        <div class="src-contact">
+
+          <h2>Contact SaaSRealCost</h2>
+
+          <p>
+            Questions about our research, a correction to a page,
+            or feedback about a software provider are welcome.
+          </p>
+
+          <p>
+            Email:
+            <a href="mailto:contact@saasrealcost.com">
+              contact@saasrealcost.com
+            </a>
+          </p>
+
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- RELATED PAGES -->
+    <section class="src-section">
+      <div class="src-container">
+
+        <h2>Explore SaaSRealCost</h2>
+
+        <p>
+          These pages explain different parts of our research and
+          help readers compare software and understand its costs.
+        </p>
+
+        <ul class="src-list">
+          <li>
+            <a href="/real-cost-methodology-v2">
+              Real Cost Score Methodology
+            </a>
+            — how the scoring framework works.
+          </li>
+
+          <li>
+            <a href="/real-cost-scores">
+              Real Cost Scores
+            </a>
+            — provider comparisons and published scores.
+          </li>
+
+          <li>
+            <a href="/real-cost-report">
+              Real Cost Report
+            </a>
+            — additional cost information and reporting.
+          </li>
+
+          <li>
+            <a href="/guide-business-software">
+              Business Software Guide
+            </a>
+            — guidance for evaluating business software.
+          </li>
+
+          <li>
+            <a href="/guide-crm.html">
+              CRM Guide
+            </a>
+            — information about customer relationship management software.
+          </li>
+
+          <li>
+            <a href="/guide-email-marketing.html">
+              Email Marketing Guide
+            </a>
+            — compare email marketing platforms and their pricing.
+          </li>
+
+          <li>
+            <a href="/guide-hosting.html">
+              Hosting Guide
+            </a>
+            — understand hosting options and their costs.
+          </li>
+
+          <li>
+            <a href="/affiliate-disclosure">
+              Affiliate Disclosure
+            </a>
+            — how affiliate links and commissions work.
+          </li>
+        </ul>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer class="src-footer">
+    <div class="src-footer-inner">
+
+      <div class="src-footer-grid">
+
+        <div>
+          <a class="src-logo" href="/">
+            SaaS<span>RealCost</span>
+          </a>
+
+          <p style="margin-top:12px;">
+            Understand the cost before you commit.
+            Independent research to help make software
+            purchasing decisions clearer.
+          </p>
+        </div>
+
+        <div>
+          <h3>Research</h3>
+          <div class="src-footer-links">
+            <a href="/real-cost-scores">Real Cost Scores</a>
+            <a href="/real-cost-methodology-v2">Scoring Methodology</a>
+            <a href="/real-cost-report">Real Cost Report</a>
+            <a href="/how-it-works">How It Works</a>
+          </div>
+        </div>
+
+        <div>
+          <h3>Buyer Guides</h3>
+          <div class="src-footer-links">
+            <a href="/guide-business-software">Business Software</a>
+            <a href="/guide-crm.html">CRM Guide</a>
+            <a href="/guide-email-marketing.html">Email Marketing</a>
+            <a href="/guide-hosting.html">Hosting Guide</a>
+          </div>
+        </div>
+
+        <div>
+          <h3>About</h3>
+          <div class="src-footer-links">
+            <a href="/about">About SaaSRealCost</a>
+            <a href="/affiliate-disclosure">Affiliate Disclosure</a>
+            <a href="/privacy">Privacy</a>
+            <a href="mailto:contact@saasrealcost.com">Contact</a>
+          </div>
+        </div>
 
       </div>
 
-    </details>
-
-  </nav>
-
-</header>
-
-<!-- HERO -->
-
-<section class="src-hero">
-
-  <p class="src-eyebrow">INDEPENDENT SAAS COST RESEARCH</p>
-
-  <h1>Independent research. One consistent scoring framework.</h1>
-
-  <p class="lead">
-    SaaSRealCost exists to answer one question honestly:
-    what will this software actually cost you — not just today,
-    but as you grow? Here's exactly how we research, score,
-    and stay accountable.
-  </p>
-
-</section>
-
-<!-- WHY SAASREALCOST EXISTS -->
-
-<article class="src-card">
-
-  <h2>Why SaaSRealCost exists</h2>
-
-  <p>
-    Advertised pricing rarely tells the full story. A low starting
-    price can hide steep costs once you add seats, contacts,
-    features, or usage. Providers aren't required to make that
-    easy to compare — so we do it for you.
-  </p>
-
-  <p>
-    SaaSRealCost was built to look past the headline price and
-    evaluate what a piece of software really costs over time:
-    as your team grows, as your usage increases, and if you ever
-    need to leave.
-  </p>
-
-</article>
-
-<!-- WHO'S BEHIND THIS -->
-
-<article class="src-card">
-
-  <h2>Who's behind this</h2>
-
-  <div class="author-row">
-
-    <div class="author-avatar">JB</div>
-
-    <div>
-
-      <p class="author-name"><strong>Jamal Bouch</strong></p>
-
-      <p class="author-meta">
-        Founder, SaaSRealCost · Netherlands ·
-        <a href="https://www.linkedin.com/in/jamal-bouch-42a08a434" target="_blank" rel="noopener">LinkedIn</a>
-      </p>
+      <div class="src-footer-bottom">
+        © SaaSRealCost. All rights reserved.
+        Software prices and terms may change. Always confirm details
+        with the provider before purchasing.
+      </div>
 
     </div>
-
-  </div>
-
-  <p>
-    SaaSRealCost is built and maintained by me, Jamal Bouch.
-    My background combines a degree in Mathematics, training in
-    Business Administration &amp; Management, and a degree in
-    Applied Psychology — a mix that turns out to matter for this
-    kind of research: getting the numbers right, understanding
-    how pricing structures are actually built, and paying
-    attention to how pricing pages are designed to influence
-    a buying decision.
-  </p>
-
-  <p>
-    I built SaaSRealCost because comparing software pricing is
-    harder than it should be. Every provider presents its numbers
-    differently, and the headline price rarely tells you what
-    you'll actually pay once you factor in growth, add-ons,
-    and renewal terms. This site applies one consistent framework
-    — outlined below — to every provider, so you can compare on
-    equal terms instead of taking each provider's marketing
-    at face value.
-  </p>
-
-  <div class="callout">
-
-    <p>
-      Want to verify who's behind this yourself?
-      My
-      <a href="https://www.linkedin.com/in/jamal-bouch-42a08a434" target="_blank" rel="noopener">LinkedIn profile</a>
-      is public.
-    </p>
-
-  </div>
-
-</article>
-
-<!-- REAL COST SCORE -->
-
-<article class="src-card">
-
-  <h2>The Real Cost Score™ framework</h2>
-
-  <p>
-    Every provider we cover is evaluated against the same five
-    criteria, each weighted equally. No provider is scored on a
-    different scale, and no criterion is adjusted to favor
-    a particular outcome.
-  </p>
-
-  <div class="criteria-grid">
-
-    <div class="criteria-card">
-      <span class="weight">20%</span>
-      <h4>Starting Price</h4>
-      <p>How accessible and competitive is the entry-level plan?</p>
-    </div>
-
-    <div class="criteria-card">
-      <span class="weight">20%</span>
-      <h4>Growth Cost</h4>
-      <p>What happens to the bill as users, contacts, or usage scale up?</p>
-    </div>
-
-    <div class="criteria-card">
-      <span class="weight">20%</span>
-      <h4>Hidden Extras</h4>
-      <p>Which important features or capabilities cost extra, and how clearly is that disclosed?</p>
-    </div>
-
-    <div class="criteria-card">
-      <span class="weight">20%</span>
-      <h4>Cost Transparency</h4>
-      <p>How clearly does the provider explain pricing, limits, and conditions upfront?</p>
-    </div>
-
-    <div class="criteria-card">
-      <span class="weight">20%</span>
-      <h4>Ease of Exit</h4>
-      <p>How straightforward is it to downgrade, cancel, or migrate away?</p>
-    </div>
-
-  </div>
-
-</article>
-
-<!-- RESEARCH PROCESS -->
-
-<article class="src-card">
-
-  <h2>How we research each provider</h2>
-
-  <ol class="steps">
-
-    <li>
-      <strong>Start from the source</strong>
-      <span>
-        We start with the provider's own official pricing page —
-        not third-party aggregators — to record plans, seat costs,
-        and billing terms as they were at the time of our research.
-      </span>
-    </li>
-
-    <li>
-      <strong>Identify add-ons and growth triggers</strong>
-      <span>
-        We map out what happens as usage grows: additional seats,
-        contact tiers, feature gates, and optional add-ons that
-        aren't included in the base price.
-      </span>
-    </li>
-
-    <li>
-      <strong>Score against the five-criteria framework</strong>
-      <span>
-        Each criterion is scored independently on a 10-point scale,
-        then combined into the final Real Cost Score using equal
-        20% weighting.
-      </span>
-    </li>
-
-    <li>
-      <strong>Write the verdict</strong>
-      <span>
-        We summarize who the provider is genuinely a good fit for,
-        and what to watch out for before committing.
-      </span>
-    </li>
-
-    <li>
-      <strong>Check again before you buy</strong>
-      <span>
-        Pricing changes, and we cannot promise that every figure on
-        this site is current. Always check the provider's official
-        pricing page before you buy. We update our research when we
-        notice a change or when a reader reports one.
-      </span>
-    </li>
-
-  </ol>
-
-</article>
-
-<!-- EDITORIAL INDEPENDENCE -->
-
-<article class="src-card">
-
-  <h2>Editorial independence</h2>
-
-  <div class="callout">
-
-    <p>
-      Our scores are based on publicly available pricing and
-      terms, assessed against the same framework for every
-      provider — regardless of whether we have a commercial
-      relationship with them. A provider cannot pay for a higher
-      score, and our research is published whether the outcome
-      is favorable to them or not.
-    </p>
-
-  </div>
-
-</article>
-
-<!-- HOW WE MAKE MONEY -->
-
-<article class="src-card">
-
-  <h2>How we make money</h2>
-
-  <p>
-    SaaSRealCost is free to use and supported primarily through
-    affiliate commissions. When you click through to a provider
-    and make a purchase, we may earn a commission at no extra
-    cost to you.
-  </p>
-
-  <div class="callout success">
-
-    <p>
-      <strong>This never influences our scoring.</strong>
-      Affiliate relationships are evaluated using the exact same
-      five-criteria framework as every other provider we cover,
-      and commission rates play no role in how a provider is scored.
-    </p>
-
-  </div>
-
-</article>
-
-<!-- WHAT WE DON'T DO -->
-
-<article class="src-card">
-
-  <h2>What we don't do</h2>
-
-  <div class="trust-row">
-
-    <div class="trust-item">
-      <span class="num">✕</span>
-      <span class="label">Accept payment for a higher score</span>
-    </div>
-
-    <div class="trust-item">
-      <span class="num">✕</span>
-      <span class="label">Hide or omit unfavorable findings</span>
-    </div>
-
-    <div class="trust-item">
-      <span class="num">✕</span>
-      <span class="label">Copy scores from other review sites</span>
-    </div>
-
-    <div class="trust-item">
-      <span class="num">✕</span>
-      <span class="label">Present our prices as final quotes</span>
-    </div>
-
-  </div>
-
-</article>
-
-<!-- CORRECTIONS -->
-
-<article class="src-card">
-
-  <h2>Corrections &amp; updates</h2>
-
-  <p>
-    Pricing changes constantly, and providers sometimes
-    restructure plans without notice. If you spot pricing
-    on our site that no longer matches what a provider
-    currently charges, we want to know — accuracy is the
-    entire point of SaaSRealCost.
-  </p>
-
-  <div class="callout">
-
-    <p>
-      <strong>Prices here are research examples, not quotes.</strong>
-      Use them to compare how pricing structures work, then check
-      the provider's own pricing page for the current price before
-      you decide.
-    </p>
-
-  </div>
-
-</article>
-
-<!-- CONTACT -->
-
-<div class="contact-box">
-
-  <h2>Spotted outdated pricing, or representing a provider?</h2>
-
-  <p>Get in touch and we'll review it.</p>
-
-  <a href="mailto:contact@saasrealcost.com">Contact us</a>
-
-</div>
-
-</main>
-
-<!-- FOOTER -->
-
-<footer class="src-footer">
-
-  Independent buyer information.
-  Verify current pricing and terms with the provider.
-
-  · <a href="/about">About</a>
-
-  · <a href="/affiliate-disclosure">Affiliate disclosure</a>
-
-  · <a href="/privacy">Privacy</a>
-
-  <div class="src-footer-links">
-    <a href="/guide-crm">CRM Guide</a>
-    <a href="/guide-email-marketing">Email Marketing Guide</a>
-    <a href="/guide-hosting">Hosting Guide</a>
-    <a href="/guide-business-software">Business Software Guide</a>
-    <a href="/real-cost-scores">Real Cost Scores</a>
-    <a href="/crm-cost-calculator">CRM Comparison</a>
-    <a href="/crm-cost-calculator1">CRM Growth Costs</a>
-    <a href="/crm-cost-by-team-size">CRM Cost by Team Size</a>
-    <a href="/email-marketing-cost">Email Marketing Cost</a>
-    <a href="/how-it-works">How It Works</a>
-  </div>
-
-</footer>
+  </footer>
 
 </body>
 </html>
