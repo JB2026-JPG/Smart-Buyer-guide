@@ -1,121 +1,1443 @@
+
 <!DOCTYPE html>
-<html lang="en"><head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width,initial-scale=1" />
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
 <title>How We Score SaaS: The Real Cost Score Methodology | SaaSRealCost</title>
-<meta name="description" content="How SaaSRealCost measures the real cost of software: five equally weighted factors, a clear evidence hierarchy, fixed scenarios and a worked scoring example." />
-<link rel="canonical" href="https://saasrealcost.com/real-cost-methodology-v2" />
-<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
-<meta property="og:title" content="How We Score SaaS: The Real Cost Score Methodology" />
-<meta property="og:description" content="Five factors, a clear evidence hierarchy, fixed scenarios and a worked example." />
-<meta property="og:url" content="https://saasrealcost.com/real-cost-methodology-v2" />
-<meta property="og:type" content="article" />
+<meta name="description" content="Discover exactly how SaaSRealCost scores software. Explore the five weighted factors, detailed 0–10 scoring criteria, fixed comparison scenarios, evidence standards and worked examples.">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+<link rel="canonical" href="https://saasrealcost.com/real-cost-methodology-v2">
+
+<meta property="og:title" content="How We Score SaaS: The Real Cost Score Methodology">
+<meta property="og:description" content="A transparent and reproducible SaaS scoring method with five weighted factors, detailed criteria and fixed comparison scenarios.">
+<meta property="og:url" content="https://saasrealcost.com/real-cost-methodology-v2">
+<meta property="og:type" content="article">
+
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":"Organization","@id":"https://saasrealcost.com/#org","name":"SaaSRealCost","url":"https://saasrealcost.com/"},
-{"@type":"Article","headline":"How We Score SaaS: The Real Cost Score Methodology","description":"Five equally weighted factors, a clear evidence hierarchy, fixed scenarios and a worked scoring example.","author":{"@id":"https://saasrealcost.com/#org"},"publisher":{"@id":"https://saasrealcost.com/#org"},"mainEntityOfPage":"https://saasrealcost.com/real-cost-methodology-v2"},
-{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://saasrealcost.com/"},{"@type":"ListItem","position":2,"name":"Methodology","item":"https://saasrealcost.com/real-cost-methodology-v2"}]},
-{"@type":"FAQPage","mainEntity":[{"@type": "Question", "name": "What is the Real Cost Score?", "acceptedAnswer": {"@type": "Answer", "text": "It is a score from 0 to 10 that measures the real economic cost of a SaaS product beyond its headline price. It is the average of five factors: starting price, growth cost, hidden extras, transparency and ease of exit."}},{"@type": "Question", "name": "Do affiliate links change the score?", "acceptedAnswer": {"@type": "Answer", "text": "No. Some links on the site are affiliate links, but scores are based on the published methodology and the evidence we collect, not on commission."}},{"@type": "Question", "name": "Does a high score mean a product is cheap?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. A high score means the real cost is predictable and fair relative to what you get. Transparency, for example, measures how clearly a provider discloses pricing, not how low the price is."}},{"@type": "Question", "name": "How do you handle uncertain information?", "acceptedAnswer": {"@type": "Answer", "text": "We separate observed facts, calculations, editorial interpretation and uncertainty. We do not turn an uncertain observation into a precise-looking number without saying so."}},{"@type": "Question", "name": "What evidence do you rely on?", "acceptedAnswer": {"@type": "Answer", "text": "Official pricing pages, legal terms and provider documentation come first. Help-centre documentation covers limits and features. Independent sources add context, and user reports are signals only."}}]}
-]}
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://saasrealcost.com/#org",
+      "name": "SaaSRealCost",
+      "url": "https://saasrealcost.com/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://saasrealcost.com/real-cost-methodology-v2#webpage",
+      "url": "https://saasrealcost.com/real-cost-methodology-v2",
+      "name": "How We Score SaaS: The Real Cost Score Methodology",
+      "description": "A transparent methodology for evaluating the real cost of SaaS products.",
+      "isPartOf": {
+        "@id": "https://saasrealcost.com/#website"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://saasrealcost.com/#website",
+      "url": "https://saasrealcost.com/",
+      "name": "SaaSRealCost",
+      "publisher": {
+        "@id": "https://saasrealcost.com/#org"
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "How We Score SaaS: The Real Cost Score Methodology",
+      "description": "Five equally weighted factors, detailed scoring criteria, fixed scenarios, evidence standards and worked examples.",
+      "author": {
+        "@id": "https://saasrealcost.com/#org"
+      },
+      "publisher": {
+        "@id": "https://saasrealcost.com/#org"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://saasrealcost.com/real-cost-methodology-v2#webpage"
+      },
+      "about": {
+        "@type": "Thing",
+        "name": "SaaS pricing and total cost of ownership"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://saasrealcost.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Methodology",
+          "item": "https://saasrealcost.com/real-cost-methodology-v2"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the Real Cost Score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Real Cost Score is a score from 0 to 10 based on five equally weighted factors: starting price, growth cost, hidden extras, transparency and ease of exit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is the Real Cost Score calculated?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each of the five factors receives a score from 0 to 10. The five scores are added together and divided by five. The result is displayed to one decimal place."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a high Real Cost Score mean a product is cheap?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not necessarily. A high score means the product offers a more predictable and manageable cost structure relative to comparable products. It does not automatically mean the lowest subscription price."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do affiliate links affect the score?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Affiliate commissions do not determine the score. Scores are based on the published methodology and the evidence used in the assessment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens when pricing information is missing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Missing information is not automatically treated as a favourable result. The uncertainty is recorded separately, and a score is not presented as fully verified when essential evidence is unavailable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are providers compared using the same scenarios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Providers within the same software category are assessed using consistent comparison scenarios, billing assumptions and regional settings. Scenarios differ between categories because CRM, email marketing and hosting have different pricing units."
+          }
+        }
+      ]
+    }
+  ]
+}
 </script>
+
 <style>
-:root{--blue:#2864d7;--navy:#172033;--bg:#f7f9fc;--card:#fff;--muted:#5b6678;--border:#e4e8ef}
+:root{
+  --blue:#2864d7;
+  --blue-dark:#1749a8;
+  --navy:#172033;
+  --bg:#f7f9fc;
+  --card:#fff;
+  --muted:#5b6678;
+  --border:#e4e8ef;
+  --soft:#eef4ff;
+  --green:#eaf7ef;
+}
 *{box-sizing:border-box}
-body{margin:0;font-family:Inter,Arial,sans-serif;background:var(--bg);color:var(--navy);line-height:1.65}
-a{color:#1858c7}a:focus-visible,summary:focus-visible{outline:3px solid #93b4f5;outline-offset:2px}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Inter,Arial,sans-serif;
+  background:var(--bg);
+  color:var(--navy);
+  line-height:1.7;
+}
+a{color:#1858c7}
+a:focus-visible,summary:focus-visible{
+  outline:3px solid #93b4f5;
+  outline-offset:3px;
+}
 .wrap{max-width:1000px;margin:auto;padding:0 20px}
-.nav{background:#fff;border-bottom:1px solid var(--border)}
-.nav .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;min-height:64px}
-.nav a{color:var(--navy);text-decoration:none;font-weight:700}.nav .brand{font-size:20px;font-weight:800;margin-right:auto}.nav .brand span{color:var(--blue)}
-.hero{padding:52px 0 18px}.crumbs{font-size:13px;color:var(--muted);margin-bottom:12px}.crumbs a{color:var(--muted)}
-h1{font-size:clamp(32px,5.5vw,50px);line-height:1.1;letter-spacing:-1.3px;margin:0 0 16px}
-.lead{font-size:19px;color:#475467;max-width:800px;margin:0 0 10px}.byline{font-size:14px;color:var(--muted)}
-h2{margin:44px 0 12px;font-size:28px;line-height:1.2;letter-spacing:-.5px}h3{margin:0 0 8px;font-size:18px}
-.callout{border-left:5px solid var(--blue);background:#eef4ff;padding:16px 20px;border-radius:8px;margin:20px 0}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:22px}.card p{margin:0;color:#4b5563}
-.pct{display:inline-block;background:#eaf1ff;color:#1749a8;font-weight:800;font-size:13px;border-radius:999px;padding:3px 10px;margin-bottom:8px}
-.tw{overflow-x:auto;background:#fff;border:1px solid var(--border);border-radius:12px}
-table{width:100%;border-collapse:collapse;min-width:560px}th,td{padding:13px 15px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top;font-size:15px}th{background:#f0f4fa}tr:last-child td{border-bottom:0}td:first-child{font-weight:700}
+.nav{
+  background:#fff;
+  border-bottom:1px solid var(--border);
+}
+.nav .wrap{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px 22px;
+  align-items:center;
+  min-height:64px;
+}
+.nav a{
+  color:var(--navy);
+  text-decoration:none;
+  font-weight:700;
+}
+.nav .brand{
+  font-size:20px;
+  font-weight:800;
+  margin-right:auto;
+}
+.nav .brand span{color:var(--blue)}
+.hero{padding:52px 0 20px}
+.crumbs{
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:12px;
+}
+.crumbs a{color:var(--muted)}
+h1{
+  font-size:clamp(32px,5.5vw,50px);
+  line-height:1.12;
+  letter-spacing:-1.3px;
+  margin:0 0 16px;
+}
+.lead{
+  font-size:19px;
+  color:#475467;
+  max-width:820px;
+  margin:0 0 12px;
+}
+.byline{font-size:14px;color:var(--muted)}
+h2{
+  margin:46px 0 14px;
+  font-size:28px;
+  line-height:1.25;
+  letter-spacing:-.5px;
+}
+h3{margin:0 0 9px;font-size:19px;line-height:1.35}
+h4{margin:20px 0 8px;font-size:16px}
+p{margin:0 0 15px}
+.callout{
+  border-left:5px solid var(--blue);
+  background:var(--soft);
+  padding:18px 20px;
+  border-radius:8px;
+  margin:22px 0;
+}
+.note{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:17px 19px;
+  margin:18px 0;
+}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:16px;
+}
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:21px;
+}
+.card p{margin:0;color:#4b5563}
+.pct{
+  display:inline-block;
+  background:#eaf1ff;
+  color:#1749a8;
+  font-weight:800;
+  font-size:13px;
+  border-radius:999px;
+  padding:3px 10px;
+  margin-bottom:9px;
+}
+.tw{
+  overflow-x:auto;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:12px;
+  margin:15px 0 20px;
+}
+table{
+  width:100%;
+  border-collapse:collapse;
+  min-width:570px;
+}
+th,td{
+  padding:13px 15px;
+  border-bottom:1px solid var(--border);
+  text-align:left;
+  vertical-align:top;
+  font-size:14px;
+}
+th{background:#f0f4fa;font-weight:800}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700}
 .sum td{font-weight:800;background:#f8fafc}
-.small{font-size:14px;color:var(--muted)}code{background:#eef1f5;padding:2px 6px;border-radius:5px}
-details{background:#fff;border:1px solid var(--border);border-radius:12px;padding:15px 18px;margin-bottom:10px}summary{cursor:pointer;font-weight:700}details p{margin:10px 0 0;color:#4b5563;font-size:15px}
-.links{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}.links a{display:block;background:#fff;border:1px solid var(--border);border-radius:10px;padding:16px;text-decoration:none;color:var(--navy);font-weight:700}.links a:hover{border-color:#bfdbfe;color:#1858c7}.links span{display:block;font-weight:400;font-size:14px;color:var(--muted);margin-top:3px}
-footer{margin-top:60px;padding:28px 0;border-top:1px solid var(--border);color:var(--muted);font-size:14px;background:#fff}
-</style></head><body>
-<header class="nav"><div class="wrap"><a class="brand" href="/">SaaS<span>RealCost</span></a>
-<a href="/real-cost-scores">Real Cost Scores</a><a href="/guide-hosting">Hosting</a><a href="/guide-crm">CRM</a><a href="/guide-email-marketing">Email</a><a href="/about">About</a></div></header>
+.small{font-size:13px;color:var(--muted)}
+code{
+  background:#eef1f5;
+  padding:3px 6px;
+  border-radius:5px;
+  font-size:14px;
+}
+ul,ol{padding-left:23px;margin:10px 0 18px}
+li{margin-bottom:7px}
+details{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:15px 18px;
+  margin-bottom:10px;
+}
+summary{cursor:pointer;font-weight:700}
+details p{margin:10px 0 0;color:#4b5563;font-size:15px}
+.links{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:14px;
+}
+.links a{
+  display:block;
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:16px;
+  text-decoration:none;
+  color:var(--navy);
+  font-weight:700;
+}
+.links a:hover{border-color:#bfdbfe;color:#1858c7}
+.links span{
+  display:block;
+  font-weight:400;
+  font-size:14px;
+  color:var(--muted);
+  margin-top:3px;
+}
+.toc{
+  background:#fff;
+  border:1px solid var(--border);
+  border-radius:12px;
+  padding:19px 22px;
+  margin:20px 0 28px;
+}
+.toc strong{display:block;margin-bottom:8px}
+.toc ul{margin:0}
+.toc a{text-decoration:none}
+footer{
+  margin-top:60px;
+  padding:28px 0;
+  border-top:1px solid var(--border);
+  color:var(--muted);
+  font-size:14px;
+  background:#fff;
+}
+@media(max-width:600px){
+  .nav .wrap{gap:9px 14px;padding-top:12px;padding-bottom:12px}
+  .nav .brand{width:100%;margin-bottom:3px}
+  .hero{padding-top:35px}
+  h2{font-size:24px;margin-top:38px}
+  .lead{font-size:17px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/">SaaS<span>RealCost</span></a>
+    <a href="/real-cost-scores">Real Cost Scores</a>
+    <a href="/guide-hosting">Hosting</a>
+    <a href="/guide-crm">CRM</a>
+    <a href="/guide-email-marketing">Email</a>
+    <a href="/about">About</a>
+  </div>
+</header>
+
 <main class="wrap">
+
 <section class="hero">
-<div class="crumbs"><a href="/">Home</a> / Methodology</div>
-<h1>How we score SaaS: the Real Cost Score methodology</h1>
-<p class="lead">A SaaS product costs more than its headline price. The Real Cost Score measures what you are likely to pay in practice, using five factors, a clear evidence hierarchy and fixed scenarios anyone can check.</p>
-<p class="byline">By the SaaSRealCost research team.</p>
+  <div class="crumbs">
+    <a href="/">Home</a> / Methodology
+  </div>
+
+  <h1>How We Score SaaS: The Real Cost Score Methodology</h1>
+
+  <p class="lead">
+    A software subscription costs more than its advertised monthly price.
+    The Real Cost Score evaluates the financial impact of using a SaaS product,
+    including growth, additional charges, pricing transparency and the difficulty
+    of leaving.
+  </p>
+
+  <p class="byline">By the SaaSRealCost research team.</p>
 </section>
-<div class="callout"><strong>In short:</strong> the public score stays simple, a single number from 0 to 10. The evidence and reasoning underneath it are documented so the score can be checked and reproduced.</div>
 
-<h2>The five factors</h2>
-<p>Every factor carries the same weight. We rate each one separately, then average them.</p>
-<div class="grid">
-<div class="card"><span class="pct">20%</span><h3>Starting price</h3><p>The realistic entry cost for the use case we research. Billing period, seat minimums, introductory pricing and taxes are recorded separately.</p></div>
-<div class="card"><span class="pct">20%</span><h3>Growth cost</h3><p>What happens when seats, contacts, usage or needed capabilities increase. We use fixed scenarios, not impressions.</p></div>
-<div class="card"><span class="pct">20%</span><h3>Hidden extras</h3><p>Material costs outside the core subscription: onboarding, add-ons, credits, storage, usage charges and required paid components.</p></div>
-<div class="card"><span class="pct">20%</span><h3>Transparency</h3><p>How clearly the provider discloses pricing, limits, billing rules and minimums. High transparency does not mean a low price.</p></div>
-<div class="card"><span class="pct">20%</span><h3>Ease of exit</h3><p>Cancellation, data export, contract commitments, refund rules and switching friction. We keep documented policy apart from inferred migration effort.</p></div>
+<div class="callout">
+  <strong>Our scoring principle:</strong>
+  Every provider is evaluated using five equally weighted factors.
+  Each factor receives a score from 0 to 10. The final score is the average
+  of those five ratings. The criteria below explain how the ratings are assigned
+  and how the evidence is assessed.
 </div>
 
-<h2>The evidence we rely on</h2>
-<div class="tw"><table>
-<thead><tr><th>Level</th><th>Source</th><th>How we use it</th></tr></thead>
-<tbody>
-<tr><td>A</td><td>Official pricing pages, legal terms, provider documentation</td><td>Primary evidence for price and contract claims</td></tr>
-<tr><td>B</td><td>Official help centre and product documentation</td><td>Limits, features, exports and billing details</td></tr>
-<tr><td>C</td><td>Independent, reputable sources</td><td>Context and corroboration</td></tr>
-<tr><td>D</td><td>User reports and forums</td><td>Signals only, never the sole basis for a material claim</td></tr>
-</tbody></table></div>
+<nav class="toc" aria-label="Contents">
+  <strong>On this page</strong>
+  <ul>
+    <li><a href="#overview">How the scoring system works</a></li>
+    <li><a href="#factors">The five scoring factors</a></li>
+    <li><a href="#scale">The 0–10 scoring scale</a></li>
+    <li><a href="#criteria">Detailed scoring criteria</a></li>
+    <li><a href="#scenarios">Comparison scenarios</a></li>
+    <li><a href="#calculations">Cost calculations and assumptions</a></li>
+    <li><a href="#evidence">Evidence and source hierarchy</a></li>
+    <li><a href="#uncertainty">Missing information and uncertainty</a></li>
+    <li><a href="#example">Worked scoring example</a></li>
+    <li><a href="#independence">Independence and affiliate links</a></li>
+    <li><a href="#faq">Frequently asked questions</a></li>
+  </ul>
+</nav>
 
-<h2>Facts, calculations and opinion are kept apart</h2>
-<p>Each research record separates <strong>observed fact</strong>, <strong>calculation</strong>, <strong>editorial interpretation</strong> and <strong>uncertainty</strong>. We do not turn an uncertain observation into a precise-looking number without saying so.</p>
+<section id="overview">
+  <h2>How the Real Cost Score works</h2>
 
-<h2>No double counting</h2>
-<p>Growth cost is about the cost curve as your needs increase. Hidden extras are material costs outside the core plan. Transparency measures disclosure quality. We do not penalise the same event three times unless it genuinely affects three separate factors.</p>
+  <p>
+    The Real Cost Score is designed to help buyers understand the financial
+    consequences of choosing a software subscription. It looks beyond the
+    advertised starting price and considers what a customer may pay as their
+    requirements change.
+  </p>
 
-<h2>How the score is calculated</h2>
-<p><code>(Starting price + Growth cost + Hidden extras + Transparency + Ease of exit) ÷ 5</code>, shown to one decimal place.</p>
-<p>Worked example for an illustrative provider, not a real one:</p>
-<div class="tw"><table>
-<thead><tr><th>Factor</th><th>Rating</th><th>Why</th></tr></thead>
-<tbody>
-<tr><td>Starting price</td><td>7</td><td>Low entry price for the researched use case</td></tr>
-<tr><td>Growth cost</td><td>5</td><td>The price steps up noticeably at the next tier</td></tr>
-<tr><td>Hidden extras</td><td>8</td><td>One commonly needed add-on is billed separately</td></tr>
-<tr><td>Transparency</td><td>6</td><td>Pricing is clear, but the renewal terms need a careful read</td></tr>
-<tr><td>Ease of exit</td><td>7</td><td>Export is possible, but switching takes work</td></tr>
-<tr class="sum"><td>Real Cost Score</td><td>6.6</td><td>(7 + 5 + 8 + 6 + 7) ÷ 5</td></tr>
-</tbody></table></div>
-<p class="small" style="margin-top:12px">We also keep an internal evidence-confidence level (high, medium or low). It describes how good our evidence is, not how good the provider is, and it is never added to the score.</p>
+  <p>
+    The system uses five separate factors. Each factor is rated on a scale
+    from 0 to 10, where 0 represents a very unfavourable cost situation and
+    10 represents a very favourable one.
+  </p>
 
-<h2>Scenario protocol</h2>
-<p>For each provider we capture at least four cases: an <strong>entry case</strong>, a <strong>small-team case</strong>, a <strong>growth case</strong> and an <strong>advanced-feature case</strong>. We record the exact assumptions, so another researcher can reproduce the calculation.</p>
+  <div class="grid">
+    <div class="card">
+      <span class="pct">20% weight</span>
+      <h3>Starting price</h3>
+      <p>How favourable is the realistic entry cost for the selected use case?</p>
+    </div>
 
-<h2>When we review a provider</h2>
-<p>We review a provider when it changes pricing, plan names, minimum seats, included limits, add-ons, billing terms or its cancellation and export policy. We also run periodic full verifications.</p>
+    <div class="card">
+      <span class="pct">20% weight</span>
+      <h3>Growth cost</h3>
+      <p>How manageable is the cost when users, contacts, usage or requirements increase?</p>
+    </div>
 
-<h2>Independence and affiliate links</h2>
-<p>Some links on this site are affiliate links, and we may earn a commission when you buy through them. Scores follow this methodology and the evidence, not commission. Details are on our <a href="/affiliate-disclosure">affiliate disclosure</a> page.</p>
+    <div class="card">
+      <span class="pct">20% weight</span>
+      <h3>Hidden extras</h3>
+      <p>How much do additional charges increase the actual cost of using the product?</p>
+    </div>
 
-<h2>Where to see the scores applied</h2>
-<div class="links">
-<a href="/real-cost-scores">All Real Cost Scores<span>Compare providers side by side.</span></a>
-<a href="/bluehost-real-cost">Bluehost real cost<span>Hosting example.</span></a>
-<a href="/kit-real-cost">Kit real cost<span>Email marketing example.</span></a>
-<a href="/crm-real-cost-scenarios">CRM cost scenarios<span>The scenario protocol in practice.</span></a>
-<a href="/pricing-change-log">Pricing change log<span>What changed and when we reviewed it.</span></a>
-<a href="/saas-buying-commitment-checklist">SaaS buying checklist<span>Questions to ask before any subscription.</span></a>
+    <div class="card">
+      <span class="pct">20% weight</span>
+      <h3>Transparency</h3>
+      <p>How clearly does the provider explain prices, limits, billing and contractual conditions?</p>
+    </div>
+
+    <div class="card">
+      <span class="pct">20% weight</span>
+      <h3>Ease of exit</h3>
+      <p>How straightforward is cancellation, data export and switching to another provider?</p>
+    </div>
+  </div>
+
+  <div class="note">
+    <strong>Important distinction:</strong>
+    The Real Cost Score is not a product-quality rating, feature comparison
+    or customer satisfaction score. It evaluates the financial predictability
+    and cost implications of a software subscription.
+  </div>
+</section>
+
+<section id="factors">
+  <h2>The five scoring factors</h2>
+
+  <h3>1. Starting price — 20%</h3>
+  <p>
+    This factor evaluates the realistic cost of getting started with a product.
+    We do not automatically use the lowest advertised price. We identify the
+    lowest suitable plan for the selected use case and calculate the cost
+    using the relevant billing conditions.
+  </p>
+  <p>We consider:</p>
+  <ul>
+    <li>Published subscription price.</li>
+    <li>Monthly versus annual billing.</li>
+    <li>Introductory discounts versus standard renewal pricing.</li>
+    <li>Minimum numbers of users, seats or contacts.</li>
+    <li>Mandatory setup or onboarding costs.</li>
+    <li>Whether essential functionality requires a higher plan.</li>
+  </ul>
+
+  <h3>2. Growth cost — 20%</h3>
+  <p>
+    This factor measures how the cost structure changes when a customer
+    needs more capacity or functionality.
+  </p>
+  <p>We consider:</p>
+  <ul>
+    <li>Additional user, seat or contact costs.</li>
+    <li>Plan upgrades required as usage increases.</li>
+    <li>Minimum seat or volume commitments.</li>
+    <li>Price jumps between subscription tiers.</li>
+    <li>Whether additional capacity can be purchased gradually.</li>
+    <li>Whether growth makes the effective cost per user or unit more expensive.</li>
+  </ul>
+
+  <h3>3. Hidden extras — 20%</h3>
+  <p>
+    This factor evaluates costs outside the main subscription that may be
+    necessary or commonly encountered when using the product.
+  </p>
+  <p>We consider:</p>
+  <ul>
+    <li>Required paid add-ons.</li>
+    <li>Onboarding and implementation charges.</li>
+    <li>Usage-based fees and credits.</li>
+    <li>Storage, communication or transaction charges.</li>
+    <li>Additional integrations or connected services.</li>
+    <li>Costs needed to achieve the use case being evaluated.</li>
+  </ul>
+
+  <p>
+    Optional extras are distinguished from mandatory costs. An optional feature
+    is not treated as an unavoidable expense simply because it is available.
+  </p>
+
+  <h3>4. Transparency — 20%</h3>
+  <p>
+    This factor measures how clearly a provider communicates the financial
+    conditions of its product. A low price does not automatically mean
+    high transparency.
+  </p>
+  <p>We consider:</p>
+  <ul>
+    <li>Whether pricing is publicly available.</li>
+    <li>Whether important plan limits are clearly disclosed.</li>
+    <li>Whether billing frequency and renewal conditions are understandable.</li>
+    <li>Whether additional charges are explained.</li>
+    <li>Whether seat minimums and usage thresholds are visible.</li>
+    <li>Whether customers can understand the likely cost before purchasing.</li>
+  </ul>
+
+  <h3>5. Ease of exit — 20%</h3>
+  <p>
+    A subscription should also be evaluated by considering what happens
+    when a customer wants to leave.
+  </p>
+  <p>We consider:</p>
+  <ul>
+    <li>Cancellation procedures.</li>
+    <li>Contract length and renewal commitments.</li>
+    <li>Notice periods and cancellation deadlines.</li>
+    <li>Data export availability and documented limitations.</li>
+    <li>Refund and remaining-subscription rules.</li>
+    <li>Documented switching barriers and migration requirements.</li>
+  </ul>
+
+  <p>
+    We distinguish between written provider policies and practical switching
+    difficulties inferred from the product's functionality. We do not present
+    an assumption about migration effort as a confirmed contractual fact.
+  </p>
+</section>
+
+<section id="scale">
+  <h2>The 0–10 scoring scale</h2>
+
+  <p>
+    All five factors use the same general interpretation scale.
+    The factor-specific criteria determine how that scale is applied
+    to the evidence.
+  </p>
+
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Score</th>
+          <th>Rating</th>
+          <th>Interpretation</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>0–2</td>
+          <td>Very unfavourable</td>
+          <td>Major cost disadvantages, serious uncertainty or restrictive conditions.</td>
+        </tr>
+        <tr>
+          <td>3–4</td>
+          <td>Unfavourable</td>
+          <td>Several significant disadvantages or an above-average cost burden.</td>
+        </tr>
+        <tr>
+          <td>5–6</td>
+          <td>Mixed / average</td>
+          <td>A combination of favourable and unfavourable conditions.</td>
+        </tr>
+        <tr>
+          <td>7–8</td>
+          <td>Favourable</td>
+          <td>Generally manageable costs, clear conditions or limited disadvantages.</td>
+        </tr>
+        <tr>
+          <td>9–10</td>
+          <td>Very favourable</td>
+          <td>Strong cost predictability, favourable conditions and few material disadvantages.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    Scores are not awarded simply because a provider has a popular product
+    or a low advertised price. Each rating must be supported by evidence
+    relevant to the factor being assessed.
+  </p>
+
+  <p>
+    A score between the main bands can be used when the evidence supports
+    a more precise assessment. The explanation accompanying the score
+    should make clear why that particular rating was selected.
+  </p>
+</section>
+
+<section id="criteria">
+  <h2>Detailed scoring criteria for each factor</h2>
+
+  <p>
+    The following criteria provide the practical decision rules used to
+    translate research findings into individual factor ratings.
+  </p>
+
+  <h3>Starting price: how favourable is the entry cost?</h3>
+
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Score range</th>
+          <th>Assessment criteria</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>0–2</td>
+          <td>The suitable entry plan is exceptionally expensive relative to comparable options, or substantial mandatory costs make entry difficult.</td>
+        </tr>
+        <tr>
+          <td>3–4</td>
+          <td>The entry cost is relatively high, or minimum commitments and required upgrades make the advertised starting price misleading for the selected use case.</td>
+        </tr>
+        <tr>
+          <td>5–6</td>
+          <td>The entry cost is broadly comparable to alternatives, with some limitations or additional conditions.</td>
+        </tr>
+        <tr>
+          <td>7–8</td>
+          <td>The suitable entry plan offers a favourable cost relative to comparable providers, with manageable minimum commitments.</td>
+        </tr>
+        <tr>
+          <td>9–10</td>
+          <td>The suitable entry cost is particularly favourable, clearly disclosed and accessible without significant mandatory extras or restrictive commitments.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Growth cost: how manageable is expansion?</h3>
+
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Score range</th>
+          <th>Assessment criteria</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>0–2</td>
+          <td>Expansion creates severe cost jumps, restrictive minimums or expensive mandatory upgrades.</td>
+        </tr>
+        <tr>
+          <td>3–4</td>
+          <td>Growth is relatively expensive, with significant tier jumps or limited flexibility.</td>
+        </tr>
+        <tr>
+          <td>5–6</td>
+          <td>Growth costs are broadly manageable but include noticeable increases or some upgrade restrictions.</td>
+        </tr>
+        <tr>
+          <td>7–8</td>
+          <td>Expansion is reasonably predictable, with gradual pricing increases and useful flexibility.</td>
+        </tr>
+        <tr>
+          <td>9–10</td>
+          <td>Growth is highly predictable, with favourable incremental costs and few forced upgrades or minimum commitments.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Hidden extras: how much do additional costs matter?</h3>
+
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Score range</th>
+          <th>Assessment criteria</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>0–2</td>
+          <td>Major additional costs are unavoidable or essential functionality requires substantial extra spending.</td>
+        </tr>
+        <tr>
+          <td>3–4</td>
+          <td>Several important extras materially increase the expected cost.</td>
+        </tr>
+        <tr>
+          <td>5–6</td>
+          <td>Some additional costs are likely, but their impact is moderate or depends on the use case.</td>
+        </tr>
+        <tr>
+          <td>7–8</td>
+          <td>Most essential functionality is included, and additional costs are limited or avoidable.</td>
+        </tr>
+        <tr>
+          <td>9–10</td>
+          <td>Very few material extra costs are needed for the selected use case, and optional extras are clearly separated.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Transparency: how clear are the financial conditions?</h3>
+
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Score range</th>
+          <th>Assessment criteria</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>0–2</td>
+          <td>Essential pricing or contractual information is unavailable, unclear or difficult to establish before purchase.</td>
+        </tr>
+        <tr>
+          <td>3–4</td>
+          <td>Important limits, charges or billing conditions are difficult to find or understand.</td>
+        </tr>
+        <tr>
+          <td>5–6</td>
+          <td>Main pricing is available, but some material conditions require additional research or clarification.</td>
+        </tr>
+        <tr>
+          <td>7–8</td>
+          <td>Pricing, important limits and most billing conditions are clearly explained.</td>
+        </tr>
+        <tr>
+          <td>9–10</td>
+          <td>Pricing and material conditions are exceptionally clear, accessible and easy to understand before purchase.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Ease of exit: how difficult is it to leave?</h3>
+
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Score range</th>
+          <th>Assessment criteria</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>0–2</td>
+          <td>Severe contractual restrictions, difficult cancellation or major documented barriers to retrieving customer data.</td>
+        </tr>
+        <tr>
+          <td>3–4</td>
+          <td>Meaningful notice requirements, restrictive commitments or significant switching difficulties.</td>
+        </tr>
+        <tr>
+          <td>5–6</td>
+          <td>Cancellation and export are possible, but some restrictions, effort or uncertainty remain.</td>
+        </tr>
+        <tr>
+          <td>7–8</td>
+          <td>Cancellation is reasonably straightforward and data export is available with manageable limitations.</td>
+        </tr>
+        <tr>
+          <td>9–10</td>
+          <td>Clear cancellation conditions, flexible commitments and accessible data export with few documented barriers.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <strong>How individual scores are selected:</strong>
+    The score within each band depends on the strength, severity and number
+    of relevant findings. The researcher must document the reasons for the
+    chosen score. These ranges are assessment rules, not claims that every
+    provider has been independently tested in every possible situation.
+  </div>
+</section>
+
+<section id="scenarios">
+  <h2>Fixed comparison scenarios</h2>
+
+  <p>
+    A fair comparison requires providers in the same software category
+    to be evaluated against consistent assumptions. Comparing one provider's
+    entry plan with another provider's advanced plan would produce a misleading
+    result.
+  </p>
+
+  <p>
+    We therefore use predefined comparison scenarios. The exact quantities
+    differ between software categories because a CRM is commonly priced
+    per user, email marketing by subscriber volume and hosting by websites
+    or resources.
+  </p>
+
+  <h3>CRM software scenarios</h3>
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Scenario</th>
+          <th>Reference requirement</th>
+          <th>What we examine</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Entry</td>
+          <td>1 user</td>
+          <td>Lowest suitable plan, essential features and minimum commitments.</td>
+        </tr>
+        <tr>
+          <td>Small team</td>
+          <td>5 users</td>
+          <td>Total subscription cost, seat pricing and team functionality.</td>
+        </tr>
+        <tr>
+          <td>Growth</td>
+          <td>25 users</td>
+          <td>Volume costs, tier changes, seat minimums and upgrade requirements.</td>
+        </tr>
+        <tr>
+          <td>Advanced use</td>
+          <td>25 users with advanced requirements</td>
+          <td>Automation, reporting, integrations and the additional plan costs needed to meet the requirements.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Email marketing scenarios</h3>
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Scenario</th>
+          <th>Reference requirement</th>
+          <th>What we examine</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Entry</td>
+          <td>1,000 subscribers</td>
+          <td>Suitable entry plan, included sending allowance and contact limits.</td>
+        </tr>
+        <tr>
+          <td>Small list</td>
+          <td>5,000 subscribers</td>
+          <td>Subscription cost, included features and sending conditions.</td>
+        </tr>
+        <tr>
+          <td>Growth</td>
+          <td>25,000 subscribers</td>
+          <td>Price increases, contact thresholds and required plan upgrades.</td>
+        </tr>
+        <tr>
+          <td>Advanced use</td>
+          <td>25,000 subscribers with advanced automation requirements</td>
+          <td>Automation, segmentation, reporting and additional feature costs.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Web hosting scenarios</h3>
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Scenario</th>
+          <th>Reference requirement</th>
+          <th>What we examine</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Entry</td>
+          <td>One basic website</td>
+          <td>Suitable hosting plan, introductory price and renewal conditions.</td>
+        </tr>
+        <tr>
+          <td>Small business</td>
+          <td>One business website</td>
+          <td>Storage, backups, SSL, email and essential business requirements.</td>
+        </tr>
+        <tr>
+          <td>Growth</td>
+          <td>Multiple websites or increased resource needs</td>
+          <td>Plan limits, resource restrictions and upgrade costs.</td>
+        </tr>
+        <tr>
+          <td>Advanced use</td>
+          <td>Higher performance and additional operational requirements</td>
+          <td>Performance-related upgrades, security, backups and additional services.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    These are reference scenarios, not claims that every customer has identical
+    requirements. For each provider assessment, the selected plan, assumptions
+    and any deviations must be stated.
+  </p>
+
+  <p>
+    Providers are compared within the same category and scenario. We do not
+    compare a CRM cost directly with an email marketing subscription cost
+    to determine which product has the better score.
+  </p>
+</section>
+
+<section id="calculations">
+  <h2>Cost calculations and assumptions</h2>
+
+  <p>
+    To make comparisons meaningful, we use consistent calculation rules
+    within each comparison.
+  </p>
+
+  <h3>Subscription cost</h3>
+  <p>
+    We distinguish monthly billing from annual billing. When an annual
+    subscription is paid upfront, its cost is shown as an annual amount
+    and, where useful, an equivalent monthly amount.
+  </p>
+
+  <h3>Introductory prices and renewals</h3>
+  <p>
+    Promotional prices are not treated as permanent prices. Where the
+    standard renewal price is available, it is considered separately.
+    A temporary discount should not make a long-term cost comparison
+    appear more favourable than it is.
+  </p>
+
+  <h3>Mandatory and optional extras</h3>
+  <p>
+    Costs required to meet the selected scenario are included in the
+    relevant calculation. Optional purchases are identified separately
+    and are not automatically added to every customer's expected cost.
+  </p>
+
+  <h3>Taxes and regional pricing</h3>
+  <p>
+    Prices are compared using the same region and currency wherever possible.
+    Tax treatment is stated separately when it materially affects the
+    comparison. We do not silently mix prices from different countries
+    or billing currencies.
+  </p>
+
+  <h3>Long-term cost</h3>
+  <p>
+    Where a one-, three- or five-year comparison is provided, the calculation
+    uses the stated billing assumptions and available standard prices.
+    Any assumed price increase, future plan change or other projection
+    must be identified as an assumption rather than a confirmed future price.
+  </p>
+
+  <div class="callout">
+    <strong>Calculation principle:</strong>
+    Every comparison should make its assumptions visible. A calculation
+    is only useful when a reader can understand which plan, quantity,
+    billing period and additional costs were included.
+  </div>
+</section>
+
+<section id="evidence">
+  <h2>Evidence and source hierarchy</h2>
+
+  <p>
+    We prioritise information published by the software provider.
+    Independent sources can provide useful context, but they do not
+    replace official evidence for pricing and contractual claims.
+  </p>
+
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Level</th>
+          <th>Evidence source</th>
+          <th>How it is used</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>A</td>
+          <td>Official pricing pages, legal terms and provider policies</td>
+          <td>Primary evidence for prices, billing, contractual conditions and cancellation rules.</td>
+        </tr>
+        <tr>
+          <td>B</td>
+          <td>Official help centres and product documentation</td>
+          <td>Evidence for feature limits, usage rules, exports, integrations and plan restrictions.</td>
+        </tr>
+        <tr>
+          <td>C</td>
+          <td>Independent and reputable publications</td>
+          <td>Context, corroboration and additional explanation.</td>
+        </tr>
+        <tr>
+          <td>D</td>
+          <td>User reports, forums and community discussions</td>
+          <td>Signals that may identify issues worth investigating, but not the sole basis for a material claim.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Facts, calculations and interpretation</h3>
+  <p>
+    Research records distinguish four different types of information:
+  </p>
+  <ul>
+    <li><strong>Observed fact:</strong> information directly stated by a provider or source.</li>
+    <li><strong>Calculation:</strong> a result derived from stated prices and assumptions.</li>
+    <li><strong>Editorial interpretation:</strong> an assessment based on the evidence and scoring criteria.</li>
+    <li><strong>Uncertainty:</strong> information that is incomplete, ambiguous or not independently established.</li>
+  </ul>
+
+  <p>
+    These categories should not be presented as if they were interchangeable.
+    An editorial interpretation is not an official provider statement,
+    and a projected cost is not a confirmed future charge.
+  </p>
+</section>
+
+<section id="uncertainty">
+  <h2>Missing information and uncertainty</h2>
+
+  <p>
+    Not every provider publishes every pricing detail or contractual condition.
+    We do not fill gaps with invented prices or unsupported assumptions.
+  </p>
+
+  <h3>When information is missing</h3>
+  <ul>
+    <li>We identify which information could not be established.</li>
+    <li>We distinguish unavailable information from a confirmed absence of a charge or restriction.</li>
+    <li>We do not automatically award a high score because a cost is not publicly visible.</li>
+    <li>We avoid presenting estimates as confirmed prices.</li>
+    <li>We explain when missing information limits the reliability of a comparison.</li>
+  </ul>
+
+  <h3>Evidence confidence</h3>
+  <p>
+    We separately assess the confidence in the evidence supporting an
+    assessment. This is not an additional scoring factor and does not
+    change the five-factor formula.
+  </p>
+
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Confidence</th>
+          <th>Meaning</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>High</td>
+          <td>Important findings are supported by clear and relevant official documentation or directly verifiable information.</td>
+        </tr>
+        <tr>
+          <td>Medium</td>
+          <td>Most important findings are supported, but some material details require interpretation or additional confirmation.</td>
+        </tr>
+        <tr>
+          <td>Low</td>
+          <td>Important information is missing, ambiguous or based on limited evidence.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    If essential information is unavailable, the assessment should be
+    qualified or left unscored rather than presented as a fully verified
+    result. A low-confidence assessment must not be mistaken for a
+    high-confidence finding.
+  </p>
+</section>
+
+<section id="example">
+  <h2>Worked scoring example</h2>
+
+  <p>
+    The following example uses a fictional SaaS provider. It demonstrates
+    how the five factor ratings are combined. It is not an actual provider
+    assessment or a real market price comparison.
+  </p>
+
+  <div class="tw">
+    <table>
+      <thead>
+        <tr>
+          <th>Factor</th>
+          <th>Score</th>
+          <th>Example reasoning</th>
+          <th>Weight</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Starting price</td>
+          <td>7</td>
+          <td>The suitable entry plan is competitively priced and has manageable minimum commitments.</td>
+          <td>20%</td>
+        </tr>
+        <tr>
+          <td>Growth cost</td>
+          <td>5</td>
+          <td>Expansion is possible, but the next plan tier creates a noticeable cost increase.</td>
+          <td>20%</td>
+        </tr>
+        <tr>
+          <td>Hidden extras</td>
+          <td>6</td>
+          <td>Some useful additional features cost extra, but they are not all mandatory for the selected use case.</td>
+          <td>20%</td>
+        </tr>
+        <tr>
+          <td>Transparency</td>
+          <td>8</td>
+          <td>Pricing and most important billing conditions are clearly disclosed.</td>
+          <td>20%</td>
+        </tr>
+        <tr>
+          <td>Ease of exit</td>
+          <td>7</td>
+          <td>Cancellation and export are available, although switching still requires some work.</td>
+          <td>20%</td>
+        </tr>
+        <tr class="sum">
+          <td>Real Cost Score</td>
+          <td>6.6</td>
+          <td>(7 + 5 + 6 + 8 + 7) ÷ 5</td>
+          <td>100%</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Calculation</h3>
+  <p>
+    <code>(7 + 5 + 6 + 8 + 7) ÷ 5 = 6.6</code>
+  </p>
+
+  <p>
+    The fictional provider receives a Real Cost Score of 6.6 out of 10.
+    Its transparency is relatively strong, but its growth costs and
+    additional features reduce the overall result.
+  </p>
+
+  <p>
+    This example illustrates why a low starting price alone cannot determine
+    the final score. The complete cost structure matters.
+  </p>
+</section>
+
+<section id="consistency">
+  <h2>Consistency and avoiding double counting</h2>
+
+  <p>
+    Each factor measures a different part of the cost experience.
+    The same issue should not be penalised repeatedly unless it creates
+    separate and demonstrable consequences.
+  </p>
+
+  <ul>
+    <li><strong>Starting price:</strong> the cost of entering the selected use case.</li>
+    <li><strong>Growth cost:</strong> the additional cost of expanding usage or capacity.</li>
+    <li><strong>Hidden extras:</strong> additional charges outside the core subscription.</li>
+    <li><strong>Transparency:</strong> how clearly the provider explains financial conditions.</li>
+    <li><strong>Ease of exit:</strong> the cost and difficulty of ending the subscription and moving away.</li>
+  </ul>
+
+  <p>
+    For example, a separately billed add-on may affect the hidden-extras
+    score. If the provider also fails to disclose that charge clearly,
+    it may independently affect transparency. The two deductions must
+    reflect different problems: the existence of the extra cost and
+    the lack of clear disclosure.
+  </p>
+
+  <p>
+    The same principle applies to growth costs and starting prices.
+    A high entry price and an expensive upgrade path are different
+    findings and should be assessed separately.
+  </p>
+</section>
+
+<section id="review">
+  <h2>When a provider assessment is reviewed</h2>
+
+  <p>
+    A provider assessment may need to be reviewed when a material change
+    affects the cost or contractual conditions.
+  </p>
+
+  <p>Examples include:</p>
+  <ul>
+    <li>Changes to subscription prices or plan names.</li>
+    <li>Changes to included users, contacts or usage limits.</li>
+    <li>New mandatory add-ons or additional charges.</li>
+    <li>Changes to billing frequency or renewal conditions.</li>
+    <li>Changes to cancellation, refund or data-export policies.</li>
+    <li>Changes that materially affect the selected comparison scenarios.</li>
+  </ul>
+
+  <p>
+    A material change may affect one factor, several factors or the complete
+    assessment. Scores should be reconsidered when the available evidence
+    no longer supports the existing ratings.
+  </p>
+</section>
+
+<section id="independence">
+  <h2>Independence and affiliate links</h2>
+
+  <p>
+    Some links on SaaSRealCost are affiliate links. We may earn a commission
+    when a visitor purchases a product through one of these links.
+  </p>
+
+  <p>
+    Affiliate commissions do not determine the Real Cost Score.
+    A provider is assessed using the same five-factor methodology
+    regardless of whether an affiliate relationship exists.
+  </p>
+
+  <p>
+    The purpose of the scoring system is to help readers understand
+    the financial implications of software subscriptions. Commercial
+    relationships should not change the scoring criteria or the
+    interpretation of evidence.
+  </p>
+
+  <p>
+    Read our <a href="/affiliate-disclosure">affiliate disclosure</a>
+    for more information.
+  </p>
+</section>
+
+<section id="application">
+  <h2>Where to see the methodology applied</h2>
+
+  <p>
+    The methodology is used to structure provider assessments and
+    comparisons across the SaaSRealCost website.
+  </p>
+
+  <div class="links">
+    <a href="/real-cost-scores">
+      All Real Cost Scores
+      <span>Compare software providers using the scoring framework.</span>
+    </a>
+
+    <a href="/real-cost-scores-crm">
+      CRM Real Cost Scores
+      <span>Explore CRM provider assessments and cost factors.</span>
+    </a>
+
+    <a href="/bluehost-real-cost">
+      Bluehost Real Cost
+      <span>See a hosting provider assessment.</span>
+    </a>
+
+    <a href="/kit-real-cost">
+      Kit Real Cost
+      <span>See an email marketing provider assessment.</span>
+    </a>
+
+    <a href="/crm-real-cost-scenarios">
+      CRM Cost Scenarios
+      <span>Explore practical CRM cost comparisons.</span>
+    </a>
+
+    <a href="/pricing-change-log">
+      Pricing Change Log
+      <span>Review documented changes affecting provider costs.</span>
+    </a>
+
+    <a href="/saas-buying-commitment-checklist">
+      SaaS Buying Checklist
+      <span>Questions to consider before committing to a subscription.</span>
+    </a>
+  </div>
+</section>
+
+<section id="faq">
+  <h2>Frequently asked questions</h2>
+
+  <details>
+    <summary>What is the Real Cost Score?</summary>
+    <p>
+      The Real Cost Score is a rating from 0 to 10 that evaluates the
+      financial implications of a SaaS subscription. It uses five
+      equally weighted factors: starting price, growth cost, hidden
+      extras, transparency and ease of exit.
+    </p>
+  </details>
+
+  <details>
+    <summary>How is the final score calculated?</summary>
+    <p>
+      Each of the five factors receives a score from 0 to 10.
+      The five scores are added together and divided by five.
+      The result is displayed to one decimal place.
+    </p>
+  </details>
+
+  <details>
+    <summary>Does a high score mean a product is cheap?</summary>
+    <p>
+      Not necessarily. A high score means the cost structure is
+      comparatively favourable and predictable. A product can have
+      a higher subscription price and still perform well if its
+      pricing is transparent, its growth costs are manageable
+      and its exit conditions are reasonable.
+    </p>
+  </details>
+
+  <details>
+    <summary>Why are all five factors weighted equally?</summary>
+    <p>
+      Equal weighting prevents one factor, such as the starting price,
+      from dominating the entire result. It recognises that growth,
+      additional charges, transparency and exit conditions also
+      influence the financial consequences of a subscription.
+    </p>
+  </details>
+
+  <details>
+    <summary>Are providers compared using identical scenarios?</summary>
+    <p>
+      Providers within the same software category are assessed using
+      consistent scenarios and assumptions. CRM, email marketing and
+      hosting have different pricing units, so their reference
+      scenarios are not identical across categories.
+    </p>
+  </details>
+
+  <details>
+    <summary>What happens when a provider does not publish important information?</summary>
+    <p>
+      Missing information is recorded as uncertainty. It is not
+      automatically treated as a favourable result. If essential
+      information is unavailable, the assessment should be qualified
+      or left unscored rather than presented as fully verified.
+    </p>
+  </details>
+
+  <details>
+    <summary>Do affiliate links affect the scores?</summary>
+    <p>
+      No. Affiliate commissions do not determine the score.
+      Providers are assessed using the same published criteria
+      regardless of commercial relationships.
+    </p>
+  </details>
+
+  <details>
+    <summary>Is the Real Cost Score a product-quality rating?</summary>
+    <p>
+      No. It is a cost-focused assessment. It does not claim that
+      a product has the best features, customer support or overall
+      user experience.
+    </p>
+  </details>
+
+  <details>
+    <summary>Can two providers receive the same score for different reasons?</summary>
+    <p>
+      Yes. One provider may have a favourable starting price but
+      higher growth costs. Another may have a higher entry price
+      but better transparency and easier cancellation. The factor
+      breakdown explains why their final scores are similar.
+    </p>
+  </details>
+
+  <details>
+    <summary>Does a score guarantee what I will pay?</summary>
+    <p>
+      No. Actual costs depend on the selected plan, region, billing
+      frequency, usage and any applicable additional charges.
+      The score is an assessment based on stated assumptions and
+      available evidence, not a personal price quotation.
+    </p>
+  </details>
+</section>
+
+<div class="callout">
+  <strong>Our commitment:</strong>
+  SaaSRealCost aims to make software costs easier to understand.
+  The Real Cost Score is designed to show not only what a subscription
+  costs at the beginning, but also how predictable and manageable
+  that cost may be over time.
 </div>
 
-<h2>Frequently asked questions</h2>
-<details><summary>What is the Real Cost Score?</summary><p>It is a score from 0 to 10 that measures the real economic cost of a SaaS product beyond its headline price. It is the average of five factors: starting price, growth cost, hidden extras, transparency and ease of exit.</p></details><details><summary>Do affiliate links change the score?</summary><p>No. Some links on the site are affiliate links, but scores are based on the published methodology and the evidence we collect, not on commission.</p></details><details><summary>Does a high score mean a product is cheap?</summary><p>Not necessarily. A high score means the real cost is predictable and fair relative to what you get. Transparency, for example, measures how clearly a provider discloses pricing, not how low the price is.</p></details><details><summary>How do you handle uncertain information?</summary><p>We separate observed facts, calculations, editorial interpretation and uncertainty. We do not turn an uncertain observation into a precise-looking number without saying so.</p></details><details><summary>What evidence do you rely on?</summary><p>Official pricing pages, legal terms and provider documentation come first. Help-centre documentation covers limits and features. Independent sources add context, and user reports are signals only.</p></details>
 </main>
-<footer><div class="wrap">SaaSRealCost provides independent research and calculators. Prices change, so verify current provider pricing before you commit.</div></footer>
-</body></html>
+
+<footer>
+  <div class="wrap">
+    <p><strong>SaaSRealCost</strong> — Understand the real cost before you commit.</p>
+    <p>
+      <a href="/about">About</a> ·
+      <a href="/affiliate-disclosure">Affiliate Disclosure</a> ·
+      <a href="/real-cost-scores">Real Cost Scores</a> ·
+      <a href="/contact">Contact</a>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>
