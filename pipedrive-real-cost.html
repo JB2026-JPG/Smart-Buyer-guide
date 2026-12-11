@@ -20,6 +20,7 @@ gtag('config', 'G-89RYYZGH1F');
 <meta property="og:title" content="Pipedrive Real Cost: What a Plan Upgrade Costs Your Team" />
 <meta property="og:description" content="Pipedrive Real Cost Score 8.6/10. See what moves your bill, calculate the cost of upgrading plans for 5, 10 or 25 seats, and who Pipedrive suits." />
 <meta property="og:url" content="https://saasrealcost.com/pipedrive-real-cost" />
+<meta property="og:site_name" content="SaaSRealCost" />
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Organization","@id":"https://saasrealcost.com/#org","name":"SaaSRealCost","url":"https://saasrealcost.com/"},
@@ -118,7 +119,7 @@ footer a{color:#4b5563;text-decoration:none}footer p{margin:0 0 8px}
 <h1>Pipedrive real cost: what a plan upgrade costs your team</h1>
 <p>Pipedrive is a sales-focused CRM with a clear plan structure. The real cost rises with seats, higher plans, add-ons and usage top-ups. Here is what moves your bill and a calculator for your team size.</p>
 <div class="actions"><a class="btn" href="#calculator">Calculate my cost</a><a class="btn alt" href="https://www.pipedrive.com/en/pricing" target="_blank" rel="nofollow noopener">Official Pipedrive pricing</a></div>
-<p class="byline" style="margin-top:12px">By the SaaSRealCost research team. <a href="/real-cost-methodology-v2">How we research</a></p>
+<p class="byline" style="margin-top:12px">By SaaSRealCost. <a href="/real-cost-methodology-v2">How we research</a></p>
 </div>
 <div class="score"><span>Real Cost Score</span><b>8.6</b><span>out of 10</span><a href="/real-cost-methodology-v2">How this score works</a></div>
 </div></div>
@@ -212,6 +213,7 @@ footer a{color:#4b5563;text-decoration:none}footer p{margin:0 0 8px}
 </main>
 <footer><div class="container">
 <p>SaaSRealCost. Independent software cost research.</p>
+<p>Affiliate disclosure: SaaSRealCost may earn a commission when visitors purchase through certain links on this website. This does not increase the visitor's price. Affiliate relationships do not determine whether a provider is included or how its Real Cost Score is assessed.</p>
 <p><a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/affiliate-disclosure">Affiliate Disclosure</a></p>
 <p>This is an independent SaaSRealCost assessment and is not supplied, approved or endorsed by Pipedrive. Plans and prices change, so verify current details with the provider before you commit.</p>
 </div></footer>
@@ -230,7 +232,7 @@ err.textContent="";out.style.display="block";
 function f(x){return cur+x.toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2})}
 var A=(v[0]*v[1]+v[3])*12,U=(v[0]*v[2]+v[3])*12,d=(U-A)*v[4];
 document.getElementById("big").textContent=(d>=0?"Moving up costs ":"Moving up saves ")+f(Math.abs(d))+" over "+v[4]+(v[4]===1?" year":" years");
-document.getElementById("txt").textContent="For "+v[0]+(v[0]===1?" seat":" seats")+" the upgrade adds about "+f(Math.abs(U-A)/12)+" per month. Taxes are not included, and annual billing is paid upfront.";
+document.getElementById("txt").textContent="For "+v[0]+(v[0]===1?" seat":" seats")+" the upgrade "+(U>=A?"adds":"saves")+" about "+f(Math.abs(U-A)/12)+" per month. Taxes are not included, and annual billing is paid upfront.";
 document.getElementById("t1").textContent=f(A);document.getElementById("t2").textContent=f(U);document.getElementById("t3").textContent=f(d);
 }
 document.querySelectorAll(".presets button").forEach(function(b){b.addEventListener("click",function(){document.getElementById("s").value=b.getAttribute("data-s");calc()})});
