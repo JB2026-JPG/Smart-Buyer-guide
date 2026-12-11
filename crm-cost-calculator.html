@@ -398,6 +398,7 @@ tr:last-child td{border-bottom:0}
 <div class="wrap">
 <h2>Which CRM is cheapest? Three worked examples</h2>
 <p class="lead">These examples use the same preset prices and plan-matching rules as the calculator above: 10 users, team size unchanged, annual billing, 2,500 contacts, no tax. Enter the same inputs to reproduce them.</p>
+<p class="mini"><strong>Price basis:</strong> published USD list prices per seat per month on annual billing, excluding tax, add-ons and one-time fees (HubSpot's required onboarding is added where the plan needs it). The <a href="/crm-cost-by-team-size">CRM cost by team size</a> page uses the same prices. Monthly billing uses higher monthly rates (for example HubSpot Starter $20 instead of $7 per seat; HubSpot notes the $7 annual price is for new customers only). The same prices are used in the <a href="/crm-cost-calculator1">CRM growth cost calculator</a>, which additionally includes Free plans. monday CRM is modeled up to 40 users; above that it requires a quote, so it is left out of the ranking.</p>
 
 <h3>Example 1: basic needs</h3>
 <p>With basic automation and reporting, the cheapest published plan at each CRM gives this 3-year subscription cost. monday CRM Basic is skipped because its modeled limit is 1,000 contacts, and Close Solo is skipped because it is a one-user plan.</p>
@@ -582,10 +583,10 @@ null means the price is intentionally not modeled for that billing mode.
 const providers={
 
 "Pipedrive":{url:"https://www.pipedrive.com/en/pricing",minSeats:1,plans:[
-{name:"Lite",annual:14,monthly:null,auto:0,report:0,ai:0,contacts:null},
-{name:"Growth",annual:39,monthly:null,auto:1,report:1,ai:0,contacts:null},
-{name:"Premium",annual:59,monthly:null,auto:2,report:2,ai:1,contacts:null},
-{name:"Ultimate",annual:79,monthly:null,auto:2,report:2,ai:2,contacts:null}]},
+{name:"Lite",annual:14,monthly:24,auto:0,report:0,ai:0,contacts:null},
+{name:"Growth",annual:39,monthly:49,auto:1,report:1,ai:0,contacts:null},
+{name:"Premium",annual:59,monthly:79,auto:2,report:2,ai:1,contacts:null},
+{name:"Ultimate",annual:79,monthly:99,auto:2,report:2,ai:2,contacts:null}]},
 
 "Zoho CRM":{url:"https://www.zoho.com/crm/zohocrm-pricing.html",minSeats:1,plans:[
 {name:"Standard",annual:14,monthly:20,auto:0,report:0,ai:0,contacts:null},
@@ -599,14 +600,14 @@ const providers={
 {name:"Enterprise",annual:59,monthly:null,auto:2,report:2,ai:2,contacts:null}]},
 
 "monday CRM":{url:"https://monday.com/pricing",minSeats:3,plans:[
-{name:"Basic",annual:12,monthly:18,auto:0,report:0,ai:0,contacts:1000},
-{name:"Standard",annual:17,monthly:25,auto:1,report:1,ai:0,contacts:null},
-{name:"Pro",annual:28,monthly:41,auto:2,report:2,ai:1,contacts:null}]},
+{name:"Basic",annual:12,monthly:18,auto:0,report:0,ai:0,contacts:1000,maxUsers:40},
+{name:"Standard",annual:17,monthly:25,auto:1,report:1,ai:0,contacts:null,maxUsers:40},
+{name:"Pro",annual:28,monthly:41,auto:2,report:2,ai:1,contacts:null,maxUsers:40}]},
 
 "HubSpot Sales Hub":{url:"https://www.hubspot.com/pricing/sales",minSeats:1,plans:[
 {name:"Starter",annual:7,monthly:20,auto:0,report:0,ai:0,contacts:null,onboarding:0},
 {name:"Professional",annual:90,monthly:100,auto:1,report:2,ai:1,contacts:null,onboarding:1500},
-{name:"Enterprise",annual:150,monthly:null,auto:2,report:2,ai:2,contacts:null,onboarding:3500}]},
+{name:"Enterprise",annual:150,monthly:150,auto:2,report:2,ai:2,contacts:null,onboarding:3500}]},
 
 "Close":{url:"https://close.com/pricing/",minSeats:1,plans:[
 {name:"Solo",annual:9,monthly:19,auto:0,report:0,ai:0,contacts:10000,maxUsers:1},
