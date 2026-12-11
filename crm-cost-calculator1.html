@@ -420,6 +420,7 @@ main{width:100%;max-width:none;padding:0}
 <section id="examples">
 <h2>CRM cost examples</h2>
 <p>These worked examples use the same preset prices and seat rules as the calculator above, with annual billing, no tax and no extras. Enter the same inputs to reproduce them.</p>
+<p><strong>Price basis:</strong> published USD list prices per seat per month, excluding tax and add-ons. Annual-billing prices are the same as in the <a href="/crm-cost-calculator">CRM comparison calculator</a> and on the <a href="/crm-cost-by-team-size">CRM cost by team size</a> page. Differences by design: this calculator includes Free plans (Zoho up to 3 users, HubSpot up to 2), which the comparison calculator does not; it has no contact-limit input, so monday CRM Basic is not excluded for large contact lists; and it covers five providers, not seven. HubSpot's one-time onboarding ($1,500 Professional, $3,500 Enterprise) is charged in the year that plan starts. HubSpot notes that the $7 Starter annual price is for new customers only. monday CRM is modeled up to 40 users; above that it requires a quote.</p>
 <h3>Example 1: 10 people over 3 years</h3>
 <div class="table-wrap">
 <table>
@@ -655,9 +656,9 @@ growth:{name:"Growth",monthly:null,annual:9,rank:1,note:"Freshsales Growth annua
 pro:{name:"Pro",monthly:null,annual:39,rank:2,note:"Freshsales Pro annual preset."},
 enterprise:{name:"Enterprise",monthly:null,annual:59,rank:3,note:"Freshsales Enterprise annual preset."}}},
 monday:{name:"monday CRM",pricingUrl:"https://monday.com/pricing",plans:{
-basic:{name:"Basic",monthly:18,annual:12,rank:1,minSeats:3,seatStep:1,note:"monday CRM Basic. The model applies a 3-seat minimum."},
-standard:{name:"Standard",monthly:25,annual:17,rank:2,minSeats:3,seatStep:1,note:"monday CRM Standard. The model applies a 3-seat minimum."},
-pro:{name:"Pro",monthly:41,annual:28,rank:3,minSeats:3,seatStep:1,note:"monday CRM Pro. The model applies a 3-seat minimum."}}},
+basic:{name:"Basic",monthly:18,annual:12,rank:1,minSeats:3,seatStep:1,maxUsers:40,note:"monday CRM Basic. The model applies a 3-seat minimum and supports up to 40 users; above that monday requires a quote."},
+standard:{name:"Standard",monthly:25,annual:17,rank:2,minSeats:3,seatStep:1,maxUsers:40,note:"monday CRM Standard. The model applies a 3-seat minimum and supports up to 40 users; above that monday requires a quote."},
+pro:{name:"Pro",monthly:41,annual:28,rank:3,minSeats:3,seatStep:1,maxUsers:40,note:"monday CRM Pro. The model applies a 3-seat minimum and supports up to 40 users; above that monday requires a quote."}}},
 hubspot:{name:"HubSpot Sales Hub",pricingUrl:"https://www.hubspot.com/pricing/sales",plans:{
 free:{name:"Free",monthly:0,annual:0,rank:0,free:true,maxUsers:2,note:"HubSpot Sales Hub Free supports up to 2 users in this model."},
 starter:{name:"Starter",monthly:20,annual:7,rank:1,note:"HubSpot Starter: $7 per seat per month when billed annually (HubSpot notes this discount is for new customers only) and $20 per seat per month with monthly billing."},
@@ -787,7 +788,8 @@ firstYearSetup+=inputs.oneTime;
 firstYearSetup+=inputs.setupHours*inputs.hourlyRate;
 firstYearSetup+=inputs.oldOverlapMonths*inputs.oldCrmCost;
 }
-if(year===1&&plan.onboarding)firstYearSetup+=Number(plan.onboarding);
+/* Provider onboarding is charged once, in the year the plan that requires it starts (year 1, or the upgrade year). */
+if(plan.onboarding&&(up?year===inputs.upgradeYear:year===1))firstYearSetup+=Number(plan.onboarding);
 const exitCost=year===inputs.years?inputs.exitReserve:0;
 const subtotal=subscription+recurringExtras+annualExtras+internalAdmin+firstYearSetup+exitCost;
 const tax=subtotal*inputs.tax;
