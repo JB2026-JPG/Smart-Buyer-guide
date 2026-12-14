@@ -132,6 +132,24 @@ footer a{color:#4b5563;text-decoration:none}footer p{margin:0 0 8px}
 </div>
 </div></section>
 
+<section><div class="container">
+<h2>Pipedrive prices</h2>
+<p class="sub">US dollars per seat on annual billing, excluding VAT. Checked on Pipedrive’s pricing page in December 2026. Other currencies can differ.</p>
+<div class="tw"><table><thead><tr><th>Plan</th><th>Per seat per month</th><th>1 seat per year</th><th>10 seats per year</th></tr></thead><tbody>
+<tr><td>Lite</td><td>$14</td><td>$168</td><td>$1,680</td></tr>
+<tr><td>Growth</td><td>$39</td><td>$468</td><td>$4,680</td></tr>
+<tr><td>Premium</td><td>$59</td><td>$708</td><td>$7,080</td></tr>
+<tr><td>Ultimate</td><td>$79</td><td>$948</td><td>$9,480</td></tr>
+</tbody></table></div>
+<h2 style="margin-top:36px">What stands out to us</h2>
+<div class="grid2">
+<div class="card"><h3>The first step up is the steepest</h3><p>Growth costs almost 2.8 times as much as Lite: $25 more per seat per month.</p></div>
+<div class="card"><h3>Email and automation start at Growth</h3><p>Full email sync, tracking and automations are not part of Lite. Compare Growth if your team needs them.</p></div>
+<div class="card"><h3>Lead generation sits higher</h3><p>Lead generation and routing are listed from Premium, at $59 per seat.</p></div>
+<div class="card"><h3>You pay the year upfront</h3><p>The prices above require annual billing. Monthly billing costs more per month.</p></div>
+</div>
+</div></section>
+
 <section class="sec-alt"><div class="container">
 <h2>What moves your Pipedrive bill</h2>
 <p class="sub">The entry price is not the expected cost for every team. Six things decide the total.</p>
@@ -145,12 +163,11 @@ footer a{color:#4b5563;text-decoration:none}footer p{margin:0 0 8px}
 <tr><td>Billing cycle</td><td>Annual billing lowers the monthly price but is paid upfront</td></tr>
 <tr><td>Currency and location</td><td>Your market can change the billing currency and the final amount</td></tr>
 </tbody></table></div>
-<p class="sub" style="margin-top:14px">Check current plan prices and features on <a href="https://www.pipedrive.com/en/pricing" target="_blank" rel="nofollow noopener">Pipedrive's pricing page</a>. We do not print prices here because they change.</p>
 </div></section>
 
 <section id="calculator"><div class="container">
 <h2>What does moving up a plan cost your team?</h2>
-<p class="sub">Enter the monthly price per seat of your current plan and of the plan above it, from Pipedrive's pricing page. The starting values are an example only.</p>
+<p class="sub">It starts with the Lite and Growth prices above. Change the two prices to compare other plans.</p>
 <div class="calc">
 <div class="presets" role="group" aria-label="Team size"><button type="button" data-s="5">5 seats</button><button type="button" data-s="10">10 seats</button><button type="button" data-s="25">25 seats</button></div>
 <div class="fields">
@@ -176,8 +193,8 @@ footer a{color:#4b5563;text-decoration:none}footer p{margin:0 0 8px}
 <p class="sub">The calculator uses one simple formula. Add-ons are included in both plans, so they do not change the difference between them.</p>
 <div class="card">
 <p><strong>Extra cost per year = seats × (price of the plan above − price of your current plan) × 12</strong></p>
-<p style="margin-top:12px">Example with made-up numbers, not Pipedrive prices: your current plan costs $20 per seat per month and the plan above costs $30. For 10 seats the current plan costs 10 × $20 × 12 = $2,400 per year and the plan above costs 10 × $30 × 12 = $3,600 per year. The upgrade adds <strong>$1,200 per year</strong>, or <strong>$3,600 over 3 years</strong>.</p>
-<p style="margin-top:12px">The same price gap costs more as your team grows. At 25 seats, the same $10 difference adds $3,000 per year. Review your seats before each renewal, because an unused seat is still billed until you remove it.</p>
+<p style="margin-top:12px">Moving 10 seats from Lite to Growth: $1,680 becomes $4,680 per year. The upgrade adds <strong>$3,000 per year</strong>, or <strong>$9,000 over 3 years</strong>.</p>
+<p style="margin-top:12px">At 25 seats the same move adds $7,500 per year. Review your seats before each renewal, because an unused seat is still billed until you remove it.</p>
 </div>
 </div></section>
 
@@ -221,7 +238,7 @@ footer a{color:#4b5563;text-decoration:none}footer p{margin:0 0 8px}
 (function(){
 var mt=document.getElementById("mt"),mm=document.getElementById("mm");
 mt.addEventListener("click",function(){var o=mm.classList.toggle("open");mt.setAttribute("aria-expanded",o)});
-document.addEventListener("click",function(e){if(!mm.contains(e.target)&&!mt.contains(e.target)){mm.classList.remove("open");mt.setAttribute("aria-expanded","false")}});
+document.addEventListener("pointerdown",function(e){if(!mm.contains(e.target)&&!mt.contains(e.target)){mm.classList.remove("open");mt.setAttribute("aria-expanded","false")}});
 document.addEventListener("keydown",function(e){if(e.key==="Escape"){mm.classList.remove("open");mt.setAttribute("aria-expanded","false");mt.focus()}});
 function n(id){return Number(document.getElementById(id).value)}
 function calc(){
