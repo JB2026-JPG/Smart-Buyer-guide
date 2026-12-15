@@ -45,7 +45,7 @@ header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid 
 .logo{font-size:21px;font-weight:800;color:var(--text);text-decoration:none}.logo span{color:var(--primary)}
 .menu-btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 15px;font-size:15px;font-weight:700;cursor:pointer;color:var(--text)}
 .menu{display:none;position:absolute;right:0;top:calc(100% + 8px);width:270px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.14);padding:8px}
-.menu.open{display:block}
+.menu.open{display:block;max-height:calc(100vh - 90px);max-height:calc(100dvh - 90px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
 .menu a{display:block;padding:9px 12px;color:var(--text);text-decoration:none;font-weight:650;font-size:14px;border-radius:7px}.menu a:hover{background:#eef3ff;color:var(--primary)}
 .hero{padding:56px 0 40px;background:#fff;border-bottom:1px solid var(--line)}
 .eyebrow{display:inline-block;background:#edf2ff;color:var(--dark);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:800}
@@ -274,6 +274,8 @@ chips[x[0]]=s;bar.appendChild(s);
 });
 function fromHash(){var h=location.hash.replace("#","");apply(h==="crm"||h==="email"||h==="hosting"?h:(h==="scorecards"?"all":null))}
 window.addEventListener("hashchange",fromHash);
+/* Re-apply the filter when a link points to the hash that is already active */
+document.querySelectorAll('a[href="#crm"],a[href="#scorecards"],a[href="/real-cost-scores#crm"]').forEach(function(a){a.addEventListener("click",function(){apply(a.getAttribute("href").split("#")[1]==="crm"?"crm":"all")})});
 if(/^#(crm|email|hosting)$/.test(location.hash))fromHash();else apply("all");
 })();
 </script>
