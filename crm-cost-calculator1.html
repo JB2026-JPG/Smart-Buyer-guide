@@ -6,6 +6,9 @@
 <title>CRM Cost Calculator: 1, 3 & 5-Year Real Cost | SaaSRealCost</title>
 <meta name="description" content="Calculate the real cost of CRM software by team size, billing method, plan, seat minimums, extras, tax, growth, plan upgrades and price increases. Compare Pipedrive, Zoho CRM, Freshsales, monday CRM and HubSpot.">
 <link rel="canonical" href="https://saasrealcost.com/crm-cost-calculator1">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="CRM Cost Calculator: 1, 3 & 5-Year Real Cost">
+<meta name="twitter:description" content="Model CRM cost over 1, 3 and 5 years with team growth, seat rules and upgrades, in $.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="CRM Cost Calculator: 1, 3 & 5-Year Real Cost">
 <meta property="og:description" content="Calculate the real cost of CRM software as your team grows. Model billing, seat rules, plan upgrades, extras, taxes, implementation, switching costs and renewal increases.">
@@ -420,7 +423,7 @@ main{width:100%;max-width:none;padding:0}
 <section id="examples">
 <h2>CRM cost examples</h2>
 <p>These worked examples use the same preset prices and seat rules as the calculator above, with annual billing, no tax and no extras. Enter the same inputs to reproduce them.</p>
-<p><strong>Price basis:</strong> published USD list prices per seat per month, excluding tax and add-ons. Annual-billing prices are the same as in the <a href="/crm-cost-calculator">CRM comparison calculator</a> and on the <a href="/crm-cost-by-team-size">CRM cost by team size</a> page. Differences by design: this calculator includes Free plans (Zoho up to 3 users, HubSpot up to 2), which the comparison calculator does not; it has no contact-limit input, so monday CRM Basic is not excluded for large contact lists; and it covers five providers, not seven. HubSpot's one-time onboarding ($1,500 Professional, $3,500 Enterprise) is charged in the year that plan starts. HubSpot notes that the $7 Starter annual price is for new customers only. monday CRM is modeled up to 40 users; above that it requires a quote.</p>
+<p><strong>Price basis:</strong> published USD list prices per seat per month, excluding tax and add-ons. Annual-billing prices are the same as in the <a href="/crm-cost-calculator">CRM comparison calculator</a> and on the <a href="/crm-cost-by-team-size">CRM cost by team size</a> page. Differences by design: this calculator includes Free plans (Zoho up to 3 users, HubSpot up to 2), which the comparison calculator does not; it has no contact-limit input, so monday CRM Basic is not excluded for large contact lists; and it covers five providers, not seven. HubSpot's one-time onboarding ($1,500 Professional, $3,500 Enterprise) is charged in the year that plan starts. HubSpot notes that the $7 Starter annual price is for new customers only. monday CRM is modeled up to 40 users, with seats sold in groups (3, 5, then steps of 5); above 40 users it requires a quote. Prices last checked December 15, 2026.</p>
 <h3>Example 1: 10 people over 3 years</h3>
 <div class="table-wrap">
 <table>
@@ -652,13 +655,13 @@ professional:{name:"Professional",monthly:35,annual:23,rank:2,note:"Zoho Profess
 enterprise:{name:"Enterprise",monthly:50,annual:40,rank:3,note:"Zoho Enterprise preset."},
 ultimate:{name:"Ultimate",monthly:65,annual:52,rank:4,note:"Zoho Ultimate preset."}}},
 freshsales:{name:"Freshsales",pricingUrl:"https://www.freshworks.com/crm/pricing/",plans:{
-growth:{name:"Growth",monthly:null,annual:9,rank:1,note:"Freshsales Growth annual preset. Monthly list pricing should be verified before entering a monthly scenario."},
-pro:{name:"Pro",monthly:null,annual:39,rank:2,note:"Freshsales Pro annual preset."},
-enterprise:{name:"Enterprise",monthly:null,annual:59,rank:3,note:"Freshsales Enterprise annual preset."}}},
+growth:{name:"Growth",monthly:11,annual:9,rank:1,note:"Freshsales Growth preset: $9 per seat per month billed annually, $11 billed monthly."},
+pro:{name:"Pro",monthly:47,annual:39,rank:2,note:"Freshsales Pro preset: $39 per seat per month billed annually, $47 billed monthly."},
+enterprise:{name:"Enterprise",monthly:71,annual:59,rank:3,note:"Freshsales Enterprise preset: $59 per seat per month billed annually, $71 billed monthly."}}},
 monday:{name:"monday CRM",pricingUrl:"https://monday.com/pricing",plans:{
-basic:{name:"Basic",monthly:18,annual:12,rank:1,minSeats:3,seatStep:1,maxUsers:40,note:"monday CRM Basic. The model applies a 3-seat minimum and supports up to 40 users; above that monday requires a quote."},
-standard:{name:"Standard",monthly:25,annual:17,rank:2,minSeats:3,seatStep:1,maxUsers:40,note:"monday CRM Standard. The model applies a 3-seat minimum and supports up to 40 users; above that monday requires a quote."},
-pro:{name:"Pro",monthly:41,annual:28,rank:3,minSeats:3,seatStep:1,maxUsers:40,note:"monday CRM Pro. The model applies a 3-seat minimum and supports up to 40 users; above that monday requires a quote."}}},
+basic:{name:"Basic",monthly:18,annual:12,rank:1,minSeats:3,seatBuckets:[3,5,10,15,20,25,30,35,40],maxUsers:40,note:"monday CRM Basic. The model applies monday’s seat groups (3, 5, then steps of 5) and supports up to 40 users; above that monday requires a quote."},
+standard:{name:"Standard",monthly:25,annual:17,rank:2,minSeats:3,seatBuckets:[3,5,10,15,20,25,30,35,40],maxUsers:40,note:"monday CRM Standard. The model applies monday’s seat groups (3, 5, then steps of 5) and supports up to 40 users; above that monday requires a quote."},
+pro:{name:"Pro",monthly:41,annual:28,rank:3,minSeats:3,seatBuckets:[3,5,10,15,20,25,30,35,40],maxUsers:40,note:"monday CRM Pro. The model applies monday’s seat groups (3, 5, then steps of 5) and supports up to 40 users; above that monday requires a quote."}}},
 hubspot:{name:"HubSpot Sales Hub",pricingUrl:"https://www.hubspot.com/pricing/sales",plans:{
 free:{name:"Free",monthly:0,annual:0,rank:0,free:true,maxUsers:2,note:"HubSpot Sales Hub Free supports up to 2 users in this model."},
 starter:{name:"Starter",monthly:20,annual:7,rank:1,note:"HubSpot Starter: $7 per seat per month when billed annually (HubSpot notes this discount is for new customers only) and $20 per seat per month with monthly billing."},
@@ -697,6 +700,7 @@ const plan=provider.plans[planKey];
 if(!plan)return null;
 const u=Math.max(1,Math.round(Number(users)||1));
 if(plan.maxUsers&&u>plan.maxUsers)return null;
+if(plan.seatBuckets){const b=plan.seatBuckets.find(x=>x>=u);return b||u;}
 const min=plan.minSeats||1;
 const step=plan.seatStep||1;
 return Math.max(min,Math.ceil(u/step)*step);
@@ -1288,6 +1292,8 @@ renderSaved();
 "operatingSystem":"Web Browser",
 "description":"Calculate CRM subscription and real-cost scenarios by team size, billing method, seat rules, plan upgrades, extras, taxes, growth, implementation and renewal assumptions.",
 "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+"dateModified":"2026-12-15",
+"author":{"@type":"Person","name":"Jamal Bouch","url":"https://saasrealcost.com/about"},
 "publisher":{"@type":"Organization","name":"SaaSRealCost","url":"https://saasrealcost.com/"}
 }
 </script>
