@@ -1278,6 +1278,17 @@ document.body.classList.remove("menu-open");
 });
 });
 
+function closeMenu(){
+$("menuPanel").classList.remove("open");
+$("menuButton").setAttribute("aria-expanded","false");
+$("menuButton").textContent="☰";
+document.body.classList.remove("menu-open");
+}
+document.addEventListener("click",e=>{
+if($("menuPanel").classList.contains("open")&&!$("menuPanel").contains(e.target)&&!$("menuButton").contains(e.target))closeMenu();
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeMenu();});
+
 loadFromUrl();
 renderSaved();
 </script>
