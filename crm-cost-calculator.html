@@ -9,6 +9,9 @@
 <meta name="description" content="Compare 7 CRMs by team size and requirements. The calculator picks the cheapest plan that meets your automation, reporting and AI needs and shows the 3-year cost including setup and admin time.">
 
 <link rel="canonical" href="https://saasrealcost.com/crm-cost-calculator">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="CRM Comparison Calculator: Cheapest CRM for Your Needs">
+<meta name="twitter:description" content="Compare 7 CRMs by team size and requirements, with 3-year cost in $.">
 <meta name="robots" content="index,follow">
 
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-89RYYZGH1F"></script>
@@ -124,6 +127,8 @@ tr:last-child td{border-bottom:0}
 <a href="/real-cost-scores">Real Cost Scores</a>
 <a href="/crm-cost-calculator">CRM Comparison</a>
 <a href="/crm-cost-calculator1">CRM Growth Costs</a>
+<a href="/crm-real-cost-scenarios">Price Jump Calculator</a>
+<a href="/crm-cost-by-team-size">Cost by Team Size</a>
 <a href="/guide-crm">CRM Guide</a>
 <a href="/email-marketing-cost">Email Marketing</a>
 <a href="/guide-hosting">Hosting</a>
@@ -136,6 +141,8 @@ tr:last-child td{border-bottom:0}
 <a href="/real-cost-scores">Real Cost Scores</a>
 <a href="/crm-cost-calculator">CRM Comparison</a>
 <a href="/crm-cost-calculator1">CRM Growth Costs</a>
+<a href="/crm-real-cost-scenarios">Price Jump Calculator</a>
+<a href="/crm-cost-by-team-size">Cost by Team Size</a>
 <a href="/guide-crm">CRM Guide</a>
 <a href="/email-marketing-cost">Email Marketing</a>
 <a href="/guide-hosting">Hosting</a>
@@ -155,7 +162,7 @@ tr:last-child td{border-bottom:0}
 <span class="pill">Automatic plan matching</span>
 <span class="pill">Vendor pricing sources</span>
 </div>
-<p class="mini">Want to model one CRM over 1, 3 or 5 years with plan upgrades? Use the <a href="/crm-cost-calculator1">CRM growth cost calculator</a>.</p>
+<p class="mini">Want to model one CRM over 1, 3 or 5 years with plan upgrades? Use the <a href="/crm-cost-calculator1">CRM growth cost calculator</a>. Already have a quote? Test it in the <a href="/crm-real-cost-scenarios">CRM price jump calculator</a>.</p>
 </div>
 <div class="hero-card">
 <strong id="heroCost">$0</strong>
@@ -398,7 +405,7 @@ tr:last-child td{border-bottom:0}
 <div class="wrap">
 <h2>Which CRM is cheapest? Three worked examples</h2>
 <p class="lead">These examples use the same preset prices and plan-matching rules as the calculator above: 10 users, team size unchanged, annual billing, 2,500 contacts, no tax. Enter the same inputs to reproduce them.</p>
-<p class="mini"><strong>Price basis:</strong> published USD list prices per seat per month on annual billing, excluding tax, add-ons and one-time fees (HubSpot's required onboarding is added where the plan needs it). The <a href="/crm-cost-by-team-size">CRM cost by team size</a> page uses the same prices. Monthly billing uses higher monthly rates (for example HubSpot Starter $20 instead of $7 per seat; HubSpot notes the $7 annual price is for new customers only). The same prices are used in the <a href="/crm-cost-calculator1">CRM growth cost calculator</a>, which additionally includes Free plans. monday CRM is modeled up to 40 users; above that it requires a quote, so it is left out of the ranking.</p>
+<p class="mini"><strong>Price basis:</strong> published USD list prices per seat per month on annual billing, excluding tax, add-ons and one-time fees (HubSpot's required onboarding is added where the plan needs it). The <a href="/crm-cost-by-team-size">CRM cost by team size</a> page uses the same prices. Monthly billing uses higher monthly rates (for example HubSpot Starter $20 instead of $7 per seat; HubSpot notes the $7 annual price is for new customers only). The same prices are used in the <a href="/crm-cost-calculator1">CRM growth cost calculator</a>, which additionally includes Free plans. monday CRM is modeled up to 40 users, with seats sold in groups (3, 5, then steps of 5); above 40 users it requires a quote, so it is left out of the ranking. Prices last checked December 15, 2026.</p>
 
 <h3>Example 1: basic needs</h3>
 <p>With basic automation and reporting, the cheapest published plan at each CRM gives this 3-year subscription cost. monday CRM Basic is skipped because its modeled limit is 1,000 contacts, and Close Solo is skipped because it is a one-user plan.</p>
@@ -595,11 +602,11 @@ const providers={
 {name:"Ultimate",annual:52,monthly:65,auto:2,report:2,ai:2,contacts:null}]},
 
 "Freshsales":{url:"https://www.freshworks.com/freshsales-crm/pricing/",minSeats:1,plans:[
-{name:"Growth",annual:9,monthly:null,auto:0,report:0,ai:0,contacts:null},
-{name:"Pro",annual:39,monthly:null,auto:1,report:1,ai:1,contacts:null},
-{name:"Enterprise",annual:59,monthly:null,auto:2,report:2,ai:2,contacts:null}]},
+{name:"Growth",annual:9,monthly:11,auto:0,report:0,ai:0,contacts:null},
+{name:"Pro",annual:39,monthly:47,auto:1,report:1,ai:1,contacts:null},
+{name:"Enterprise",annual:59,monthly:71,auto:2,report:2,ai:2,contacts:null}]},
 
-"monday CRM":{url:"https://monday.com/pricing",minSeats:3,plans:[
+"monday CRM":{url:"https://monday.com/pricing",minSeats:3,buckets:[3,5,10,15,20,25,30,35,40],plans:[
 {name:"Basic",annual:12,monthly:18,auto:0,report:0,ai:0,contacts:1000,maxUsers:40},
 {name:"Standard",annual:17,monthly:25,auto:1,report:1,ai:0,contacts:null,maxUsers:40},
 {name:"Pro",annual:28,monthly:41,auto:2,report:2,ai:1,contacts:null,maxUsers:40}]},
@@ -657,13 +664,18 @@ adminHours:Math.max(0,num("adminHours"))
 };
 }
 
+function seatsFor(provider,users){
+if(provider.buckets){const b=provider.buckets.find(x=>x>=users);return b||users;}
+return Math.max(users,provider.minSeats||1);
+}
+
 function requiredPlan(p,i){
 return(p.auto>=i.automation&&p.report>=i.reporting&&p.ai>=i.ai);
 }
 
 function fits(provider,p,i,yearUsers){
 if(p.maxUsers&&yearUsers>p.maxUsers)return false;
-const seats=Math.max(yearUsers,provider.minSeats||1);
+const seats=seatsFor(provider,yearUsers);
 if(p.contacts!==null&&i.contacts>p.contacts)return false;
 if(i.billing==="monthly"&&p.monthly===null)return false;
 if(i.billing==="annual"&&p.annual===null)return false;
@@ -677,7 +689,7 @@ return provider.plans.find(p=>requiredPlan(p,i)&&fits(provider,p,i,yearUsers))||
 function subscriptionFor(provider,i,yearUsers,yearIndex){
 const p=selectPlan(provider,i,yearUsers);
 if(!p)return{cost:Infinity,plan:null,seats:yearUsers};
-const seats=Math.max(yearUsers,provider.minSeats||1);
+const seats=seatsFor(provider,yearUsers);
 const rate=i.billing==="annual"?p.annual:p.monthly;
 if(rate===null)return{cost:Infinity,plan:p,seats};
 const increase=Math.pow(1+i.priceIncrease,yearIndex-1);
@@ -870,6 +882,8 @@ render();
 "operatingSystem":"Web",
 "description":"Compare 7 CRMs by team size and requirements and see the three-year cost including implementation, internal time and growth.",
 "offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+"dateModified":"2026-12-15",
+"author":{"@type":"Person","name":"Jamal Bouch","url":"https://saasrealcost.com/about"},
 "publisher":{"@type":"Organization","name":"SaaSRealCost","url":"https://saasrealcost.com/"}
 }
 </script>
