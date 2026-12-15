@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Real Cost Scores™: Compare CRM, Email Marketing and Hosting | SaaSRealCost</title>
+<meta name="description" content="Compare CRM, email marketing and hosting on starting price, growth cost, hidden extras, transparency and ease of exit, with the prices behind each score.">
+<link rel="canonical" href="https://saasrealcost.com/real-cost-scores">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SaaSRealCost">
+<meta property="og:title" content="Real Cost Scores™: Compare Software Beyond Price">
+<meta property="og:description" content="One framework, five equally weighted factors, every published scorecard in one place, filterable by category.">
+<meta property="og:url" content="https://saasrealcost.com/real-cost-scores">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Real Cost Scores™ — SaaSRealCost">
+<meta name="twitter:description" content="Compare CRM, email marketing and hosting beyond the starting price.">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-89RYYZGH1F"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-89RYYZGH1F');</script>
+
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"WebPage","name":"Real Cost Scores","url":"https://saasrealcost.com/real-cost-scores","description":"Overview of the SaaSRealCost Real Cost Score framework and every published scorecard, including CRM, email marketing and hosting, with the prices behind the CRM scores.","dateModified":"2026-12-15","author":{"@type":"Person","name":"Jamal Bouch","url":"https://saasrealcost.com/about"},"publisher":{"@type":"Organization","name":"SaaSRealCost","url":"https://saasrealcost.com"}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a Real Cost Score?","acceptedAnswer":{"@type":"Answer","text":"A Real Cost Score is a SaaSRealCost editorial assessment from 0 to 10, the average of five equally weighted factors: starting price, growth cost, hidden extras, cost transparency and ease of exit."}},
+{"@type":"Question","name":"Does the highest score mean a product is best for everyone?","acceptedAnswer":{"@type":"Answer","text":"No. The score covers cost and commitment only. It does not measure functionality, usability, integrations or support. Your team size, features and budget decide what fits."}},
+{"@type":"Question","name":"Are the scores official ratings from software companies?","acceptedAnswer":{"@type":"Answer","text":"No. They are independent SaaSRealCost assessments and are not provider ratings or endorsements."}},
+{"@type":"Question","name":"Should I rely on a score instead of checking current pricing?","acceptedAnswer":{"@type":"Answer","text":"No. Providers change prices, plans, discounts, taxes and terms. Verify current pricing with the provider before you buy."}},
+{"@type":"Question","name":"Which CRM has the highest Real Cost Score?","acceptedAnswer":{"@type":"Answer","text":"Pipedrive and Zoho CRM share the highest score, 8.6 out of 10. Zoho scores higher for growth cost and Pipedrive higher for ease of exit."}},
+{"@type":"Question","name":"Is Pipedrive better than Zoho CRM?","acceptedAnswer":{"@type":"Answer","text":"Not automatically. Both score 8.6. They cost the same at entry level ($14 per user per month), but the next tier is $23 at Zoho and $39 at Pipedrive, so Zoho is cheaper once you need automation."}}
+]}]}
+</script>
+
+<style>
+:root{--text:#172033;--muted:#667085;--line:#dfe5ec;--primary:#3157d5;--dark:#233fa5;--bg:#f6f8fb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--primary)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #93b4f5;outline-offset:2px}
+.container{width:min(1060px,92%);margin:auto}
+header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid var(--line)}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;position:relative}
+.logo{font-size:21px;font-weight:800;color:var(--text);text-decoration:none}.logo span{color:var(--primary)}
+.menu-btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 15px;font-size:15px;font-weight:700;cursor:pointer;color:var(--text)}
+.menu{display:none;position:absolute;right:0;top:calc(100% + 8px);width:270px;background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 14px 40px rgba(0,0,0,.14);padding:8px}
+.menu.open{display:block}
+.menu a{display:block;padding:9px 12px;color:var(--text);text-decoration:none;font-weight:650;font-size:14px;border-radius:7px}.menu a:hover{background:#eef3ff;color:var(--primary)}
+.hero{padding:56px 0 40px;background:#fff;border-bottom:1px solid var(--line)}
+.eyebrow{display:inline-block;background:#edf2ff;color:var(--dark);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:800}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.07;letter-spacing:-2px;margin:18px 0}
+.hero p{max-width:800px;font-size:19px;color:var(--muted);margin:0 0 14px}
+.small{font-size:13px;color:var(--muted)}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 18px;border-radius:12px;font-weight:800;border:1px solid var(--line);text-decoration:none;background:#fff;color:var(--text)}
+.btn.primary{background:var(--primary);border-color:var(--primary);color:#fff}
+section{padding:48px 0}.alt{background:#f0f4f9}
+h2{font-size:clamp(25px,4vw,32px);line-height:1.2;letter-spacing:-.8px;margin:0 0 12px}
+h3{margin:0 0 6px;font-size:19px}
+.intro{max-width:800px;color:var(--muted);font-size:17px;margin:0 0 22px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.chip{border:1px solid var(--line);background:#fff;color:var(--text);border-radius:999px;padding:8px 16px;font:inherit;font-size:14px;font-weight:800;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.tw{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:14px}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{padding:13px 15px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top;font-size:15px}
+th{background:#f1f4f8;font-size:14px;color:#3e4a5d}tr:last-child td{border-bottom:0}td:first-child{font-weight:700}
+#crm-factors,#crm-prices{min-width:720px}
+.score{font-weight:900;color:var(--primary)}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px}
+.card p{margin:6px 0 0;font-size:15px;color:var(--muted)}
+.card b{color:var(--text)}
+.links a{display:block;font-weight:800;margin-top:8px}
+details{border-bottom:1px solid var(--line);padding:15px 0}
+summary{cursor:pointer;font-weight:800;font-size:17px}
+details p{color:var(--muted);margin:8px 0 0}
+footer{background:#172033;color:#dce3ee;padding:34px 0;font-size:14px}
+footer a{color:#dce3ee;margin-right:16px}
+.disc{color:#9eabc0;font-size:13px;margin-top:14px}
+@media(max-width:850px){.grid2,.grid3{grid-template-columns:1fr}.hero{padding:40px 0 34px}section{padding:38px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="container nav">
+<a class="logo" href="/">SaaS<span>RealCost</span></a>
+<button class="menu-btn" id="mb" type="button" aria-expanded="false" aria-controls="mn">☰ Menu</button>
+<nav class="menu" id="mn" aria-label="Main menu">
+<a href="/">Home</a>
+<a href="/real-cost-scores">All Real Cost Scores</a>
+<a href="/real-cost-scores#crm">CRM Scores</a>
+<a href="/guide-crm">CRM Guide</a>
+<a href="/guide-email-marketing">Email Marketing Guide</a>
+<a href="/guide-hosting">Hosting Guide</a>
+<a href="/crm-cost-calculator">CRM Cost Calculator</a>
+<a href="/email-marketing-cost">Email Marketing Cost</a>
+<a href="/pipedrive-real-cost">Pipedrive</a>
+<a href="/zoho-crm-real-cost">Zoho CRM</a>
+<a href="/freshsales-real-cost">Freshsales</a>
+<a href="/monday-crm-real-cost">monday CRM</a>
+<a href="/hubspot-real-cost">HubSpot Sales Hub</a>
+<a href="/real-cost-methodology-v2">Our Methodology</a>
+<a href="/pricing-change-log">Pricing Change Log</a>
+<a href="/about">About</a>
+</nav>
+</div>
+</header>
+
+<main>
+
+<div class="hero"><div class="container">
+<span class="eyebrow">Real Cost Scores™</span>
+<h1>Compare software beyond the starting price</h1>
+<p>A low advertised price does not always mean a low cost. Every Real Cost Score rates what you pay to start, what happens as you grow, which extras add to the bill, how clearly the pricing is explained and how hard it is to leave.</p>
+<p class="small">By Jamal Bouch. Scores are editorial assessments, last reviewed December 15, 2026.</p>
+<div class="actions"><a class="btn primary" href="#scorecards">See all scorecards</a><a class="btn" href="#crm">CRM scores in detail</a><a class="btn" href="/real-cost-methodology-v2">Read the methodology</a></div>
+</div></div>
+
+<section><div class="container">
+<h2>The five factors</h2>
+<p class="intro">Each factor is rated from 0 to 10 and counts for 20% of the score. The overall score is the average, so no single factor decides the result.</p>
+<div class="tw"><table>
+<thead><tr><th>Factor</th><th>The question it answers</th><th>Weight</th></tr></thead>
+<tbody>
+<tr><td>Starting price</td><td>How accessible is the entry price for the intended team or use?</td><td>20%</td></tr>
+<tr><td>Growth cost</td><td>How does the bill change with more users, contacts or features?</td><td>20%</td></tr>
+<tr><td>Hidden extras</td><td>Which add-ons, fees or required services raise the total?</td><td>20%</td></tr>
+<tr><td>Cost transparency</td><td>How clearly are prices, limits and conditions explained?</td><td>20%</td></tr>
+<tr><td>Ease of exit</td><td>How practical are cancelling, exporting data and switching?</td><td>20%</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="alt" id="scorecards"><div class="container">
+<h2>Published scorecards</h2>
+<p class="intro">Every provider is scored with the same framework. Filter by category, then open a provider to see its prices and verdict.</p>
+<div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+<div class="tw"><table id="score-table">
+<thead><tr><th>Category</th><th>Provider</th><th>Score</th><th>Details</th></tr></thead>
+<tbody>
+<tr data-cat="crm"><td>CRM</td><td>Pipedrive</td><td class="score">8.6</td><td><a href="/pipedrive-real-cost">Cost analysis</a></td></tr>
+<tr data-cat="crm"><td>CRM</td><td>Zoho CRM</td><td class="score">8.6</td><td><a href="/zoho-crm-real-cost">Cost analysis</a></td></tr>
+<tr data-cat="crm"><td>CRM</td><td>Freshsales</td><td class="score">8.4</td><td><a href="/freshsales-real-cost">Cost analysis</a></td></tr>
+<tr data-cat="crm"><td>CRM</td><td>monday CRM</td><td class="score">8.0</td><td><a href="/monday-crm-real-cost">Cost analysis</a></td></tr>
+<tr data-cat="crm"><td>CRM</td><td>HubSpot Sales Hub</td><td class="score">7.4</td><td><a href="/hubspot-real-cost">Cost analysis</a></td></tr>
+<tr data-cat="email"><td>Email marketing</td><td>Kit</td><td class="score">9.0</td><td><a href="/kit-real-cost">Cost analysis</a></td></tr>
+<tr data-cat="hosting"><td>Hosting</td><td>Bluehost</td><td class="score">6.8</td><td><a href="/bluehost-real-cost">Cost analysis</a></td></tr>
+</tbody></table></div>
+<p class="small" style="margin-top:12px">More research: <a href="/mailchimp-real-cost">Mailchimp</a>, <a href="/hostinger-real-cost">Hostinger</a> and <a href="/kit-vs-mailchimp-real-cost">Kit vs Mailchimp</a>. Scores are SaaSRealCost editorial assessments, not provider ratings or customer reviews. They measure cost and commitment, not product quality.</p>
+</div></section>
+
+<section><div class="container">
+<h2>How to use a score</h2>
+<div class="grid3">
+<div class="card"><h3>1. Pick what matters</h3><p>Decide if starting price, growth, extras, clarity or exit matters most to you. Read that factor first.</p></div>
+<div class="card"><h3>2. Read the scorecard</h3><p>Two providers with the same total can differ a lot per factor. The scorecard explains why.</p></div>
+<div class="card"><h3>3. Price your own team</h3><p>Check plan, seats and add-ons for your size with the cost tools below.</p></div>
+</div>
+</div></section>
+
+<div id="crm-detail">
+
+<section class="alt" id="crm"><div class="container">
+<h2>CRM Real Cost Score comparison</h2>
+<p class="intro">Pipedrive and Zoho CRM share the top Real Cost Score, 8.6 out of 10, followed by Freshsales (8.4), monday CRM (8.0) and HubSpot Sales Hub (7.4). The scores look beyond the entry price. Below are the factor scores and the prices behind them, in dollars.</p>
+<div class="tw"><table id="crm-factors">
+<thead><tr><th>CRM</th><th>Starting price</th><th>Growth cost</th><th>Hidden extras</th><th>Transparency</th><th>Ease of exit</th><th>Overall</th></tr></thead>
+<tbody>
+<tr><td><a href="/pipedrive-real-cost">Pipedrive</a></td><td>9</td><td>8</td><td>8</td><td>9</td><td>9</td><td class="score">8.6</td></tr>
+<tr><td><a href="/zoho-crm-real-cost">Zoho CRM</a></td><td>9</td><td>9</td><td>8</td><td>9</td><td>8</td><td class="score">8.6</td></tr>
+<tr><td><a href="/freshsales-real-cost">Freshsales</a></td><td>9</td><td>8</td><td>8</td><td>9</td><td>8</td><td class="score">8.4</td></tr>
+<tr><td><a href="/monday-crm-real-cost">monday CRM</a></td><td>8</td><td>8</td><td>7</td><td>8</td><td>9</td><td class="score">8.0</td></tr>
+<tr><td><a href="/hubspot-real-cost">HubSpot Sales Hub</a></td><td>8</td><td>6</td><td>6</td><td>8</td><td>9</td><td class="score">7.4</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section><div class="container">
+<h2>The prices behind the CRM scores</h2>
+<p class="intro">Entry plan and the next tier up, where automation and email sync usually start. USD per user per month on annual billing, excluding tax. Last checked December 15, 2026.</p>
+<div class="tw"><table id="crm-prices">
+<thead><tr><th>CRM</th><th>Entry plan</th><th>Next tier</th><th>Seat rules and extra fees</th></tr></thead>
+<tbody>
+<tr><td>Pipedrive</td><td>Lite $14</td><td>Growth $39</td><td>Add-ons sold separately: LeadBooster, Projects, Campaigns, Web Visitors, Smart Docs</td></tr>
+<tr><td>Zoho CRM</td><td>Standard $14</td><td>Professional $23</td><td>Extra storage and support sold separately</td></tr>
+<tr><td>Freshsales</td><td>Growth $9</td><td>Pro $39</td><td>Phone credits and AI sessions sold separately</td></tr>
+<tr><td>monday CRM</td><td>Basic $12</td><td>Standard $17</td><td>3-seat minimum, seats sold in groups, quote above 40 users</td></tr>
+<tr><td>HubSpot Sales Hub</td><td>Starter $7*</td><td>Professional $90</td><td>Required $1,500 onboarding on Professional, usage credits</td></tr>
+</tbody></table></div>
+<p class="small" style="margin-top:12px">*HubSpot’s $7 Starter price is for new customers; the list price is $20. For 5, 10, 25 and 50 users see <a href="/crm-cost-calculator#team-size">CRM cost by team size</a>.</p>
+</div></section>
+
+<section class="alt"><div class="container">
+<h2>What the CRM scores mean in dollars</h2>
+<div class="grid3">
+<div class="card"><h3>Pipedrive vs Zoho</h3><p>Same entry price ($14) and the same 8.6 score. At the next tier Zoho is $23 and Pipedrive $39, so 25 users cost $575 versus $975 per month. That gap is why Zoho scores 9 for growth cost against Pipedrive’s 8.</p></div>
+<div class="card"><h3>HubSpot’s jump</h3><p>Starter is $7 (list $20) and Professional $90. For 10 users that is $840 per year on Starter at $7, against $10,800 on Professional plus $1,500 onboarding. This is behind its growth-cost and hidden-extras scores of 6. <a href="/hubspot-real-cost">HubSpot analysis</a></p></div>
+<div class="card"><h3>monday’s seat rules</h3><p>The 3-seat minimum and seat groups mean a team of 2 pays for 3 seats. Basic at $12 for 3 seats is $36 per month, so small teams pay more than the list price per user.</p></div>
+</div>
+</div></section>
+
+<section><div class="container">
+<h2>Which CRM suits which business?</h2>
+<div class="grid2">
+<div class="card"><h3>Pipedrive</h3><p><b>Best for</b> a clear sales pipeline. <b>Not ideal for</b> a broad business suite. Check which reporting and automation need Growth or an add-on.</p></div>
+<div class="card"><h3>Zoho CRM</h3><p><b>Best for</b> room to configure and grow at low cost. <b>Not ideal for</b> teams that want the simplest setup.</p></div>
+<div class="card"><h3>Freshsales</h3><p><b>Best for</b> sales tools with email and phone at a low entry price. <b>Not ideal for</b> teams that have not defined the features they need.</p></div>
+<div class="card"><h3>monday CRM</h3><p><b>Best for</b> visual workflows next to wider work management. <b>Not ideal for</b> solo sellers or a plain pipeline.</p></div>
+<div class="card"><h3>HubSpot Sales Hub</h3><p><b>Best for</b> a connected sales, marketing and service platform. <b>Not ideal for</b> a low, fixed CRM budget.</p></div>
+<div class="card"><h3>Still undecided?</h3><p>Compare the same team size, features and billing for two or three CRMs.</p><div class="links"><a href="/guide-crm">CRM buying guide</a><a href="/crm-cost-calculator#quote">Test your own quote</a><a href="/crm-cost-calculator#growth">1, 3 and 5-year calculator</a></div></div>
+</div>
+</div></section>
+
+</div>
+
+<section class="alt"><div class="container">
+<h2>Go beyond the score</h2>
+<div class="grid3">
+<div class="card"><h3>CRM tools</h3><div class="links"><a href="/crm-cost-calculator#team-size">CRM cost by team size</a><a href="/crm-cost-calculator#quote">CRM price jump calculator</a><a href="/crm-cost-calculator#growth">1, 3 and 5-year calculator</a></div></div>
+<div class="card"><h3>Buyer guides</h3><div class="links"><a href="/guide-crm">CRM guide</a><a href="/guide-email-marketing">Email marketing guide</a><a href="/guide-hosting">Hosting guide</a><a href="/email-marketing-cost">Email marketing cost</a></div></div>
+<div class="card"><h3>Trust and method</h3><div class="links"><a href="/real-cost-methodology-v2">Scoring methodology</a><a href="/pricing-change-log">Pricing change log</a><a href="/about">About SaaSRealCost</a></div></div>
+</div>
+</div></section>
+
+<section><div class="container">
+<h2>Frequently asked questions</h2>
+<details><summary>What is a Real Cost Score?</summary><p>A Real Cost Score is a SaaSRealCost editorial assessment from 0 to 10, the average of five equally weighted factors: starting price, growth cost, hidden extras, cost transparency and ease of exit.</p></details>
+<details><summary>Does the highest score mean a product is best for everyone?</summary><p>No. The score covers cost and commitment only. It does not measure functionality, usability, integrations or support. Your team size, features and budget decide what fits.</p></details>
+<details><summary>Are the scores official ratings from software companies?</summary><p>No. They are independent SaaSRealCost assessments and are not provider ratings or endorsements.</p></details>
+<details><summary>Should I rely on a score instead of checking current pricing?</summary><p>No. Providers change prices, plans, discounts, taxes and terms. Verify current pricing with the provider before you buy.</p></details>
+<details><summary>Which CRM has the highest Real Cost Score?</summary><p>Pipedrive and Zoho CRM share the highest score, 8.6 out of 10. Zoho scores higher for growth cost and Pipedrive higher for ease of exit.</p></details>
+<details><summary>Is Pipedrive better than Zoho CRM?</summary><p>Not automatically. Both score 8.6. They cost the same at entry level ($14 per user per month), but the next tier is $23 at Zoho and $39 at Pipedrive, so Zoho is cheaper once you need automation.</p></details>
+</div></section>
+
+</main>
+
+<footer>
+<div class="container">
+<p><a href="/">Home</a><a href="/real-cost-scores">Real Cost Scores</a><a href="/real-cost-scores#crm">CRM Scores</a><a href="/real-cost-methodology-v2">Methodology</a><a href="/pricing-change-log">Pricing Change Log</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/affiliate-disclosure">Affiliate Disclosure</a></p>
+<p class="disc">Affiliate disclosure: SaaSRealCost may earn a commission if you buy through certain links. This does not affect the scoring. Prices are USD, exclude tax and can change; verify them with the provider before you buy.</p>
+</div>
+</footer>
+
+<script>
+(function(){
+var b=document.getElementById("mb"),m=document.getElementById("mn");
+function set(o){m.classList.toggle("open",o);b.setAttribute("aria-expanded",o?"true":"false")}
+b.addEventListener("click",function(e){e.stopPropagation();set(!m.classList.contains("open"))});
+m.addEventListener("click",function(e){if(e.target.tagName==="A")set(false)});
+document.addEventListener("click",function(e){if(!m.contains(e.target))set(false)});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false)});
+
+/* Category filter: without JavaScript the full table stays visible */
+var bar=document.getElementById("filters"),
+rows=document.querySelectorAll("#score-table tbody tr"),
+detail=document.getElementById("crm-detail"),
+cats=[["all","All"],["crm","CRM"],["email","Email marketing"],["hosting","Hosting"]],
+chips={};
+function apply(c){
+if(!chips[c])c="all";
+rows.forEach(function(r){r.hidden=!(c==="all"||r.getAttribute("data-cat")===c)});
+detail.hidden=!(c==="all"||c==="crm");
+for(var k in chips)chips[k].setAttribute("aria-pressed",k===c?"true":"false");
+}
+cats.forEach(function(x){
+var s=document.createElement("button");
+s.type="button";s.className="chip";s.textContent=x[1];
+s.setAttribute("aria-pressed","false");
+s.addEventListener("click",function(){apply(x[0])});
+chips[x[0]]=s;bar.appendChild(s);
+});
+function fromHash(){var h=location.hash.replace("#","");apply(h==="crm"||h==="email"||h==="hosting"?h:(h==="scorecards"?"all":null))}
+window.addEventListener("hashchange",fromHash);
+if(/^#(crm|email|hosting)$/.test(location.hash))fromHash();else apply("all");
+})();
+</script>
+</body>
+</html>
