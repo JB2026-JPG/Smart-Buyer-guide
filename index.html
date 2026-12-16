@@ -171,7 +171,7 @@ a:focus-visible{
 
 .live-pricing-top{
   background:#fff;
-  padding:38px 0 42px;
+  padding:34px 0 38px;
   border-bottom:1px solid var(--border);
 }
 
@@ -183,7 +183,7 @@ a:focus-visible{
   margin-bottom:18px;
 }
 
-.live-heading h1{
+.live-heading h2{
   color:var(--navy);
   font-size:1.75rem;
   margin:0 0 7px;
@@ -242,11 +242,101 @@ a:focus-visible{
   font-size:.82rem;
 }
 
+/* PRICE TABLE */
+
+.table-wrap{
+  overflow-x:auto;
+  border:1px solid var(--border);
+  border-radius:var(--radius);
+}
+
+.price-table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:.92rem;
+  min-width:480px;
+}
+
+.price-table th,
+.price-table td{
+  padding:13px 16px;
+  text-align:left;
+  border-bottom:1px solid var(--border);
+  vertical-align:middle;
+}
+
+.price-table th{
+  background:var(--bg);
+  color:var(--navy);
+  font-size:.78rem;
+  text-transform:uppercase;
+  letter-spacing:.5px;
+}
+
+.price-table tbody tr:last-child td{
+  border-bottom:0;
+}
+
+.price-table .sub{
+  display:block;
+  color:var(--muted);
+  font-size:.78rem;
+}
+
+.price-table .pending{
+  color:var(--muted);
+}
+
+.live-status.is-loading{
+  background:var(--soft-blue);
+  color:var(--blue-dark);
+}
+
+.live-status.is-error{
+  background:#fff4e5;
+  color:#8a4b00;
+}
+
+.live-status.is-loading .live-status-dot{
+  background:var(--blue);
+}
+
+.live-status.is-error .live-status-dot{
+  background:#e08a00;
+}
+
+.price-error{
+  margin-top:14px;
+  padding:15px 18px;
+  border:1px solid #f1d3a6;
+  border-radius:var(--radius);
+  background:#fff9f0;
+  color:#6b3d00;
+  font-size:.93rem;
+}
+
+.price-error[hidden]{
+  display:none;
+}
+
+.price-error a{
+  font-weight:800;
+}
+
+.aff-tag{
+  display:block;
+  margin:1px 0 0;
+  color:var(--muted);
+  font-size:.7rem;
+  font-weight:400;
+  line-height:1.3;
+}
+
 /* HERO */
 
 .hero{
   background:linear-gradient(180deg,#fff 0%,#f8faff 100%);
-  padding:65px 0 58px;
+  padding:42px 0 36px;
   border-bottom:1px solid var(--border);
 }
 
@@ -269,8 +359,8 @@ a:focus-visible{
   text-transform:uppercase;
 }
 
-.hero h2{
-  margin:0 0 17px;
+.hero h1{
+  margin:0 0 14px;
   color:var(--navy);
   font-size:clamp(2rem,4.5vw,3.35rem);
   line-height:1.12;
@@ -289,7 +379,7 @@ a:focus-visible{
   justify-content:center;
   gap:12px;
   flex-wrap:wrap;
-  margin-top:25px;
+  margin-top:20px;
 }
 
 .btn{
@@ -331,7 +421,7 @@ a:focus-visible{
 
 .action-grid{
   display:grid;
-  grid-template-columns:repeat(4,1fr);
+  grid-template-columns:repeat(3,1fr);
   gap:18px;
 }
 
@@ -446,7 +536,7 @@ a:focus-visible{
 
 .provider-grid{
   display:grid;
-  grid-template-columns:repeat(4,1fr);
+  grid-template-columns:repeat(3,1fr);
   gap:16px;
 }
 
@@ -605,10 +695,10 @@ footer p{
   }
 
   .hero{
-    padding:48px 0;
+    padding:34px 0;
   }
 
-  .hero h2{
+  .hero h1{
     font-size:2.2rem;
   }
 
@@ -637,7 +727,7 @@ footer p{
     grid-template-columns:1fr;
   }
 
-  .live-heading h1{
+  .live-heading h2{
     font-size:1.4rem;
   }
 
@@ -826,20 +916,6 @@ footer p{
 
       <div class="menu-group">
 
-        <h3>Latest Insights</h3>
-
-        <a href="/kit-craft-commerce-2026">
-          Kit Craft + Commerce 2026
-        </a>
-
-        <a href="/kit-real-cost">
-          Kit Real Cost Research
-        </a>
-
-      </div>
-
-      <div class="menu-group">
-
         <h3>About & Information</h3>
 
         <a href="/about">
@@ -861,7 +937,7 @@ footer p{
 
 <main>
 
-<!-- MAIN INTRODUCTION — NOW FIRST -->
+<!-- MAIN INTRODUCTION -->
 
 <section class="hero">
 
@@ -871,19 +947,14 @@ footer p{
       Independent SaaS Cost Research
     </span>
 
-    <h2>
+    <h1>
       Compare the Real Cost Before You Commit
-    </h2>
+    </h1>
 
     <p>
       SaaSRealCost looks beyond advertised starting prices to help you
-      understand renewals, growth costs, additional features, hidden fees
-      and long-term software expenses.
-    </p>
-
-    <p>
-      Compare providers, explore Real Cost Scores and research the costs
-      that can matter as your business grows.
+      understand renewals, growth costs, hidden fees and long-term
+      software expenses.
     </p>
 
     <div class="hero-buttons">
@@ -904,9 +975,9 @@ footer p{
 
 </section>
 
-<!-- LIVE PRICING REPORTER — NOW SECOND -->
+<!-- CRM SCORES & ENTRY PRICES -->
 
-<section class="live-pricing-top">
+<section class="live-pricing-top" aria-labelledby="priceTableTitle">
 
   <div class="container">
 
@@ -915,36 +986,95 @@ footer p{
       <div>
 
         <span class="eyebrow">
-          Live Pricing Reporter
+          CRM at a Glance
         </span>
 
-        <h1>
-          Current SaaS Pricing & Long-Term Cost Comparison
-        </h1>
+        <h2 id="priceTableTitle">
+          CRM Real Cost Scores &amp; Entry Prices
+        </h2>
 
         <p>
-          See what providers charge today — and what those prices could mean
-          over 1, 3 and 5 years.
+          Reviewed December 15, 2026. USD per user per month, annual
+          billing, excluding tax.
         </p>
 
       </div>
 
-      <span class="live-status">
+      <span class="live-status is-loading" id="liveStatus" role="status">
         <span class="live-status-dot"></span>
-        Pricing service connected
+        <span id="liveStatusText">Checking live prices…</span>
       </span>
 
     </div>
 
-    <a class="live-report-link"
-       href="/real-cost-report">
-      View Live SaaS Pricing & Cost Comparison →
-    </a>
+    <div class="table-wrap">
+
+      <table class="price-table">
+
+        <thead>
+          <tr>
+            <th scope="col">CRM</th>
+            <th scope="col">Real Cost Score</th>
+            <th scope="col">Entry price</th>
+            <th scope="col">Next tier</th>
+          </tr>
+        </thead>
+
+        <tbody id="homePriceBody">
+
+          <tr data-id="zoho">
+            <td><a href="/zoho-crm-real-cost">Zoho CRM</a></td>
+            <td><strong>8.8</strong> / 10</td>
+            <td class="entry"><strong>$14</strong><span class="sub">Standard</span></td>
+            <td>$23<span class="sub">Professional</span></td>
+          </tr>
+
+          <tr data-id="pipedrive">
+            <td><a href="/pipedrive-real-cost">Pipedrive</a></td>
+            <td><strong>8.4</strong> / 10</td>
+            <td class="entry"><strong>$14</strong><span class="sub">Lite</span></td>
+            <td>$39<span class="sub">Growth</span></td>
+          </tr>
+
+          <tr data-id="freshsales">
+            <td><a href="/freshsales-real-cost">Freshsales</a></td>
+            <td><strong>7.8</strong> / 10</td>
+            <td class="entry"><strong>$9</strong><span class="sub">Growth</span></td>
+            <td>$39<span class="sub">Pro</span></td>
+          </tr>
+
+          <tr data-id="monday">
+            <td><a href="/monday-crm-real-cost">monday CRM</a></td>
+            <td><strong>7.4</strong> / 10</td>
+            <td class="entry"><strong>$12</strong><span class="sub">Basic · 3-seat minimum</span></td>
+            <td>$17<span class="sub">Standard</span></td>
+          </tr>
+
+          <tr data-id="hubspot">
+            <td><a href="/hubspot-real-cost">HubSpot Sales Hub</a></td>
+            <td><strong>6.6</strong> / 10</td>
+            <td class="entry"><strong>$7*</strong><span class="sub">Starter</span></td>
+            <td>$90<span class="sub">Professional + $1,500 onboarding</span></td>
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
 
     <p class="live-report-note">
-      Pricing information is continuously reviewed. Always verify final
-      pricing, billing terms and included features with the provider.
+      *HubSpot’s $7 Starter price is for new customers; list price is $20.
+      Scores are editorial assessments of cost and commitment, not product
+      quality. Always verify current prices with the provider.
+      <a href="/real-cost-scores#crm">Factor scores &amp; details →</a>
     </p>
+
+    <div class="price-error" id="priceError" role="status" hidden>
+      Live prices could not be loaded right now, so the table shows the
+      prices reviewed on December 15, 2026. See the
+      <a href="/real-cost-report">live pricing page →</a>
+    </div>
 
   </div>
 
@@ -957,28 +1087,6 @@ footer p{
   <div class="container">
 
     <div class="action-grid">
-
-      <a class="action-card"
-         href="/real-cost-scores">
-
-        <div class="action-icon">
-          🔎
-        </div>
-
-        <h3>
-          Compare
-        </h3>
-
-        <p>
-          Compare providers and Real Cost Scores to understand which
-          software may offer better long-term value.
-        </p>
-
-        <span class="action-link">
-          Compare software →
-        </span>
-
-      </a>
 
       <a class="action-card"
          href="/crm-cost-calculator">
@@ -1093,11 +1201,6 @@ footer p{
           Compare CRM software →
         </a>
 
-        <a href="/crm-cost-calculator">
-          Calculate CRM cost →
-        </a>
-
-
       </article>
 
       <!-- WEB HOSTING -->
@@ -1181,6 +1284,7 @@ footer p{
            rel="nofollow sponsored noopener">
           Visit Bluehost →
         </a>
+        <span class="aff-tag">affiliate link</span>
 
         <a href="/bluehost-real-cost">
           Real Cost Research →
@@ -1188,30 +1292,6 @@ footer p{
 
         <a href="/bluehost-real-cost#renewal">
           Renewal Costs →
-        </a>
-
-      </article>
-
-      <!-- BLUEHOST AI -->
-
-      <article class="provider-card">
-
-        <h3>
-          Bluehost AI
-        </h3>
-
-        <p>
-          AI-assisted website creation tools.
-        </p>
-
-        <a href="https://bluehost.sjv.io/c/7706622/4131511/11352"
-           target="_blank"
-           rel="nofollow sponsored noopener">
-          Visit Bluehost AI →
-        </a>
-
-        <a href="/bluehost-real-cost">
-          Cost Research →
         </a>
 
       </article>
@@ -1233,6 +1313,7 @@ footer p{
            rel="nofollow sponsored noopener">
           Visit Kit →
         </a>
+        <span class="aff-tag">affiliate link</span>
 
         <a href="/kit-real-cost">
           Real Cost Research →
@@ -1261,6 +1342,7 @@ footer p{
            rel="nofollow sponsored noopener">
           Visit Zoho CRM →
         </a>
+        <span class="aff-tag">affiliate link</span>
 
         <a href="/zoho-crm-real-cost">
           Real Cost Research →
@@ -1394,10 +1476,6 @@ footer p{
         Kit vs Mailchimp
       </a>
 
-      <a href="/real-cost-scores#crm">
-        CRM Real Cost Scores
-      </a>
-
       <a href="/guide-wordpress-mail-hosting">
         WordPress &amp; Mail Hosting
       </a>
@@ -1503,6 +1581,95 @@ footer p{
 
     }
   );
+
+})();
+</script>
+
+
+<script>
+(function(){
+
+  var API_URL =
+    "https://saasrealcost-pricing.smart-buyer-guide.workers.dev/api/pricing";
+
+  var body = document.getElementById("homePriceBody");
+  var status = document.getElementById("liveStatus");
+  var statusText = document.getElementById("liveStatusText");
+  var errorBox = document.getElementById("priceError");
+
+  if(!body) return;
+
+  function esc(v){
+    return String(v == null ? "" : v).replace(/[&<>"']/g, function(c){
+      return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];
+    });
+  }
+
+  function usd(v){
+    return Number(v).toLocaleString("en-US",
+      {style:"currency",currency:"USD",minimumFractionDigits:0,maximumFractionDigits:2});
+  }
+
+  function isVerified(r){
+    return r && r.verified === true && r.price !== null && r.price !== "" &&
+           isFinite(Number(r.price));
+  }
+
+  function billing(r){
+    if(r.billingMode === "monthly") return "billed monthly";
+    if(r.billingMode === "annual") return "billed annually";
+    return r.billingLabel ? esc(r.billingLabel) : "";
+  }
+
+  function showFallback(){
+    status.className = "live-status";
+    statusText.textContent = "Reviewed Dec 15, 2026";
+    errorBox.hidden = false;
+  }
+
+  var controller = ("AbortController" in window) ? new AbortController() : null;
+  var timer = controller ? setTimeout(function(){ controller.abort(); }, 8000) : null;
+
+  fetch(API_URL, {
+    method: "GET",
+    cache: "no-store",
+    headers: {"Accept":"application/json"},
+    signal: controller ? controller.signal : undefined
+  })
+  .then(function(res){
+    if(!res.ok) throw new Error("HTTP " + res.status);
+    return res.json();
+  })
+  .then(function(data){
+    var providers = data.providers || {};
+    var updated = 0;
+
+    Object.keys(providers).forEach(function(key){
+      var r = providers[key];
+      if(!isVerified(r)) return;
+      var id = r.id || key;
+      var row = body.querySelector('tr[data-id="' + id + '"]');
+      var cell = row && row.querySelector("td.entry");
+      if(!cell) return;
+      cell.innerHTML = "<strong>" + usd(r.price) + "</strong>" +
+        '<span class="sub">Live' +
+        (r.plan ? " · " + esc(r.plan) : "") +
+        (billing(r) ? " · " + billing(r) : "") + "</span>";
+      updated++;
+    });
+
+    if(!updated) throw new Error("No verified live prices");
+
+    status.className = "live-status";
+    statusText.textContent = "Live prices";
+  })
+  .catch(function(err){
+    console.error("Homepage pricing error:", err);
+    showFallback();
+  })
+  .then(function(){
+    if(timer) clearTimeout(timer);
+  });
 
 })();
 </script>
