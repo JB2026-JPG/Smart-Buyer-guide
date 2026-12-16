@@ -6,7 +6,7 @@
 
 <title>Why WordPress Email Keeps Failing on Google Compute Engine (And the Easier Fix) | SaaS Real Cost</title>
 
-<meta name="description" content="Struggling to activate email for WordPress on Google Compute Engine? Here's why self-managed cloud hosting causes this problem, and a simpler alternative that includes email out of the box.">
+<meta name="description" content="Struggling to activate email for WordPress on Google Compute Engine? Why it happens, how to fix it with an SMTP relay, SPF, DKIM and DMARC, and when managed hosting is easier.">
 
 <meta property="og:title" content="Why WordPress Email Keeps Failing on Google Compute Engine">
 <meta property="og:description" content="Self-managed cloud hosting breaks WordPress email delivery. Here's why, and when managed hosting is the simpler fix.">
@@ -17,20 +17,41 @@
 <link rel="canonical" href="https://saasrealcost.com/guide-wordpress-mail-hosting">
 <link rel="stylesheet" href="/style.css">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+.wm-head{position:relative;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px 0;border-bottom:1px solid #e5e9f2}
+.wm-head .wm-logo{font-size:1.25rem;font-weight:800;color:#172033;text-decoration:none}
+.wm-head .wm-logo span{color:#3157d5}
+.wm-head .wm-btn{display:inline-flex;align-items:center;gap:10px;width:auto;min-height:44px;margin:0;padding:0 18px;font-family:inherit;font-size:.95rem;font-weight:600;line-height:1;color:#172033;background:#fff;border:1px solid #d5dbe8;border-radius:999px;cursor:pointer}
+.wm-head .wm-btn:hover,.wm-head .wm-btn[aria-expanded="true"]{border-color:#3157d5;color:#3157d5}
+.wm-head .wm-btn:focus-visible,.wm-head a:focus-visible{outline:3px solid #3157d5;outline-offset:2px}
+.wm-icon{display:grid;gap:4px}
+.wm-icon i{display:block;width:16px;height:2px;border-radius:2px;background:currentColor}
+.wm-head .wm-menu{position:absolute;top:100%;right:0;z-index:20;width:min(280px,100%);margin-top:8px;padding:8px;background:#fff;border:1px solid #e5e9f2;border-radius:14px;box-shadow:0 12px 32px rgba(23,32,51,.14)}
+.wm-head .wm-menu[hidden]{display:none}
+.wm-head .wm-menu a{display:block;margin:0;padding:11px 14px;border-radius:8px;color:#172033;text-decoration:none}
+.wm-head .wm-menu a:hover{background:#f0f4ff;color:#3157d5}
+</style>
 </head>
 
 <body>
 
 <main class="wrap">
 
-<nav class="nav">
-  <a class="brand" href="/">SaaS Real Cost</a>
-
-  <div class="navlinks">
-    <a href="/how-it-works">How it works</a>
+<div class="wm-head">
+  <a class="wm-logo" href="/">SaaS<span>RealCost</span></a>
+  <button class="wm-btn" id="wmBtn" type="button" aria-expanded="false" aria-controls="wmMenu">
+    <span class="wm-icon" aria-hidden="true"><i></i><i></i><i></i></span>Menu
+  </button>
+  <nav class="wm-menu" id="wmMenu" aria-label="Main menu" hidden>
+    <a href="/">Home</a>
+    <a href="/real-cost-scores">Real Cost Scores</a>
+    <a href="/guide-hosting">Hosting guide</a>
+    <a href="/guide-crm">CRM guide</a>
+    <a href="/guide-email-marketing">Email marketing guide</a>
+    <a href="/real-cost-methodology-v2">Methodology</a>
     <a href="/about">About</a>
-  </div>
-</nav>
+  </nav>
+</div>
 
 <section class="hero" style="padding:50px 0 24px">
 
@@ -49,7 +70,7 @@
 <section class="section">
 
   <p>
-    If you've searched for a way to get outbound email working on a WordPress site hosted on Google Compute Engine, you already know the frustration: no built-in mail server, SMTP ports blocked by default, and a maze of DNS records (SPF, DKIM, DMARC) you have to configure by hand just to stop your emails from landing in spam.
+    If you've searched for a way to get outbound email working on a WordPress site hosted on Google Compute Engine, you already know the frustration: no built-in mail server, outbound port 25 blocked, and a maze of DNS records (SPF, DKIM, DMARC) you have to configure by hand just to help keep your emails out of spam. You can <a href="#fix">fix it on your current server</a> or move to managed hosting.
   </p>
 
   <p>
@@ -71,7 +92,7 @@
 
     <div class="card">
       <b>Port 25 is blocked by default</b>
-      on most cloud providers, including Google Cloud, to prevent spam abuse. You typically need to request an exception or route through a third-party relay (like SendGrid or Mailgun) just to send mail.
+      for external destinations on Google Compute Engine, to prevent abuse. Some projects are exempt. Ports 587 and 465 are not restricted by Google Cloud, so send through an authenticated mail service on one of those.
     </div>
 
     <div class="card">
@@ -81,19 +102,45 @@
 
     <div class="card">
       <b>You're responsible for everything else too</b>
-      — security patches, backups, SSL renewal, and uptime, all of which come free on managed hosting.
+      — security patches, backups, SSL renewal and uptime. Managed hosts handle some of these; check which are included.
     </div>
 
   </div>
 
 </section>
 
+<section class="section" id="fix">
+
+  <h2>How to fix it on Google Compute Engine</h2>
+
+  <ol style="padding-left:20px;line-height:1.7">
+    <li><b>Pick a mail service.</b> For example Mailgun, SendGrid, Mailjet or Google Workspace SMTP relay. Check current limits and pricing first.</li>
+    <li><b>Verify your domain</b> in that service. It will show the DNS records you need.</li>
+    <li><b>Add SPF.</b> This TXT record lists who may send for your domain. Keep only one SPF record per domain name: if one exists, add the new service to it.</li>
+    <li><b>Add DKIM.</b> Copy the record(s) from your mail service exactly. DKIM adds a signature to your messages.</li>
+    <li><b>Add DMARC.</b> Start in monitoring mode with a TXT record named <code>_dmarc</code>:<br>
+      <code style="overflow-wrap:anywhere">v=DMARC1; p=none; rua=mailto:dmarc@yourdomain.com</code><br>
+      Replace the address with a mailbox you can read.</li>
+    <li><b>Connect WordPress.</b> Install an SMTP plugin, such as WP Mail SMTP. Enter the host, username and password or API key from your service. Use port 587 with TLS, or 465 with SSL.</li>
+    <li><b>Send a test email</b> to a Gmail address. Open “Show original” and check that SPF, DKIM and DMARC show PASS.</li>
+  </ol>
+
+  <p class="muted">
+    No pass yet? DNS changes can take up to 48 hours. Also check that no firewall rule blocks outgoing traffic on your chosen port. Once all your real mail passes, consider a stricter DMARC policy.
+  </p>
+
+  <p class="small muted">
+    Source: <a href="https://docs.cloud.google.com/compute/docs/tutorials/sending-mail" target="_blank" rel="noopener">Google Cloud documentation on sending email</a>.
+  </p>
+
+</section>
+
 <section class="section">
 
-  <h2>The simpler path: managed WordPress hosting</h2>
+  <h2>The alternative: managed WordPress hosting</h2>
 
   <p>
-    If your goal is a working website with reliable email — not a side project in cloud server administration — managed WordPress hosting removes this entire category of problem. Email accounts, SSL, backups, and security are configured for you from the start, so there's no relay to set up and no DNS records to debug at 11pm.
+    If you would rather not manage a server, managed WordPress hosting takes much of that work off your hands. Email is not always included in the same way, so check what you get: basic mailboxes, a paid email service, or nothing. You may still need to check DNS records.
   </p>
 
 </section>
@@ -107,11 +154,11 @@
       <span class="pill">EDITOR'S PICK</span>
 
       <h2 style="margin-top:14px">
-        A hosting setup built for this exact situation
+        An option if you want to leave server management behind
       </h2>
 
       <p class="muted">
-        Bluehost is one of the most widely used managed WordPress hosts, and it includes working email out of the box — no separate mail relay, no manual SPF/DKIM setup. It's a practical option if you'd rather spend your time running your site than your own mail server.
+        Bluehost is one of the most widely used managed WordPress hosts, with basic cPanel email included with hosting. Professional Email is free for the first month, then paid. Check your SPF and DKIM settings after setup.
       </p>
 
       <a
@@ -169,7 +216,7 @@
     </summary>
 
     <p class="muted" style="margin-top:10px">
-      Yes — route outbound mail through a third-party relay like SendGrid or Mailgun and configure SPF, DKIM and DMARC records manually. It works, but you're maintaining it yourself indefinitely. Managed hosting removes this maintenance entirely rather than just working around it once.
+      Yes. Send your mail through an SMTP relay and set up SPF, DKIM and DMARC, as described in the <a href="#fix">steps above</a>. You remain responsible for keeping it working.
     </p>
 
   </details>
@@ -181,7 +228,7 @@
     </summary>
 
     <p class="muted" style="margin-top:10px">
-      Not if the new host includes managed email — check that before switching, since some "managed WordPress" hosts still expect you to configure mail separately. Confirm it's included, not just SSL and backups.
+      It can. Check before switching which email service is included, and update your MX, SPF and DKIM records to match.
     </p>
 
   </details>
@@ -193,7 +240,7 @@
     </summary>
 
     <p class="muted" style="margin-top:10px">
-      For a typical small WordPress site, a few hours including DNS propagation. Keep the old host active until DNS has fully propagated so email and site traffic don't drop during the switch.
+      It depends on the size of the site. DNS changes can take up to 48 hours, so keep the old host active until they have fully taken effect.
     </p>
 
   </details>
@@ -211,12 +258,12 @@
       <p class="muted">Real cost calculator plus renewal, backup and support comparison.</p>
     </a>
 
-    <a class="card" href="/guide-hosting-small-business" style="display:block;text-decoration:none;color:inherit">
+    <a class="card" href="/guide-hosting#small-business" style="display:block;text-decoration:none;color:inherit">
       <h3>Hosting for small business</h3>
       <p class="muted">Storage, email and uptime for a company website.</p>
     </a>
 
-    <a class="card" href="/guide-hosting-beginners" style="display:block;text-decoration:none;color:inherit">
+    <a class="card" href="/guide-hosting#beginners" style="display:block;text-decoration:none;color:inherit">
       <h3>Hosting for beginners</h3>
       <p class="muted">Building your first website? Start here.</p>
     </a>
@@ -234,5 +281,14 @@
   · <a href="/privacy">Privacy</a>
 </footer>
 
+<script>
+(function(){
+var b=document.getElementById('wmBtn'),m=document.getElementById('wmMenu');
+function set(open){m.hidden=!open;b.setAttribute('aria-expanded',open)}
+b.addEventListener('click',function(){set(m.hidden)});
+document.addEventListener('click',function(e){if(!m.contains(e.target)&&!b.contains(e.target))set(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){set(false);b.focus()}});
+})();
+</script>
 </body>
 </html>
