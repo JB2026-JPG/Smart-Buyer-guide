@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Belastingreserve berekenen voor zzp'ers | SaaS Real Cost</title>
+  <meta name="description" content="Bereken gratis hoeveel je apart kunt zetten voor belasting. Kies zelf een percentage en zie direct je reserve en wat je overhoudt.">
+  <link rel="canonical" href="https://saasrealcost.com/nl/tools/belastingreserve/">
+  <link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/belastingreserve/">
+  <link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/tax-reserve-planner/">
+  <link rel="alternate" hreflang="x-default" href="https://saasrealcost.com/en/tools/tax-reserve-planner/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="/nl/">SaaS Real Cost</a>
+      <nav class="main-nav" aria-label="Hoofdnavigatie">
+        <a href="/nl/">Home</a>
+        <a href="/nl/tools/" class="active">Gratis tools</a>
+        <a href="/nl/downloads/">Downloads</a>
+        <a href="/en/tools/tax-reserve-planner/">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Gratis rekentool</p>
+        <h1>Belastingreserve berekenen</h1>
+        <p class="lead">Zet een deel van je winst apart voor belasting. Kies zelf een percentage en zie direct hoeveel dat is.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tool-layout">
+          <div class="tool-panel">
+            <h2>Belastingreserveplanner</h2>
+            <div class="field">
+              <label for="profit">Winst / bedrag (€)</label>
+              <input id="profit" type="number" value="3000" min="0">
+            </div>
+            <div class="field">
+              <label for="pct">Reservepercentage</label>
+              <input id="pct" type="number" value="30" min="0" max="100">
+            </div>
+            <div class="result">
+              <span>Indicatieve reserve</span>
+              <strong id="reserve">€ 900,00</strong>
+              <span id="remain" class="small">Over na reservering: € 2.100,00</span>
+            </div>
+          </div>
+          <aside class="tool-panel">
+            <h3>Belangrijk</h3>
+            <p class="muted">Dit is geen officiële belastingberekening. Wat jij daadwerkelijk betaalt, hangt af van je winst, aftrekposten en persoonlijke situatie.</p>
+            <p><a href="/nl/tools/btw-berekenen/">Btw berekenen →</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container prose">
+        <h2>Zo werkt de berekening</h2>
+        <p>Reserve = bedrag × reservepercentage. Wat je overhoudt is het bedrag min de reserve. Bij € 3.000 en 30% is de reserve € 900,00 en houd je € 2.100,00 over.</p>
+
+        <h2>Welk percentage kies ik?</h2>
+        <p>Er is geen percentage dat voor iedereen klopt. Het hangt af van je winst, de aftrekposten waar je recht op hebt en je persoonlijke situatie. Veel ondernemers kiezen een voorzichtige vaste marge en rekenen aan het einde van het jaar af met hun aangifte. Wil je het zeker weten, vraag het dan aan een boekhouder of de Belastingdienst.</p>
+
+        <h2>Btw hoort niet bij je winst</h2>
+        <p>Ben je btw-plichtig, zet de btw die je van klanten ontvangt dan niet in dezelfde pot als je winst. Die btw draag je af aan de Belastingdienst. Met de <a href="/nl/tools/btw-berekenen/">btw-calculator</a> zie je hoeveel btw er in een bedrag zit.</p>
+
+        <h2>Veelgestelde vragen</h2>
+        <h3>Moet ik reserveren over mijn omzet of mijn winst?</h3>
+        <p>Meestal reken je over je winst (omzet min kosten), niet over je omzet. Daarom vraagt de tool om een winstbedrag.</p>
+
+        <h3>Worden mijn bedragen opgeslagen?</h3>
+        <p>Nee. De berekening gebeurt in je browser. Je invoer wordt niet naar onze server gestuurd en niet opgeslagen.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 SaaS Real Cost</span>
+      <div class="footer-links">
+        <a href="/nl/privacy/">Privacy</a>
+        <a href="/nl/voorwaarden/">Voorwaarden</a>
+        <a href="/nl/contact/">Contact</a>
+        <a href="/en/tools/tax-reserve-planner/">English</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const fmt = n => new Intl.NumberFormat('nl-NL', {style: 'currency', currency: 'EUR'}).format(Number.isFinite(n) ? n : 0);
+    const $ = id => document.getElementById(id);
+
+    function calc() {
+      const p = +$('profit').value || 0,
+            pct = Math.min(100, Math.max(0, +$('pct').value || 0)),
+            v = p * pct / 100;
+      $('reserve').textContent = fmt(v);
+      $('remain').textContent = 'Over na reservering: ' + fmt(p - v);
+    }
+
+    ['profit', 'pct'].forEach(id => $(id).addEventListener('input', calc));
+    calc();
+  </script>
+</body>
+</html>
