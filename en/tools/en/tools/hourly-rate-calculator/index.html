@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hourly Rate Calculator for Freelancers | SaaS Real Cost</title>
+  <meta name="description" content="Free hourly rate calculator for freelancers and self-employed people. Enter your desired income, costs and billable hours to see the rate you need.">
+  <link rel="canonical" href="https://saasrealcost.com/en/tools/hourly-rate-calculator/">
+  <link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/uurtarief-berekenen/">
+  <link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/hourly-rate-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://saasrealcost.com/en/tools/hourly-rate-calculator/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="/en/">SaaS Real Cost</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="/en/">Home</a>
+        <a href="/en/tools/" class="active">Free tools</a>
+        <a href="/en/downloads/">Downloads</a>
+        <a href="/nl/tools/uurtarief-berekenen/">Nederlands</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Free calculator</p>
+        <h1>Hourly rate calculator</h1>
+        <p class="lead">Work out the hourly rate you need to reach your desired income, after your business costs.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tool-layout">
+          <div class="tool-panel">
+            <h2>Hourly rate calculator</h2>
+            <div class="field">
+              <label for="income">Desired annual income, before income tax (€)</label>
+              <input id="income" type="number" value="45000" min="0">
+            </div>
+            <div class="field">
+              <label for="costs">Annual business costs (€)</label>
+              <input id="costs" type="number" value="6000" min="0">
+            </div>
+            <div class="field">
+              <label for="extra">Pension and insurance per year (€, optional)</label>
+              <input id="extra" type="number" value="0" min="0">
+            </div>
+            <div class="field">
+              <label for="hours">Billable hours per year</label>
+              <input id="hours" type="number" value="1000" min="1">
+            </div>
+            <div class="result">
+              <span>Required hourly rate (excl. VAT)</span>
+              <strong id="rate">€51.00</strong>
+              <span id="revenue" class="small">Annual revenue needed (excl. VAT): €51,000.00</span>
+            </div>
+          </div>
+          <aside class="tool-panel">
+            <h3>Important</h3>
+            <p class="muted">This is an estimate. It does not include income tax: your desired income is what you want to keep before tax. Holidays and sick days also reduce your billable hours.</p>
+            <p><a href="/en/tools/tax-reserve-planner/">Plan your tax reserve →</a></p>
+            <p><a href="/en/downloads/">Browse Excel downloads →</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container prose">
+        <h2>How the calculation works</h2>
+        <p>Your hourly rate is the annual revenue you need divided by your billable hours. The revenue you need is the sum of your desired income, your business costs and any pension and insurance costs.</p>
+        <p><strong>(desired income + business costs + pension and insurance) ÷ billable hours</strong></p>
+        <p>Example: if you want to keep €45,000 before income tax, have €6,000 in costs and work 1,000 billable hours, your rate is (45,000 + 6,000) ÷ 1,000 = €51.00 per hour, excluding VAT.</p>
+
+        <h2>What are billable hours?</h2>
+        <p>Billable hours are the hours you can actually invoice to clients. That is fewer than the hours you work: admin, finding clients, training, holidays and sick days do not count. If you work 40 hours a week for 46 weeks, that is 1,840 working hours. If about 55% of those are billable, you end up with roughly 1,000 billable hours.</p>
+
+        <h2>Frequently asked questions</h2>
+        <h3>Is this rate including or excluding VAT?</h3>
+        <p>Excluding VAT. VAT is added on top of your rate and charged to your client. Use the <a href="/en/tools/vat-calculator/">VAT calculator</a> to see the amount including VAT.</p>
+
+        <h3>Do I still need to account for tax?</h3>
+        <p>Yes. The desired income in this tool is before income tax. How much you need to set aside depends on your situation. With the <a href="/en/tools/tax-reserve-planner/">tax reserve planner</a> you can choose your own percentage. This is not tax advice.</p>
+
+        <h3>How many billable hours should I enter?</h3>
+        <p>Estimate conservatively. Start with a realistic number and adjust it once you know how many hours you actually invoice.</p>
+
+        <h3>Is my data stored?</h3>
+        <p>No. The calculation runs in your browser. Your input is not sent to our server and is not stored.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 SaaS Real Cost</span>
+      <div class="footer-links">
+        <a href="/en/privacy/">Privacy</a>
+        <a href="/en/terms/">Terms</a>
+        <a href="/en/contact/">Contact</a>
+        <a href="/nl/tools/uurtarief-berekenen/">Nederlands</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const fmt = n => new Intl.NumberFormat('en-IE', {style: 'currency', currency: 'EUR'}).format(Number.isFinite(n) ? n : 0);
+    const $ = id => document.getElementById(id);
+
+    function calc() {
+      const income = +$('income').value || 0,
+            costs = +$('costs').value || 0,
+            extra = +$('extra').value || 0,
+            hours = +$('hours').value || 0,
+            revenue = income + costs + extra;
+      $('rate').textContent = fmt(hours ? revenue / hours : 0);
+      $('revenue').textContent = 'Annual revenue needed (excl. VAT): ' + fmt(revenue);
+    }
+
+    ['income', 'costs', 'extra', 'hours'].forEach(id => $(id).addEventListener('input', calc));
+    calc();
+  </script>
+</body>
+</html>
