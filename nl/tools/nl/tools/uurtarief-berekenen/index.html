@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Uurtarief berekenen als zzp'er | SaaS Real Cost</title>
+  <meta name="description" content="Bereken gratis je benodigde uurtarief als zzp'er of freelancer. Vul je gewenste inkomen, kosten en declarabele uren in en zie direct je tarief.">
+  <link rel="canonical" href="https://saasrealcost.com/nl/tools/uurtarief-berekenen/">
+  <link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/uurtarief-berekenen/">
+  <link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/hourly-rate-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://saasrealcost.com/en/tools/hourly-rate-calculator/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="/nl/">SaaS Real Cost</a>
+      <nav class="main-nav" aria-label="Hoofdnavigatie">
+        <a href="/nl/">Home</a>
+        <a href="/nl/tools/" class="active">Gratis tools</a>
+        <a href="/nl/downloads/">Downloads</a>
+        <a href="/en/tools/hourly-rate-calculator/">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Gratis rekentool</p>
+        <h1>Uurtarief berekenen</h1>
+        <p class="lead">Reken uit welk uurtarief je nodig hebt om je gewenste inkomen te halen, na aftrek van je zakelijke kosten.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tool-layout">
+          <div class="tool-panel">
+            <h2>Uurtariefcalculator</h2>
+            <div class="field">
+              <label for="income">Gewenst inkomen per jaar, vóór inkomstenbelasting (€)</label>
+              <input id="income" type="number" value="45000" min="0">
+            </div>
+            <div class="field">
+              <label for="costs">Zakelijke kosten per jaar (€)</label>
+              <input id="costs" type="number" value="6000" min="0">
+            </div>
+            <div class="field">
+              <label for="extra">Pensioen en verzekeringen per jaar (€, optioneel)</label>
+              <input id="extra" type="number" value="0" min="0">
+            </div>
+            <div class="field">
+              <label for="hours">Declarabele uren per jaar</label>
+              <input id="hours" type="number" value="1000" min="1">
+            </div>
+            <div class="result">
+              <span>Benodigd uurtarief (excl. btw)</span>
+              <strong id="rate">€ 51,00</strong>
+              <span id="revenue" class="small">Benodigde jaaromzet (excl. btw): € 51.000,00</span>
+            </div>
+          </div>
+          <aside class="tool-panel">
+            <h3>Belangrijk</h3>
+            <p class="muted">Dit is een indicatie. Er zit geen inkomstenbelasting in: het gewenste inkomen is wat je vóór belasting wilt overhouden. Houd er ook rekening mee dat vakantie en ziekte je declarabele uren verlagen.</p>
+            <p><a href="/nl/tools/belastingreserve/">Bereken je belastingreserve →</a></p>
+            <p><a href="/nl/downloads/">Bekijk Excel-downloads →</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container prose">
+        <h2>Zo werkt de berekening</h2>
+        <p>Je uurtarief is je benodigde jaaromzet gedeeld door je declarabele uren. De jaaromzet is de som van je gewenste inkomen, je zakelijke kosten en eventuele kosten voor pensioen en verzekeringen.</p>
+        <p><strong>(gewenst inkomen + zakelijke kosten + pensioen en verzekeringen) ÷ declarabele uren</strong></p>
+        <p>Voorbeeld: wil je € 45.000 overhouden vóór inkomstenbelasting, heb je € 6.000 aan kosten en werk je 1.000 declarabele uren, dan is je tarief (45.000 + 6.000) ÷ 1.000 = € 51,00 per uur, exclusief btw.</p>
+
+        <h2>Wat zijn declarabele uren?</h2>
+        <p>Declarabele uren zijn de uren die je daadwerkelijk aan klanten kunt factureren. Dat zijn er minder dan je werkuren: administratie, acquisitie, opleiding, vakantie en ziekte vallen erbuiten. Werk je bijvoorbeeld 40 uur per week gedurende 46 weken, dan zijn dat 1.840 werkuren. Is ongeveer 55% daarvan declarabel, dan kom je uit op circa 1.000 declarabele uren.</p>
+
+        <h2>Veelgestelde vragen</h2>
+        <h3>Is dit tarief inclusief of exclusief btw?</h3>
+        <p>Exclusief btw. De btw komt bovenop je tarief en reken je door aan je klant. Met de <a href="/nl/tools/btw-berekenen/">btw-calculator</a> zie je het bedrag inclusief btw.</p>
+
+        <h3>Moet ik nog rekening houden met belasting?</h3>
+        <p>Ja. Het gewenste inkomen in deze tool is vóór inkomstenbelasting. Hoeveel je apart moet zetten hangt van je situatie af. Met de <a href="/nl/tools/belastingreserve/">belastingreserveplanner</a> kun je zelf een percentage kiezen. Dit is geen belastingadvies.</p>
+
+        <h3>Hoeveel declarabele uren moet ik invullen?</h3>
+        <p>Schat voorzichtig. Begin met een realistisch aantal en pas het aan zodra je weet hoeveel uren je daadwerkelijk factureert.</p>
+
+        <h3>Worden mijn gegevens opgeslagen?</h3>
+        <p>Nee. De berekening gebeurt in je browser. Je invoer wordt niet naar onze server gestuurd en niet opgeslagen.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 SaaS Real Cost</span>
+      <div class="footer-links">
+        <a href="/nl/privacy/">Privacy</a>
+        <a href="/nl/voorwaarden/">Voorwaarden</a>
+        <a href="/nl/contact/">Contact</a>
+        <a href="/en/tools/hourly-rate-calculator/">English</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const fmt = n => new Intl.NumberFormat('nl-NL', {style: 'currency', currency: 'EUR'}).format(Number.isFinite(n) ? n : 0);
+    const $ = id => document.getElementById(id);
+
+    function calc() {
+      const income = +$('income').value || 0,
+            costs = +$('costs').value || 0,
+            extra = +$('extra').value || 0,
+            hours = +$('hours').value || 0,
+            revenue = income + costs + extra;
+      $('rate').textContent = fmt(hours ? revenue / hours : 0);
+      $('revenue').textContent = 'Benodigde jaaromzet (excl. btw): ' + fmt(revenue);
+    }
+
+    ['income', 'costs', 'extra', 'hours'].forEach(id => $(id).addEventListener('input', calc));
+    calc();
+  </script>
+</body>
+</html>
