@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Btw berekenen: bedrag excl. en incl. btw | SaaS Real Cost</title>
+  <meta name="description" content="Bereken gratis btw: voeg btw toe aan een bedrag of haal de btw uit een bedrag inclusief btw. Met de tarieven 21%, 9% en 0%.">
+  <link rel="canonical" href="https://saasrealcost.com/nl/tools/btw-berekenen/">
+  <link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/btw-berekenen/">
+  <link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/vat-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://saasrealcost.com/en/tools/vat-calculator/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="/nl/">SaaS Real Cost</a>
+      <nav class="main-nav" aria-label="Hoofdnavigatie">
+        <a href="/nl/">Home</a>
+        <a href="/nl/tools/" class="active">Gratis tools</a>
+        <a href="/nl/downloads/">Downloads</a>
+        <a href="/en/tools/vat-calculator/">English</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Gratis rekentool</p>
+        <h1>Btw berekenen</h1>
+        <p class="lead">Voeg btw toe aan een bedrag of haal de btw uit een bedrag inclusief btw.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tool-layout">
+          <div class="tool-panel">
+            <h2>Btw-calculator</h2>
+            <div class="field">
+              <label for="mode">Berekening</label>
+              <select id="mode">
+                <option value="add">Btw toevoegen</option>
+                <option value="remove">Btw uit inclusief bedrag halen</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="amount">Bedrag (€)</label>
+              <input id="amount" type="number" value="100" min="0" step=".01">
+            </div>
+            <div class="field">
+              <label for="vat">Btw-percentage</label>
+              <select id="vat">
+                <option value="21">21%</option>
+                <option value="9">9%</option>
+                <option value="0">0%</option>
+              </select>
+            </div>
+            <div class="result">
+              <span id="vatlabel">Totaal inclusief btw</span>
+              <strong id="vatresult">€ 121,00</strong>
+              <span id="vatsub" class="small">Btw-bedrag: € 21,00</span>
+            </div>
+          </div>
+          <aside class="tool-panel">
+            <h3>Belangrijk</h3>
+            <p class="muted">Dit is een rekenhulp met de gangbare Nederlandse tarieven. Welk tarief voor jouw product of dienst geldt, bepaal je niet met deze tool. Kijk daarvoor op de website van de Belastingdienst of vraag het je boekhouder.</p>
+            <p><a href="/nl/tools/uurtarief-berekenen/">Uurtarief berekenen →</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container prose">
+        <h2>Zo werkt het</h2>
+        <p><strong>Btw toevoegen:</strong> bedrag exclusief btw × (1 + btw-percentage). Bij € 100 en 21% is dat € 121,00, waarvan € 21,00 btw.</p>
+        <p><strong>Btw eruit halen:</strong> bedrag inclusief btw ÷ (1 + btw-percentage). Bij € 121 en 21% is het bedrag exclusief btw € 100,00.</p>
+
+        <h2>De btw-tarieven</h2>
+        <p>In Nederland gebruik je het hoge tarief van 21%, het lage tarief van 9% en het nultarief (0%). Welk tarief van toepassing is, hangt af van wat je levert en aan wie.</p>
+
+        <h2>Veelgestelde vragen</h2>
+        <h3>Wat is het verschil tussen exclusief en inclusief btw?</h3>
+        <p>Exclusief btw is het bedrag zonder btw. Inclusief btw is het bedrag dat je klant uiteindelijk betaalt. Zakelijke klanten kijken meestal naar het bedrag exclusief btw, consumenten naar het bedrag inclusief btw.</p>
+
+        <h3>Moet ik altijd btw rekenen?</h3>
+        <p>Niet altijd. Er zijn vrijstellingen en regelingen, zoals de kleineondernemersregeling (KOR). Of die voor jou gelden, kun je navragen bij de Belastingdienst.</p>
+
+        <h3>Worden mijn bedragen opgeslagen?</h3>
+        <p>Nee. De berekening gebeurt in je browser. Je invoer wordt niet naar onze server gestuurd en niet opgeslagen.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 SaaS Real Cost</span>
+      <div class="footer-links">
+        <a href="/nl/privacy/">Privacy</a>
+        <a href="/nl/voorwaarden/">Voorwaarden</a>
+        <a href="/nl/contact/">Contact</a>
+        <a href="/en/tools/vat-calculator/">English</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const fmt = n => new Intl.NumberFormat('nl-NL', {style: 'currency', currency: 'EUR'}).format(Number.isFinite(n) ? n : 0);
+    const $ = id => document.getElementById(id);
+
+    function calc() {
+      const a = +$('amount').value || 0,
+            r = (+$('vat').value || 0) / 100,
+            add = $('mode').value === 'add',
+            base = add ? a : a / (1 + r),
+            v = add ? a * r : a - base,
+            total = add ? a + v : base;
+      $('vatlabel').textContent = add ? 'Totaal inclusief btw' : 'Bedrag exclusief btw';
+      $('vatresult').textContent = fmt(total);
+      $('vatsub').textContent = 'Btw-bedrag: ' + fmt(v);
+    }
+
+    ['mode', 'amount', 'vat'].forEach(id => $(id).addEventListener('input', calc));
+    calc();
+  </script>
+</body>
+</html>
