@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>VAT Calculator: Add or Remove VAT | SaaS Real Cost</title>
+  <meta name="description" content="Free VAT calculator: add VAT to an amount or remove VAT from a gross amount. Includes the Dutch rates of 21%, 9% and 0%.">
+  <link rel="canonical" href="https://saasrealcost.com/en/tools/vat-calculator/">
+  <link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/btw-berekenen/">
+  <link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/vat-calculator/">
+  <link rel="alternate" hreflang="x-default" href="https://saasrealcost.com/en/tools/vat-calculator/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="/en/">SaaS Real Cost</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="/en/">Home</a>
+        <a href="/en/tools/" class="active">Free tools</a>
+        <a href="/en/downloads/">Downloads</a>
+        <a href="/nl/tools/btw-berekenen/">Nederlands</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Free calculator</p>
+        <h1>VAT calculator</h1>
+        <p class="lead">Add VAT to an amount or remove VAT from a gross amount.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tool-layout">
+          <div class="tool-panel">
+            <h2>VAT calculator</h2>
+            <div class="field">
+              <label for="mode">Calculation</label>
+              <select id="mode">
+                <option value="add">Add VAT</option>
+                <option value="remove">Remove VAT from gross amount</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="amount">Amount (€)</label>
+              <input id="amount" type="number" value="100" min="0" step=".01">
+            </div>
+            <div class="field">
+              <label for="vat">VAT rate</label>
+              <select id="vat">
+                <option value="21">21%</option>
+                <option value="9">9%</option>
+                <option value="0">0%</option>
+              </select>
+            </div>
+            <div class="result">
+              <span id="vatlabel">Total including VAT</span>
+              <strong id="vatresult">€121.00</strong>
+              <span id="vatsub" class="small">VAT amount: €21.00</span>
+            </div>
+          </div>
+          <aside class="tool-panel">
+            <h3>Important</h3>
+            <p class="muted">This is a calculation aid using the common Dutch rates. It cannot tell you which rate applies to your product or service. Check with your tax authority or accountant.</p>
+            <p><a href="/en/tools/hourly-rate-calculator/">Calculate your hourly rate →</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container prose">
+        <h2>How it works</h2>
+        <p><strong>Adding VAT:</strong> net amount × (1 + VAT rate). For €100 at 21%, that is €121.00, of which €21.00 is VAT.</p>
+        <p><strong>Removing VAT:</strong> gross amount ÷ (1 + VAT rate). For €121 at 21%, the net amount is €100.00.</p>
+
+        <h2>The VAT rates</h2>
+        <p>This calculator uses the Dutch VAT rates: the standard rate of 21%, the reduced rate of 9% and the zero rate (0%). Which rate applies depends on what you supply and to whom. Rates in other countries differ.</p>
+
+        <h2>Frequently asked questions</h2>
+        <h3>What is the difference between net and gross?</h3>
+        <p>Net (excluding VAT) is the amount without VAT. Gross (including VAT) is the amount your customer finally pays. Business customers usually look at the net amount, consumers at the gross amount.</p>
+
+        <h3>Do I always have to charge VAT?</h3>
+        <p>Not always. There are exemptions and small business schemes, such as the KOR in the Netherlands. Whether they apply to you is something to check with your tax authority.</p>
+
+        <h3>Are my amounts stored?</h3>
+        <p>No. The calculation runs in your browser. Your input is not sent to our server and is not stored.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 SaaS Real Cost</span>
+      <div class="footer-links">
+        <a href="/en/privacy/">Privacy</a>
+        <a href="/en/terms/">Terms</a>
+        <a href="/en/contact/">Contact</a>
+        <a href="/nl/tools/btw-berekenen/">Nederlands</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const fmt = n => new Intl.NumberFormat('en-IE', {style: 'currency', currency: 'EUR'}).format(Number.isFinite(n) ? n : 0);
+    const $ = id => document.getElementById(id);
+
+    function calc() {
+      const a = +$('amount').value || 0,
+            r = (+$('vat').value || 0) / 100,
+            add = $('mode').value === 'add',
+            base = add ? a : a / (1 + r),
+            v = add ? a * r : a - base,
+            total = add ? a + v : base;
+      $('vatlabel').textContent = add ? 'Total including VAT' : 'Amount excluding VAT';
+      $('vatresult').textContent = fmt(total);
+      $('vatsub').textContent = 'VAT amount: ' + fmt(v);
+    }
+
+    ['mode', 'amount', 'vat'].forEach(id => $(id).addEventListener('input', calc));
+    calc();
+  </script>
+</body>
+</html>
