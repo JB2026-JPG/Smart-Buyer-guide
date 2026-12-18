@@ -1,1 +1,176 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Gratis rekentools | Smart Business Tools</title>
+  <meta name="description" content="Gratis rekentools voor ondernemers: bereken je uurtarief, btw en belastingreserve. Eenvoudig en direct in je browser.">
+  <link rel="canonical" href="https://saasrealcost.com/nl/tools/">
+  <link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/">
+  <link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/">
+  <link rel="alternate" hreflang="x-default" href="https://saasrealcost.com/en/tools/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%231764c0%27/%3E%3Cpath d=%27M16 44V30m11 14V20m11 24V26m11 18V14%27 stroke=%27white%27 stroke-width=%276%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="/nl/">Smart Business Tools</a>
+      <nav class="main-nav" aria-label="Hoofdnavigatie">
+        <a href="/nl/">Home</a>
+        <a href="/nl/tools/" class="active">Gratis tools</a>
+        <a href="/nl/downloads/">Downloads</a>
+        <a href="/en/">English</a>
+      </nav>
+    </div>
+  </header>
 
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Gratis rekentools</p>
+        <h1>Reken je zakelijke cijfers door.</h1>
+        <p class="lead">Eenvoudige indicaties op basis van je eigen invoer. Geen persoonlijk financieel of fiscaal advies.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+
+        <div class="tool-layout">
+          <div class="tool-panel">
+            <h2>Uurtariefcalculator</h2>
+            <div class="field">
+              <label for="income">Gewenste jaarinkomsten (€)</label>
+              <input id="income" type="number" value="45000" min="0">
+            </div>
+            <div class="field">
+              <label for="costs">Zakelijke kosten per jaar (€)</label>
+              <input id="costs" type="number" value="6000" min="0">
+            </div>
+            <div class="field">
+              <label for="hours">Declarabele uren per jaar</label>
+              <input id="hours" type="number" value="1000" min="1">
+            </div>
+            <div class="result">
+              <span>Benodigd uurtarief (excl. btw)</span>
+              <strong id="rate">€ 51,00</strong>
+            </div>
+          </div>
+          <aside class="tool-panel">
+            <h3>Belangrijk</h3>
+            <p class="muted">Deze eenvoudige berekening houdt geen rekening met persoonlijke belasting, pensioen, ziekte of niet-declarabele uren.</p>
+            <a href="/nl/downloads/">Bekijk Excel-downloads →</a>
+          </aside>
+        </div>
+
+        <div class="tool-layout">
+          <div class="tool-panel">
+            <h2>BTW-calculator</h2>
+            <div class="field">
+              <label for="mode">Berekening</label>
+              <select id="mode">
+                <option value="add">Btw toevoegen</option>
+                <option value="remove">Btw uit inclusief bedrag halen</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="amount">Bedrag (€)</label>
+              <input id="amount" type="number" value="100" min="0" step=".01">
+            </div>
+            <div class="field">
+              <label for="vat">Btw-percentage</label>
+              <select id="vat">
+                <option value="21">21%</option>
+                <option value="9">9%</option>
+                <option value="0">0%</option>
+              </select>
+            </div>
+            <div class="result">
+              <span id="vatlabel">Totaal inclusief btw</span>
+              <strong id="vatresult">€ 121,00</strong>
+              <span id="vatsub" class="small">Btw-bedrag: € 21,00</span>
+            </div>
+          </div>
+
+          <div class="tool-panel">
+            <h2>Belastingreserveplanner</h2>
+            <p class="muted">Kies zelf een percentage om apart te zetten. Dit is geen officiële belastingberekening.</p>
+            <div class="field">
+              <label for="profit">Winst / bedrag (€)</label>
+              <input id="profit" type="number" value="3000" min="0">
+            </div>
+            <div class="field">
+              <label for="pct">Reservepercentage</label>
+              <input id="pct" type="number" value="30" min="0" max="100">
+            </div>
+            <div class="result">
+              <span>Indicatieve reserve</span>
+              <strong id="reserve">€ 900,00</strong>
+              <span id="remain" class="small">Over na reservering: € 2.100,00</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const nl = true;
+    const fmt = n => new Intl.NumberFormat(nl ? 'nl-NL' : 'en-IE', {style: 'currency', currency: 'EUR'}).format(Number.isFinite(n) ? n : 0);
+
+    function rate() {
+      let h = +hours.value || 0;
+      rateOut.textContent = fmt(h ? ((+income.value || 0) + (+costs.value || 0)) / h : 0);
+    }
+    const income = document.getElementById('income'),
+          costs = document.getElementById('costs'),
+          hours = document.getElementById('hours'),
+          rateOut = document.getElementById('rate');
+    [income, costs, hours].forEach(x => x.addEventListener('input', rate));
+
+    function vatcalc() {
+      let a = +amount.value || 0,
+          r = (+vat.value || 0) / 100,
+          add = mode.value === 'add',
+          base = add ? a : a / (1 + r),
+          v = add ? a * r : a - base,
+          total = add ? a + v : base;
+      vatlabel.textContent = add ? 'Totaal inclusief btw' : 'Bedrag exclusief btw';
+      vatresult.textContent = fmt(total);
+      vatsub.textContent = 'Btw-bedrag: ' + fmt(v);
+    }
+    const mode = document.getElementById('mode'),
+          amount = document.getElementById('amount'),
+          vat = document.getElementById('vat'),
+          vatlabel = document.getElementById('vatlabel'),
+          vatresult = document.getElementById('vatresult'),
+          vatsub = document.getElementById('vatsub');
+    [mode, amount, vat].forEach(x => x.addEventListener('input', vatcalc));
+
+    function reserveCalc() {
+      let p = +profit.value || 0,
+          v = p * Math.min(100, Math.max(0, +pct.value || 0)) / 100;
+      reserve.textContent = fmt(v);
+      remain.textContent = 'Over na reservering: ' + fmt(p - v);
+    }
+    const profit = document.getElementById('profit'),
+          pct = document.getElementById('pct'),
+          reserve = document.getElementById('reserve'),
+          remain = document.getElementById('remain');
+    [profit, pct].forEach(x => x.addEventListener('input', reserveCalc));
+  </script>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Smart Business Tools</span>
+      <div class="footer-links">
+        <a href="/nl/privacy/">Privacy</a>
+        <a href="/nl/contact/">Contact</a>
+        <a href="/en/">English</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
