@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>VAT Calculator: Add or Remove VAT | SaaS Real Cost</title>
+  <title>VAT Calculator: Add or Remove VAT | SaaSRealCost</title>
   <meta name="description" content="Free VAT calculator: add VAT to an amount or remove VAT from a gross amount. Includes the Dutch rates of 21%, 9% and 0%.">
   <link rel="canonical" href="https://saasrealcost.com/en/tools/vat-calculator/">
   <link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/btw-berekenen/">
@@ -11,12 +11,13 @@
   <link rel="alternate" hreflang="x-default" href="https://saasrealcost.com/en/tools/vat-calculator/">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css">
-</head>
-<body>
+<meta name="theme-color" content="#14243b"><meta name="color-scheme" content="light">
+<meta property="og:image" content="https://saasrealcost.com/assets/og-image.png"><meta name="twitter:card" content="summary_large_image"></head>
+<body><a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="container nav-container">
-      <a class="logo" href="/en/">SaaS Real Cost</a>
-      <nav class="main-nav" aria-label="Main navigation">
+      <a class="logo" href="/en/">SaaSRealCost<span class="logo-subtitle">Smart Business Tools</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span> Menu</button><nav id="primary-navigation" class="main-nav" aria-label="Main navigation">
         <a href="/en/">Home</a>
         <a href="/en/tools/" class="active">Free tools</a>
         <a href="/en/downloads/">Downloads</a>
@@ -25,7 +26,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="container">
         <p class="eyebrow">Free calculator</p>
@@ -97,7 +98,7 @@
 
   <footer class="footer">
     <div class="container footer-inner">
-      <span>© 2026 SaaS Real Cost</span>
+      <span>© 2027 SaaSRealCost – Smart Business Tools</span>
       <div class="footer-links">
         <a href="/en/privacy/">Privacy</a>
         <a href="/en/terms/">Terms</a>
@@ -107,24 +108,6 @@
     </div>
   </footer>
 
-  <script>
-    const fmt = n => new Intl.NumberFormat('en-IE', {style: 'currency', currency: 'EUR'}).format(Number.isFinite(n) ? n : 0);
-    const $ = id => document.getElementById(id);
-
-    function calc() {
-      const a = +$('amount').value || 0,
-            r = (+$('vat').value || 0) / 100,
-            add = $('mode').value === 'add',
-            base = add ? a : a / (1 + r),
-            v = add ? a * r : a - base,
-            total = add ? a + v : base;
-      $('vatlabel').textContent = add ? 'Total including VAT' : 'Amount excluding VAT';
-      $('vatresult').textContent = fmt(total);
-      $('vatsub').textContent = 'VAT amount: ' + fmt(v);
-    }
-
-    ['mode', 'amount', 'vat'].forEach(id => $(id).addEventListener('input', calc));
-    calc();
-  </script>
+  <script src="/assets/en-vat-calculator.js" defer></script>
 </body>
 </html>
