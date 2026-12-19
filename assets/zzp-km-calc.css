@@ -1,0 +1,31 @@
+/* Gratis ZZP-kilometercalculator / Free mileage log. Alle selectors staan onder .kc zodat ze de site-opmaak niet raken. */
+.kc{--kc-navy:#17324d;--kc-blue:#246b9a;--kc-teal:#20a39e;--kc-line:#dce5ec;margin:0 0 8px}
+.kc *{box-sizing:border-box}
+.kc-panel{background:#fff;border:1px solid var(--kc-line);border-radius:14px;padding:22px;margin:16px 0;box-shadow:0 5px 18px #17324d0b}
+.kc-panel h2{font-size:20px;color:var(--kc-navy);margin:0 0 16px}
+.kc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kc label{display:block;font-size:13px;font-weight:650;color:#42566a;margin-bottom:5px}
+.kc input,.kc select{width:100%;padding:11px 12px;border:1px solid #cbd7e1;border-radius:8px;font:inherit;background:#fff;color:#243447}
+.kc input:focus,.kc select:focus{outline:2px solid #a8d7e3;border-color:var(--kc-teal)}
+.kc button{border:0;border-radius:8px;padding:11px 16px;font:inherit;font-weight:700;cursor:pointer;background:var(--kc-blue);color:#fff}
+.kc button.kc-secondary{background:#e8f0f6;color:var(--kc-navy)}
+.kc button.kc-danger{background:#fff0ee;color:#a33;padding:6px 11px}
+.kc-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.kc-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.kc-stat{background:#f0f6fa;border-radius:10px;padding:14px}
+.kc-stat small{display:block;color:#607589}
+.kc-stat strong{font-size:22px;color:var(--kc-navy)}
+.kc-tablewrap{overflow:auto}
+.kc table{width:100%;border-collapse:collapse;min-width:800px}
+.kc table.kc-narrow{min-width:420px}
+.kc th,.kc td{text-align:left;padding:10px;border-bottom:1px solid var(--kc-line);font-size:14px}
+.kc th{background:#edf3f7;color:var(--kc-navy)}
+.kc-note{font-size:13px;color:#627487}
+.kc-empty{text-align:center;color:#718096;padding:22px}
+.kc-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.kc-head h2{margin:0}
+.kc-head .kc-actions{margin:0}
+.kc-mt{margin-top:14px}
+@media(max-width:760px){.kc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.kc-stats{grid-template-columns:repeat(2,1fr)}.kc-panel{padding:16px}}
+@media(max-width:420px){.kc-grid{grid-template-columns:1fr}}
+@media print{.kc-actions,.kc button,.site-header,.topline,.footer,.hero,.breadcrumb,.kc-noprint{display:none!important}.kc-panel{box-shadow:none;break-inside:avoid}.kc-tablewrap{overflow:visible}.kc table{min-width:0;font-size:10px}.kc th,.kc td{padding:5px}}

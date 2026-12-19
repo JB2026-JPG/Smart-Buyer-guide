@@ -4,5 +4,8 @@ window.PAYHIP_PRODUCTS = {
   uurtarief_offerte: '',
   cashflow_13_weken: '',
   winstcalculator_digitaal: '',
-  complete_bundel: ''
+  complete_bundel: '',
+  zzp_kilometerregistratie: '',
+  zzp_administratiepakket: '',
+  zzp_bundel: ''
 };

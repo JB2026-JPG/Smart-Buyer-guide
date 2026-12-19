@@ -1,10 +1,54 @@
 document.addEventListener('DOMContentLoaded',()=>{
+ const lang=(document.documentElement.lang||'nl').toLowerCase().startsWith('en')?'en':'nl';
+ const locale=lang==='en'?'en-IE':'nl-NL';
+ const T={
+  nl:{buy:'Bekijk en koop via Payhip',soon:'Binnenkort beschikbaar',biz:{naam:'Naam',adres:'Adres',kvk:'KVK-nummer',btw:'Btw-identificatienummer',telefoon:'Telefoon'},
+   perHour:' per uur',
+   hourly:'Indicatief benodigd tarief vóór eventuele persoonlijke inkomstenbelasting. Controleer ook je markt, btw en overige verplichtingen.',
+   vat:(ex,v,inc)=>'Bedrag exclusief btw: '+ex+' · Btw: '+v+' · Inclusief btw: '+inc,
+   reserve:p=>'Indicatieve reserve op basis van het door jou gekozen percentage ('+p+'%).',
+   profit:(m,u)=>'Marge: '+m+' · Per eenheid: '+u,
+   cashflow:(s,i,e,t)=>'Verwacht eindsaldo: beginsaldo '+s+' + inkomsten '+i+' − uitgaven '+e+' − reservering '+t+'.',
+   sales:' verkopen',na:'Niet berekenbaar',
+   breakeven:(m,r)=>'Bijdrage per verkoop: '+m+'. Omzet op break-even: '+r+'.',
+   util:(b,t)=>'Declarabele uren: '+b+' van '+t+' beschikbare uren.',
+   selling:(p,d)=>'Verkoopprijs bij '+p+'% brutomarge. Verschil met kostprijs: '+d+'.',
+   mileage:(k,r)=>k+' km × '+r+' per kilometer. Controleer welk tarief voor jouw situatie geldt.',
+   personnel:p=>'Indicatieve totale werkgeverskosten per maand, uitgaande van '+p+'% extra werkgeverslasten.'},
+  en:{buy:'View and buy on Payhip',soon:'Coming soon',biz:{naam:'Name',adres:'Address',kvk:'Chamber of Commerce (KVK) number',btw:'VAT identification number',telefoon:'Phone'},
+   perHour:' per hour',
+   hourly:'Indicative rate needed before any personal income tax. Also check your market, VAT and other obligations.',
+   vat:(ex,v,inc)=>'Amount excluding VAT: '+ex+' · VAT: '+v+' · Including VAT: '+inc,
+   reserve:p=>'Indicative reserve based on the percentage you chose ('+p+'%).',
+   profit:(m,u)=>'Margin: '+m+' · Per unit: '+u,
+   cashflow:(s,i,e,t)=>'Expected closing balance: opening balance '+s+' + income '+i+' − expenses '+e+' − reserves '+t+'.',
+   sales:' sales',na:'Not calculable',
+   breakeven:(m,r)=>'Contribution per sale: '+m+'. Revenue at break-even: '+r+'.',
+   util:(b,t)=>'Billable hours: '+b+' of '+t+' available hours.',
+   selling:(p,d)=>'Selling price at a '+p+'% gross margin. Difference from cost price: '+d+'.',
+   mileage:(k,r)=>k+' km × '+r+' per kilometre. Check which rate applies to your situation.',
+   personnel:p=>'Indicative total employer cost per month, assuming '+p+'% additional employer costs.'}
+ }[lang];
  const menuButton=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');if(menuButton&&nav){menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('is-open');menuButton.setAttribute('aria-expanded',String(open));menuButton.querySelector('span').textContent=open?'✕':'☰';});nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('is-open');menuButton.setAttribute('aria-expanded','false');menuButton.querySelector('span').textContent='☰';}});}
 
- document.querySelectorAll('[data-payhip-product]').forEach(el=>{const key=el.dataset.payhipProduct;const url=(window.PAYHIP_PRODUCTS||{})[key];if(url && /^https:\/\/payhip\.com\/(b\/|buy\?)/i.test(url)){el.href=url;el.classList.remove('disabled');el.removeAttribute('aria-disabled');el.textContent=el.dataset.readyText||'Bekijk en koop via Payhip';}else{el.removeAttribute('href');el.classList.add('disabled');el.setAttribute('aria-disabled','true');el.textContent='Binnenkort beschikbaar';}});
- document.querySelectorAll('[data-business]').forEach(el=>{const b=window.BUSINESS||{};const lab={naam:'Naam',adres:'Adres',kvk:'KVK-nummer',btw:'Btw-identificatienummer',telefoon:'Telefoon'};const keys=Object.keys(lab).filter(k=>b[k]&&String(b[k]).trim());if(!keys.length)return;const dl=document.createElement('dl');dl.className='business-block';keys.forEach(k=>{const dt=document.createElement('dt');dt.textContent=lab[k];const dd=document.createElement('dd');dd.textContent=b[k];dl.append(dt,dd);});el.replaceChildren(dl);});
- document.querySelectorAll('[data-calc]').forEach(form=>{const type=form.dataset.calc;const out=document.querySelector(form.dataset.output||'#calc-result');const money=n=>new Intl.NumberFormat('nl-NL',{style:'currency',currency:'EUR'}).format(Number.isFinite(n)?n:0);const val=n=>Number(form.elements[n]?.value||0);const update=()=>{let main='',sub='';switch(type){case'hourly':{let need=val('income')+val('costs');let hours=val('hours');let rate=hours>0?need/hours:0;main=money(rate)+' per uur';sub='Indicatief benodigd tarief vóór eventuele persoonlijke inkomstenbelasting. Controleer ook je markt, btw en overige verplichtingen.';break}case'vat':{let amount=val('amount'),rate=val('rate')/100,mode=form.elements.mode.value;let ex=mode==='incl'?amount/(1+rate):amount;let vat=ex*rate;main=money(mode==='incl'?vat:ex+vat);sub='Bedrag exclusief btw: '+money(ex)+' · Btw: '+money(vat)+' · Inclusief btw: '+money(ex+vat);break}case'reserve':{let base=val('base'),pct=val('percent')/100;main=money(base*pct);sub='Indicatieve reserve op basis van het door jou gekozen percentage ('+(pct*100).toLocaleString('nl-NL')+'%).';break}case'profit':{let rev=val('revenue'),cost=val('costs'),units=val('units');let profit=rev-cost;main=money(profit);sub='Marge: '+(rev>0?(profit/rev*100).toLocaleString('nl-NL',{maximumFractionDigits:1})+'%':'—')+' · Per eenheid: '+money(units>0?profit/units:0);break}case'cashflow':{let start=val('start'),inc=val('income'),exp=val('expenses'),tax=val('tax');let end=start+inc-exp-tax;main=money(end);sub='Verwacht eindsaldo: beginsaldo '+money(start)+' + inkomsten '+money(inc)+' − uitgaven '+money(exp)+' − reservering '+money(tax)+'.';break}case'breakeven':{let fixed=val('fixed'),price=val('price'),variable=val('variable'),margin=price-variable;let units=margin>0?Math.ceil(fixed/margin):0;main=units?units.toLocaleString('nl-NL')+' verkopen':'Niet berekenbaar';sub='Bijdrage per verkoop: '+money(margin)+'. Omzet op break-even: '+money(units*price)+'.';break}case'utilization':{let total=val('total'),bill=val('billable'),rate=total>0?bill/total*100:0;main=rate.toLocaleString('nl-NL',{maximumFractionDigits:1})+'%';sub='Declarabele uren: '+bill.toLocaleString('nl-NL')+' van '+total.toLocaleString('nl-NL')+' beschikbare uren.';break}case'selling':{let cost=val('cost'),margin=val('margin')/100,price=margin<1?cost/(1-margin):0;main=money(price);sub='Verkoopprijs bij '+(margin*100).toLocaleString('nl-NL')+'% brutomarge. Verschil met kostprijs: '+money(price-cost)+'.';break}case'mileage':{let km=val('km'),rate=val('rate');main=money(km*rate);sub=km.toLocaleString('nl-NL')+' km × '+money(rate)+' per kilometer. Controleer welk tarief voor jouw situatie geldt.';break}case'personnel':{let gross=val('gross'),extra=val('extra')/100,total=gross*(1+extra);main=money(total);sub='Indicatieve totale werkgeverskosten per maand, uitgaande van '+(extra*100).toLocaleString('nl-NL')+'% extra werkgeverslasten.';break}}
- if(out){out.querySelector('.result-number').textContent=main;out.querySelector('.result-detail').textContent=sub;}}
- form.addEventListener('input',update);form.addEventListener('change',update);update();
+ document.querySelectorAll('[data-payhip-product]').forEach(el=>{const key=el.dataset.payhipProduct;const url=(window.PAYHIP_PRODUCTS||{})[key];if(url && /^https:\/\/payhip\.com\/(b\/|buy\?)/i.test(url)){el.href=url;el.classList.remove('disabled');el.removeAttribute('aria-disabled');el.textContent=el.dataset.readyText||T.buy;}else{el.removeAttribute('href');el.classList.add('disabled');el.setAttribute('aria-disabled','true');el.textContent=T.soon;}});
+ document.querySelectorAll('[data-business]').forEach(el=>{const b=window.BUSINESS||{};const lab=T.biz;const keys=Object.keys(lab).filter(k=>b[k]&&String(b[k]).trim());if(!keys.length)return;const dl=document.createElement('dl');dl.className='business-block';keys.forEach(k=>{const dt=document.createElement('dt');dt.textContent=lab[k];const dd=document.createElement('dd');dd.textContent=b[k];dl.append(dt,dd);});el.replaceChildren(dl);});
+ document.querySelectorAll('[data-calc]').forEach(form=>{const type=form.dataset.calc;const out=document.querySelector(form.dataset.output||'#calc-result');
+  const money=n=>new Intl.NumberFormat(locale,{style:'currency',currency:'EUR'}).format(Number.isFinite(n)?n:0);
+  const num=(n,o)=>n.toLocaleString(locale,o);
+  const val=n=>Number(form.elements[n]?.value||0);
+  const update=()=>{let main='',sub='';switch(type){
+   case'hourly':{let need=val('income')+val('costs');let hours=val('hours');let rate=hours>0?need/hours:0;main=money(rate)+T.perHour;sub=T.hourly;break}
+   case'vat':{let amount=val('amount'),rate=val('rate')/100,mode=form.elements.mode.value;let ex=mode==='incl'?amount/(1+rate):amount;let vat=ex*rate;main=money(mode==='incl'?vat:ex+vat);sub=T.vat(money(ex),money(vat),money(ex+vat));break}
+   case'reserve':{let base=val('base'),pct=val('percent')/100;main=money(base*pct);sub=T.reserve(num(pct*100));break}
+   case'profit':{let rev=val('revenue'),cost=val('costs'),units=val('units');let profit=rev-cost;main=money(profit);sub=T.profit(rev>0?num(profit/rev*100,{maximumFractionDigits:1})+'%':'—',money(units>0?profit/units:0));break}
+   case'cashflow':{let start=val('start'),inc=val('income'),exp=val('expenses'),tax=val('tax');let end=start+inc-exp-tax;main=money(end);sub=T.cashflow(money(start),money(inc),money(exp),money(tax));break}
+   case'breakeven':{let fixed=val('fixed'),price=val('price'),variable=val('variable'),margin=price-variable;let units=margin>0?Math.ceil(fixed/margin):0;main=units?num(units)+T.sales:T.na;sub=T.breakeven(money(margin),money(units*price));break}
+   case'utilization':{let total=val('total'),bill=val('billable'),rate=total>0?bill/total*100:0;main=num(rate,{maximumFractionDigits:1})+'%';sub=T.util(num(bill),num(total));break}
+   case'selling':{let cost=val('cost'),margin=val('margin')/100,price=margin<1?cost/(1-margin):0;main=money(price);sub=T.selling(num(margin*100),money(price-cost));break}
+   case'mileage':{let km=val('km'),rate=val('rate');main=money(km*rate);sub=T.mileage(num(km),money(rate));break}
+   case'personnel':{let gross=val('gross'),extra=val('extra')/100,total=gross*(1+extra);main=money(total);sub=T.personnel(num(extra*100));break}}
+   if(out){out.querySelector('.result-number').textContent=main;out.querySelector('.result-detail').textContent=sub;}}
+  form.addEventListener('input',update);form.addEventListener('change',update);update();
  });
 });
