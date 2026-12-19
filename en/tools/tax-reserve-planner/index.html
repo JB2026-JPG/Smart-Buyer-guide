@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tax Reserve Calculator for Freelancers | SaaS Real Cost</title>
+  <meta name="description" content="Free tax reserve calculator: choose a percentage and see how much to set aside for tax and how much you keep.">
+  <link rel="canonical" href="https://saasrealcost.com/en/tools/tax-reserve-planner/">
+  <link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/belastingreserve/">
+  <link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/tax-reserve-planner/">
+  <link rel="alternate" hreflang="x-default" href="https://saasrealcost.com/en/tools/tax-reserve-planner/">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a class="logo" href="/en/">SaaS Real Cost</a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="/en/">Home</a>
+        <a href="/en/tools/" class="active">Free tools</a>
+        <a href="/en/downloads/">Downloads</a>
+        <a href="/nl/tools/belastingreserve/">Nederlands</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow">Free calculator</p>
+        <h1>Tax reserve planner</h1>
+        <p class="lead">Set aside part of your profit for tax. Choose a percentage and see right away how much that is.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tool-layout">
+          <div class="tool-panel">
+            <h2>Tax reserve planner</h2>
+            <div class="field">
+              <label for="profit">Profit / amount (€)</label>
+              <input id="profit" type="number" value="3000" min="0">
+            </div>
+            <div class="field">
+              <label for="pct">Reserve percentage</label>
+              <input id="pct" type="number" value="30" min="0" max="100">
+            </div>
+            <div class="result">
+              <span>Estimated reserve</span>
+              <strong id="reserve">€900.00</strong>
+              <span id="remain" class="small">Remaining: €2,100.00</span>
+            </div>
+          </div>
+          <aside class="tool-panel">
+            <h3>Important</h3>
+            <p class="muted">This is not an official tax calculation. What you actually pay depends on your profit, deductions and personal situation.</p>
+            <p><a href="/en/tools/vat-calculator/">Calculate VAT →</a></p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container prose">
+        <h2>How the calculation works</h2>
+        <p>Reserve = amount × reserve percentage. What you keep is the amount minus the reserve. For €3,000 at 30%, the reserve is €900.00 and you keep €2,100.00.</p>
+
+        <h2>Which percentage should I choose?</h2>
+        <p>There is no percentage that fits everyone. It depends on your profit, the deductions you are entitled to and your personal situation. Many self-employed people pick a cautious fixed margin and settle up when they file their tax return. If you want to be sure, ask an accountant or your tax authority.</p>
+
+        <h2>VAT is not part of your profit</h2>
+        <p>If you are VAT-registered, do not put the VAT you collect from clients in the same pot as your profit. You pass that VAT on to the tax authority. The <a href="/en/tools/vat-calculator/">VAT calculator</a> shows how much VAT is in an amount.</p>
+
+        <h2>Frequently asked questions</h2>
+        <h3>Should I reserve on revenue or on profit?</h3>
+        <p>Usually you calculate on your profit (revenue minus costs), not on your revenue. That is why the tool asks for a profit amount.</p>
+
+        <h3>Are my amounts stored?</h3>
+        <p>No. The calculation runs in your browser. Your input is not sent to our server and is not stored.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 SaaS Real Cost</span>
+      <div class="footer-links">
+        <a href="/en/privacy/">Privacy</a>
+        <a href="/en/terms/">Terms</a>
+        <a href="/en/contact/">Contact</a>
+        <a href="/nl/tools/belastingreserve/">Nederlands</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const fmt = n => new Intl.NumberFormat('en-IE', {style: 'currency', currency: 'EUR'}).format(Number.isFinite(n) ? n : 0);
+    const $ = id => document.getElementById(id);
+
+    function calc() {
+      const p = +$('profit').value || 0,
+            pct = Math.min(100, Math.max(0, +$('pct').value || 0)),
+            v = p * pct / 100;
+      $('reserve').textContent = fmt(v);
+      $('remain').textContent = 'Remaining: ' + fmt(p - v);
+    }
+
+    ['profit', 'pct'].forEach(id => $(id).addEventListener('input', calc));
+    calc();
+  </script>
+</body>
+</html>
