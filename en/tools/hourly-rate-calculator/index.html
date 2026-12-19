@@ -1,115 +1,54 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Hourly Rate Calculator for Freelancers | SaaSRealCost</title>
-  <meta name="description" content="Free hourly rate calculator for freelancers and self-employed people. Enter your desired income, costs and billable hours to see the rate you need.">
-  <link rel="canonical" href="https://saasrealcost.com/en/tools/hourly-rate-calculator/">
-  <link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/uurtarief-berekenen/">
-  <link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/hourly-rate-calculator/">
-  <link rel="alternate" hreflang="x-default" href="https://saasrealcost.com/en/tools/hourly-rate-calculator/">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css">
-<meta name="theme-color" content="#14243b"><meta name="color-scheme" content="light">
-<meta property="og:image" content="https://saasrealcost.com/assets/og-image.png"><meta name="twitter:card" content="summary_large_image"></head>
-<body><a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container nav-container">
-      <a class="logo" href="/en/">SaaSRealCost<span class="logo-subtitle">Smart Business Tools</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span> Menu</button><nav id="primary-navigation" class="main-nav" aria-label="Main navigation">
-        <a href="/en/">Home</a>
-        <a href="/en/tools/" class="active">Free tools</a>
-        <a href="/en/downloads/">Downloads</a>
-        <a href="/nl/tools/uurtarief-berekenen/">Nederlands</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero">
-      <div class="container">
-        <p class="eyebrow">Free calculator</p>
-        <h1>Hourly rate calculator</h1>
-        <p class="lead">Work out the hourly rate you need to reach your desired income, after your business costs.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="tool-layout">
-          <div class="tool-panel">
-            <h2>Hourly rate calculator</h2>
-            <div class="field">
-              <label for="income">Desired annual income, before income tax (€)</label>
-              <input id="income" type="number" value="45000" min="0">
-            </div>
-            <div class="field">
-              <label for="costs">Annual business costs (€)</label>
-              <input id="costs" type="number" value="6000" min="0">
-            </div>
-            <div class="field">
-              <label for="extra">Pension and insurance per year (€, optional)</label>
-              <input id="extra" type="number" value="0" min="0">
-            </div>
-            <div class="field">
-              <label for="hours">Billable hours per year</label>
-              <input id="hours" type="number" value="1000" min="1">
-            </div>
-            <div class="result">
-              <span>Required hourly rate (excl. VAT)</span>
-              <strong id="rate">€51.00</strong>
-              <span id="revenue" class="small">Annual revenue needed (excl. VAT): €51,000.00</span>
-            </div>
-          </div>
-          <aside class="tool-panel">
-            <h3>Important</h3>
-            <p class="muted">This is an estimate. It does not include income tax: your desired income is what you want to keep before tax. Holidays and sick days also reduce your billable hours.</p>
-            <p><a href="/en/tools/tax-reserve-planner/">Plan your tax reserve →</a></p>
-            <p><a href="/en/downloads/">Browse Excel downloads →</a></p>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container prose">
-        <h2>How the calculation works</h2>
-        <p>Your hourly rate is the annual revenue you need divided by your billable hours. The revenue you need is the sum of your desired income, your business costs and any pension and insurance costs.</p>
-        <p><strong>(desired income + business costs + pension and insurance) ÷ billable hours</strong></p>
-        <p>Example: if you want to keep €45,000 before income tax, have €6,000 in costs and work 1,000 billable hours, your rate is (45,000 + 6,000) ÷ 1,000 = €51.00 per hour, excluding VAT.</p>
-
-        <h2>What are billable hours?</h2>
-        <p>Billable hours are the hours you can actually invoice to clients. That is fewer than the hours you work: admin, finding clients, training, holidays and sick days do not count. If you work 40 hours a week for 46 weeks, that is 1,840 working hours. If about 55% of those are billable, you end up with roughly 1,000 billable hours.</p>
-
-        <h2>Frequently asked questions</h2>
-        <h3>Is this rate including or excluding VAT?</h3>
-        <p>Excluding VAT. VAT is added on top of your rate and charged to your client. Use the <a href="/en/tools/vat-calculator/">VAT calculator</a> to see the amount including VAT.</p>
-
-        <h3>Do I still need to account for tax?</h3>
-        <p>Yes. The desired income in this tool is before income tax. How much you need to set aside depends on your situation. With the <a href="/en/tools/tax-reserve-planner/">tax reserve planner</a> you can choose your own percentage. This is not tax advice.</p>
-
-        <h3>How many billable hours should I enter?</h3>
-        <p>Estimate conservatively. Start with a realistic number and adjust it once you know how many hours you actually invoice.</p>
-
-        <h3>Is my data stored?</h3>
-        <p>No. The calculation runs in your browser. Your input is not sent to our server and is not stored.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2027 SaaSRealCost – Smart Business Tools</span>
-      <div class="footer-links">
-        <a href="/en/privacy/">Privacy</a>
-        <a href="/en/terms/">Terms</a>
-        <a href="/en/contact/">Contact</a>
-        <a href="/nl/tools/uurtarief-berekenen/">Nederlands</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="/assets/en-hourly-rate-calculator.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hourly Rate Calculator | Free Calculator Tool | SaaSRealCost</title>
+<meta name="description" content="Work out the minimum hourly rate you need, based on your desired monthly income, business costs and billable hours.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://saasrealcost.com/en/tools/hourly-rate-calculator/">
+<link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/uurtarief-berekenen/">
+<link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/hourly-rate-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://saasrealcost.com/en/tools/hourly-rate-calculator/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hourly Rate Calculator | Free Calculator Tool | SaaSRealCost">
+<meta property="og:description" content="Work out the minimum hourly rate you need, based on your desired monthly income, business costs and billable hours.">
+<meta property="og:url" content="https://saasrealcost.com/en/tools/hourly-rate-calculator/">
+<meta name="theme-color" content="#14243b">
+<meta name="color-scheme" content="light">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://saasrealcost.com/en/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://saasrealcost.com/en/tools/"},{"@type":"ListItem","position":3,"name":"Hourly rate calculator","item":"https://saasrealcost.com/en/tools/hourly-rate-calculator/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why does the calculator use billable hours?","acceptedAnswer":{"@type":"Answer","text":"Only hours you can invoice generate revenue. Finding clients, admin and training take time but bring in no direct revenue."}},{"@type":"Question","name":"Is the result my final rate?","acceptedAnswer":{"@type":"Answer","text":"No, it is a minimum. Your market, experience and positioning determine what you ultimately charge."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Hourly rate calculator","url":"https://saasrealcost.com/en/tools/hourly-rate-calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"Work out the minimum hourly rate you need, based on your desired monthly income, business costs and billable hours."}</script>
+<meta property="og:image" content="https://saasrealcost.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="topline">Practical business tools for better control of your numbers · <a href="/en/tools/" aria-current="page">Try the free calculators</a></div>
+<header class="site-header"><div class="container nav-container"><a class="logo" href="/en/">SaaSRealCost<span class="logo-subtitle">Smart Business Tools</span></a><button aria-controls="primary-navigation" aria-expanded="false" class="menu-toggle" type="button"><span aria-hidden="true">☰</span> Menu</button><nav aria-label="Main navigation" class="main-nav" id="primary-navigation"><a href="/en/">Home</a><a href="/en/tools/">Free tools</a><a href="/en/downloads/">Excel downloads</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a><a href="/en/contact/">Contact &amp; FAQ</a><a class="nav-cta" href="/en/downloads/">View products</a><a href="/nl/tools/uurtarief-berekenen/" hreflang="nl" lang="nl">NL</a></nav></div></header>
+<main id="main">
+<div class="container breadcrumb"><a href="/en/">Home</a> / <a href="/en/tools/">Free tools</a> / Hourly rate calculator</div>
+<section class="hero" style="padding:48px 0"><div class="container"><p class="eyebrow">Free calculator for business owners</p><h1>Hourly rate calculator</h1><p class="lead">Work out the minimum hourly rate you need, based on your desired monthly income, business costs and billable hours.</p><div class="actions"><a class="button secondary" href="/en/tools/">All calculators</a></div></div></section>
+<section class="section"><div class="container"><div class="tool-layout"><div><span class="pill">FREE ONLINE CALCULATOR</span><h2>Enter your own figures</h2><p>Adjust the example values. The calculation updates instantly.</p>
+<form class="tool-panel calc-form" data-calc="hourly" data-output="#calc-result"><div class="field"><label for="income">Desired monthly income (€)</label><input id="income" name="income" type="number" step="any" min="0" value="3500" inputmode="decimal"></div><div class="field"><label for="costs">Business costs per month (€)</label><input id="costs" name="costs" type="number" step="any" min="0" value="750" inputmode="decimal"></div><div class="field"><label for="hours">Billable hours per month</label><input id="hours" name="hours" type="number" step="any" min="0" value="90" inputmode="decimal"></div></form>
+<noscript><p class="calc-note"><strong>This calculator requires JavaScript.</strong></p></noscript>
+<p class="calc-note">This calculator processes your input locally in your browser. Nothing is sent to a server.</p></div>
+<aside class="result-panel" id="calc-result" aria-live="polite" aria-atomic="true"><span class="pill" style="background:#ffffff20;color:#fff">YOUR RESULT</span><h3>Indicative calculation</h3><div class="result-number">—</div><p class="result-detail"></p></aside></div></div></section>
+<section class="section"><div class="container content-narrow">
+<h2>What does this tool calculate?</h2><p>Work out the minimum hourly rate you need, based on your desired monthly income, business costs and billable hours.</p><div class="formula">Hourly rate = (desired monthly income + business costs per month) ÷ billable hours per month</div>
+<h2>Worked example</h2><div class="example-box">Desired income of €3,500.00 + costs of €750.00 = €4,250.00. At 90 billable hours, the hourly rate is €47.22 per hour, excluding VAT (BTW, the Dutch value added tax).</div>
+<h2>How to use the calculator</h2><ol><li>Enter the amounts and quantities that fit your situation.</li><li>Adjust the example values; the result changes instantly.</li><li>Use the result as a starting point and check your assumptions.</li></ol>
+<h2>What to watch out for</h2><ul><li>Use billable hours, not every hour you work.</li><li>The result is before tax and reserves, so build those into your desired income.</li><li>VAT (BTW) is added on top of your rate.</li></ul>
+<div class="callout">This calculator gives an indication based on your input. SaaSRealCost does not provide personal financial, tax or legal advice.</div>
+<h2>Frequently asked questions</h2><div class="faq-list"><details><summary>Why does the calculator use billable hours?</summary><p>Only hours you can invoice generate revenue. Finding clients, admin and training take time but bring in no direct revenue.</p></details><details><summary>Is the result my final rate?</summary><p>No, it is a minimum. Your market, experience and positioning determine what you ultimately charge.</p></details></div>
+<div class="cta-box"><h2 style="margin-top:0">What can you do next?</h2><ul><li><a href="/en/guides/determine-hourly-rate/">Read the accompanying guide</a></li><li><a href="/en/tools/billable-hours-calculator/">Also try the billable hours calculator</a></li><li><a href="/en/downloads/hourly-rate-quote-planner/">Continue in an editable file: Hourly Rate &amp; Quote Planner</a></li></ul></div>
+</div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><div><strong>SaaSRealCost</strong><br><span>Smart Business Tools</span><p class="small">Practical calculators and editable tools for freelancers and small business owners in the Netherlands.</p></div><div class="footer-links"><a href="/en/tools/">Free tools</a><a href="/en/downloads/">Excel downloads</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a><a href="/en/contact/">Contact &amp; FAQ</a><a href="/en/privacy/">Privacy</a><a href="/en/terms/">Terms</a></div><span>© 2026 SaaSRealCost – Smart Business Tools</span></div></footer>
+<script src="/assets/payhip-config.js" defer></script>
+<script src="/assets/business-config.js" defer></script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
