@@ -1,1 +1,2 @@
-# No unrelated redirects from retired software pages. Missing old URLs return 404.
+# Alleen bewuste redirects. Verwijderde pagina's geven 404.
+/index.html / 301
