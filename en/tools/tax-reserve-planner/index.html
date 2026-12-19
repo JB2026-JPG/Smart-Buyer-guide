@@ -1,101 +1,54 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Tax Reserve Calculator for Freelancers | SaaSRealCost</title>
-  <meta name="description" content="Free tax reserve calculator: choose a percentage and see how much to set aside for tax and how much you keep.">
-  <link rel="canonical" href="https://saasrealcost.com/en/tools/tax-reserve-planner/">
-  <link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/belastingreserve/">
-  <link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/tax-reserve-planner/">
-  <link rel="alternate" hreflang="x-default" href="https://saasrealcost.com/en/tools/tax-reserve-planner/">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/style.css">
-<meta name="theme-color" content="#14243b"><meta name="color-scheme" content="light">
-<meta property="og:image" content="https://saasrealcost.com/assets/og-image.png"><meta name="twitter:card" content="summary_large_image"></head>
-<body><a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="container nav-container">
-      <a class="logo" href="/en/">SaaSRealCost<span class="logo-subtitle">Smart Business Tools</span></a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation"><span aria-hidden="true">☰</span> Menu</button><nav id="primary-navigation" class="main-nav" aria-label="Main navigation">
-        <a href="/en/">Home</a>
-        <a href="/en/tools/" class="active">Free tools</a>
-        <a href="/en/downloads/">Downloads</a>
-        <a href="/nl/tools/belastingreserve/">Nederlands</a>
-      </nav>
-    </div>
-  </header>
-
-  <main id="main">
-    <section class="hero">
-      <div class="container">
-        <p class="eyebrow">Free calculator</p>
-        <h1>Tax reserve planner</h1>
-        <p class="lead">Set aside part of your profit for tax. Choose a percentage and see right away how much that is.</p>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="tool-layout">
-          <div class="tool-panel">
-            <h2>Tax reserve planner</h2>
-            <div class="field">
-              <label for="profit">Profit / amount (€)</label>
-              <input id="profit" type="number" value="3000" min="0">
-            </div>
-            <div class="field">
-              <label for="pct">Reserve percentage</label>
-              <input id="pct" type="number" value="30" min="0" max="100">
-            </div>
-            <div class="result">
-              <span>Estimated reserve</span>
-              <strong id="reserve">€900.00</strong>
-              <span id="remain" class="small">Remaining: €2,100.00</span>
-            </div>
-          </div>
-          <aside class="tool-panel">
-            <h3>Important</h3>
-            <p class="muted">This is not an official tax calculation. What you actually pay depends on your profit, deductions and personal situation.</p>
-            <p><a href="/en/tools/vat-calculator/">Calculate VAT →</a></p>
-          </aside>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container prose">
-        <h2>How the calculation works</h2>
-        <p>Reserve = amount × reserve percentage. What you keep is the amount minus the reserve. For €3,000 at 30%, the reserve is €900.00 and you keep €2,100.00.</p>
-
-        <h2>Which percentage should I choose?</h2>
-        <p>There is no percentage that fits everyone. It depends on your profit, the deductions you are entitled to and your personal situation. Many self-employed people pick a cautious fixed margin and settle up when they file their tax return. If you want to be sure, ask an accountant or your tax authority.</p>
-
-        <h2>VAT is not part of your profit</h2>
-        <p>If you are VAT-registered, do not put the VAT you collect from clients in the same pot as your profit. You pass that VAT on to the tax authority. The <a href="/en/tools/vat-calculator/">VAT calculator</a> shows how much VAT is in an amount.</p>
-
-        <h2>Frequently asked questions</h2>
-        <h3>Should I reserve on revenue or on profit?</h3>
-        <p>Usually you calculate on your profit (revenue minus costs), not on your revenue. That is why the tool asks for a profit amount.</p>
-
-        <h3>Are my amounts stored?</h3>
-        <p>No. The calculation runs in your browser. Your input is not sent to our server and is not stored.</p>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-inner">
-      <span>© 2027 SaaSRealCost – Smart Business Tools</span>
-      <div class="footer-links">
-        <a href="/en/privacy/">Privacy</a>
-        <a href="/en/terms/">Terms</a>
-        <a href="/en/contact/">Contact</a>
-        <a href="/nl/tools/belastingreserve/">Nederlands</a>
-      </div>
-    </div>
-  </footer>
-
-  <script src="/assets/en-tax-reserve-planner.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tax Reserve Planner | Free Calculator Tool | SaaSRealCost</title>
+<meta name="description" content="Work out how much to set aside by applying your own reserve percentage to an amount of your choice.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://saasrealcost.com/en/tools/tax-reserve-planner/">
+<link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/belastingreserve/">
+<link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/tax-reserve-planner/">
+<link rel="alternate" hreflang="x-default" href="https://saasrealcost.com/en/tools/tax-reserve-planner/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tax Reserve Planner | Free Calculator Tool | SaaSRealCost">
+<meta property="og:description" content="Work out how much to set aside by applying your own reserve percentage to an amount of your choice.">
+<meta property="og:url" content="https://saasrealcost.com/en/tools/tax-reserve-planner/">
+<meta name="theme-color" content="#14243b">
+<meta name="color-scheme" content="light">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://saasrealcost.com/en/"},{"@type":"ListItem","position":2,"name":"Free tools","item":"https://saasrealcost.com/en/tools/"},{"@type":"ListItem","position":3,"name":"Tax reserve planner","item":"https://saasrealcost.com/en/tools/tax-reserve-planner/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which percentage should I enter?","acceptedAnswer":{"@type":"Answer","text":"That depends on your profit, deductions and circumstances. Ask an accountant or check with the Belastingdienst (the Dutch tax authority); the calculator does not give advice."}},{"@type":"Question","name":"Is this a tax calculation?","acceptedAnswer":{"@type":"Answer","text":"No. The calculator multiplies an amount by a percentage you choose, as an aid to saving."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Tax reserve planner","url":"https://saasrealcost.com/en/tools/tax-reserve-planner/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"Work out how much to set aside by applying your own reserve percentage to an amount of your choice."}</script>
+<meta property="og:image" content="https://saasrealcost.com/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="topline">Practical business tools for better control of your numbers · <a href="/en/tools/" aria-current="page">Try the free calculators</a></div>
+<header class="site-header"><div class="container nav-container"><a class="logo" href="/en/">SaaSRealCost<span class="logo-subtitle">Smart Business Tools</span></a><button aria-controls="primary-navigation" aria-expanded="false" class="menu-toggle" type="button"><span aria-hidden="true">☰</span> Menu</button><nav aria-label="Main navigation" class="main-nav" id="primary-navigation"><a href="/en/">Home</a><a href="/en/tools/">Free tools</a><a href="/en/downloads/">Excel downloads</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a><a href="/en/contact/">Contact &amp; FAQ</a><a class="nav-cta" href="/en/downloads/">View products</a><a href="/nl/tools/belastingreserve/" hreflang="nl" lang="nl">NL</a></nav></div></header>
+<main id="main">
+<div class="container breadcrumb"><a href="/en/">Home</a> / <a href="/en/tools/">Free tools</a> / Tax reserve planner</div>
+<section class="hero" style="padding:48px 0"><div class="container"><p class="eyebrow">Free calculator for business owners</p><h1>Tax reserve planner</h1><p class="lead">Work out how much to set aside by applying your own reserve percentage to an amount of your choice.</p><div class="actions"><a class="button secondary" href="/en/tools/">All calculators</a></div></div></section>
+<section class="section"><div class="container"><div class="tool-layout"><div><span class="pill">FREE ONLINE CALCULATOR</span><h2>Enter your own figures</h2><p>Adjust the example values. The calculation updates instantly.</p>
+<form class="tool-panel calc-form" data-calc="reserve" data-output="#calc-result"><div class="field"><label for="base">Amount to reserve on (€)</label><input id="base" name="base" type="number" step="any" min="0" value="4000" inputmode="decimal"></div><div class="field"><label for="percent">Reserve percentage (%)</label><input id="percent" name="percent" type="number" step="any" min="0" value="30" inputmode="decimal"></div></form>
+<noscript><p class="calc-note"><strong>This calculator requires JavaScript.</strong></p></noscript>
+<p class="calc-note">This calculator processes your input locally in your browser. Nothing is sent to a server.</p></div>
+<aside class="result-panel" id="calc-result" aria-live="polite" aria-atomic="true"><span class="pill" style="background:#ffffff20;color:#fff">YOUR RESULT</span><h3>Indicative calculation</h3><div class="result-number">—</div><p class="result-detail"></p></aside></div></div></section>
+<section class="section"><div class="container content-narrow">
+<h2>What does this tool calculate?</h2><p>Work out how much to set aside by applying your own reserve percentage to an amount of your choice.</p><div class="formula">Reserve = amount × chosen reserve percentage</div>
+<h2>Worked example</h2><div class="example-box">On €4,000.00 with a chosen reserve percentage of 30%, you set aside €1,200.00.</div>
+<h2>How to use the calculator</h2><ol><li>Enter the amounts and quantities that fit your situation.</li><li>Adjust the example values; the result changes instantly.</li><li>Use the result as a starting point and check your assumptions.</li></ol>
+<h2>What to watch out for</h2><ul><li>The percentage is your own choice; the calculator does not suggest one.</li><li>Always set aside VAT (BTW) in full: that money is not yours.</li><li>Have your percentage checked once by an accountant.</li></ul>
+<div class="callout">This calculator gives an indication based on your input. SaaSRealCost does not provide personal financial, tax or legal advice.</div>
+<h2>Frequently asked questions</h2><div class="faq-list"><details><summary>Which percentage should I enter?</summary><p>That depends on your profit, deductions and circumstances. Ask an accountant or check with the Belastingdienst (the Dutch tax authority); the calculator does not give advice.</p></details><details><summary>Is this a tax calculation?</summary><p>No. The calculator multiplies an amount by a percentage you choose, as an aid to saving.</p></details></div>
+<div class="cta-box"><h2 style="margin-top:0">What can you do next?</h2><ul><li><a href="/en/guides/tax-reserve-freelancer/">Read the accompanying guide</a></li><li><a href="/en/tools/cash-flow-calculator/">Also try the cash flow calculator</a></li><li><a href="/en/downloads/business-overview/">Continue in an editable file: Business Overview</a></li></ul></div>
+</div></section>
+</main>
+<footer class="footer"><div class="container footer-inner"><div><strong>SaaSRealCost</strong><br><span>Smart Business Tools</span><p class="small">Practical calculators and editable tools for freelancers and small business owners in the Netherlands.</p></div><div class="footer-links"><a href="/en/tools/">Free tools</a><a href="/en/downloads/">Excel downloads</a><a href="/en/guides/">Guides</a><a href="/en/about/">About</a><a href="/en/contact/">Contact &amp; FAQ</a><a href="/en/privacy/">Privacy</a><a href="/en/terms/">Terms</a></div><span>© 2026 SaaSRealCost – Smart Business Tools</span></div></footer>
+<script src="/assets/payhip-config.js" defer></script>
+<script src="/assets/business-config.js" defer></script>
+<script src="/assets/site.js" defer></script>
 </body>
 </html>
