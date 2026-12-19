@@ -1,14 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-<url><loc>https://saasrealcost.com/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/"/><xhtml:link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/"/></url>
-<url><loc>https://saasrealcost.com/nl/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/"/><xhtml:link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/"/></url>
-<url><loc>https://saasrealcost.com/nl/tools/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/"/><xhtml:link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/"/></url>
-<url><loc>https://saasrealcost.com/nl/downloads/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/downloads/"/><xhtml:link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/downloads/"/></url>
-<url><loc>https://saasrealcost.com/nl/privacy/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/privacy/"/><xhtml:link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/privacy/"/></url>
-<url><loc>https://saasrealcost.com/nl/contact/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/contact/"/><xhtml:link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/contact/"/></url>
-<url><loc>https://saasrealcost.com/en/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/"/><xhtml:link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/"/></url>
-<url><loc>https://saasrealcost.com/en/tools/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/tools/"/><xhtml:link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/tools/"/></url>
-<url><loc>https://saasrealcost.com/en/downloads/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/downloads/"/><xhtml:link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/downloads/"/></url>
-<url><loc>https://saasrealcost.com/en/privacy/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/privacy/"/><xhtml:link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/privacy/"/></url>
-<url><loc>https://saasrealcost.com/en/contact/</loc><xhtml:link rel="alternate" hreflang="nl" href="https://saasrealcost.com/nl/contact/"/><xhtml:link rel="alternate" hreflang="en" href="https://saasrealcost.com/en/contact/"/></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://saasrealcost.com/</loc><lastmod>2026-12-19</lastmod><priority>1.0</priority></url>
+<url><loc>https://saasrealcost.com/en/contact/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+<url><loc>https://saasrealcost.com/en/downloads/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+<url><loc>https://saasrealcost.com/en/</loc><lastmod>2026-12-19</lastmod><priority>0.9</priority></url>
+<url><loc>https://saasrealcost.com/en/privacy/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+<url><loc>https://saasrealcost.com/en/terms/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+<url><loc>https://saasrealcost.com/en/tools/hourly-rate-calculator/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/en/tools/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+<url><loc>https://saasrealcost.com/en/tools/tax-reserve-planner/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/en/tools/vat-calculator/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/contact/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+<url><loc>https://saasrealcost.com/nl/downloads/13-weken-cashflow-planner/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/downloads/complete-zakelijke-bundel/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/downloads/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+<url><loc>https://saasrealcost.com/nl/downloads/ondernemersoverzicht/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/downloads/uurtarief-offerte-planner/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/downloads/winstcalculator-digitale-producten/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/handleidingen/belastingreserve-zzp/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/handleidingen/break-even-punt/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/handleidingen/brutomarge-en-verkoopprijs/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/handleidingen/btw-berekenen-inclusief-exclusief/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/handleidingen/cashflow-voorspelling/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/handleidingen/declarabele-uren/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/handleidingen/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+<url><loc>https://saasrealcost.com/nl/handleidingen/omzet-kosten-winst/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/handleidingen/uurtarief-bepalen/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/</loc><lastmod>2026-12-19</lastmod><priority>0.9</priority></url>
+<url><loc>https://saasrealcost.com/nl/over-ons/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+<url><loc>https://saasrealcost.com/nl/privacy/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+<url><loc>https://saasrealcost.com/nl/tools/belastingreserve/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/tools/break-even-berekenen/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/tools/btw-berekenen/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/tools/cashflow-berekenen/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/tools/declarabele-uren-berekenen/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/tools/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
+<url><loc>https://saasrealcost.com/nl/tools/kilometervergoeding/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/tools/personeelskosten/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/tools/uurtarief-berekenen/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/tools/verkoopprijs-berekenen/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/tools/winst-berekenen/</loc><lastmod>2026-12-19</lastmod><priority>0.7</priority></url>
+<url><loc>https://saasrealcost.com/nl/voorwaarden/</loc><lastmod>2026-12-19</lastmod><priority>0.8</priority></url>
 </urlset>
