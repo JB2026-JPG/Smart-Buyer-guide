@@ -1610,3 +1610,43 @@ table.compare {
     transition-duration: .01ms !important;
   }
 }
+
+/* MOBILE NAVIGATION AND ACCESSIBILITY FIX */
+
+.skip-link:not(:focus) {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
+@media (max-width: 760px) {
+  .menu-toggle {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .main-nav {
+    display: none !important;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    width: 100%;
+    padding: 18px 0;
+  }
+
+  .main-nav.is-open {
+    display: flex !important;
+  }
+
+  .main-nav a {
+    display: block;
+    padding: 8px 0;
+  }
+}
