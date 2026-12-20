@@ -2,7 +2,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  const lang=(document.documentElement.lang||'nl').toLowerCase().startsWith('en')?'en':'nl';
  const locale=lang==='en'?'en-IE':'nl-NL';
  const T={
-  nl:{buy:'Bekijk en koop via Payhip',soon:'Binnenkort beschikbaar',biz:{naam:'Naam',adres:'Adres',kvk:'KVK-nummer',btw:'Btw-identificatienummer',telefoon:'Telefoon'},
+  nl:{emailLabel:'E-mail',buy:'Bekijk en koop via Payhip',soon:'Binnenkort beschikbaar',biz:{naam:'Naam',adres:'Adres',kvk:'KVK-nummer',btw:'Btw-identificatienummer',telefoon:'Telefoon'},
    perHour:' per uur',
    hourly:'Indicatief benodigd tarief vóór eventuele persoonlijke inkomstenbelasting. Controleer ook je markt, btw en overige verplichtingen.',
    vat:(ex,v,inc)=>'Bedrag exclusief btw: '+ex+' · Btw: '+v+' · Inclusief btw: '+inc,
@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    selling:(p,d)=>'Verkoopprijs bij '+p+'% brutomarge. Verschil met kostprijs: '+d+'.',
    mileage:(k,r)=>k+' km × '+r+' per kilometer. Controleer welk tarief voor jouw situatie geldt.',
    personnel:p=>'Indicatieve totale werkgeverskosten per maand, uitgaande van '+p+'% extra werkgeverslasten.'},
-  en:{buy:'View and buy on Payhip',soon:'Coming soon',biz:{naam:'Name',adres:'Address',kvk:'Chamber of Commerce (KVK) number',btw:'VAT identification number',telefoon:'Phone'},
+  en:{emailLabel:'Email',buy:'View and buy on Payhip',soon:'Coming soon',biz:{naam:'Name',adres:'Address',kvk:'Chamber of Commerce (KVK) number',btw:'VAT identification number',telefoon:'Phone'},
    perHour:' per hour',
    hourly:'Indicative rate needed before any personal income tax. Also check your market, VAT and other obligations.',
    vat:(ex,v,inc)=>'Amount excluding VAT: '+ex+' · VAT: '+v+' · Including VAT: '+inc,
@@ -32,7 +32,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  const menuButton=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');if(menuButton&&nav){menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('is-open');menuButton.setAttribute('aria-expanded',String(open));menuButton.querySelector('span').textContent=open?'✕':'☰';});nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('is-open');menuButton.setAttribute('aria-expanded','false');menuButton.querySelector('span').textContent='☰';}});}
 
  document.querySelectorAll('[data-payhip-product]').forEach(el=>{const key=el.dataset.payhipProduct;const url=(window.PAYHIP_PRODUCTS||{})[key];if(url && /^https:\/\/payhip\.com\/(b\/|buy\?)/i.test(url)){el.href=url;el.classList.remove('disabled');el.removeAttribute('aria-disabled');el.textContent=el.dataset.readyText||T.buy;}else{el.removeAttribute('href');el.classList.add('disabled');el.setAttribute('aria-disabled','true');el.textContent=T.soon;}});
- document.querySelectorAll('[data-business]').forEach(el=>{const b=window.BUSINESS||{};const lab=T.biz;const keys=Object.keys(lab).filter(k=>b[k]&&String(b[k]).trim());if(!keys.length)return;const dl=document.createElement('dl');dl.className='business-block';keys.forEach(k=>{const dt=document.createElement('dt');dt.textContent=lab[k];const dd=document.createElement('dd');dd.textContent=b[k];dl.append(dt,dd);});el.replaceChildren(dl);});
+ document.querySelectorAll('[data-business]').forEach(el=>{const b=window.BUSINESS||{};const lab=T.biz;const keys=Object.keys(lab).filter(k=>b[k]&&String(b[k]).trim());if(!keys.length)return;const dl=document.createElement('dl');dl.className='business-block';keys.forEach(k=>{const dt=document.createElement('dt');dt.textContent=lab[k];const dd=document.createElement('dd');dd.textContent=b[k];dl.append(dt,dd);});const mt=document.createElement('dt');mt.textContent=T.emailLabel;const md=document.createElement('dd');const ma=document.createElement('a');ma.href='mailto:contact@saasrealcost.com';ma.textContent='contact@saasrealcost.com';md.append(ma);dl.append(mt,md);el.replaceChildren(dl);});
  document.querySelectorAll('[data-calc]').forEach(form=>{const type=form.dataset.calc;const out=document.querySelector(form.dataset.output||'#calc-result');
   const money=n=>new Intl.NumberFormat(locale,{style:'currency',currency:'EUR'}).format(Number.isFinite(n)?n:0);
   const num=(n,o)=>n.toLocaleString(locale,o);
