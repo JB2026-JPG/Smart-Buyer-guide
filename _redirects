@@ -1,2 +1,2 @@
-# Alleen bewuste redirects. Verwijderde pagina's geven 404.
-/index.html / 301
+# Hoofdpagina bestaat niet meer: stuur bezoekers naar de Nederlandse homepage.
+/ /nl/ 302
