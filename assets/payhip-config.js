@@ -1,11 +1,11 @@
-/* Vul hieronder de echte Payhip product-URL's in vanuit je Payhip-dashboard. Laat leeg zolang een product nog niet gepubliceerd is. */
+/* Payhip product-URL's vanuit je Payhip-dashboard. Laat leeg zolang een product nog niet gepubliceerd is. */
 window.PAYHIP_PRODUCTS = {
-  ondernemersoverzicht: '',
-  uurtarief_offerte: '',
-  cashflow_13_weken: '',
-  winstcalculator_digitaal: '',
-  complete_bundel: '',
-  zzp_kilometerregistratie: '',
-  zzp_administratiepakket: '',
-  zzp_bundel: ''
+  ondernemersoverzicht: 'https://payhip.com/b/TwKsh',
+  uurtarief_offerte: 'https://payhip.com/b/pSDwr',
+  cashflow_13_weken: 'https://payhip.com/b/JLsdM',
+  winstcalculator_digitaal: 'https://payhip.com/b/B4Jf7',
+  complete_bundel: 'https://payhip.com/b/tRlyX',
+  zzp_kilometerregistratie: 'https://payhip.com/b/OXIxP',
+  zzp_administratiepakket: 'https://payhip.com/b/VZKsH',
+  zzp_bundel: 'https://payhip.com/b/VZKsH'
 };
