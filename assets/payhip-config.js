@@ -7,5 +7,5 @@ window.PAYHIP_PRODUCTS = {
   complete_bundel: 'https://payhip.com/b/tRlyX',
   zzp_kilometerregistratie: 'https://payhip.com/b/OXIxP',
   zzp_administratiepakket: 'https://payhip.com/b/VZKsH',
-  zzp_bundel: 'https://payhip.com/b/H7lry'
+  complete_zzp_bundel: 'https://payhip.com/b/H7lry'
 };
