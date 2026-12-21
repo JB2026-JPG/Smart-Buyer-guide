@@ -4,8 +4,8 @@ window.PAYHIP_PRODUCTS = {
   uurtarief_offerte: 'https://payhip.com/b/pSDwr',
   cashflow_13_weken: 'https://payhip.com/b/JLsdM',
   winstcalculator_digitaal: 'https://payhip.com/b/B4Jf7',
-  complete_bundel: 'https://payhip.com/b/tRlyX',
+  complete_bundel: 'https://payhip.com/b/tRIyX',
   zzp_kilometerregistratie: 'https://payhip.com/b/OXIxP',
   zzp_administratiepakket: 'https://payhip.com/b/VZKsH',
-  zzp_bundel: 'https://payhip.com/b/H7lry'
+  zzp_bundel: 'https://payhip.com/b/H7Iry'
 };
