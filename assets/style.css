@@ -1650,3 +1650,15 @@ table.compare {
     padding: 8px 0;
   }
 }
+/* VERKOOP UIT: verwijder dit blok om weer te verkopen */
+a[href*="payhip.com"] {
+  pointer-events: none;
+  font-size: 0 !important;
+}
+a[href*="payhip.com"]::after {
+  content: "Binnenkort beschikbaar";
+  font-size: 1rem;
+}
+html[lang="en"] a[href*="payhip.com"]::after {
+  content: "Coming soon";
+}
