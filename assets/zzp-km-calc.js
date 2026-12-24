@@ -1,6 +1,6 @@
 (()=>{
 const lang=(document.documentElement.lang||'nl').toLowerCase().startsWith('en')?'en':'nl';
-const locale=lang==='en'?'en-IE':'nl-NL';
+const locale=lang==='en'?'en-US':'nl-NL';
 const TX={
  nl:{all:'Alle jaren',none:'Nog geen maandtotalen.',noTrips:'Nog geen ritten toegevoegd.',noSel:'Geen ritten in deze selectie.',biz:'Zakelijk',priv:'Privé',del:'Verwijder rit',
   invalid:'Vul een datum en geldige kilometerstanden in. De eindstand moet gelijk aan of hoger dan de beginstand zijn.',
@@ -9,7 +9,7 @@ const TX={
  en:{all:'All years',none:'No monthly totals yet.',noTrips:'No trips added yet.',noSel:'No trips in this selection.',biz:'Business',priv:'Private',del:'Delete trip',
   invalid:'Enter a date and valid odometer readings. The end reading must be equal to or higher than the start reading.',
   saveFail:'Saving in this browser failed. Download your CSV file regularly as a backup.',
-  km:' km',cols:['Date','From','To','Description','Trip type','Start odometer km','End odometer km','Distance km','Licence plate'],file:'zzp-mileage-log.csv'}
+  km:' '+window.intl.unit(),cols:['Date','From','To','Description','Trip type','Start odometer','End odometer','Distance ('+window.intl.unit()+')','Licence plate'],file:'mileage-log.csv'}
 }[lang];
 const $=id=>document.getElementById(id);
 if(!$('kc-add'))return;
@@ -24,7 +24,7 @@ try{
 }catch(e){trips=[];}
 const persist=()=>{try{localStorage.setItem(KEY,JSON.stringify(trips));}catch(e){alert(TX.saveFail);}};
 const fmt=n=>new Intl.NumberFormat(locale,{minimumFractionDigits:1,maximumFractionDigits:1}).format(n);
-const eur=n=>new Intl.NumberFormat(locale,{style:'currency',currency:'EUR'}).format(n);
+const eur=n=>new Intl.NumberFormat(locale,{style:'currency',currency:window.intl.cur()}).format(n);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const kindLabel=k=>k==='biz'?TX.biz:TX.priv;
 const monthLabel=m=>{const[y,mo]=m.split('-').map(Number);const s=new Date(y,mo-1,1).toLocaleDateString(locale,{month:'long',year:'numeric'});return s.charAt(0).toUpperCase()+s.slice(1);};
@@ -41,6 +41,11 @@ function render(){
  $('kc-rows').innerHTML=shown.length?shown.slice().sort((a,b)=>b.date.localeCompare(a.date)).map(t=>`<tr><td>${esc(t.date)}</td><td>${esc(t.from)}</td><td>${esc(t.to)}</td><td>${esc(t.purpose)}</td><td>${esc(kindLabel(t.kind))}</td><td>${fmt(t.start)}</td><td>${fmt(t.end)}</td><td>${fmt(t.distance)}${TX.km}</td><td>${esc(t.plate)}</td><td><button type="button" class="kc-danger" data-del="${esc(t.id)}" aria-label="${TX.del}">×</button></td></tr>`).join(''):`<tr><td colspan="10" class="kc-empty">${trips.length?TX.noSel:TX.noTrips}</td></tr>`;
 }
 const fields=['from','to','purpose','start','end','plate'].map(f=>'kc-'+f);
+if(lang==='en'){const u=window.intl.units(),c=window.intl.currency();$('kc-rate').parentElement.before(u,c);
+ const lab=()=>{const n=window.intl.unit(),w=n==='mi'?'mile':'kilometre';TX.km=' '+n;TX.cols[7]='Distance ('+n+')';
+  [['kc-start','Start odometer ('+n+')'],['kc-end','End odometer ('+n+')'],['kc-rate','Amount per business '+w]].forEach(([i,t])=>document.querySelector('label[for='+i+']').textContent=t);
+  [['kc-biz','Business'],['kc-private','Private']].forEach(([i,t])=>$(i).previousElementSibling.textContent=t+' distance');};
+ u.addEventListener('change',()=>{lab();render();});c.addEventListener('change',render);lab();}
 $('kc-add').addEventListener('click',()=>{
  const date=$('kc-date').value,s=$('kc-start').value,e=$('kc-end').value,start=Number(s),end=Number(e);
  if(!date||s===''||e===''||!Number.isFinite(start)||!Number.isFinite(end)||start<0||end<start){alert(TX.invalid);return;}
@@ -52,7 +57,7 @@ $('kc-year').addEventListener('change',render);$('kc-rate').addEventListener('in
 $('kc-clear').addEventListener('click',()=>fields.forEach(id=>$(id).value=''));
 $('kc-csv').addEventListener('click',()=>{
  const cell=v=>{let s=String(v??'');if(/^\s*[=+@-]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"';};
- const lines=[TX.cols,...trips.map(t=>[t.date,t.from,t.to,t.purpose,kindLabel(t.kind),t.start,t.end,t.distance,t.plate])].map(r=>r.map(cell).join(';'));
+ const lines=[TX.cols,...trips.map(t=>[t.date,t.from,t.to,t.purpose,kindLabel(t.kind),t.start,t.end,t.distance,t.plate])].map(r=>r.map(cell).join(lang==='en'?',':';'));
  const blob=new Blob(['\ufeff'+lines.join('\r\n')],{type:'text/csv;charset=utf-8;'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=TX.file;document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(a.href);
 });
 $('kc-print').addEventListener('click',()=>window.print());

@@ -1,6 +1,12 @@
+const EN=()=>(document.documentElement.lang||'').toLowerCase().startsWith('en');
+const pref=(k,d)=>{try{return localStorage.getItem(k)||d}catch(e){return d}};
+window.intl={cur:()=>EN()?pref('srcCurrency','USD'):'EUR',unit:()=>EN()?pref('srcUnit','km'):'km',
+ select(key,label,opts,value){const d=document.createElement('div');d.className='field';const id='intl-'+key;d.innerHTML='<label for="'+id+'">'+label+'</label><select id="'+id+'">'+opts.map(o=>'<option value="'+o[0]+'">'+o[1]+'</option>').join('')+'</select>';const s=d.querySelector('select');s.value=value;s.addEventListener('change',()=>{try{localStorage.setItem(key,s.value)}catch(e){}});return d;},
+ currency(){return this.select('srcCurrency','Currency',['USD','EUR','GBP','CAD','AUD','CHF','INR'].map(c=>[c,c]),this.cur())},
+ units(){return this.select('srcUnit','Distance unit',[['km','Kilometres'],['mi','Miles']],this.unit())}};
 document.addEventListener('DOMContentLoaded',()=>{
  const lang=(document.documentElement.lang||'nl').toLowerCase().startsWith('en')?'en':'nl';
- const locale=lang==='en'?'en-IE':'nl-NL';
+ const locale=lang==='en'?'en-US':'nl-NL';
  const T={
   nl:{emailLabel:'E-mail',buy:'Bekijk en koop via Payhip',soon:'Binnenkort beschikbaar',biz:{naam:'Naam',adres:'Adres',kvk:'KVK-nummer',btw:'Btw-identificatienummer',telefoon:'Telefoon'},
    perHour:' per uur',
@@ -26,7 +32,7 @@ document.addEventListener('DOMContentLoaded',()=>{
    breakeven:(m,r)=>'Contribution per sale: '+m+'. Revenue at break-even: '+r+'.',
    util:(b,t)=>'Billable hours: '+b+' of '+t+' available hours.',
    selling:(p,d)=>'Selling price at a '+p+'% gross margin. Difference from cost price: '+d+'.',
-   mileage:(k,r)=>k+' km × '+r+' per kilometre. Check which rate applies to your situation.',
+   mileage:(k,r)=>k+' '+window.intl.unit()+' × '+r+' per '+(window.intl.unit()==='mi'?'mile':'kilometre')+'. Check which rate applies to your situation.',
    personnel:p=>'Indicative total employer cost per month, assuming '+p+'% additional employer costs.'}
  }[lang];
  const menuButton=document.querySelector('.menu-toggle');const nav=document.querySelector('.main-nav');if(menuButton&&nav){menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('is-open');menuButton.setAttribute('aria-expanded',String(open));menuButton.querySelector('span').textContent=open?'✕':'☰';});nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('is-open');menuButton.setAttribute('aria-expanded','false');menuButton.querySelector('span').textContent='☰';}});}
@@ -34,8 +40,10 @@ document.addEventListener('DOMContentLoaded',()=>{
  document.querySelectorAll('[data-payhip-product]').forEach(el=>{const key=el.dataset.payhipProduct;const url=(window.PAYHIP_PRODUCTS||{})[key];if(url && /^https:\/\/payhip\.com\/(b\/|buy\?)/i.test(url)){el.href=url;el.classList.remove('disabled');el.removeAttribute('aria-disabled');el.textContent=el.dataset.readyText||T.buy;}else{el.removeAttribute('href');el.classList.add('disabled');el.setAttribute('aria-disabled','true');el.textContent=T.soon;}});
  document.querySelectorAll('[data-business]').forEach(el=>{const b=window.BUSINESS||{};const lab=T.biz;const keys=Object.keys(lab).filter(k=>b[k]&&String(b[k]).trim());if(!keys.length)return;const dl=document.createElement('dl');dl.className='business-block';keys.forEach(k=>{const dt=document.createElement('dt');dt.textContent=lab[k];const dd=document.createElement('dd');dd.textContent=b[k];dl.append(dt,dd);});const mt=document.createElement('dt');mt.textContent=T.emailLabel;const md=document.createElement('dd');const ma=document.createElement('a');ma.href='mailto:contact@saasrealcost.com';ma.textContent='contact@saasrealcost.com';md.append(ma);dl.append(mt,md);el.replaceChildren(dl);});
  document.querySelectorAll('[data-calc]').forEach(form=>{const type=form.dataset.calc;const out=document.querySelector(form.dataset.output||'#calc-result');
-  const money=n=>new Intl.NumberFormat(locale,{style:'currency',currency:'EUR'}).format(Number.isFinite(n)?n:0);
+  const money=n=>new Intl.NumberFormat(locale,{style:'currency',currency:window.intl.cur()}).format(Number.isFinite(n)?n:0);
   const num=(n,o)=>n.toLocaleString(locale,o);
+  if(lang==='en'){if(type!=='utilization'){const c=window.intl.currency();form.prepend(c);}
+   if(type==='mileage'){const u=window.intl.units();form.prepend(u);const lab=()=>{const mi=window.intl.unit()==='mi';form.querySelector('label[for=km]').textContent='Distance driven ('+window.intl.unit()+')';form.querySelector('label[for=rate]').textContent='Allowance per '+(mi?'mile':'kilometre');};u.addEventListener('change',lab);lab();}}
   const val=n=>Number(form.elements[n]?.value||0);
   const update=()=>{let main='',sub='';switch(type){
    case'hourly':{let need=val('income')+val('costs');let hours=val('hours');let rate=hours>0?need/hours:0;main=money(rate)+T.perHour;sub=T.hourly;break}
@@ -43,12 +51,12 @@ document.addEventListener('DOMContentLoaded',()=>{
    case'reserve':{let base=val('base'),pct=val('percent')/100;main=money(base*pct);sub=T.reserve(num(pct*100));break}
    case'profit':{let rev=val('revenue'),cost=val('costs'),units=val('units');let profit=rev-cost;main=money(profit);sub=T.profit(rev>0?num(profit/rev*100,{maximumFractionDigits:1})+'%':'—',money(units>0?profit/units:0));break}
    case'cashflow':{let start=val('start'),inc=val('income'),exp=val('expenses'),tax=val('tax');let end=start+inc-exp-tax;main=money(end);sub=T.cashflow(money(start),money(inc),money(exp),money(tax));break}
-   case'breakeven':{let fixed=val('fixed'),price=val('price'),variable=val('variable'),margin=price-variable;let units=margin>0?Math.ceil(fixed/margin):0;main=units?num(units)+T.sales:T.na;sub=T.breakeven(money(margin),money(units*price));break}
+   case'breakeven':{let fixed=val('fixed'),price=val('price'),variable=val('variable'),margin=price-variable;let units=margin>0?Math.ceil(fixed/margin-1e-9):0;main=units?num(units)+T.sales:T.na;sub=T.breakeven(money(margin),money(units*price));break}
    case'utilization':{let total=val('total'),bill=val('billable'),rate=total>0?bill/total*100:0;main=num(rate,{maximumFractionDigits:1})+'%';sub=T.util(num(bill),num(total));break}
-   case'selling':{let cost=val('cost'),margin=val('margin')/100,price=margin<1?cost/(1-margin):0;main=money(price);sub=T.selling(num(margin*100),money(price-cost));break}
+   case'selling':{let cost=val('cost'),margin=val('margin')/100,price=margin<1?cost/(1-margin):0;main=margin<1?money(price):T.na;sub=T.selling(num(margin*100),money(price-cost));break}
    case'mileage':{let km=val('km'),rate=val('rate');main=money(km*rate);sub=T.mileage(num(km),money(rate));break}
    case'personnel':{let gross=val('gross'),extra=val('extra')/100,total=gross*(1+extra);main=money(total);sub=T.personnel(num(extra*100));break}}
    if(out){out.querySelector('.result-number').textContent=main;out.querySelector('.result-detail').textContent=sub;}}
-  form.addEventListener('input',update);form.addEventListener('change',update);update();
+  form.addEventListener('input',()=>setTimeout(update));form.addEventListener('change',()=>setTimeout(update));update();
  });
 });
