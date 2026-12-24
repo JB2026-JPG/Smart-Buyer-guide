@@ -1,2 +1,5 @@
 # Hoofdpagina bestaat niet meer: stuur bezoekers naar de Nederlandse homepage.
 / /nl/ 302
+/en/downloads/zzp-admin-pack/* /en/downloads/ 302
+/en/downloads/zzp-mileage-log/* /en/downloads/ 302
+/en/downloads/complete-zzp-bundle/* /en/downloads/ 302
