@@ -1651,14 +1651,14 @@ table.compare {
   }
 }
 /* VERKOOP UIT: verwijder dit blok om weer te verkopen */
-a[href*="payhip.com"] {
+a[href*="gumroad.com"] {
   pointer-events: none;
   font-size: 0 !important;
 }
-a[href*="payhip.com"]::after {
+a[href*="gumroad.com"]::after {
   content: "Binnenkort beschikbaar";
   font-size: 1rem;
 }
-html[lang="en"] a[href*="payhip.com"]::after {
+html[lang="en"] a[href*="gumroad.com"]::after {
   content: "Coming soon";
 }
