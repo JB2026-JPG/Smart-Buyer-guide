@@ -9,18 +9,17 @@ window.PAYHIP_PRODUCTS = {
   winstcalculator_digitaal: '',
   complete_bundel: '',
   zzp_kilometerregistratie: '',
-  zzp_administratiepakket: '',
-  zzp_bundel: ''
+  zzp_administratiepakket: ''
 };
 
 /* ENGELSE VERSIE: plak hier je nieuwe Gumroad-links tussen de aanhalingstekens.
    Zonder link blijft de Engelse knop op "Coming soon". */
 const EN_LINKS = {
-  ondernemersoverzicht: '',      // Business Overview  €7,95
-  uurtarief_offerte: '',         // Rate & Quote       €9,95
-  cashflow_13_weken: '',         // 13-Week Cash Flow  €12,95
-  winstcalculator_digitaal: '',  // Profit Calculator  €9,95
-  complete_bundel: ''            // Complete bundle    €24,95
+  ondernemersoverzicht: '', // Business Overview
+  uurtarief_offerte: '', // Rate & Quote
+  cashflow_13_weken: '', // 13-Week Cash Flow
+  winstcalculator_digitaal: '', // Profit Calculator
+  complete_bundel: '' // Complete bundle
 };
 if((document.documentElement.lang||'').startsWith('en')) window.PAYHIP_PRODUCTS = EN_LINKS;
 if(!VERKOOP_AAN) window.PAYHIP_PRODUCTS = {};
