@@ -1,26 +1,39 @@
-/* VERKOOP AAN OF UIT: false = alle knoppen "Coming soon". Zet op true om te verkopen. */
+
+/* VERKOOP AAN OF UIT */
 const VERKOOP_AAN = true;
 
-/* Gumroad product-URL's. Laat leeg zolang een product nog niet gepubliceerd is. */
+/* NEDERLANDSE GUMROAD PRODUCTEN */
 window.GUMROAD_PRODUCTS = {
   ondernemersoverzicht: '',
   uurtarief_offerte: '',
   cashflow_13_weken: '',
   winstcalculator_digitaal: '',
   complete_bundel: '',
+
   zzp_kilometerregistratie: '',
+
   zzp_administratiepakket: '',
-  zzp_bundel: ''
+  zzp_bundel: '',
+
+  kilometer_urenregistratie_2027:
+    'https://jam0.gumroad.com/l/km-uren-2027?wanted=true'
 };
 
-/* ENGELSE VERSIE: plak hier je nieuwe Gumroad-links tussen de aanhalingstekens.
-   Zonder link blijft de Engelse knop op "Coming soon". */
+/* ENGELSE PRODUCTEN */
 const EN_LINKS = {
-  ondernemersoverzicht: '',      // Business Overview  €7,95
-  uurtarief_offerte: '',         // Rate & Quote       €9,95
-  cashflow_13_weken: '',         // 13-Week Cash Flow  €12,95
-  winstcalculator_digitaal: '',  // Profit Calculator  €9,95
-  complete_bundel: ''            // Complete bundle    €24,95
+  ondernemersoverzicht: '',
+  uurtarief_offerte: '',
+  cashflow_13_weken: '',
+  winstcalculator_digitaal: '',
+  complete_bundel: ''
 };
-if((document.documentElement.lang||'').startsWith('en')) window.GUMROAD_PRODUCTS = EN_LINKS;
-if(!VERKOOP_AAN) window.GUMROAD_PRODUCTS = {};
+
+/* TAAL */
+if ((document.documentElement.lang || '').startsWith('en')) {
+  window.GUMROAD_PRODUCTS = EN_LINKS;
+}
+
+/* VERKOOP UIT */
+if (!VERKOOP_AAN) {
+  window.GUMROAD_PRODUCTS = {};
+}
