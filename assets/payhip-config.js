@@ -1,19 +1,19 @@
 /* VERKOOP AAN OF UIT: false = alle knoppen "Coming soon". Zet op true om te verkopen. */
-const VERKOOP_AAN = false;
+const VERKOOP_AAN = true;
 
-/* Payhip product-URL's vanuit je Payhip-dashboard. Laat leeg zolang een product nog niet gepubliceerd is. */
+/* Gumroad product-URL's. Laat leeg zolang een product nog niet gepubliceerd is. */
 window.PAYHIP_PRODUCTS = {
-  ondernemersoverzicht: 'https://payhip.com/b/TwKsh',
-  uurtarief_offerte: 'https://payhip.com/b/pSDwr',
-  cashflow_13_weken: 'https://payhip.com/b/JLsdM',
-  winstcalculator_digitaal: 'https://payhip.com/b/B4Jf7',
-  complete_bundel: 'https://payhip.com/b/tRIyX',
-  zzp_kilometerregistratie: 'https://payhip.com/b/OXIxP',
-  zzp_administratiepakket: 'https://payhip.com/b/VZKsH',
-  zzp_bundel: 'https://payhip.com/b/H7lry'
+  ondernemersoverzicht: '',
+  uurtarief_offerte: '',
+  cashflow_13_weken: '',
+  winstcalculator_digitaal: '',
+  complete_bundel: '',
+  zzp_kilometerregistratie: '',
+  zzp_administratiepakket: '',
+  zzp_bundel: ''
 };
 
-/* ENGELSE VERSIE: plak hier je nieuwe Payhip-links tussen de aanhalingstekens.
+/* ENGELSE VERSIE: plak hier je nieuwe Gumroad-links tussen de aanhalingstekens.
    Zonder link blijft de Engelse knop op "Coming soon". */
 const EN_LINKS = {
   ondernemersoverzicht: '',      // Business Overview  €7,95
