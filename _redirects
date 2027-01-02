@@ -1,6 +1,7 @@
 # Hoofdpagina bestaat niet meer: stuur bezoekers naar de Nederlandse homepage.
 / /nl/ 302
 
+/nl/downloads/zzp-kilometerregistratie/* /nl/tools/kilometerregistratie-excel/ 301
 /nl/downloads/* /nl/ 301
 /en/downloads/* /en/ 301
 /nl/voorwaarden/* /nl/disclaimer/ 301
