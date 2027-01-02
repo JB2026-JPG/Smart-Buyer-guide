@@ -65,8 +65,6 @@ document.addEventListener('DOMContentLoaded', () => {
   const T = {
     nl: {
       emailLabel: 'E-mail',
-      buy: 'Bekijk en koop via Gumroad',
-      soon: 'Binnenkort beschikbaar',
 
       biz: {
         naam: 'Naam',
@@ -122,8 +120,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     en: {
       emailLabel: 'Email',
-      buy: 'View and buy on Gumroad',
-      soon: 'Coming soon',
 
       biz: {
         naam: 'Name',
@@ -200,35 +196,6 @@ document.addEventListener('DOMContentLoaded', () => {
       }
     });
   }
-
-  // Gumroad-productknoppen
-  // Geen algemene verkoopschakelaar.
-  // Een geldige URL in GUMROAD_PRODUCTS activeert uitsluitend die productknop.
-  document.querySelectorAll('[data-gumroad-product]').forEach(el => {
-    const key = el.dataset.gumroadProduct;
-    const url = (window.GUMROAD_PRODUCTS || {})[key];
-
-    if (
-      typeof url === 'string' &&
-      /^https:\/\/([\w-]+\.)?gumroad\.com\/l\/[^\s]+$/i.test(url)
-    ) {
-      el.href = url;
-      el.classList.remove('disabled');
-      el.removeAttribute('aria-disabled');
-
-      el.textContent = el.dataset.readyText || T.buy;
-
-      if (el.tagName === 'A') {
-        el.target = '_blank';
-        el.rel = 'noopener noreferrer';
-      }
-    } else {
-      el.removeAttribute('href');
-      el.classList.add('disabled');
-      el.setAttribute('aria-disabled', 'true');
-      el.textContent = T.soon;
-    }
-  });
 
   // Bedrijfsgegevens
   document.querySelectorAll('[data-business]').forEach(el => {
